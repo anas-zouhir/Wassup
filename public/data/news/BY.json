@@ -8,97 +8,77 @@
         "homepage": "https://news.zerkalo.io",
         "lang": "ru"
       },
-      "fetchedAt": "2026-11-29T06:47:13.426Z",
+      "fetchedAt": "2026-11-29T18:38:43.936Z",
       "items": [
         {
-          "title": "В Беларуси согласовывают новые правила выгула собак: что ждать их владельцам",
-          "link": "https://news.zerkalo.io/life/141517.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "Подробности.",
+          "title": "«Дзякуй, што прызнаўся, што быў такім м**ком заўсёды». Соцсети бурлят, обсуждая новое интервью Тихановского - посмотрели, что там пишут",
+          "link": "https://news.zerkalo.io/economics/141545.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "«Вы вот все наезжаете на Тихановского. Ужасаетесь. А ведь Сергей прав. Он еще в 2025 году сказал: \"…Я ее мизинца не достоин\"».",
+          "image": "https://img.zerkalo.io/novosti/10/1/svetlana_i_sergey_tikhanovskie_06_2025.jpg",
+          "publishedAt": "2026-11-29T18:10:00.000Z"
+        },
+        {
+          "title": "Строителям не заплатили за работу в минской новостройке. Они оригинально отомстили",
+          "link": "https://news.zerkalo.io/accidents/141552.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "В отношении мужчин возбудили уголовное дело.",
+          "image": "https://img.zerkalo.io/0d/d/steny_1.jpg",
+          "publishedAt": "2026-11-29T18:07:00.000Z"
+        },
+        {
+          "title": "Россия ударила по почтовому отделению в Харькове. Среди пострадавших - дети",
+          "link": "https://news.zerkalo.io/world/141549.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "Удары были и по другим районам города - там люди остались целы.",
+          "image": "https://img.zerkalo.io/novosti/07/4/zelenskiy_nato_100726.jpeg",
+          "publishedAt": "2026-11-29T17:10:00.000Z"
+        },
+        {
+          "title": "Дуров заявил, что в Испании начали расследование в отношении Telegram",
+          "link": "https://news.zerkalo.io/world/141550.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "«Если целью было заставить нас замолчать, вас ждет разочарование», - написал он.",
+          "image": "https://img.zerkalo.io/0a/c/durov_kokon.jpg",
+          "publishedAt": "2026-11-29T16:52:00.000Z"
+        },
+        {
+          "title": "«Было не всегда эстетически красиво открывающие нижнее белье балерин». Премьера балета о Шагале завершилась публичным скандалом",
+          "link": "https://news.zerkalo.io/cellar/141548.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "«Понимаете, рано. Вам рано быть балетмейстером», - заявил один из участников пресс-конференции. После этой фразы раздались аплодисменты.",
+          "image": "https://img.zerkalo.io/novosti/03/c/igor_kolb.jpg",
+          "publishedAt": "2026-11-29T15:56:00.000Z"
+        },
+        {
+          "title": "В Могилеве ребенок провалился под лед, увяз в грязи и не смог выбраться",
+          "link": "https://news.zerkalo.io/accidents/141547.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "На помощь пришли неравнодушные граждане",
+          "image": "https://img.zerkalo.io/00/a/spasateli_na_meste_chp_v_mogileve_29_noyabrya_2026_goda.jpg",
+          "publishedAt": "2026-11-29T15:06:00.000Z"
+        },
+        {
+          "title": "«Пистолетом угрожал, говорю, щас стрельну». Подозреваемый в ограблении банка в Могилеве рассказал, как все было",
+          "link": "https://news.zerkalo.io/life/141546.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "«Зашел в дверь, закрыл входную дверь на щеколду. Пистолетом угрожал. Говорю, что щас вот стрельну, пристрелю».",
+          "image": "https://img.zerkalo.io/01/e/zaderzhannyi_grabitel_banka_v_mogileve._29_noyabrya_2026_goda.jpg",
+          "publishedAt": "2026-11-29T15:02:00.000Z"
+        },
+        {
+          "title": "В Могилеве решалась судьба редкого для страны детсада, где работают специалисты для детей с аутизмом. Родители не дали его закрыть",
+          "link": "https://news.zerkalo.io/life/141544.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "Оптимизировать старейший детсад, где есть группы для детей с аутизмом и нарушениями речи, хотели из-за нехватки воспитанников.",
+          "image": "https://img.zerkalo.io/novosti/0c/6/uborka_pomeshcheniya_1.jpg",
+          "publishedAt": "2026-11-29T14:55:00.000Z"
+        },
+        {
+          "title": "Канаду лишили двух турниров из-за позиции по беларусским и российским спортсменам. Соревнования перенесли в Мексику",
+          "link": "https://news.zerkalo.io/world/141543.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "Так организация отреагировала на заявления канадского правительства.",
+          "image": "https://img.zerkalo.io/zaglushki/04/10/gerasimenya.jpg",
+          "publishedAt": "2026-11-29T13:54:00.000Z"
+        },
+        {
+          "title": "Для силовиков и военных хотят пересмотреть пенсии - опубликован законопроект. Изменения могут затронуть и госсекретаря Совбеза Вольфовича",
+          "link": "https://news.zerkalo.io/economics/141443.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "Законопроект сейчас находится на рассмотрении парламента.",
           "image": "https://img.zerkalo.io/0c/e/beltelekom_foto.jpg",
-          "publishedAt": "2026-11-29T06:28:00.000Z",
-          "titleEn": "New rules of dog hunting in Belarus: what to expect from their owners",
-          "summaryEn": "The details."
-        },
-        {
-          "title": "«Очень жалко владельцев ролетов». В Полоцке случился пожар на городском рынке",
-          "link": "https://news.zerkalo.io/accidents/141519.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "По наблюдениям очевидца, постройка сильно пострадала, а крыша почти «легла».",
-          "image": "https://img.zerkalo.io/novosti/06/6/pozhar_rynok_skarb_01.jpg",
-          "publishedAt": "2026-11-29T06:20:00.000Z",
-          "titleEn": "It's a pity for roulette owners. There was a fire at the city market in Polotsk",
-          "summaryEn": "According to eyewitness accounts, the building was heavily damaged, and the roof was almost empty."
-        },
-        {
-          "title": "В МВД сообщили о задержании подозреваемого в нападении на отделение банка в Могилеве",
-          "link": "https://news.zerkalo.io/accidents/141518.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "«Мужчина дает признательные показания».",
-          "image": "https://img.zerkalo.io/04/9/mogilev_bank_napadenie_2026_1.jpg",
-          "publishedAt": "2026-11-29T06:09:00.000Z",
-          "titleEn": "The Ministry of Internal Affairs reported the arrest of a suspect in the attack on a bank in Mogilev",
-          "summaryEn": "⁇ The man gives a confession ⁇ ."
-        },
-        {
-          "title": "В Минске в 2027 году начнут строить две новые станции метро",
-          "link": "https://news.zerkalo.io/life/141516.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "Пока на площадках будущих станций роют котлованы, а грунтовые воды круглосуточно откачивают насосами.",
-          "image": "https://img.zerkalo.io/novosti/0d/4/sekretnyy_obekt_minsk_01.png",
-          "publishedAt": "2026-11-29T05:58:00.000Z",
-          "titleEn": "Minsk will begin construction of two new metro stations in 2027",
-          "summaryEn": "Currently, on the site of future stations, boilers are drilled, and the groundwater is pumped 24 hours a day."
-        },
-        {
-          "title": "«Белтелеком» с 29 ноября повысил тарифы на многие услуги",
-          "link": "https://news.zerkalo.io/economics/141476.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "Ранее организация планировала поднять расценки с начала нынешнего месяца, но затем передумала это делать.",
-          "image": "https://img.zerkalo.io/0c/e/beltelekom_foto.jpg",
-          "publishedAt": "2026-11-29T05:58:00.000Z",
-          "titleEn": "Beltelecom has raised tariffs on many services since November 29",
-          "summaryEn": "The organization had planned to raise prices earlier this month, but then changed its mind."
-        },
-        {
-          "title": "«Это яркий признак того, что цена вернется к росту». Золото дешевеет, а евро - дорожает: чего ждать беларусам от финансового рынка",
-          "link": "https://news.zerkalo.io/economics/141515.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "Подробности от финансового аналитика.",
-          "image": "https://img.zerkalo.io/zaglushki/09/c/01_ekonomika_valyuta_kurs_obmennyi_dengi_dollar_evro_03102015.jpg",
-          "publishedAt": "2026-11-29T05:45:00.000Z",
-          "titleEn": "It's a clear sign that prices are going up again. Gold is cheaper and the euro is more expensive: what to expect from the financial market",
-          "summaryEn": "Details from the financial analyst."
-        },
-        {
-          "title": "В Великобритании заключенный тюрьмы строгого режима сбежал благодаря обычному мылу",
-          "link": "https://news.zerkalo.io/accidents/141514.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "Поиски беглеца продолжались всю ночь.",
-          "image": "https://img.zerkalo.io/novosti/03/e/4711018-police-2122376_1280.jpg",
-          "publishedAt": "2026-11-28T20:30:00.000Z",
-          "titleEn": "In Britain , a high-security prisoner escaped with ordinary soap",
-          "summaryEn": "The search for the fugitive went on all night."
-        },
-        {
-          "title": "В Минске восстановили уникальный немецкий телескоп начала XX века. Таких в мире остались единицы",
-          "link": "https://news.zerkalo.io/cellar/141513.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "Открыть столичный планетарий для посетителей планируют в 2027 году.",
-          "image": "https://img.zerkalo.io/novosti/0f/9/2026-11-04-strojka-planetarij-rekonstrukcziya-malinovskaya01-kopiya.jpg",
-          "publishedAt": "2026-11-28T20:15:00.000Z",
-          "titleEn": "In Minsk, a unique German telescope was restored at the beginning of the 20th century. There are only a handful of them left in the world.",
-          "summaryEn": "The plan is to open the planetarium to visitors in 2027."
-        },
-        {
-          "title": "«Пишу конспекты от руки и повторяю материал везде, где только можно». 44-летняя беларуска стала первокурсницей медколледжа",
-          "link": "https://news.zerkalo.io/life/141512.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "«Работа дала стабильность, но мечты никуда не деваются, они с тобой всегда».",
-          "image": "https://img.zerkalo.io/0b/f/mediki_operatsija_vrach_doktor_tut57.jpg",
-          "publishedAt": "2026-11-28T20:06:00.000Z",
-          "titleEn": "⁇ I write summaries by hand and repeat the material wherever I can ⁇ 44-year-old Belarusian became a first-year medical college student",
-          "summaryEn": "Work has given you stability, but dreams don't work, they're always with you."
-        },
-        {
-          "title": "Морской трибунал отклонил иск Аргентины о запрете Британии бурить нефть у Фолклендов",
-          "link": "https://news.zerkalo.io/world/141511.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "Поводом для разбирательства стало месторождение нефти Sea Lion, которое находится примерно в 200 км от Фолклендов.",
-          "image": "https://img.zerkalo.io/05/10/2018-05-16t000917z_962502122_rc134635c050_rtrmadp_3_falklandislands-dailylife-20261128-204840-f4ed.jpg",
-          "publishedAt": "2026-11-28T19:49:00.000Z",
-          "titleEn": "The Maritime Tribunal has rejected Argentina 's claim to ban Britain from drilling for oil near the Falkland Islands .",
-          "summaryEn": "The Sea Lion oil field, located about 200 km from the Falkland Islands, was the reason for the dispute."
+          "publishedAt": "2026-11-29T13:51:00.000Z"
         }
       ]
     },
@@ -109,15 +89,35 @@
         "homepage": "https://www.onliner.by",
         "lang": "ru"
       },
-      "fetchedAt": "2026-11-29T06:47:13.399Z",
+      "fetchedAt": "2026-11-29T18:38:44.423Z",
       "items": [
         {
-          "title": "Больше 6000 рублей за бассейн для детей. Отец посчитал траты неразумными, а что решил суд?",
+          "title": "В Могилеве ребенок провалился под лед — его спас прохожий",
+          "link": "https://people.onliner.by/2026/11/29/v-mogileve-rebenok-provalilsya",
+          "summary": "В Могилеве ребенок вышел на тонкий лед Печерского водохранилища, но у самого берега провалился и увяз по пояс в грязи. Выбраться несовершеннолетнему помог случайный прохожий, рассказали в ОСВОДе. Читать далее…",
+          "image": "https://content.onliner.by/news/thumbnail/97a39b7c190df27806cd9b1ce53d3cca.jpg",
+          "publishedAt": "2026-11-29T15:25:13.000Z"
+        },
+        {
+          "title": "В Беларуси прошел старинный обряд, который помогает найти себе пару. В чем его суть?",
+          "link": "https://people.onliner.by/2026/11/29/v-belarusi-proshel-obryad",
+          "summary": "В Беларуси прошел старинный обряд «Ката́ пячы́» («Печь кота») — последний народный праздник перед началом Рождественского поста. Он даже внесен в Государственный список историко-культурных ценностей Беларуси. Главный…",
+          "image": "https://content.onliner.by/news/thumbnail/6f56c453426a2b528b0f582ca425b58d.jpg",
+          "publishedAt": "2026-11-29T13:33:25.000Z"
+        },
+        {
+          "title": "«За полтора часа можно дуба дать». Белорусы жалуются на холод в электричках",
+          "link": "https://people.onliner.by/2026/11/29/za-poltora-chasa-mozhno-duba-dat",
+          "summary": "Белорусы активно обсуждают в соцсетях, что в пригородных электричках недостаточно отапливают вагоны. Журналисты «Минской правды» узнали у БЖД, почему в салонах бывает холодно и какая температура там должна держаться по…",
+          "image": "https://content.onliner.by/news/thumbnail/29ebd945708a810de909399874288c2f.jpg",
+          "publishedAt": "2026-11-29T10:00:12.000Z"
+        },
+        {
+          "title": "Отец отказался платить за занятия детей в слишком дорогом бассейне. Что решил суд?",
           "link": "https://people.onliner.by/2026/11/29/bolshe-6000-rublej-za-bassejn",
           "summary": "В редакцию Onlíner обратился читатель по имени Алексей. Суд обязал его покрыть половину расходов на посещение бассейна его двумя детьми. За полгода сумма набежала немаленькая — больше 6000 рублей, каждый сеанс обходился…",
           "image": "https://content.onliner.by/news/thumbnail/f164d0b26d91d35c62a450004aa0d8bb.jpg",
           "publishedAt": "2026-11-29T05:00:32.000Z",
-          "titleEn": "More than 6000 rubles for a swimming pool for children. My father thought the spending was unreasonable, but what did the court decide?",
           "summaryEn": "A reader named Alexei turned to Onlíner. The court ordered him to cover half the cost of his two children's swimming pool. In six months, the amount has surged a lot more than 6000 rubles, each session cost..."
         },
         {
@@ -173,33 +173,6 @@
           "publishedAt": "2026-11-27T14:30:14.000Z",
           "titleEn": "Get ready for the  ⁇ 17. The real winter is brewing in Belarus",
           "summaryEn": "The fact that winter is a little ahead of schedule can be seen just by looking out the window. But for now, it's just flowers. We'll have a cold winter next week. As soon as winter comes into its own..."
-        },
-        {
-          "title": "Женщина хотела въехать в Беларусь по паспорту Испании, который купила в Турции",
-          "link": "https://people.onliner.by/2026/11/27/zhenshhina-xotela-vexat-v-belarus-po-pasportu-ispanii-kotoryj-kupila-v-turcii",
-          "summary": "В среду вечеров в пункте пропуска «Каменный Лог» была задержана иностранка. Она пыталась въехать в Беларусь на автобусе, следующем из Вильнюса в Минск. Во время прохождения контроля женщина предъявила паспорт Испании,…",
-          "image": "https://content.onliner.by/news/thumbnail/b537d0d07a040767510acc81a6b6504c.jpg",
-          "publishedAt": "2026-11-27T12:54:10.000Z",
-          "titleEn": "A woman wanted to enter Belarus on a Spanish passport she bought in Turkey",
-          "summaryEn": "On Wednesday evening, a foreign woman was detained at the \"Stone Log\" checkpoint. She tried to enter Belarus on the bus that was coming from Vilnius to Minsk. During the checkpoint, a woman presented a Spanish passport..."
-        },
-        {
-          "title": "Подросток проглотил кусок шпажки и терпел боль 8 дней. Дошло до больницы",
-          "link": "https://people.onliner.by/2026/11/27/podrostok-proglotil-kusok-shpazhki-i-terpel-bol-8-dnej-doshlo-do-bolnicy",
-          "summary": "В минскую больницу попал 12-летний подросток при нестандартных обстоятельствах. Ухудшение его состояния родители связывали с употреблением мяса на деревянной шпажке. Правда, с того момента прошло уже 8 суток. Все это…",
-          "image": "https://content.onliner.by/news/thumbnail/55cdfa04203b6fc4b70518383aa3a6de.jpg",
-          "publishedAt": "2026-11-27T11:23:19.000Z",
-          "titleEn": "The teenager swallowed a piece of spinach and suffered pain for 8 days. I got to the hospital.",
-          "summaryEn": "A 12-year-old boy was admitted to a Minsk hospital under non-standard circumstances. His parents attributed the deterioration to eating meat on a wooden lawn. True, it's been eight days since then. All of this..."
-        },
-        {
-          "title": "«Я отвратительная мать». В Вологде пятилетняя девочка умерла от истощения",
-          "link": "https://people.onliner.by/2026/11/27/ya-otvratitelnaya-mat-v-vologde-pyatiletnyaya-devochka-umerla-ot-istoshheniya",
-          "summary": "В России пятилетняя девочка умерла от истощения. Всего в многодетной семье было 12 детей, 11 из которых несовершеннолетние. О трагедии сообщили в следственном управлении СК России по Вологодской области. Возбуждено два…",
-          "image": "https://content.onliner.by/news/thumbnail/b95ff16f437085c43df15c08178fcf20.jpg",
-          "publishedAt": "2026-11-27T09:38:08.000Z",
-          "titleEn": "I'm a disgusting mother. Five-year-old girl died of exhaustion in Vologda",
-          "summaryEn": "In Russia, a five-year-old girl died of exhaustion. The family had 12 children, 11 of whom were minors. The tragedy was reported in the Investigative Department of the Russian Criminal Court for the Vologda region. Triggered two..."
         }
       ]
     },
@@ -210,87 +183,67 @@
         "homepage": "https://www.belta.by",
         "lang": "ru"
       },
-      "fetchedAt": "2026-11-29T06:47:16.120Z",
+      "fetchedAt": "2026-11-29T18:38:45.476Z",
       "items": [
         {
-          "title": "Бориков забросил шайбу в дебютном матче в НХЛ",
-          "link": "https://belta.by/sport/view/borikov-zabrosil-shajbu-v-debjutnom-matche-v-nhl-813127-2026/",
-          "summary": "Дебютным матчем в главной лиге мира для воспитанника жлобинского хоккея стал гостевой поединок \"Юты\" против \"Далласа\". \"Мамонты\" потерпели поражение со счетом 4:7, Бориков поразил ворота соперника в конце третьего…",
-          "publishedAt": "2026-11-29T06:22:00.000Z",
-          "titleEn": "Borikov threw a pitch in his NHL debut .",
-          "summaryEn": "The first game in the world's major leagues for the student of the game was a guest match between Utah and Dallas. The Mammoths were defeated with a score of 4:7, Borikov hit the opponent's goal at the end of the third..."
+          "title": "Снегопад нарушил транспортное сообщение и электроснабжение в Болгарии",
+          "link": "https://belta.by/world/view/snegopad-narushil-transportnoe-soobschenie-i-elektrosnabzhenie-v-bolgarii-813181-2026/",
+          "summary": "На северо-западе страны образовались колонны из легковых и грузовых машин, а пассажирские автобусы простаивают в пробках по несколько часов. На трассах и горных перевалах зафиксировано множество аварий, основной причиной…",
+          "publishedAt": "2026-11-29T18:26:30.000Z"
         },
         {
-          "title": "МВД: задержан подозреваемый в разбойном нападении на отделение банка в Могилеве",
-          "link": "https://belta.by/regions/view/mvd-zaderzhan-podozrevaemyj-v-razbojnom-napadenii-na-otdelenie-banka-v-mogileve-813126-2026/",
-          "summary": "Благодаря кропотливой работе милиционеров совместно с экспертами и следователями по горячим следам установлена личность нападавшего. Мужчина задержан, дает признательные показания.",
-          "publishedAt": "2026-11-29T06:09:59.000Z",
-          "titleEn": "Interior Ministry: suspected robbery attack on bank in Mogilev arrested",
-          "summaryEn": "Thanks to the diligent work of the police along with experts and investigators, the identity of the attacker has been established. A man has been arrested, testifying."
+          "title": "\"Отследить каждую минуту\". Плюсы видеофиксации работы выездных бригад назвал министр здравоохранения",
+          "link": "https://belta.by/society/view/otsledit-kazhduju-minutu-pljusy-videofiksatsii-raboty-vyezdnyh-brigad-nazval-ministr-zdravoohranenija-813180-2026/",
+          "summary": "Александр Ходжаев подчеркнул, что в ведомстве есть возможность получать объективную информацию о времени прибытия бригады к месту вызова, о том, когда она начала оказывать медицинскую помощь, оценить ее качество.…",
+          "publishedAt": "2026-11-29T18:17:16.000Z"
         },
         {
-          "title": "Без осадков, но с гололедицей. Какая погода будет сегодня в Беларуси, рассказали синоптики",
-          "link": "https://belta.by/society/view/bez-osadkov-no-s-gololeditsej-kakaja-pogoda-budet-segodnja-v-belarusi-rasskazali-sinoptiki-813125-2026/",
-          "summary": "Погода прогнозируется облачная с прояснениями, осадков не ожидается. На отдельных участках дорог будет гололедица. Ветер неустойчивый слабый.",
-          "publishedAt": "2026-11-29T06:03:19.000Z",
-          "titleEn": "No rain, but with ice. What the weather will be today in Belarus, said the forecasters",
-          "summaryEn": "The weather is expected to be cloudy and clear, no rain is expected. There's going to be a glacier on certain sections of the road. The wind is unstable and weak."
+          "title": "Куда исчезли кадки с деревьями с пр.Независимости в столице, объяснили в \"Минскзеленстрое\"",
+          "link": "https://belta.by/regions/view/kuda-ischezli-kadki-s-derevjjami-s-prnezavisimosti-v-stolitse-objjasnili-v-minskzelenstroe-813179-2026/",
+          "summary": "Как уточнили специалисты, кадки до весны сменили \"место жительства\". Это обусловлено несколькими причинами, в первую очередь - стремлением сохранить зеленые насаждения.",
+          "publishedAt": "2026-11-29T18:04:42.000Z"
         },
         {
-          "title": "Народному артисту России Евгению Миронову исполняется 60 лет",
-          "link": "https://belta.by/world/view/narodnomu-artistu-rossii-evgeniju-mironovu-ispolnjaetsja-60-let-813124-2026/",
-          "summary": "Евгений Миронов родился 29 ноября 1966 года в Саратове. Детство провел в военном городке Татищево-5 (сейчас поселок Светлый Саратовской области).",
-          "publishedAt": "2026-11-29T06:01:28.000Z",
-          "titleEn": "Russian folk artist Yevgeny Mironov turns 60 years old",
-          "summaryEn": "Yevgeny Mironov was born on November 29, 1966 in Saratov. He spent his childhood in the military town of Tatishchevo-5 (now the village of Svetly of Saratov region)."
+          "title": "Маск обвинил USAID в подкупе тысяч журналистов за счет американцев",
+          "link": "https://belta.by/world/view/mask-obvinil-usaid-v-podkupe-tysjach-zhurnalistov-za-schet-amerikantsev-813178-2026/",
+          "summary": "\"Следите за деньгами: USAID подкупило тысячи журналистов на ваши деньги налогоплательщиков\", - так Маск прокомментировал публикацию, в которой утверждалось, что прежнее руководство USAID финансировало более 6,2 тыс.…",
+          "publishedAt": "2026-11-29T18:03:15.000Z"
         },
         {
-          "title": "Адвент перед Рождеством начинается у католиков",
-          "link": "https://belta.by/society/view/advent-pered-rozhdestvom-nachinaetsja-u-katolikov-813123-2026/",
-          "summary": "Адвент, что означает \"пришествие\", является особым литургическим периодом в западном христианстве, предшествующим празднованию Рождества Христова. Первое воскресенье Адвента начинает новый литургический год.",
-          "publishedAt": "2026-11-29T06:00:39.000Z",
-          "titleEn": "The Advent of Christmas begins with Catholics",
-          "summaryEn": "Advent, which means \"coming\", is a special liturgical period in Western Christianity preceding the celebration of Christ's birth. The first Sunday of Advent begins a new liturgical year."
+          "title": "Этика в больничных коридорах. Минздрав о нюансах общения медиков с пациентами",
+          "link": "https://belta.by/society/view/etika-v-bolnichnyh-koridorah-minzdrav-o-njuansah-obschenija-medikov-s-patsientami-813177-2026/",
+          "summary": "Министр здравоохранения Александр Ходжаев подчеркнул, что теме общения с пациентами в системе здравоохранения уделяется пристальное внимание.",
+          "publishedAt": "2026-11-29T18:02:34.000Z"
         },
         {
-          "title": "Лукашенко поздравил народного артиста России Евгения Миронова с 60-летием",
-          "link": "https://belta.by/president/view/lukashenko-pozdravil-narodnogo-artista-rossii-evgenija-mironova-s-60-letiem-812936-2026/",
-          "summary": "\"Ваш яркий талант, преданность любимому делу снискали искреннюю любовь многочисленных поклонников и уважение профессионального сообщества\", - говорится в поздравлении.",
-          "publishedAt": "2026-11-29T04:00:02.000Z",
-          "titleEn": "Lukashenko congratulated Russian folk artist Yevgeny Mironov on his 60th birthday",
-          "summaryEn": "\"Your brilliant talent, dedication to your beloved cause have earned the sincere love of numerous fans and the respect of the professional community\", the congratulations said."
+          "title": "Ребенок простудился. Сколько дней можно отсутствовать в школе без медсправки, рассказали в Минобразования",
+          "link": "https://belta.by/society/view/rebenok-prostudilsja-skolko-dnej-mozhno-otsutstvovat-v-shkole-bez-medspravki-rasskazali-v-813176-2026/",
+          "summary": "Вопросы получения медицинского допуска к занятиям в детских коллективах определены совместно двумя ведомствами: Министерством образования и Министерством здравоохранения.",
+          "publishedAt": "2026-11-29T18:00:20.000Z"
         },
         {
-          "title": "Лукашенко: развитию сотрудничества Беларуси и Палестины способствуют дружественные связи между ними",
-          "link": "https://belta.by/president/view/lukashenko-razvitiju-sotrudnichestva-belarusi-i-palestiny-sposobstvujut-druzhestvennye-svjazi-mezhdu-812927-2026/",
-          "summary": "\"Эта дата служит важным напоминанием для всего мирового сообщества о значимости защиты неотъемлемых прав палестинцев на самоопределение, национальную независимость и государственный суверенитет\", - говорится в…",
-          "publishedAt": "2026-11-29T04:00:01.000Z",
-          "titleEn": "Lukashenko: Friendly ties between Belarus and Palestine contribute to the development of cooperation",
-          "summaryEn": "\"This date serves as an important reminder to the entire world community of the importance of protecting the inalienable rights of Palestinians to self-determination, national independence and state sovereignty\", the statement said."
+          "title": "Беларусь участвует в реконструкции аэропорта Смоленск-Северный",
+          "link": "https://belta.by/economics/view/belarus-uchastvuet-v-rekonstruktsii-aeroporta-smolensk-severnyj-813175-2026/",
+          "summary": "\"Это знаковый проект для нашей двусторонней повестки. Через пару лет он будет очень хорошим примером двустороннего взаимодействия в транспортно-строительной отрасли, жемчужиной в рамках союзной интеграции Беларуси и…",
+          "publishedAt": "2026-11-29T17:58:30.000Z"
         },
         {
-          "title": "Лаборатории ИИ скрывают сенсационные открытия, которые могут вызвать глобальный хаос - СМИ",
-          "link": "https://belta.by/world/view/laboratorii-ii-skryvajut-sensatsionnye-otkrytija-kotorye-mogut-vyzvat-globalnyj-haos-smi-813119-2026/",
-          "summary": "Опасения экспертов вызваны рядом математических достижений, о которых в последние недели объявляли крупные компании, занимающиеся ИИ. Они указывают на то, что ИИ достаточно мощен, чтобы решить крайне сложные задачи,…",
-          "publishedAt": "2026-11-28T21:59:38.000Z",
-          "titleEn": "AI labs are hiding sensational discoveries that could cause global chaos - media",
-          "summaryEn": "Experts are concerned about a number of mathematical breakthroughs that have been announced in recent weeks by major AI companies. They point to the fact that AI is powerful enough to solve extremely complex problems..."
+          "title": "Ученик отсутствует \"по семейным обстоятельствам\". Может ли школа уточнить причину, разъяснили в Минобразования",
+          "link": "https://belta.by/society/view/uchenik-otsutstvuet-po-semejnym-obstojatelstvam-mozhet-li-shkola-utochnit-prichinu-razjjasnili-v-813174-2026/",
+          "summary": "По словам Александра Кадлубая, нет юридической трактовки такого понятия, как семейные обстоятельства.",
+          "publishedAt": "2026-11-29T17:55:58.000Z"
         },
         {
-          "title": "Китай запустил новый спутник дистанционного зондирования Земли",
-          "link": "https://belta.by/tech/view/kitaj-zapustil-novyj-sputnik-distantsionnogo-zondirovanija-zemli-813122-2026/",
-          "summary": "Космический аппарат будет преимущественно использоваться для обследования национальных земель, оценки урожайности сельскохозяйственных культур, предотвращения стихийных бедствий и смягчения их последствий.",
-          "publishedAt": "2026-11-28T21:36:40.000Z",
-          "titleEn": "China has launched a new Earth remote sensing satellite",
-          "summaryEn": "The spacecraft will be used primarily to survey national lands, assess crop yields, prevent natural disasters and mitigate their effects."
+          "title": "Театр \"Балет Евгения Панфилова\" представил в Витебске премьеру хореографического спектакля",
+          "link": "https://belta.by/culture/view/teatr-balet-evgenija-panfilova-predstavil-v-vitebske-premjeru-horeograficheskogo-spektaklja-813172-2026/",
+          "summary": "Давние друзья витебского хореографического фестиваля в этом году побаловали публику премьерой, которая состоялась сегодня после закрытия IFMC. Артисты балета показали спектакль с мистической игрой со временем.",
+          "publishedAt": "2026-11-29T17:44:48.000Z"
         },
         {
-          "title": "В Германии уровень заполнения газовых хранилищ упал до 54,5%",
-          "link": "https://belta.by/world/view/v-germanii-uroven-zapolnenija-gazovyh-hranilisch-upal-do-545-protsenta-813118-2026/",
-          "summary": "Ранее ассоциация операторов газовых и водородных хранилищ Германии (INES) заявила, что газовые хранилища Германии вступили в отопительный сезон с исторически низким уровнем заполнения, что может создать угрозу надежности…",
-          "publishedAt": "2026-11-28T21:11:19.000Z",
-          "titleEn": "In Germany , the level of gas storage has dropped to 54,5%",
-          "summaryEn": "Earlier, the Association of Gas and Hydrogen Storage Operators of Germany (INES) said that Germany's gas storage facilities have entered the heating season with historically low filling levels, which could pose a threat to reliability..."
+          "title": "Хоккеисты \"Бреста\" отправили семь безответных шайб в ворота \"Витебска\"",
+          "link": "https://belta.by/sport/view/hokkeisty-bresta-otpravili-sem-bezotvetnyh-shajb-v-vorota-vitebska-813171-2026/",
+          "summary": "Встреча команд с юга и севера страны в Бресте завершилась разгромной победой хозяев - 7:0. Трижды отличился Максим Цыбин, а голкипер Константин Козловский отразил все 17 бросков гостей.",
+          "publishedAt": "2026-11-29T17:36:42.000Z"
         }
       ]
     }
