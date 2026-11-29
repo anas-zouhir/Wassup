@@ -8,13 +8,35 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-11-28T18:35:52.500Z",
+      "fetchedAt": "2026-11-29T06:47:23.497Z",
       "items": [
         {
-          "title": "Billetudbyder også ramt af datalæk hos teleudbyder",
-          "link": "https://www.dr.dk/nyheder/seneste/billetudbyder-ogsaa-ramt-af-datalaek-hos-teleudbyder",
-          "publishedAt": "2026-11-28T18:26:53.000Z",
-          "titleEn": "Ticket providers also affected by data breaches at telecom providers"
+          "title": "Mikkel Kessler vinder enstemmigt i spektakulært comeback",
+          "link": "https://www.dr.dk/sporten/boksning/mikkel-kessler-goer-comeback-i-bokseringen-efter-13-aar?focusId=12937897#liveblog-embed",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/htxdnulr/20261129-002219-l.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-11-28T23:33:18.000Z"
+        },
+        {
+          "title": "Politiet advarer om glatte veje i det syd- og sønderjyske",
+          "link": "https://www.dr.dk/nyheder/seneste/politiet-advarer-om-glatte-veje-i-det-syd-og-soenderjyske",
+          "publishedAt": "2026-11-28T23:21:53.000Z"
+        },
+        {
+          "title": "Varetægtsfængslet for knivtrussel mod fynsk familie",
+          "link": "https://www.dr.dk/nyheder/seneste/varetaegtsfaengslet-knivtrussel-mod-fynsk-familie",
+          "publishedAt": "2026-11-28T20:57:41.000Z"
+        },
+        {
+          "title": "Årets mindste overraskelse: Pogacar og Vollering kåret til verdens bedste cykelryttere",
+          "link": "https://www.dr.dk/sporten/cykling/norsk-hold-droemmer-om-jonas-vingegaard-og-mads-pedersen?focusId=12936266#liveblog-embed",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/xnib1u2j/20261128-202400-1_crop001_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-11-28T19:54:01.000Z"
+        },
+        {
+          "title": "Mercedes snupper de to forreste startpladser i Qatar",
+          "link": "https://www.dr.dk/sporten/seneste-sport/mercedes-snupper-de-forreste-startpladser-i-qatar",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/buenqtbv/20261128-202138-7_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-11-28T19:23:38.000Z"
         },
         {
           "title": "19 såret ved demonstration i Albanien",
@@ -48,34 +70,6 @@
           "image": "https://asset.dr.dk/drdk/umbraco-images/emxftrfu/20261120-143307-3_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
           "publishedAt": "2026-11-28T13:55:49.000Z",
           "titleEn": "Music from GTA tops the charts"
-        },
-        {
-          "title": "3,2 millioner husstande får kriseråd direkte i postkassen",
-          "link": "https://www.dr.dk/nyheder/seneste/3-2-millioner-husstande-faar-kriseraad-direkte-i-postkassen",
-          "publishedAt": "2026-11-28T13:22:21.000Z",
-          "titleEn": "3.2 million households receive emergency advice directly from the mailbox"
-        },
-        {
-          "title": "Mindst ti børn dræbt i eksplosion nær skole i Afghanistan",
-          "link": "https://www.dr.dk/nyheder/seneste/mindst-syv-boern-draebt-i-eksplosion-naer-skole-i-afghanistan",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/nlen4kqm/20261128-111737-4_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-11-28T10:55:59.000Z",
-          "titleEn": "At least 10 children killed in explosion near school in Afghanistan"
-        },
-        {
-          "title": "30.000 kunder hos elnetselskab kan være ramt af datalæk",
-          "link": "https://www.dr.dk/nyheder/seneste/30-000-kunder-hos-elnetselskab-kan-vaere-ramt-af-datalaek",
-          "summary": "Datalækket er en del af et større sikkerhedsbrud hos en sms-leverandør.",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/akmnbxxb/20230424-072353-a.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-11-28T09:57:29.000Z",
-          "titleEn": "30,000 customers of the electricity company may be affected by a computer leak",
-          "summaryEn": "The computer leak is part of a major security breach at a text messaging provider."
-        },
-        {
-          "title": "Styrt med militærhelikopter har dræbt otte i Peru",
-          "link": "https://www.dr.dk/nyheder/seneste/styrt-med-militaerhelikopter-har-draebt-otte-i-peru",
-          "publishedAt": "2026-11-28T04:11:16.000Z",
-          "titleEn": "Military helicopters have killed eight in Peru"
         }
       ]
     },
@@ -86,97 +80,76 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-11-28T18:35:52.902Z",
+      "fetchedAt": "2026-11-29T06:47:24.264Z",
       "items": [
         {
-          "title": "Værtspar bag landskendt kro takker af efter 50 år: »Vi serverer mad for hr. og fru Jensen«",
-          "link": "https://politiken.dk/danmark/art11046188/%C2%BBVi-serverer-mad-for-hr.-og-fru-Jensen%C2%AB",
-          "summary": "En dansk kulturarv er presset. Mange kroer lukker eller er sat til salg. De kan ikke overleve i konkurrencen med store hoteller, badelande og feriecentre. Men i Sønderjylland er Agerskov Kro gået mod strømmen og blevet…",
-          "image": "https://politiken.dk/incoming/img11077774.hlnzx3/ORIGINALS/original_960/Agerskov%20Kro",
-          "publishedAt": "2026-11-28T17:49:09.000Z",
-          "titleEn": "Hostel savings behind the country's famous pub thanks after 50 years:",
-          "summaryEn": "A Danish cultural heritage is under pressure. A lot of pubs are closed or for sale. They can't survive in the competition of big hotels, beaches and holiday centers. But in South Jutland, Agerskov Kro has gone against the grain and become..."
+          "title": "»Vi skal se, om vi har løjet for os selv«: Fire rædselsdage har fået Bo Svensson til at tvivle på sit FCK-hold",
+          "link": "https://politiken.dk/sport/fodbold/superligaen/art11075908/%C2%BBVi-skal-se-om-vi-har-l%C3%B8jet-for-os-selv%C2%AB-Fire-r%C3%A6dselsdage-har-f%C3%A5et-Bo-Svensson-til-at-tvivle-p%C3%A5-sit-FCK-hold",
+          "summary": "Bo Svensson har gjort FC København til et hold, der er svært at slå. Men før topkampen i Parken ringer alarmklokkerne: På fire dage har holdet tabt med fem mål i Farum og skrevet fodboldhistorie på Andorras vegne,…",
+          "image": "https://politiken.dk/incoming/img11078756.1hz3yf/ORIGINALS/original_960/FBL-GER-BUNDESLIGA-UNION%20BERLIN-FREIBURG",
+          "publishedAt": "2026-11-29T06:31:47.000Z"
         },
         {
-          "title": "17 er såret ved demonstration mod Albaniens regering",
-          "link": "https://politiken.dk/internationalt/art11078661/17-er-s%C3%A5ret-ved-demonstration-mod-Albaniens-regering",
-          "summary": "Albanien har i de seneste mange måneder været præget af regeringskritiske demonstrationer.",
-          "image": "https://politiken.dk/incoming/img11078653.1izyn5/ORIGINALS/original_960/ALBANIA-POLITICS-GOVERNMENT-DEMO",
-          "publishedAt": "2026-11-28T17:36:33.000Z",
-          "titleEn": "17 injured in a demonstration against the Albanian government",
-          "summaryEn": "Albania has in recent months been plagued by protests against the government."
+          "title": "Medstifter og central figur i The Beach Boys er død",
+          "link": "https://politiken.dk/navne/art11078747/Medstifter-og-central-figur-i-The-Beach-Boys-er-d%C3%B8d",
+          "summary": "Mike Love var i 1960’erne med til at stifte gruppen The Beach Boys. Lørdag er han død.",
+          "image": "https://politiken.dk/incoming/img11078752.p07wtk/ORIGINALS/original_960/FILES-US-ENTERTAINMENT-MUSIC-BEACH%20BOYS-MIKE%20LOVE",
+          "publishedAt": "2026-11-29T05:59:26.000Z"
         },
         {
-          "title": "Det er noget spektakulært rod. Men hold da op, hvor det ser ud",
-          "link": "https://politiken.dk/kultur/film_og_tv/tvanmeldelser/art11061348/Det-er-noget-spektakul%C3%A6rt-rod.-Men-hold-da-op-hvor-det-ser-ud",
-          "summary": "Seriefortsættelsen af Ridley Scotts mesterværk ’Blade Runner’ er noget spektakulært rod. Men man får én på øjnene.",
-          "image": "https://politiken.dk/incoming/img11077503.mccoc6/ORIGINALS/original_960/Runner%202099",
-          "publishedAt": "2026-11-28T17:18:27.000Z",
-          "titleEn": "This is a spectacular mess. But wait a minute, what does it look like?",
-          "summaryEn": "The series sequel to Ridley Scott's masterpiece Blade Runner is a spectacular mess. But you get one in the eye."
+          "title": "Der er opstået en helt ny front, og linjerne er i fuld gang med at blive trukket op",
+          "link": "https://politiken.dk/internationalt/art11070955/Der-er-opst%C3%A5et-en-helt-ny-front-og-linjerne-er-i-fuld-gang-med-at-blive-trukket-op",
+          "summary": "Rundt om i verden forbereder militære strateger sig på rumkrig. Mens Rusland måske allerede i år vil placere et atomvåben i rummet, har Elon Musk fået ’ja’ til en gigantisk satellitsværm.",
+          "image": "https://politiken.dk/incoming/img11078551.sn0g7d/ORIGINALS/original_960/US-AI-SPACE-SATELLITE-SPACEX",
+          "publishedAt": "2026-11-29T05:45:35.000Z"
         },
         {
-          "title": "Manchester Uniteds nedtur vil ingen ende tage",
-          "link": "https://politiken.dk/sport/fodbold/premierleague/art11078660/Manchester-Uniteds-nedtur-vil-ingen-ende-tage",
-          "summary": "Mauricio Pochettino har fortsat ikke fundet mirakelkuren. Brentford vandt med 4-0 på Old Trafford.",
-          "image": "https://politiken.dk/incoming/img11078646.c9knei/ORIGINALS/original_960/SOCCER-ENGLAND-MUN-BRE",
-          "publishedAt": "2026-11-28T17:13:30.000Z",
-          "titleEn": "Manchester United's decline will never end",
-          "summaryEn": "Mauricio Pochettino still hasn't found the miracle cure. Brentford won 4-0 at Old Trafford."
+          "title": "Han er covid-plasteret, der aldrig blev revet af",
+          "link": "https://politiken.dk/kultur/musik/koncertanmeldelser/art10958933/Han-er-covid-plasteret-der-aldrig-blev-revet-af",
+          "summary": "Amerikansk Noah Kahan havde ikke mange musikalske ideer med til Royal Arena. Men han havde noget andet.",
+          "image": "https://politiken.dk/incoming/img11077412.ooce1z/ORIGINALS/original_960/BottleRock%20Napa%20Valley%20Day%203%20California%20USA-25%20May%202025",
+          "publishedAt": "2026-11-29T05:31:44.000Z"
         },
         {
-          "title": "Katolsk biskop: »Jeg føler ikke noget stigma, for jeg ved, hvad jeg har gjort«",
-          "link": "https://politiken.dk/internationalt/art11074900/Katolsk-biskop-%C2%BBJeg-f%C3%B8ler-ikke-noget-stigma-for-jeg-ved-hvad-jeg-har-gjort%C2%AB",
-          "summary": "Tusindvis af ungarere blev i kommunisttiden registreret som angivere for det hemmelige politi. Nu kan alle i landet læse deres navne i en online-database.",
-          "image": "https://politiken.dk/incoming/img11076455.ojcoep/ORIGINALS/original_960/HUNGARY-POLITICS-SECRET-POLICE-ARCHIVE",
-          "publishedAt": "2026-11-28T16:48:27.000Z",
-          "titleEn": "Catholic Bishop: I don't feel any stigma because I know what I've done",
-          "summaryEn": "Thousands of Hungarians were registered under the Communist regime as informants for the secret police. Now everyone in the country can read their names in an online database."
+          "title": "Den spanske højrefløj øjner sejren ved dagens valg",
+          "link": "https://politiken.dk/internationalt/art11078737/Den-spanske-h%C3%B8jrefl%C3%B8j-%C3%B8jner-sejren-ved-dagens-valg",
+          "summary": "Højreorienterede partier står til et godt valg i Spanien, men premierminister vil forsøge endnu et comeback.",
+          "image": "https://politiken.dk/incoming/img11078739.y3vv59/ORIGINALS/original_960/SPAIN-POLITICS-ELECTIONS-VOTE",
+          "publishedAt": "2026-11-29T05:16:23.000Z"
         },
         {
-          "title": "100 oppustelige figurer fylder New Yorks gader ved thanksgiving-parade",
-          "link": "https://politiken.dk/kultur/art11078636/100-oppustelige-figurer-fylder-New-Yorks-gader-ved-thanksgiving-parade",
-          "summary": "Macy’s Thanksgiving Day Parade var egentlig planlagt til torsdag, men dårligt vejr fik den udskudt til lørdag.",
-          "image": "https://politiken.dk/incoming/img11078641.qebc59/ORIGINALS/original_960/USA-THANKSGIVING-PARADE",
-          "publishedAt": "2026-11-28T16:19:37.000Z",
-          "titleEn": "100 flammable figures fill the streets of New York City at the Thanksgiving Day Parade",
-          "summaryEn": "Macy's Thanksgiving Day Parade was originally scheduled for Thursday, but bad weather pushed it to Saturday."
+          "title": "Mikkel Kessler efter sejren: »Jeg føler slet ikke, at det er slut«",
+          "link": "https://politiken.dk/sport/art11078714/Mikkel-Kessler-efter-sejren-%C2%BBJeg-f%C3%B8ler-slet-ikke-at-det-er-slut%C2%AB",
+          "summary": "Mikkel Kessler vandt ganske overlegent over amerikanske Bernard Joseph, som ikke havde alverden at byde på.",
+          "image": "https://politiken.dk/incoming/img11078728.77ed1d/ORIGINALS/original_960/Mikkel%20Kessler%20bokser%20i%20Br%C3%B8ndby%20Hallen",
+          "publishedAt": "2026-11-29T01:55:22.000Z"
         },
         {
-          "title": "Skammer du dig også over din ønskeliste?",
-          "link": "https://politiken.dk/danmark/art11042102/Skammer-du-dig-ogs%C3%A5-over-din-%C3%B8nskeliste",
-          "summary": "Når julen nærmer sig, er der altid en særlig del af menneskeracen, der kommer til kort. Gavekort. Nemlig os mænd.",
-          "image": "https://politiken.dk/incoming/img11042635.bhy214/ORIGINALS/original_960/foto%20nr",
-          "publishedAt": "2026-11-28T16:16:17.000Z",
-          "titleEn": "Are you ashamed of your wish list, too?",
-          "summaryEn": "As Christmas approaches, there is always a special part of the human race that comes short. It's a gift card. Almost us men."
+          "title": "Conrad Harder åbner ballet i sikker Strasbourg-sejr",
+          "link": "https://politiken.dk/sport/fodbold/art11078710/Conrad-Harder-%C3%A5bner-ballet-i-sikker-Strasbourg-sejr",
+          "summary": "Lejesvenden Conrad Harder scorede sit tredje ligamål i sæsonen i Strasbourgs 3-1-sejr over Le Havre.",
+          "image": "https://politiken.dk/incoming/img11078711.gurb4t/ORIGINALS/original_960/FBL-FRA-LIGUE1-LE%20HAVRE-STRASBOURG",
+          "publishedAt": "2026-11-28T21:59:13.000Z"
         },
         {
-          "title": "Kender du byen? For et par år siden fandt man spor efter en hel middelalderlandsby under jorden tæt ved ruinerne af byens over 800 år gamle domkirke.",
-          "link": "https://politiken.dk/rejser/art11075138/For-et-par-%C3%A5r-siden-fandt-man-spor-efter-en-hel-middelalderlandsby-under-jorden-t%C3%A6t-ved-ruinerne-af-byens-over-800-%C3%A5r-gamle-domkirke.",
-          "summary": "Indsend dit svar og deltag i konkurrencen om en ’Turen går til ...’-rejsebog.",
-          "image": "https://politiken.dk/incoming/img11075174.xsm427/ORIGINALS/original_960/Rejsedetektiven",
-          "publishedAt": "2026-11-28T16:00:00.000Z",
-          "titleEn": "Do you know the city? A few years ago, traces of an entire medieval village were found underground near the ruins of the city's 800-year-old cathedral.",
-          "summaryEn": "Submit your answer and participate in the competition for a  ⁇ Tour goes to ... ⁇  travel book."
+          "title": "Kærestepar fængslet for hjemmerøveri mod familie på Fyn",
+          "link": "https://politiken.dk/danmark/art11078708/K%C3%A6restepar-f%C3%A6ngslet-for-hjemmer%C3%B8veri-mod-familie-p%C3%A5-Fyn",
+          "summary": "En 35-årig mand og en 45-årig kvinde fængsles i henholdsvis fire uger og én uge for røveri natten til lørdag.",
+          "publishedAt": "2026-11-28T21:18:44.000Z"
         },
         {
-          "title": "19-årig sigtet for knivdrab: Det var selvforsvar",
-          "link": "https://politiken.dk/danmark/art11078579/19-%C3%A5rig-sigtet-for-knivdrab-Det-var-selvforsvar",
-          "summary": "19-årig fængsles i fire uger. Der er en begrundet mistanke om, at han er skyldig i dødsvold, vurderer dommer.",
-          "image": "https://politiken.dk/incoming/img11078632.4l02fe/ORIGINALS/original_960/Retten%20i%20Hiller%C3%B8d-til%20arkiv",
-          "publishedAt": "2026-11-28T15:51:06.000Z",
-          "titleEn": "19-year-old accused of stabbing: self-defense",
-          "summaryEn": "19-year-old jailed for four weeks. There's a reasonable suspicion that he's guilty of murder, judges say."
+          "title": "Som uddannet sanger blev jeg dybt provokeret af Simon Kvamms udfordring",
+          "link": "https://politiken.dk/kultur/set_og_hoert/art11053524/Som-uddannet-sanger-blev-jeg-dybt-provokeret-af-Simon-Kvamms-udfordring",
+          "summary": "Det er et decideret akavet program med mange musikalske lavpunkter. Men så kom min gode musikerven med en interessant forklaring på, hvorfor vi ser TV 2’s musikprogram uge for uge, skriver Alma Kjær Agergaard i denne…",
+          "image": "https://politiken.dk/incoming/img11077636.jrybqi/ORIGINALS/original_960/image_1_b20a697e-5dec-3bd3-8f7d-50c276dfebbd",
+          "publishedAt": "2026-11-28T21:15:49.000Z"
         },
         {
-          "title": "Ekspert om ai-film: »Hvis jeg skulle se hele filmen, ville jeg være bange for at falde i søvn«",
-          "link": "https://politiken.dk/kultur/film_og_tv/art11078471/Ekspert-om-ai-film-%C2%BBHvis-jeg-skulle-se-hele-filmen-ville-jeg-v%C3%A6re-bange-for-at-falde-i-s%C3%B8vn%C2%AB",
-          "summary": "Selv i et land, der satser stort på ai, lader en ai-film om ai til at være en fiasko. Ifølge en ekspert fremhæver fiaskoen dog et interessant skel i vores måde at forbruge ai-materiale på.",
-          "image": "https://politiken.dk/incoming/img11078608.nyjqgx/ORIGINALS/original_960/CHINA-ENTERTAINMENT-AI",
-          "publishedAt": "2026-11-28T15:45:44.000Z",
-          "titleEn": "AI film expert: If I were to watch the whole movie, I'd be afraid to fall asleep",
-          "summaryEn": "Even in a country that puts a lot of emphasis on AI, an AI movie about AI seems to be a failure. However, according to one expert, the failure highlights an interesting difference in the way we consume AI materials."
+          "title": "Titusindvis samlet til pro-EU-demonstration i Georgien",
+          "link": "https://politiken.dk/internationalt/art11078700/Titusindvis-samlet-til-pro-EU-demonstration-i-Georgien",
+          "summary": "Fem oppositionspartier, der risikerer at blive gjort forbudt, indkaldte lørdag til demonstration i Tbilisi.",
+          "image": "https://politiken.dk/incoming/img11078702.99c7mf/ORIGINALS/original_960/GEORGIA-POLITICS",
+          "publishedAt": "2026-11-28T20:14:59.000Z"
         }
       ]
     },
@@ -187,96 +160,75 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-11-28T18:35:52.697Z",
+      "fetchedAt": "2026-11-29T06:47:23.655Z",
       "items": [
         {
-          "title": "Margaret skriver 600 sider om Atwood, og det er både for lidt og alt for meget",
-          "link": "https://www.berlingske.dk/litteratur/margaret-skriver-600-sider-om-atwood-og-det-er-baade-for-lidt-og-alt-for-meget?referrer=RSS",
-          "summary": "Den canadiske forfatter Margaret Atwood har komprimeret sit 87-årige liv ned til cirka 600 siders biografi om sig selv og det, der formede hendes fantastiske forfatterskab. Det er der kommet en skøn, skarp, sjov – men…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168217441.webp?t[strip]=true&t[quality]=70&accessToken=35132414d683a88a673aa08eaa178d1c951868adb2c2444cf5ff0ccc2fbc1910",
-          "publishedAt": "2026-11-28T18:13:07.000Z",
-          "titleEn": "Margaret writes 600 pages about Atwood, and it's both too little and too much.",
-          "summaryEn": "Canadian author Margaret Atwood has compressed her 87-year-old life into some 600 pages of biography about herself and what shaped her remarkable writing. There's been a nice, sharp, funny one, but..."
+          "title": "Elprisen ligger på det højeste niveau siden 2022",
+          "link": "https://www.berlingske.dk/danmark/elprisen-ligger-paa-det-hoejeste-niveau-siden-2022?referrer=RSS",
+          "summary": "Vejrfænomen med vindstille gråvejrsdage og lave temperaturer har bidraget til dyrere el, siger selskabet OK.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168356471.webp?t[strip]=true&t[quality]=70&accessToken=99548abddc4ea06171a4b61cddf74c8cf7b3daf88bde5443601ae9dd4fe64cfa",
+          "publishedAt": "2026-11-29T06:45:48.000Z"
         },
         {
-          "title": "Afvist ønske før svensk gulddrama ender i kompromis",
-          "link": "https://www.berlingske.dk/sport/afvist-oenske-foer-svensk-gulddrama-ender-i-kompromis?referrer=RSS",
-          "summary": "Svensk guldkandidat ønskede særlige regler for sidste spillerunde. Nu er et kompromis på plads.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168353357.webp?t[strip]=true&t[quality]=70&accessToken=a86ab45e2b2f7a318480be1930cc049494cbbeddbd0ecabd631e529c65c61b96",
-          "publishedAt": "2026-11-28T18:05:46.000Z",
-          "titleEn": "Rejected wish before Swedish golden drama ends in compromise",
-          "summaryEn": "Swedish gold candidate wanted special rules for the last round of play. Now a compromise is in place."
+          "title": "Seneste nyt om dansk politik – følg med her",
+          "link": "https://www.berlingske.dk/politik/seneste-nyt-om-dansk-politik--foelg-med-her-116?referrer=RSS",
+          "summary": "Følg med og få de seneste nyheder om dansk politik her.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168356287.webp?t[strip]=true&t[quality]=70&accessToken=8bb73e5021d9630bf01195a80f3771778d76dfc123f411b1cf71108f80ff6bd5",
+          "publishedAt": "2026-11-29T06:31:30.000Z"
         },
         {
-          "title": "Spaniens unge er fanget på børneværelset: Millioner af job, men ingen velstand",
-          "link": "https://www.berlingske.dk/business/spaniens-unge-er-fanget-paa-boernevaerelset-millioner-af-job-men-ingen-velstand?referrer=RSS",
-          "summary": "Analyse: Når Spanien søndag går til valg, kan det være afslutningen på socialisten Pedro Sánchez' otte år ved magten. På overfladen har Spanien haft flot vækst – ikke mindst takket være høj indvandring. Men landets…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168036692.webp?t[strip]=true&t[quality]=70&accessToken=02d0ba648ea64f64f9add45235cc5d79edf3d52ec60a93dbf23b88b1c2fbb273",
-          "publishedAt": "2026-11-28T17:58:41.000Z",
-          "titleEn": "Spain's youth trapped in the nursery: millions of jobs but no wealth",
-          "summaryEn": "Analysis: When Spain goes to the polls on Sunday, it could mark the end of the socialist Pedro Sánchez's eight years in power. On the surface, Spain has enjoyed good growth thanks in part to high immigration. But the country..."
+          "title": "Krig i Europa – følg udviklingen her",
+          "link": "https://www.berlingske.dk/internationalt/krig-i-europa--foelg-udviklingen-her-71?referrer=RSS",
+          "summary": "Krigen i Ukraine og hybridkrigen i Europa fortsætter. Få seneste nyt her.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168356250.webp?t[strip]=true&t[quality]=70&accessToken=59286e89d787bdbeb304b0f246069d89d2bd8a27e65e6ee51c35a0fde0bad2c8",
+          "publishedAt": "2026-11-29T06:27:22.000Z"
         },
         {
-          "title": "Netanyahu vil give rival premierministerpost først i foreslået rotation",
-          "link": "https://www.berlingske.dk/internationalt/netanyahu-vil-give-rival-premierministerpost-foerst-i-foreslaaet-rotation?referrer=RSS",
-          "summary": "Netanyahu er villig til at opgive sit princip om, at det største parti bør lede Israels regering, siger han.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168352913.webp?t[strip]=true&t[quality]=70&accessToken=1103ffaca900e74e0f5e503aa8f56c581f66a2246aa3cc85e411c62d0b137da9",
-          "publishedAt": "2026-11-28T17:31:44.000Z",
-          "titleEn": "Netanyahu will give the rival prime minister post first in the proposed rotation",
-          "summaryEn": "Netanyahu is willing to give up his principle that the largest party should lead the Israeli government, he says."
+          "title": "De er eksperter i huden. Nu afliver de udbredte myter og fremhæver én særlig kost",
+          "link": "https://www.berlingske.dk/vores-liv/de-er-eksperter-i-huden-nu-afliver-de-udbredte-myter-og-fremhaever-en-saerlig-kost?referrer=RSS",
+          "summary": "Der findes masser af råd om kost og hud, men mange bygger på myter, mener eksperter. En førende forsker og læge fremhæver én bestemt kostgruppe og to kosttilskud, som de selv spiser. Og én ting, som de holder sig helt…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168184163.webp?t[strip]=true&t[quality]=70&accessToken=929a5a41f2ad43cddfafc2c1810bff0ac6c10b4da8825204746fd9986f687f7f",
+          "publishedAt": "2026-11-29T06:27:07.000Z"
         },
         {
-          "title": "Eksperter til medie: AI-virksomheder kan have »sprængfarlig« viden, der kan skabe globalt kaos",
-          "link": "https://www.berlingske.dk/virksomheder/eksperter-til-medie-ai-virksomheder-kan-have-spraengfarlig-viden-der-kan-skabe-globalt-kaos?referrer=RSS",
-          "summary": "Udviklingen af kunstig intelligens har aldrig gået stærkere. Årtier gamle matematiske problemer bliver pludselig løst ud af det blå. Nu frygter eksperter, at AI-laboratorier ligger inde med »sprængfarlige« oplysninger,…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168351792.webp?t[strip]=true&t[quality]=70&accessToken=9b72f48e2cb965c2a84247f63714a6c6ee396510bc0713357296075991ad4c7e",
-          "publishedAt": "2026-11-28T17:23:11.000Z",
-          "titleEn": "Media experts: AI companies can have explosive knowledge that could create global chaos",
-          "summaryEn": "The development of artificial intelligence has never been stronger. Many-year-old mathematical problems are suddenly solved out of the blue. Now experts fear that AI labs are holding explosive information..."
+          "title": "Seneste nyt om USA og amerikansk politik – følg med her",
+          "link": "https://www.berlingske.dk/internationalt/seneste-nyt-om-usa-og-amerikansk-politik--foelg-med-her-19?referrer=RSS",
+          "summary": "Her får du seneste nyt om amerikansk politik og præsident Donald Trump.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168356245.webp?t[strip]=true&t[quality]=70&accessToken=454133ee00ea5c27159ff7a182ed1c5b70d26b58bee1c4c7eb415901e7cf3080",
+          "publishedAt": "2026-11-29T06:20:47.000Z"
         },
         {
-          "title": "17 er såret ved demonstration mod Albaniens regering",
-          "link": "https://www.berlingske.dk/internationalt/17-er-saaret-ved-demonstration-mod-albaniens-regering?referrer=RSS",
-          "summary": "Albanien har i de seneste mange måneder været præget af regeringskritiske demonstrationer.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168352234.webp?t[strip]=true&t[quality]=70&accessToken=500fc40a2fe0868ce57e5167f58ea4ab570ab2cabe519dbc08f09fabdc2a4371",
-          "publishedAt": "2026-11-28T17:14:43.000Z",
-          "titleEn": "17 injured in a demonstration against the Albanian government",
-          "summaryEn": "Albania has in recent months been plagued by protests against the government."
+          "title": "Würtz hylder Jesper Hansen: Han er en fantastisk ambassadør",
+          "link": "https://www.berlingske.dk/sport/wuertz-hylder-jesper-hansen-han-er-en-fantastisk-ambassadoer?referrer=RSS",
+          "summary": "Rasmus Würtz overlader med glæde Superligaens kamprekord til sin tidligere kollega fra U21-landsholdet.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168356200.webp?t[strip]=true&t[quality]=70&accessToken=10be58db0e9d54b1699acfb5ea2d962e426ba05da1f0ca35d93ae402bc871737",
+          "publishedAt": "2026-11-29T06:00:49.000Z"
         },
         {
-          "title": "Saab får milliardordre på radarsystem til Ukraine",
-          "link": "https://www.berlingske.dk/internationalt/saab-faar-milliardordre-paa-radarsystem-til-ukraine?referrer=RSS",
-          "summary": "Ukraine har bestilt flere radarsystemer af typen Giraffe, som skal hjælpe med at opdage droner og missiler.",
-          "publishedAt": "2026-11-28T17:11:45.000Z",
-          "titleEn": "Saab receives billions of orders for radar systems to Ukraine",
-          "summaryEn": "Ukraine has ordered several Giraffe radar systems to help detect drones and missiles."
+          "title": "Jesper Hansen overtager rekord søndag aften",
+          "link": "https://www.berlingske.dk/sport/jesper-hansen-overtager-rekord-soendag-aften?referrer=RSS",
+          "summary": "Jesper Hansen tangerede Rasmus Würtz i sidste uge og overtager søndag rekorden for flest superligakampe.",
+          "publishedAt": "2026-11-29T06:00:46.000Z"
         },
         {
-          "title": "United synker mod bunden i Pochettinos voksende mareridt",
-          "link": "https://www.berlingske.dk/sport/united-synker-mod-bunden-i-pochettinos-voksende-mareridt?referrer=RSS",
-          "summary": "Mauricio Pochettino har fortsat ikke fundet mirakelkuren. Brentford vandt med 4-0 på Old Trafford.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168352229.webp?t[strip]=true&t[quality]=70&accessToken=4c994a3069bbda36e7f32941ab3267ff3d49ee50d5ce265a055f1bb53f289483",
-          "publishedAt": "2026-11-28T17:04:46.000Z",
-          "titleEn": "United sinks to the bottom of Pochettino's growing nightmare",
-          "summaryEn": "Mauricio Pochettino still hasn't found the miracle cure. Brentford won 4-0 at Old Trafford."
+          "title": "Medstifter og central figur i The Beach Boys er død",
+          "link": "https://www.berlingske.dk/internationalt/medstifter-og-central-figur-i-the-beach-boys-er-doed?referrer=RSS",
+          "summary": "Mike Love var i 1960’erne med til at stifte gruppen The Beach Boys. Lørdag er han død.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168356153.webp?t[strip]=true&t[quality]=70&accessToken=8444e97e7e46217d55fe6754517f7540a0ccc761a11de1e99deef1d346b5d3b1",
+          "publishedAt": "2026-11-29T05:46:46.000Z"
         },
         {
-          "title": "Forsvaret råber vagt i gevær: Frygter højhus på 120 meter i København",
-          "link": "https://www.berlingske.dk/metropol/forsvaret-raaber-vagt-i-gevaer-frygter-hoejhus-paa-120-meter-i-koebenhavn?referrer=RSS",
-          "summary": "Tæt på noget af det allermest historiske af København er der planer om at opføre to højhuse på henholdsvis 96 og 120 meter. Men ifølge Forsvaret risikerer det at gå ud over et af »Nordeuropas fineste og bedst bevarede…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168202487.webp?t[strip]=true&t[quality]=70&accessToken=b1b9e298f0be39e8ab976458277c10819186d27e6df5ecf68ff22f569c103a6c",
-          "publishedAt": "2026-11-28T16:39:51.000Z",
-          "titleEn": "Defence guard shouts with a rifle: Fears of high-rise buildings at 120 metres in Copenhagen",
-          "summaryEn": "Close to one of the most historic sites in Copenhagen, two high-rise buildings are planned at 96 and 120 metres respectively. But according to the Department of Defense, it risks going beyond one of Northern Europe's finest and best-preserved..."
+          "title": "Kathrine Lilleør: Den dag for 20 år siden kunne min andægtighed ligge på et meget lille sted, men her begyndte mit præstelivs afgørende opdagelse",
+          "link": "https://www.berlingske.dk/kommentatorer/kathrine-lilleoer-den-dag-for-20-aar-siden-kunne-min-andaegtighed-ligge-paa-et-meget-lille-sted-men-her-begyndte-mit-praestelivs-afgoerende-opdagelse?referrer=RSS",
+          "summary": "Så længe der findes kristne, vil der være læsere af den største fortælling, verden har kendt.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168152944.webp?t[strip]=true&t[quality]=70&accessToken=52e333caeebe8e9ea7217fc7303b818445552749e3217439055bb2ebe0654373",
+          "publishedAt": "2026-11-29T05:46:15.000Z"
         },
         {
-          "title": "Bayern-anfører ser rødt for at hive i håret i 0-0-kamp",
-          "link": "https://www.berlingske.dk/sport/bayern-anfoerer-ser-roedt-for-at-hive-i-haaret-i-0-0-kamp?referrer=RSS",
-          "summary": "For tredje kamp i træk gik Bayern München fra banen uden sejr, da det blev til en nullert mod Hamburger SV.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168351467.webp?t[strip]=true&t[quality]=70&accessToken=631079471ed53e68f834a9ff401a31c86104b75f0fa27136b1c87ecd6a56eb05",
-          "publishedAt": "2026-11-28T16:33:43.000Z",
-          "titleEn": "Bayern's manager looks red for a 0-0 draw.",
-          "summaryEn": "For the third match in a row, Bayern Munich went from the field without a win, as it became a draw against Hamburger SV."
+          "title": "VELBEKOMME",
+          "link": "https://www.berlingske.dk/til-stregen/velbekomme-3?referrer=RSS",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168242802.webp?t[strip]=true&t[quality]=70&accessToken=84c4bb20dd9786c5e5e40ee028b471a73e108c04fe6a374d8db5f2c0762e0e75",
+          "publishedAt": "2026-11-29T05:34:39.000Z"
         }
       ]
     }
