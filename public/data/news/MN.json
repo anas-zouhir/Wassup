@@ -8,92 +8,72 @@
         "homepage": "https://ikon.mn",
         "lang": "mn"
       },
-      "fetchedAt": "2026-11-30T07:05:59.049Z",
+      "fetchedAt": "2026-11-30T18:56:27.569Z",
       "items": [
         {
-          "title": "Баянзүрх дүүрэгт Зэвсэгт хүчний гудамжтай болох санал ирүүлжээ",
+          "title": "Гаалийн татвар буурч, худалдааны шинэ боломж нээгдэж байна",
+          "link": "https://ikon.mn/n/3s0r",
+          "summary": "2026 онд Орос, Монголын худалдаа, эдийн засгийн харилцаанд шинэ боломж нээгдлээ. Монгол Улс болон Евразийн эдийн засгийн холбооны хооронд байгуулсан худалдааны хэлэлцээр хүчин төгөлдөр болсноор хоёр улсын үйлдвэрлэгч,…",
+          "publishedAt": "2026-11-30T10:05:00.000Z"
+        },
+        {
+          "title": "Бүгд Найрамдах Чех Улсын их, дээд сургуульд 2-10 сар туршлага судлах сургалтын тэтгэлэгт хөтөлбөр зарлагдлаа",
+          "link": "https://ikon.mn/n/3s0p",
+          "summary": "Боловсролын салбарт хамтран ажиллах тухай Монгол, Чех хоёр улсын Засгийн газрын хэлэлцээрийн хүрээнд Бүгд Найрамдах Чех Улсын их, дээд сургуульд 2-10 сарын богино хугацааны туршлага судлах сургалтын тэтгэлэгт хөтөлбөр…",
+          "publishedAt": "2026-11-30T09:14:00.000Z"
+        },
+        {
+          "title": "НЭМҮТ: Монгол залуусын 33 хувь нь цахим орчинд бэлгийн дарамтад өртөж байна",
+          "link": "https://ikon.mn/n/3s0n",
+          "summary": "Монгол залуусын 51.3 хувь нь цахим дээрэлхэлтэд, 33 хувь нь цахим орчинд бэлгийн дарамтад өртөж байгааг Нийгмийн Эрүүл Мэндийн Үндэсний Төв (НЭМҮТ) мэдээлэв. Иймд цахим орчинд үйлдэгдэж буй хүчирхийллээс сэргийлэх…",
+          "image": "https://content.ikon.mn/thumb/img.png",
+          "publishedAt": "2026-11-30T08:16:00.000Z"
+        },
+        {
+          "title": "С.Батбаатар: ИЗНН-ын 26 жилийн түүхэнд авлигын гэмт хэрэгт холбогдсон хүн Б.Батбаатараас өөр алга",
+          "link": "https://ikon.mn/n/3s0o",
+          "summary": "Иргэний Зориг Ногоон Нам(ИЗНН)-ын Тэргүүн дэд дарга С.Батбаатар Байгаль орчин, уур амьсгалын өөрчлөлтийн сайд асан, УИХ-ын гишүүн Б.Батбаатарыг авлига, албан тушаалын хэрэгт холбогдуулан шалгуулах хүсэлтийг Авлигатай…",
+          "image": "https://content.ikon.mn/thumb/img.png",
+          "publishedAt": "2026-11-30T08:10:00.000Z"
+        },
+        {
+          "title": "Хайртай хүнээ халамжлах хамгийн гоё бэлэг: HUAWEI WATCH D3 даралт хэмждэг ухаалаг цаг",
+          "link": "https://ikon.mn/n/3s0m",
+          "summary": "Хайртай хүмүүсийнхээ эрүүл мэндэд санаа тавих нь өдөр тутмын жижигхэн үйлдлүүдээс эхэлдэг. Ялангуяа нас ахихын хэрээр цусны даралтаа тогтмол хянаж, эрүүл мэнддээ анхаарах нь улам чухал болдог. Гэвч даралт хэмжигч…",
+          "image": "https://content.ikon.mn/thumb/img.png",
+          "publishedAt": "2026-11-30T08:03:00.000Z"
+        },
+        {
+          "title": "Б.Пүрэвдагва: Ирэх онд трам төслийн хүрээнд нийслэлийн төсвөөс ₮100 тэрбумыг зарцуулна",
+          "link": "https://ikon.mn/n/3s0l",
+          "summary": "Нийслэлийн 2027 оны төсвийн төслийн нэгдүгээр хэлэлцүүлгийг НИТХ-ын төлөөлөгчид хэлэлцэж, татвар төлөгчдийн мөнгийг юунд зарцуулах тухай шийдвэрийг гаргах гэж байна. Төслийг хэлэлцэх үеэр трам төслийг үргэлжлүүлэх эсэх…",
+          "publishedAt": "2026-11-30T07:54:00.000Z"
+        },
+        {
+          "title": "Дэлхийн Таеквондогийн холбооны 2026 оны шилдэг эрэгтэй шүүгчээр Н.Эрдэнэбаатар нэрлэгдлээ",
+          "link": "https://ikon.mn/n/3s0k",
+          "summary": "Казахстаны Астана хотноо энэ сарын 29-нд буюу өчигдөр Дэлхийн Таеквондогийн Холбоо (World Taekwondo)-ноос оны шилдгийг шалгаруулах үдэшлэг зохион байгууллаа. Астанад хоёр өдрийн турш үргэлжилсэн Гранпри тэмцээний дараа…",
+          "image": "https://content.ikon.mn/thumb/img.png",
+          "publishedAt": "2026-11-30T07:49:00.000Z"
+        },
+        {
+          "title": "УИХ-ын гишүүн С.Амарсайхан Ерөнхийлөгчийн сонгуульд нэр дэвшихээ мэдэгдлээ",
+          "link": "https://ikon.mn/n/3s0j",
+          "summary": "УИХ-ын гишүүн С.Амарсайхан ирэх оны Ерөнхийлөгчийн сонгуульд нэр дэвших тухайгаа өнөөдөр Төрийн ордонд сэтгүүлчдийн асуултад хариулах үеэр мэдэгдлээ. Тэрбээр \"Бид Үндсэн хуулиа зүйл заалт бүрээр нь хэрэгжүүлдэг байх…",
+          "publishedAt": "2026-11-30T07:47:00.000Z"
+        },
+        {
+          "title": "ОХУ-ын Төрийн дум 2027-2029 оны холбооны төсвийг батлав",
+          "link": "https://ikon.mn/opinion/3s0i",
+          "summary": "ОХУ-ын парламентын Доод танхим болох Төрийн Дум 2026 оны арваннэгдүгээр сарын 24-нд 2027–2029 оны холбооны төсвийг эцсийн хэлэлцүүлгээр баталсан бөгөөд 2027 оны батлан хамгаалах зардлыг 27 хувиар өсгөж, түүхэн дээд…",
+          "publishedAt": "2026-11-30T07:29:00.000Z"
+        },
+        {
+          "title": "Баянзүрх дүүрэгт Зэвсэгт хүчний гудамжтай болох санал гаргажээ",
           "link": "https://ikon.mn/n/3s0f",
           "summary": "Баянзүрх дүүргийн 22 дугаар хороо, Энхтайвны өргөн чөлөөнөөс хойш Өлгийн 20 дугаар гудамж хүртэлх 410 метр гудамжийг “Зэвсэгт хүчний гудамж” гэж нэршүүлэх тухай саналыг НИТХ-д өргөн мэдүүлжээ. Зэвсэгт Хүчний Жанжин…",
           "publishedAt": "2026-11-30T06:27:00.000Z",
-          "titleEn": "A proposal was sent to a neighborhood with a military street.",
           "summaryEn": "The 22nd District Committee, after the wide area of Peace, has published a proposal for the designation of 410 meters of street from Uly Street to 20th Street as Military Street. The General of the Armed Forces..."
-        },
-        {
-          "title": "Мөнгө хүүлэлттэй тэмцэх тухай хуулийн төслийг өргөн мэдүүлжээ",
-          "link": "https://ikon.mn/n/3s0e",
-          "summary": "Монгол Улсын Их Хурлын дарга С.Бямбацогтод /2026.11.27/ Улсын Их Хурлын дэд дарга Б.Пүрэвдорж, Улсын Их Хурлын гишүүн Ж.Батсуурь, П.Мөнхтулга, П.Батчимэг, Ш.Бямбасүрэн, О.Алтангэрэл, Р.Сэддорж, Б.Түвшин, Р.Эрдэнэбүрэн…",
-          "publishedAt": "2026-11-30T06:14:00.000Z",
-          "titleEn": "A bill to combat money laundering was widely publicized",
-          "summaryEn": "President of the Assembly of the Republic of Mongolia S.Bямбацогт /2026.11.27/ Deputy Speaker of the National Assembly B.Purvedoreg, Members of the National Parliament J.Batsur, P.Makhtuga, P.Batchymeg, Sh.Bямбасүрен, O.Altangeleng, R.Seddorj, B.Tuvshin, R.Enenburen..."
-        },
-        {
-          "title": "Хаврын морин уралдааныг сэргээх агуулгатай хуулийн төслийг санаачлагчдын ОГТЛОЛЦОЖ БУЙ АШИГ СОНИРХОЛ",
-          "link": "https://ikon.mn/n/3rzz",
-          "summary": "УИХ-ын гишүүн У.Отгонбаяр нарын 26 гишүүний 2026 оны аравдугаар сарын 14-ний өдөр өргөн мэдүүлсэн Үндэсний их баяр наадмын тухай хуульд нэмэлт, өөрчлөлт оруулах тухай хуулийн төслийн хэлэлцэх эсэхийг Төрийн байгуулалтын…",
-          "image": "https://content.ikon.mn/raw/2026/11/30/20255/aduu_grafik__1_.gif",
-          "publishedAt": "2026-11-30T06:04:00.000Z",
-          "titleEn": "A bill to restore the pastoral races has been approved by the proponents",
-          "summaryEn": "Whether the 26 members of the Governor's House of Representatives will discuss the draft law amending the National Holidays Act, which was presented on 14 October 2026, will be discussed by the Governor..."
-        },
-        {
-          "title": "Үнэт Санхүүгийн Нэгдэл “Growth Catalyst” шагнал хүртлээ",
-          "link": "https://ikon.mn/n/3s0b",
-          "summary": "Санхүүгийн зах зээлд богино хугацаанд өндөр өсөлт үзүүлж, технологид суурилсан шинэлэг бүтээгдэхүүн, үйлчилгээгээр үйл ажиллагааны цар хүрээгээ эрчимтэй тэлж буй Үнэт Санхүүгийн Нэгдэл Bloomberg TV Mongolia-ийн “Growth…",
-          "image": "https://content.ikon.mn/thumb/img.png",
-          "publishedAt": "2026-11-30T05:59:00.000Z",
-          "titleEn": "The value-added financial community has won the growth catalyst award.",
-          "summaryEn": "With a short-term high growth in financial markets and a rapid expansion in the scope of operations through innovative technology-based products and services, the Securities and Exchange Commission Bloomberg TV Mongolia's Growth..."
-        },
-        {
-          "title": "\"Монголд пауэрлифтингийн тэмцээнийг өндөр түвшинд зохион байгуулдаг тул дахин тивийн аваргыг явуулахад сэтгэл өндөр байна\"",
-          "link": "https://ikon.mn/n/3s0d",
-          "summary": "Азийн Пауэрлифтингийн холбоо (APF), Монголын Пауэрлифтингийн холбоо хамтран Монгол Улсын нийслэл Улаанбаатар хотноо ирэх сарын 1-нээс -10-ныг дуустал Насанд хүрэгчид болон Мастеруудын Азийн Аварга Шалгаруулах Тэмцээн…",
-          "image": "https://content.ikon.mn/thumb/img.png",
-          "publishedAt": "2026-11-30T05:46:00.000Z",
-          "titleEn": "\"Mongolia has a very high level of powerlifting, so I'm excited to be back on the planet\".",
-          "summaryEn": "The Asian Powerlifting Federation (APF) and the Mongolian Powerlift Association will hold the Asian Championships for Adults and Masters from 1st to 10th September in the capital of Mongolia, Ulaanbaatar."
-        },
-        {
-          "title": "\"Аяллын үйлчилгээнд залилуулсан иргэд асуудлыг мэдэгдэлгүй өнгөрөөх хандлагатай байна. Ингэснээр олон хүн хохирох эрсдэлтэй\"",
-          "link": "https://ikon.mn/n/3s0c",
-          "summary": "Иргэд гадаад аяллын үйлчилгээг хувь хүнээс эсвэл баталгаагүй газраас хямд үнээр авч, залилуулж байгаа асуудлыг Аялал Жуулчлалын Мэргэжлийн Холбоо (АЖМХ) болон Гадаад аяллын салбар холбооноос анхааруулж, дараах мэдээллийг…",
-          "publishedAt": "2026-11-30T05:41:00.000Z",
-          "titleEn": "\"People who have been deprived of their services tend to ignore the issue. And that puts many people at risk\".",
-          "summaryEn": "Citizens are getting cheap travel services from an individual or from an uncertain location and are being spoiled, the Association of Travel Professionals (AATM) and the Association of Foreign Travel Associations have warned, and have provided the following information..."
-        },
-        {
-          "title": "2027 онд Улаанбаатар хотын 1,918 хэсгийн ахлагч нарын урамшуулалд ₮34.5 тэрбумыг зарцуулна",
-          "link": "https://ikon.mn/n/3s0a",
-          "summary": "Нийслэлийн Иргэдийн Төлөөлөгчдийн Хурал(НИТХ)-ын ээлжит бус хуралдаанаар нийслэлийн 2027 оны төсвийг хэлэлцэж байна. 2027 онд төсөв тусгаснаар Улаанбаатар хотын хорооны хэсгийн ахлагч нарын орон тоо болон урамшууллыг…",
-          "publishedAt": "2026-11-30T05:17:00.000Z",
-          "titleEn": "In 2027, the 1,918 elders in the White House will receive an additional  ⁇ 34.5 billion.",
-          "summaryEn": "The Municipal People's Representative Assembly (NITH) is holding an informal meeting to discuss the municipal budget for 2027. According to the 2027 budget, the number and allowance for elders in the District Council will be increased to..."
-        },
-        {
-          "title": "Довтолгооны үзүүлэлтээр Ш.Энхийн-Од, хамгаалалтаар А.Азбаяр багаа тэргүүллээ",
-          "link": "https://ikon.mn/n/3s09",
-          "summary": "Сагсан бөмбөгийн 2029 оны тивийн Аварга Шалгаруулах Тэмцээний урьдчилсан шатанд оролцох 24 багийн нэг болохын тулд 12 баг хоёр хэсэгт хуваагдаж өрсөлдсөн билээ. \"F\" хэсгийн тоглолтууд Улаанбаатар хотноо болж өнгөрөв.…",
-          "image": "https://content.ikon.mn/thumb/img.png",
-          "publishedAt": "2026-11-30T04:54:00.000Z",
-          "titleEn": "According to court records, Sh. Engin-Ood and his team led the defense.",
-          "summaryEn": "To be one of the 24 teams competing in the 2029 Continental Basketball Tournament, 12 teams were divided into two groups. The F-Team games were held in the White House."
-        },
-        {
-          "title": "БиЗиАр Капитал ББСБ ХХК Имарт сүлжээ дэлгүүртэй хамтран ажиллах санамж бичиг байгууллаа",
-          "link": "https://ikon.mn/n/3s08",
-          "summary": "Томоохон худалдан авалт хийхэд төлбөрийг нь нэг дор төлөх нь өрхийн төсөвт багагүй дарамт болдог. Түүнчлэн цалин буух болоогүй байхад гэнэтийн хэрэгцээ гарч, шаардлагатай бараа бүтээгдэхүүнээ авахын тулд хэрэглээний зээл…",
-          "image": "https://content.ikon.mn/thumb/img.png",
-          "publishedAt": "2026-11-30T04:25:00.000Z",
-          "titleEn": "BIZAR Capital has signed a letter of intent to cooperate with the Imart network store.",
-          "summaryEn": "Paying for large purchases at the same time puts a lot of pressure on the household budget. He also had a sudden need to pay off his wages, and he had to borrow money to buy needed goods."
-        },
-        {
-          "title": "Арванхоёрдугаар сард зохион байгуулагдах үндэсний бөхийн ХУВААРЬ",
-          "link": "https://ikon.mn/n/3s07",
-          "summary": "Монголын Үндэсний Бөхийн Холбоо (МҮБХ)-ноос арванхоёрдугаар сард зохион байгуулахаар төлөвлөсөн хүчит бөхийн барилдааны хуваарийг танилцууллаа. Арванхоёрдугаар сарын 5-ны Бямба гарагт 12:00 цагт Сумын цолтой болон залуу…",
-          "publishedAt": "2026-11-30T03:46:00.000Z",
-          "titleEn": "The National Day of Prayer in December",
-          "summaryEn": "The Mongolian National Basketball Federation (MNBF) has announced the schedule for the upcoming heavyweight championship in December. On Thursday, December 5th, at 12:00 noon, with the rank of Captain and the young..."
         }
       ]
     },
@@ -104,8 +84,38 @@
         "homepage": "https://www.mnb.mn",
         "lang": "mn"
       },
-      "fetchedAt": "2026-11-30T07:06:00.117Z",
+      "fetchedAt": "2026-11-30T18:56:28.625Z",
       "items": [
+        {
+          "title": "Нийслэлийн өмчит байгууллагуудын ТУЗ, УЗ-ийн 72 орон тооноос 28 төлөөлөгч, 9 төрийн албан хаагчийг чөлөөллөө",
+          "link": "https://www.mnb.mn/article/niisleliin-umchit-baiguullaguudyn-tuz-uz-iin-72-oron-toonoos-28-tuluulugch-9-turiin-alban-khaagchiig-chuluulluu-2638",
+          "image": "https://assets.mnb.mn/media/2026/11/5e2e7baa28a2-large-6b0d40309f84ff01daaa387a.full.webp",
+          "publishedAt": "2026-11-30T09:28:06.000Z"
+        },
+        {
+          "title": "Нийслэлийн 2027 оны төсвийн төслийг нитх-ын хороод, намын бүлгүүдээр хэлэлцүүлэхээр шилжүүллээ",
+          "link": "https://www.mnb.mn/article/niisleliin-2027-ony-tusviin-tusliig-nitkh-yn-khorood-namyn-bulguudeer-kheleltsuulekheer-shiljuullee-5415",
+          "image": "https://assets.mnb.mn/media/2026/11/8bf09fd8c669-large-6b0d2fad9f84ff01daaa3870.full.webp",
+          "publishedAt": "2026-11-30T08:50:25.000Z"
+        },
+        {
+          "title": "УИХ-ын гишүүд Банкны тухай хуульд нэмэлт, өөрчлөлт оруулах тухай хуулийн төслийг өргөн мэдүүлэв",
+          "link": "https://www.mnb.mn/article/uikh-yn-gishuud-bankny-tukhai-khuuld-nemelt-uurchlult-oruulakh-tukhai-khuuliin-tusliig-urgun-meduulev-5129",
+          "image": "https://assets.mnb.mn/media/2026/11/0dc4d097db03-42e764d4a3f848b4b47a05d8af6ece0b.full.webp",
+          "publishedAt": "2026-11-30T08:45:50.000Z"
+        },
+        {
+          "title": "Цэргийн зориулалттай хуягласан автомашин бүтээж байна",
+          "link": "https://www.mnb.mn/article/tsergiin-zoriulalttai-khuyaglasan-avtomashin-buteej-baina-6807",
+          "image": "https://assets.mnb.mn/media/2026/11/cae89bae9075-927964400-1739882377503054-7132467707156028139-n.full.webp",
+          "publishedAt": "2026-11-30T08:20:58.000Z"
+        },
+        {
+          "title": "Нийслэлийн 2027 оны төсвийн төслийн нэгдүгээр хэлэлцүүлгийг хийлээ",
+          "link": "https://www.mnb.mn/article/niisleliin-2027-ony-tusviin-tusliin-negdugeer-kheleltsuulgiig-khiilee-5976",
+          "image": "https://assets.mnb.mn/media/2026/11/d085ce43940c-14.full.webp",
+          "publishedAt": "2026-11-30T07:51:00.000Z"
+        },
         {
           "title": "Монгол Улсад пауэрлифтингийн Азийн АШТ болно",
           "link": "https://www.mnb.mn/article/mongol-ulsad-pauerliftingiin-aziin-asht-bolno-6731",
@@ -133,7 +143,7 @@
           "title": "Анхан шатны тусламж, үйлчилгээг иргэн бүрд ойртуулах бодлогыг хэлэлцлээ",
           "link": "https://www.mnb.mn/article/ankhan-shatny-tuslamj-uilchilgeeg-irgen-burd-oirtuulakh-bodlogyg-kheleltslee-8042",
           "image": "https://assets.mnb.mn/media/2026/11/67badef69e1e-image.full.webp",
-          "publishedAt": "2026-11-30T06:49:44.000Z",
+          "publishedAt": "2026-11-30T06:49:00.000Z",
           "titleEn": "We discussed a policy of bringing first aid and services closer to every citizen."
         },
         {
@@ -142,41 +152,6 @@
           "image": "https://assets.mnb.mn/media/2026/11/efcb1071e128-928381619-1460770496249965-5296693735594462963-n.full.webp",
           "publishedAt": "2026-11-30T06:43:00.000Z",
           "titleEn": "Mongolia is hosting the Asian Powerlifting Championships"
-        },
-        {
-          "title": "ЦАГ АГААР: Улаанбаатарт шөнөдөө 21 хэм хүйтэн",
-          "link": "https://www.mnb.mn/article/tsag-agaar-ulaanbaatart-shunuduu-21-khem-khuiten-4014",
-          "image": "https://assets.mnb.mn/media/2026/11/0fa41053b6a8-24-.full.webp",
-          "publishedAt": "2026-11-30T06:35:00.000Z",
-          "titleEn": "COOL: It's 21 degrees in the country at night."
-        },
-        {
-          "title": "Модон барилдааны Дэлхийн аварга шалгаруулах тэмцээнээс Монголын баг тамирчид есөн медаль хүртжээ",
-          "link": "https://www.mnb.mn/article/modon-barildaany-delkhiin-avarga-shalgaruulakh-temtseenees-mongolyn-bag-tamirchid-esun-medal-khurtjee-3304",
-          "image": "https://assets.mnb.mn/media/2026/11/b98a1798efc9-933183293-1126121370294756-832111931401265095-n.full.webp",
-          "publishedAt": "2026-11-30T06:19:04.000Z",
-          "titleEn": "The Mongolian team won nine medals at the Modon World Championships"
-        },
-        {
-          "title": "Замын хөдөлгөөний аюулгүй байдлын үндэсний зөвлөл 2027 оныг “Хамгаалах суудлын бүсээ зүүж хэвших жил” болголоо",
-          "link": "https://www.mnb.mn/article/zamyn-khudulguunii-ayuulgui-baidlyn-undesnii-zuvlul-2027-onyg-khamgaalakh-suudlyn-busee-zuuj-khevshikh-jil-bolgoloo-5768",
-          "image": "https://assets.mnb.mn/media/2026/11/9033b4ad1b84-i1po6zkkgriiup3utlnn.full.webp",
-          "publishedAt": "2026-11-30T06:15:00.000Z",
-          "titleEn": "The National Highway Traffic Safety Council has declared 2027 the year to be the year to move traffic safety zones."
-        },
-        {
-          "title": "Г.Гэрэл: Монголын үндэсний олон нийтийн радио, телевиз бол Монголын ард түмний өмч",
-          "link": "https://www.mnb.mn/article/g-gerel-mongolyn-undesnii-olon-niitiin-radio-televiz-bol-mongolyn-ard-tumnii-umch-2915",
-          "image": "https://assets.mnb.mn/media/2026/11/1417193e9df5-image.full.webp",
-          "publishedAt": "2026-11-30T06:00:00.000Z",
-          "titleEn": "GG: Mongolian national public radio and television is the property of the Mongolian people."
-        },
-        {
-          "title": "Төсвийн төсөлд 174 мянга гаруй иргэн санал өгчээ",
-          "link": "https://www.mnb.mn/article/tusviin-tusuld-174-myanga-garui-irgen-sanal-ugchee-1016",
-          "image": "https://assets.mnb.mn/media/2026/11/4f4eda83b224-image.full.webp",
-          "publishedAt": "2026-11-30T05:54:00.000Z",
-          "titleEn": "More than 174,000 citizens voted for the project."
         }
       ]
     },
@@ -187,83 +162,63 @@
         "homepage": "https://sonin.mn",
         "lang": "mn"
       },
-      "fetchedAt": "2026-11-30T07:05:59.383Z",
+      "fetchedAt": "2026-11-30T18:56:27.709Z",
       "items": [
         {
-          "title": "Замын хөдөлгөөний аюулгүй байдлын үндэсний зөвлөл 2027 оныг \"Хамгаалах бүсээ зүүж хэвших жил\" болголоо",
-          "link": "https://sonin.mn/newsDetail/20220",
-          "summary": "Замын хөдөлгөөний аюулгүй байдлын Үндэсний зөвлөлийн анхдугаар хуралдаан Нийслэлийн Баянзүрх дүүргийн 127 дугаар сургуульд /2026.11.30/ болж, 2027 оныг “Хамгаалах суудлын бүсээ зүүж хэвших жил” болгон зарлалаа.",
-          "publishedAt": "2026-11-30T06:31:00.000Z",
-          "titleEn": "The National Highway Traffic Safety Council has declared 2027 the year to remain in the zone of concern.",
-          "summaryEn": "The first meeting of the National Road Safety Council was held at 127th School District, Weizburak Municipality, on 26th November, and the year 2027 has been declared as the year of continuation of the Care Zone."
+          "title": "Ерөнхийлөгч байсан хүнийг дахин улс төрийн алба хашихыг хориглох нь Үндсэн хууль зөрчинө",
+          "link": "https://sonin.mn/newsDetail/20232",
+          "summary": "Монгол Улсын Ерөнхийлөгчөөр ажиллаж байсан хүнийг бүрэн эрх нь дуусгавар болсны дараа улс төрийн албан тушаал дахин хашихыг хориглох хуулийн төслүүдийг УИХ-ын гишүүд санаачлаад байна. Тодруулбал, УИХ-ын гишүүн Х.Тэмүүжин…",
+          "publishedAt": "2026-11-30T22:00:00.000Z"
         },
         {
-          "title": "Ерөнхийлөгчийн ээлжит бус сонгуулийг хоёрдугаар сарын сүүлээр явуулахаар тооцож байна",
-          "link": "https://sonin.mn/newsDetail/20219",
-          "summary": "УИХ дахь намын бүлгүүд өнөөдөр хуралдлаа. Хуралдааны дараа УИХ дахь МАН-ын бүлгийн дарга Ж.Батжаргал Ерөнхийлөгчийн ээлжит бус сонгуулийг ирэх оны хоёрдугаар сарын сүүлээр зохион байгуулахаар тооцож буй талаар мэдээлэв.",
-          "publishedAt": "2026-11-30T06:14:00.000Z",
-          "titleEn": "The presidential election is scheduled for the end of February.",
-          "summaryEn": "The parties in the legislature are meeting today. Following the meeting, the Chairman of the Assembly of the UN General Assembly, J. Batjargal, announced that a non-random presidential election is planned for the end of February."
+          "title": "Р.Амаржаргал: У.Хүрэлсүхийн зоримог үйлдлийг дэмжиж, асуудал хууль журмын дагуу шийдэгдэх хүртэл бүгдээрээ ухаалаг, тэвчээртэй байхыг уриалъя",
+          "link": "https://sonin.mn/newsDetail/20234",
+          "publishedAt": "2026-11-30T09:43:00.000Z"
         },
         {
-          "title": "МУГТ Н.Нандинхүсэл 21 оноо авч, багаа хожилд хөтөллөө",
-          "link": "https://sonin.mn/newsDetail/20218",
-          "summary": "АНУ-ын коллежийн эмэгтэйчүүдийн сагсан бөмбөгийн NCAA-ийн нэгдүгээр дивизонд тоглож буй анхны монгол тамирчин, Монгол Улсын гавьяат тамирчин Н.Нандинхүсэл энэ улиралд Теннесси мужийн их сургуулийн “Tennessee State Lady…",
-          "publishedAt": "2026-11-30T05:10:00.000Z",
-          "titleEn": "MUDT N. Nandikhusall scored 21 points and led his team to victory.",
-          "summaryEn": "The first Mongolian to play in the NCAA Division I in women's college basketball in the United States, and the first Mongolian-born Mongolian to do so, N. Nandinhasel, this season is the Tennessee State University's Tennessee State Lady..."
+          "title": "У.Хүрэлсүх шүүхэд ханджээ",
+          "link": "https://sonin.mn/newsDetail/20233",
+          "summary": "Ерөнхийлөгч асан У.Хүрэлсүх шүүхэд ханджээ.",
+          "publishedAt": "2026-11-30T09:20:00.000Z"
         },
         {
-          "title": "Үйлдвэрчний эвлэлийн холбоо уурхайчдын 14/14 ээлжийн хуваарийг өөрчлөхийг эсэргүүцэж байна",
-          "link": "https://sonin.mn/newsDetail/20216",
-          "summary": "Монголын эрчим хүч, геологи, уул уурхайн үйлдвэрчний эвлэлийн холбооноос уул уурхайн салбарын ажилтнуудын уртын ээлжийн 14/14 хуваарийг өөрчлөх асуудлаар өнөөдөр мэдээлэл хийлээ.",
-          "publishedAt": "2026-11-30T04:32:00.000Z",
-          "titleEn": "The union is opposed to changing the 14/14 miners' schedule.",
-          "summaryEn": "The Mongolian Energy, Geological and Mining Industry Coalition has announced today that it will change the working hours of 14/14 miners."
+          "title": "УИХ-ын гишүүд Банкны тухай хуульд нэмэлт, өөрчлөлт оруулах тухай хуулийн төслийг өргөн мэдүүлэв",
+          "link": "https://sonin.mn/newsDetail/20231",
+          "publishedAt": "2026-11-30T09:04:00.000Z"
         },
         {
-          "title": "УИХ-ын гишүүн С.Амарсайхан Ерөнхийлөгчийн сонгуульд өрсөлдөнө гэдгээ илэрхийлэв",
-          "link": "https://sonin.mn/newsDetail/20215",
-          "summary": "УИХ-ын гишүүн С.Амарсайхан Төрийн ордонд сэтгүүлчдийн асуултад хариулав.",
-          "publishedAt": "2026-11-30T04:01:00.000Z",
-          "titleEn": "Governor S. Amarsayhan has declared his candidacy for the presidential elections",
-          "summaryEn": "Member of Parliament, S. Amarsayhan, responded to questions from journalists at the Government House."
+          "title": "Т.Доржханд: Монгол Улс хоёр биш, нэг толгойтой болох ёстой. Нэг бол сонгодог парламентын засаглалтай, эсвэл ардчилсан Ерөнхийлөгчийн засаглалтай болъё",
+          "link": "https://sonin.mn/newsDetail/20230",
+          "summary": "УИХ дахь ХҮН намын Зөвлөлийн ээлжит хурал болж тодорхой асуудлуудыг хэлэлцлээ. Тодруулбал УИХ -ын гишүүн Х. Тэмүүжингийн санаачлагаар өргөн барихаар бэлдэж буй “Монгол Улсын Ерөнхийлөгчийн тухай хуульд нэмэлт, өөрчлөлт…",
+          "publishedAt": "2026-11-30T09:01:00.000Z"
         },
         {
-          "title": "Путин өөрийнхөө хүзүүнд олс “углаж” байна",
-          "link": "https://sonin.mn/newsDetail/20214",
-          "summary": "Их Британийн The i Paper сонинд Оросыг судлаач Марк Галеотти “Путины Оросыг төмөр мэт атгасан эрх мэдэлд шинэ, аюултай заналхийлэл тулгарлаа” (“Putin`s iron grip on Russia faces a dangerous new threat”) гэсэн гарчигтай…",
-          "publishedAt": "2026-11-30T02:27:00.000Z",
-          "titleEn": "Putin's got a hole in his own throat.",
-          "summaryEn": "In the British newspaper The i Paper, Russian researcher Mark Galeotti wrote that Putin's iron grip on Russia faces a dangerous new threat."
+          "title": "Нууцад байгаа бүх тендер, худалдан авалтын гэрээг ил болгоно гэв",
+          "link": "https://sonin.mn/newsDetail/20229",
+          "summary": "УИХ дахь Ардчилсан намын бүлгийн өнөөдрийн ээлжит хуралдаанаар Эд хөрөнгийн эрхийн улсын бүртгэлийн тухай хуульд нэмэлт, өөрчлөлт оруулах тухай болон хамт өргөн мэдүүлсэн хуулийн төслүүдийг хэлэлцэх эсэх, Монгол Улсын…",
+          "publishedAt": "2026-11-30T08:31:00.000Z"
         },
         {
-          "title": "Н.Эрдэнэбаатар дэлхийн таеквондогийн холбооны 2026 оны шилдэг эрэгтэй шүүгчээр шалгарлаа",
-          "link": "https://sonin.mn/newsDetail/20213",
-          "summary": "Казахстаны нийслэл Астана хотноо Дэлхийн таеквондогийн холбооны “World Taekwondo Gala Awards-2026” ёслолын арга хэмжээ боллоо.",
-          "publishedAt": "2026-11-30T02:06:00.000Z",
-          "titleEn": "N.E.B. was named the 2026 World Taekwondo Federation's Best Male Judge.",
-          "summaryEn": "The World Taekwondo Association's  ⁇ World Taekwondo Gala Awards 2026 was held in Astana, the capital of Kazakhstan."
+          "title": "Б.Пүрэвдагва: Нийслэлийн 2027 оны төсвийг судалгаа, санал асуулга, иргэдийн хэлэлцүүлэг дээр суурилж боловсрууллаа",
+          "link": "https://sonin.mn/newsDetail/20225",
+          "summary": "НИТХ-ын ээлжит бус 15 дугаар хуралдаан болж байна. Хуралдаанаар нийслэлийн 2027 оны төсөв батлах тухай эхний хэлэлцүүлгийг хийж буй. Хотын дарга Б.Пүрэвдагва “Ирэх оны төсвийг иргэн төвтэй төсөв хэмээн тодорхойлж,…",
+          "publishedAt": "2026-11-30T07:56:00.000Z"
         },
         {
-          "title": "“Шэньжөү-23” сансрын нислэг амжилттай өндөрлөсөн гэв",
-          "link": "https://sonin.mn/newsDetail/20217",
-          "publishedAt": "2026-11-30T01:52:00.000Z",
-          "titleEn": "He said the spaceflight was successful."
+          "title": "Калифорнийн өмнөд эрэгт 5.0 магнитудын хүчтэй газар хөдөлжээ",
+          "link": "https://sonin.mn/newsDetail/20224",
+          "publishedAt": "2026-11-30T07:52:00.000Z"
         },
         {
-          "title": "Д.Песков: ОХУ Украины асуудлаар Европын орнуудтай хэлэлцээ хийхэд нээлттэй байна",
-          "link": "https://sonin.mn/newsDetail/20212",
-          "publishedAt": "2026-11-30T01:35:00.000Z",
-          "titleEn": "D. Peskov: The USSR is open to negotiations with European countries on Ukraine."
+          "title": "Мансууруулах эм, сэтгэцэд нөлөөт бодистой холбоотой 455 гэмт хэрэг илрүүлжээ",
+          "link": "https://sonin.mn/newsDetail/20223",
+          "summary": "2026 оны эхний 10 сарын байдлаар мансууруулах эм, сэтгэцэд нөлөөт бодистой холбоотой 455 гэмт хэрэг илрүүлжээ.",
+          "publishedAt": "2026-11-30T07:45:00.000Z"
         },
         {
-          "title": "Дэлхий даяараа олон төвтэй бүтцэд шилжиж, шинэ эрин эхэллээ",
-          "link": "https://sonin.mn/newsDetail/20211",
-          "summary": "Судлаач, профессор Д.Чулуунжав бичиж байна",
-          "publishedAt": "2026-11-30T01:14:00.000Z",
-          "titleEn": "It's the beginning of a new era of multi-centered structures around the world.",
-          "summaryEn": "Written by researcher and professor D. Chulunjov"
+          "title": "Нийслэлийн 2027 оны төсвийн төслийн нэгдүгээр хэлэлцүүлгийг хийлээ",
+          "link": "https://sonin.mn/newsDetail/20222",
+          "publishedAt": "2026-11-30T07:40:00.000Z"
         }
       ]
     }

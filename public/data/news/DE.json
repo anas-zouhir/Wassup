@@ -8,87 +8,67 @@
         "homepage": "https://www.tagesschau.de",
         "lang": "de"
       },
-      "fetchedAt": "2026-11-30T07:05:29.983Z",
+      "fetchedAt": "2026-11-30T18:55:47.565Z",
       "items": [
         {
-          "title": "Marktbericht: DAX dürfte Erholungskurs fortsetzen",
+          "title": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
+          "link": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
+          "summary": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein.",
+          "publishedAt": "2026-11-30T18:50:02.000Z"
+        },
+        {
+          "title": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+          "link": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+          "summary": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss…",
+          "publishedAt": "2026-11-30T17:48:59.000Z"
+        },
+        {
+          "title": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
+          "link": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
+          "summary": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von…",
+          "publishedAt": "2026-11-30T17:37:32.000Z"
+        },
+        {
+          "title": "Warum der Bund für Corona-Impfschäden haftet",
+          "link": "https://www.tagesschau.de/inland/gesellschaft/bgh-impfschaeden-haftung-100.html",
+          "summary": "Vor rund einem Jahr entschied der Bundesgerichtshof: Wenn Ärzte während der Pandemie Fehler bei der Corona-Impfung gemacht haben, haftet der Staat. Doch wer genau? Der Bund oder die Länder? Darüber hat der BGH heute…",
+          "publishedAt": "2026-11-30T17:23:05.000Z"
+        },
+        {
+          "title": "Innenstadt von Trier: Stundenlange Gefährdungslage - Gesuchter festgenommen",
+          "link": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-102.html",
+          "summary": "Die Gefahr in der Trierer Innenstadt ist vorüber: Nachdem über mehrere Stunden vor einer Bedrohung gewarnt wurde, hat die Polizei den Gesuchten nun festgenommen. Es handelt sich um einen 22-jährigen Studenten aus…",
+          "publishedAt": "2026-11-30T17:19:50.000Z"
+        },
+        {
+          "title": "Marktbericht: DAX kann Plus nicht halten",
           "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
-          "summary": "In der vergangenen Woche haben sich die Aktienmärkte nach dem KI-Crash wieder erholt. Trotzdem bleiben viele Marktbeobachter skeptisch. Vor den heutigen Inflationsdaten herrscht aber Optimismus.",
-          "publishedAt": "2026-11-30T06:53:28.000Z",
-          "titleEn": "Market report: DAX is expected to resume recovery",
-          "summaryEn": "Last week, the stock market has recovered from the AI crash. Nevertheless, many market observers remain skeptical. But today's inflation figures are optimistic."
+          "summary": "Mit einem ruhigen Handelstag verabschiedet sich der DAX von einem spektakulären Börsenmonat. Trotz einer weiter sinkenden Inflation driftete der Leitindex leicht ins Minus.",
+          "publishedAt": "2026-11-30T17:08:36.000Z"
         },
         {
-          "title": "Spaniens Konservative scheuen rechten Rand nicht",
-          "link": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html",
-          "summary": "Die konservative Volkspartei ist bei der Wahl in Spanien stärkste Kraft geworden. Doch die rechtsnationale VOX konnte am meisten hinzugewinnen. Scheu vor deren Positionen scheinen die Konservativen aber nicht zu haben.…",
-          "publishedAt": "2026-11-30T04:43:40.000Z",
-          "titleEn": "Spain's conservatives do not shy away from the right flank",
-          "summaryEn": "The conservative People's Party has become the strongest force in the elections in Spain. But the right-wing national VOX won the most. But the Conservatives don't seem to have..."
+          "title": "Die Rente wird zu einer Frage des Vertrauens",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
+          "summary": "Im Rentenstreit vertrauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Am Abend berät Arbeitsminister Schweitzer mit führenden Unionsvertretern im Kanzleramt. Von Jan-Peter…",
+          "publishedAt": "2026-11-30T17:00:15.000Z"
         },
         {
-          "title": "Prozess am Internationalen Strafgerichtshof gegen Duterte startet",
-          "link": "https://www.tagesschau.de/ausland/europa/duterte-prozess-internationaler-strafgerichtshof-100.html",
-          "summary": "Für seinen blutigen \"Krieg gegen die Drogen\" wurde der ehemalige Präsident der Philippinen, Duterte, bekannt. Vor dem Internationalen Strafgerichtshof muss er sich nun für Tausende willkürliche Tötungen verantworten. Von…",
-          "publishedAt": "2026-11-30T04:21:13.000Z",
-          "titleEn": "Trial at the International Criminal Court starts against Duterte",
-          "summaryEn": "Former Philippine President Duterte became known for his bloody \"war on drugs\". Before the International Criminal Court, he is now responsible for thousands of arbitrary killings. From..."
+          "title": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html",
+          "summary": "Nvidia und andere Tech-Konzerne haben ein gigantisches Geflecht finanzieller Abhängigkeiten geschaffen. Ökonomen warnen vor Parallelen zur Dotcom-Blase - und vor einem gefährlichen Dominoeffekt. Von Angela Göpfert.",
+          "publishedAt": "2026-11-30T16:18:03.000Z"
         },
         {
-          "title": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
-          "link": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
-          "summary": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
-          "publishedAt": "2026-11-30T05:56:56.000Z",
-          "titleEn": "Israel approves sending a peacekeeping force to Gaza",
-          "summaryEn": "U.S. President Trump and his \"peace council\" want to secure a truce in Gaza with the help of international forces. Now, for the first time, Israel has agreed to the deployment of a stabilisation force."
+          "title": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
+          "link": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
+          "summary": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
+          "publishedAt": "2026-11-30T15:23:13.000Z"
         },
         {
-          "title": "FDP-Vorstand kippt Brandmauer zur AfD bei Abstimmungen",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html",
-          "summary": "Der FDP-Vorsitzende Kubicki nennt es \"die Beschlusslage der Wirklichkeit anzupassen\". Ab sofort dürfen Mandatsträger der Partei auch mit der AfD abstimmen. Ein alter Vorstandsbeschluss dazu wurde gekippt.",
-          "publishedAt": "2026-11-30T03:05:42.000Z",
-          "titleEn": "The FDP Board is turning a blind eye to the AfD in a vote",
-          "summaryEn": "FDP chairman Kubicki calls it \"adjusting the decision-making situation to reality\". From now on, the party's mandators can also vote with the AfD. An old board decision has been overturned."
-        },
-        {
-          "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
-          "link": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
-          "summary": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei bei der vorgezogenen Parlamentswahl in Spanien klar vorne. Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage…",
-          "publishedAt": "2026-11-30T06:28:49.000Z",
-          "titleEn": "Right wing wins parliamentary elections in Spain",
-          "summaryEn": "The Conservative People's Party is clearly ahead in Spain's parliamentary elections. Prime Minister Sánchez of the Socialist Workers Party has lost his..."
-        },
-        {
-          "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
-          "link": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
-          "summary": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem…",
-          "publishedAt": "2026-11-29T20:29:30.000Z",
-          "titleEn": "Elections in Spain: Polls show opposition victory",
-          "summaryEn": "The polling stations in Spain are closed. There are no reliable forecasts there like in Germany. However, surveys indicate a change of power. The conservative PP could rule if they could..."
-        },
-        {
-          "title": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
-          "summary": "Arbeitsminister Schweitzer ist mit einem Rentenentwurf vorgeprescht - zum Unmut der Union. Um das Konzept gerecht für alle Generationen zu machen, fehlten im SPD-Vorschlag wesentliche Punkte, kritisiert…",
-          "publishedAt": "2026-11-30T07:04:34.000Z",
-          "titleEn": "Union leader Frei criticises the Ministry of Labour's draft pensions",
-          "summaryEn": "Minister Schweitzer is pressed with a pension bill - to the Union's dismay. In order to make the concept fair for all generations, the SPD proposal lacked essential points, criticized..."
-        },
-        {
-          "title": "Schweizer stimmen für Lockerung der Waffenexporte",
-          "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
-          "summary": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber…",
-          "publishedAt": "2026-11-29T18:19:36.000Z",
-          "titleEn": "Swiss votes to ease arms exports",
-          "summaryEn": "Swiss law has so far allowed the export of arms only under strict conditions. That's going to change now. The defence industry is relieved by the results of the referendum. But Ukraine is going to..."
-        },
-        {
-          "title": "Schuster bleibt Präsident des Zentralrats der Juden",
-          "link": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html",
-          "summary": "Seit zwölf Jahren steht Josef Schuster an der Spitze des Zentralrats der Juden. Nun ist er für eine vierte Amtszeit wiedergewählt worden. Während der Antisemitismus zunimmt, wolle er bleiben - und nicht gehen, wenn es…",
-          "publishedAt": "2026-11-29T16:56:34.000Z",
-          "titleEn": "Schuster remains president of the Central Council of Jews",
-          "summaryEn": "For twelve years, Joseph Schuster has been at the head of the Jewish Central Council. Now he has been re-elected for a fourth term. As anti-Semitism grows, he wants to stay and not leave when..."
+          "title": "Schweden: Kristersson wird wieder Ministerpräsident",
+          "link": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
+          "summary": "Seine Partei wurde nur zweite bei der Parlamentswahl in Schweden - trotzdem kann Ulf Kristersson jetzt als Ministerpräsident in einer neuen Minderheitsregierung weitermachen. Zuvor hatte die Zentrumspartei die Seiten…",
+          "publishedAt": "2026-11-30T14:59:06.000Z"
         }
       ]
     },
@@ -99,95 +79,77 @@
         "homepage": "https://www.spiegel.de",
         "lang": "de"
       },
-      "fetchedAt": "2026-11-30T07:05:30.289Z",
+      "fetchedAt": "2026-11-30T18:55:47.622Z",
       "items": [
         {
-          "title": "SPIEGEL: Israelische Siedler greifen Korrespondentin im Westjordanland an",
-          "link": "https://www.spiegel.de/ausland/israelische-siedler-greifen-spiegel-korrespondentin-im-westjordanland-an-a-b8dfb054-dad6-4779-9935-3bf7ebc33de5#ref=rss",
-          "summary": "Während einer Recherche im Westjordanland sind eine SPIEGEL-Korrespondentin und ein Kollege des »Handelsblatts« von israelischen Siedlern attackiert worden. Der SPIEGEL verurteilt den Angriff aufs Schärfste.",
-          "image": "https://cdn.prod.www.spiegel.de/images/8be0137d-c550-411c-9250-2e9ca34c7dcd_w520_r2.08_fpx44.99_fpy65.22.jpg",
-          "publishedAt": "2026-11-30T07:00:00.000Z",
-          "titleEn": "SPIEGEL: Israeli settlers attack a correspondent in the West Bank",
-          "summaryEn": "During an investigation in the West Bank, a SPIEGEL correspondent and a colleague from the trade paper were attacked by Israeli settlers. The SPIEGEL condemns the attack in the strongest terms."
+          "title": "Polen: Präsident Karol Nawrocki blockiert Lockerung des Abtreibungsrechts",
+          "link": "https://www.spiegel.de/ausland/polen-praesident-karol-nawrocki-blockiert-lockerung-des-abtreibungsrechts-a-009dde9c-f6e7-4ec3-bb91-d67da6946e9e#ref=rss",
+          "summary": "In Polen ist ein Gesetz zur teilweisen Entkriminalisierung von Schwangerschaftsabbrüchen gescheitert. Präsident Nawrocki legte ein Veto ein – und verhindert die Umsetzung eines zentralen Wahlversprechens der Regierung.",
+          "image": "https://cdn.prod.www.spiegel.de/images/94a0de59-d851-4de3-9e59-b1c4428778ca_w520_r2.08_fpx51.34_fpy45.jpg",
+          "publishedAt": "2026-11-30T18:53:00.000Z"
         },
         {
-          "title": "AfD: Experten fordern klares Bekenntnis von Dax-Vorständen",
-          "link": "https://www.spiegel.de/wirtschaft/afd-experten-fordern-klares-bekenntnis-von-dax-vorstaenden-a-7a47a5d3-4378-4949-9728-bf76c919548c#ref=rss",
-          "summary": "In Hinterzimmern will der AfD-Co-Vorsitzende Tino Chrupalla Übereinkünfte mit Chefs von Dax-Konzernen hergestellt haben. Experten fordern jetzt ein klares Bekenntnis der Umworbenen.",
-          "image": "https://cdn.prod.www.spiegel.de/images/692c761d-495f-417b-94eb-3f497a00de75_w520_r2.08_fpx50_fpy45.jpg",
-          "publishedAt": "2026-11-30T06:37:00.000Z",
-          "titleEn": "AfD: Experts call for a clear confession from Dax boards",
-          "summaryEn": "In the back rooms, AfD Co-Chair Tino Chrupalla wants to have agreements with Dax executives. Experts are now demanding a clear confession from the recruits."
+          "title": "Estland schließt letzte Grenzübergänge nach Russland",
+          "link": "https://www.spiegel.de/ausland/estland-schliesst-letzte-grenzuebergaenge-nach-russland-a-005c690b-0354-40a3-b1f7-5d7bb3d9ef1f#ref=rss",
+          "summary": "Bislang gab es noch drei offene Grenzübergänge zwischen Estland und Russland. Die sind nun zu. Finnland hat seine Grenze zu Russland im Dezember schon 2023 geschlossen. Über Lettland ist die Einreise noch möglich.",
+          "image": "https://cdn.prod.www.spiegel.de/images/2f65ca5f-1098-4a4b-bbe2-0816d362497d_w520_r2.08_fpx58.68_fpy50.jpg",
+          "publishedAt": "2026-11-30T18:45:00.000Z"
         },
         {
-          "title": "Formel 1 in Katar: »Unverschämte Dominanz von Mercedes« – die Pressestimmen",
-          "link": "https://www.spiegel.de/sport/formel1/formel-1-in-katar-unverschaemte-dominanz-von-mercedes-die-pressestimmen-a-81003ce7-38fc-4ce9-a62f-0bf0e089a1b7#ref=rss",
-          "summary": "Ein Stück Styropor kostet George Russell in Katar den Sieg und verhilft Kimi Antonelli zum Sieg. Die internationale Presse sieht dennoch vor allem eines: Die beiden Mercedes-Piloten fuhren in einer eigenen Liga.",
-          "image": "https://cdn.prod.www.spiegel.de/images/13e3d357-f7ce-4c41-ae9d-7d761f3165d5_w520_r2.08_fpx40.13_fpy45.jpg",
-          "publishedAt": "2026-11-30T06:32:00.000Z",
-          "titleEn": "Formula 1 in Qatar:  ⁇ Unshamed dominance of Mercedes ⁇   ⁇  press ratings",
-          "summaryEn": "A piece of styropor costs George Russell the victory in Qatar and helps Kimi Antonelli win. The international press, however, sees one thing above all: the two Mercedes pilots were in a league of their own."
+          "title": "Israel sollte vor Regierungsbildung keine neuen Iran-Angriffe starten, sagt Donald Trump",
+          "link": "https://www.spiegel.de/ausland/israel-sollte-vor-regierungsbildung-keine-neuen-iran-angriffe-starten-sagt-donald-trump-a-15619df4-b0cf-409e-afb3-581de8ad1e6e#ref=rss",
+          "summary": "Israels Opposition versucht aktuell, Langzeitpremier Benjamin Netanyahu aus dem Amt zu bekommen. Das dauert. Der US-Präsident warnt nun auffallend deutlich, im Konflikt mit Iran nicht zu überstürzen.",
+          "image": "https://cdn.prod.www.spiegel.de/images/336e7a8c-cc3d-4900-bdfe-44a2fc996097_w520_r2.08_fpx57.34_fpy49.99.jpg",
+          "publishedAt": "2026-11-30T18:35:00.000Z"
         },
         {
-          "title": "Alstom Coradia Max: Ersatz für den Ersatzzug",
-          "link": "https://www.spiegel.de/mobilitaet/bus-bahn/alstom-coradia-max-ersatz-fuer-den-ersatzzug-a-0afedf9c-c8a3-4b32-89cf-0a9db7fe622b#ref=rss",
-          "summary": "Pendler quetschen sich in Waggons aus Reichsbahnzeiten, weil fast 300 neue Züge nicht fertig werden. Hersteller Alstom wirkt überfordert.",
-          "image": "https://cdn.prod.www.spiegel.de/images/ee45c971-cbd6-4714-ad36-cc3801178054_w520_r2.08_fpx54.29_fpy49.99.jpg",
-          "publishedAt": "2026-11-30T06:22:00.000Z",
-          "titleEn": "Alstom Coradia Max: replacement for the replacement train",
-          "summaryEn": "Commuters squeeze themselves into railway cars because almost 300 new trains are not ready. Manufacturer Alstom seems overwhelmed."
+          "title": "SpaceX: Astronomen warnen vor Folgen von Elon Musks KI-Megakonstellation",
+          "link": "https://www.spiegel.de/wissenschaft/weltall/spacex-astronomen-warnen-vor-folgen-von-elon-musks-ki-megakonstellation-a-e7774d43-6def-44aa-9309-4a7f8c29f535#ref=rss",
+          "summary": "Bis zu eine Million KI-Satelliten will Musk ins All schicken – und darf das nach der Genehmigung einer US-Behörde wohl auch. Was Astronomen, Raumfahrtexperten und Umweltschützer dazu sagen.",
+          "image": "https://cdn.prod.www.spiegel.de/images/23642706-089c-4448-9b91-5777e0606905_w520_r2.08_fpx33.26_fpy49.98.jpg",
+          "publishedAt": "2026-11-30T18:23:00.000Z"
         },
         {
-          "title": "Spanien nach der Wahl: Europas Rechte feiern den Machtwechsel",
-          "link": "https://www.spiegel.de/ausland/spanien-nach-der-wahl-europas-rechte-feiern-den-machtwechsel-a-881cc28e-73be-4c73-bf44-1dd395a368b3#ref=rss",
-          "summary": "Marine Le Pen sieht eine »patriotische Welle« in Europa, Giorgia Meloni gratuliert, und Donald Trump findet, Sánchez habe es »verdient, zu verlieren« – die Reaktionen auf die Spanien-Wahl im Überblick.",
-          "image": "https://cdn.prod.www.spiegel.de/images/502d9b54-e729-492a-9dad-ca6cc2c1d600_w520_r2.08_fpx66.59_fpy49.87.jpg",
-          "publishedAt": "2026-11-30T06:21:00.000Z",
-          "titleEn": "Spain after the elections: Europe's rights celebrate the change of power",
-          "summaryEn": "Marine Le Pen sees a wave of patriotism in Europe, congratulating Georgia Meloni, and Donald Trump thinks Sanchez deserved to lose the overall reaction to the Spanish election."
+          "title": "Iran: Nutzt das Regime heimlich Starlink-Terminals aus den USA?",
+          "link": "https://www.spiegel.de/ausland/iran-nutzt-das-regime-heimlich-starlink-terminals-aus-den-usa-a-e833d455-4cf2-4795-bb82-3a751543cdf9#ref=rss",
+          "summary": "Irans Militär soll im Krieg gegen die USA und Israel Elon Musks Starlink verwendet haben – mit Terminals, die Washington für die Opposition ins Land schmuggeln ließ. Was hinter dem Vorwurf steckt und was er offenlegt.",
+          "image": "https://cdn.prod.www.spiegel.de/images/d4f76a8f-1238-486b-a6a1-8f169a6c2e72_w520_r2.08_fpx33.33_fpy49.99.jpg",
+          "publishedAt": "2026-11-30T18:23:00.000Z"
         },
         {
-          "title": "Arbeitsminister Alexander Schweitzer: Ökonomen zerpflücken Rentenkonzept",
-          "link": "https://www.spiegel.de/wirtschaft/arbeitsminister-alexander-schweitzer-oekonomen-zerpfluecken-rentenkonzept-a-45fd9307-bce7-4ca3-83a2-de8c16315925#ref=rss",
-          "summary": "Mit seinem Entwurf für eine Rentenreform hat Arbeitsminister Schweitzer für Verdruss in der Union gesorgt. Ökonomen stören sich weniger an seiner Vorgehensweise – dafür umso mehr an den Vorschlägen selbst.",
-          "image": "https://cdn.prod.www.spiegel.de/images/166e547c-9ad7-4eaa-a102-c8599fb1c984_w520_r2.08_fpx48.65_fpy52.99.jpg",
-          "publishedAt": "2026-11-30T06:08:00.000Z",
-          "titleEn": "Minister of Labour Alexander Schweitzer: Economists are breaking down the concept of pensions",
-          "summaryEn": "With his draft pension reform, Minister for Labour Schweitzer has provided for a breakdown in the Union. Economists are less disturbed by his approach  ⁇  the more concerned by the proposals themselves."
+          "title": "Pakistan sendet erstes Expeditionskorps nach Saudi-Arabien - Krieg gegen Huthis im Jemen",
+          "link": "https://www.spiegel.de/ausland/pakistan-sendet-erstes-expeditionskorps-nach-saudi-arabien-krieg-gegen-huthis-im-jemen-a-4702fd2f-166c-4940-ac5a-fb418eb88345#ref=rss",
+          "summary": "Die Huthis greifen Saudi-Arabien immer aggressiver vom Jemen aus an. Nun schickt Bündnispartner Pakistan dem in Bedrängnis geratenen Königreich Soldaten. Im Jemen leiden derweil Hunderttausende unter den Kämpfen.",
+          "image": "https://cdn.prod.www.spiegel.de/images/3f58c70f-5fa5-47e7-8a60-dcf1c4fa75c1_w520_r2.08_fpx33.28_fpy50.jpg",
+          "publishedAt": "2026-11-30T18:20:00.000Z"
         },
         {
-          "title": "Hamburg: Gelenkbus stürzt in Kanal",
-          "link": "https://www.spiegel.de/panorama/hamburg-gelenkbus-stuerzt-in-kanal-a-cc540c04-2ea5-46d6-8f85-0ae66787b2d9#ref=rss",
-          "summary": "Auf einer Brücke durchbrach er ein Geländer und stürzte in einen Kanal: In Hamburg ist ein Bus im Wasser versunken. Ursache waren offenbar gesundheitliche Probleme des Fahrers. Der Mann kam ins Krankenhaus.",
-          "image": "https://cdn.prod.www.spiegel.de/images/41c580f6-b63f-4991-93c4-a1497069fa59_w520_r2.08_fpx30_fpy45.jpg",
-          "publishedAt": "2026-11-30T05:57:00.000Z",
-          "titleEn": "Hamburg: joint bus crashed into the canal",
-          "summaryEn": "On a bridge, he broke through a fence and crashed into a canal: In Hamburg, a bus sank in water. The driver's health problems were apparently the cause. The man came to the hospital."
+          "title": "Hamburg: Polizei beschlagnahmt 400 Kilo Pyrotechnik bei 58-Jährigem",
+          "link": "https://www.spiegel.de/panorama/justiz/hamburg-polizei-beschlagnahmt-400-kilo-pyrotechnik-bei-58-jaehrigem-a-d3bbe36e-2cb2-430a-b34d-7a97836a5759#ref=rss",
+          "summary": "So viel Wumms ist nur für Profis gedacht: Die Sprengstoffabteilung des LKA hat in einem Haus in Hamburg mehrere Hundert Kilo Pyrotechnik sichergestellt. Der Besitzer habe das Feuerwerk auch zum Verkauf angeboten.",
+          "image": "https://cdn.prod.www.spiegel.de/images/3335306c-e918-4a40-af7e-4b2dc0c356d1_w520_r2.08_fpx54.49_fpy50.jpg",
+          "publishedAt": "2026-11-30T18:15:00.000Z"
         },
         {
-          "title": "Gaza: Israel stimmt Entsendung von Friedenstruppe zu",
-          "link": "https://www.spiegel.de/ausland/gaza-israel-stimmt-entsendung-von-friedenstruppe-zu-a-b6e2e9ac-7c33-4046-b239-7fd4ec11f8f8#ref=rss",
-          "summary": "Nach wochenlangem Druck aus den USA hat das israelische Kabinett den Einsatz einer internationalen Stabilisierungstruppe im Gazastreifen bewilligt. Doch das Mandat fällt zunächst enger aus als von der Uno vorgesehen.",
-          "image": "https://cdn.prod.www.spiegel.de/images/cd44d2b6-4bc9-480e-ac2f-8a594e84966f_w520_r2.08_fpx50.65_fpy49.99.jpg",
-          "publishedAt": "2026-11-30T05:39:00.000Z",
-          "titleEn": "Gaza: Israel agrees to deploy peacekeeping forces",
-          "summaryEn": "After weeks of pressure from the United States, the Israeli cabinet has approved the deployment of an international stabilisation force in Gaza. But the mandate is initially narrower than the UN had planned."
+          "title": "Schach-WM: Javokhir Sindarov entfesselt den hyperbeschleunigten Drachen",
+          "link": "https://www.spiegel.de/sport/schach/schach-wm-javokhir-sindarov-entfesselt-den-hyperbeschleunigten-drachen-a-b7bf8535-abc6-41c6-a924-3016cb37536f#ref=rss",
+          "summary": "Schachweltmeister Gukesh hängt in den Seilen – und Herausforderer Sindarov schlägt noch mal zu. Die WM nähert sich der Entscheidung.",
+          "image": "https://cdn.prod.www.spiegel.de/images/21c443fb-0386-4530-86dc-0f9e54b2f739_w520_r2.08_fpx38_fpy54.99.jpg",
+          "publishedAt": "2026-11-30T18:08:00.000Z"
         },
         {
-          "title": "Wahlen in Spanien: Wie weit rückt das Land unter Alberto Núñez Feijóo nach rechts",
-          "link": "https://www.spiegel.de/ausland/spanien-wie-weit-rueckt-das-land-unter-alberto-nunez-feijoo-nach-rechts-a-45484aed-1cb1-4e46-b0b3-16dd5c4e00db#ref=rss",
-          "summary": "Spanien hat entschieden: Alberto Núñez Feijóo soll neuer Ministerpräsident werden. Der Konservative und seine rechtsradikalen Partner werden das Land nach rechts rücken. Die Frage ist, wie weit.",
-          "image": "https://cdn.prod.www.spiegel.de/images/967e1b9a-f006-492d-a817-f6f1561a4104_w520_r2.08_fpx63_fpy36.jpg",
-          "publishedAt": "2026-11-30T05:25:00.000Z",
-          "titleEn": "Elections in Spain: How far to the right is the country under Alberto Núñez Feijóo",
-          "summaryEn": "Spain has decided that Alberto Núñez Feijóo will become the new Prime Minister. The conservative and his radical right-wing partners will turn the country to the right. The question is how far."
+          "title": "Karin Kneissl: Österreich - Ex-Außenministerin lebt in Russland fürchtet um ihren Pass",
+          "link": "https://www.spiegel.de/ausland/karin-kneissl-oesterreich-ex-aussenministerin-lebt-in-russland-fuerchtet-um-ihren-pass-a-f854f361-e4b6-47e4-b34d-68a0817b7f64#ref=rss",
+          "summary": "»Ich habe keine Menschen getötet«: Die kremlfreundliche Ex-Außenministerin Karin Kneissl versteht nicht, warum die österreichischen Behörden sie und ihre Aussagen überprüfen.",
+          "image": "https://cdn.prod.www.spiegel.de/images/8a5534b9-b80a-434e-919d-7a88b22ce05e_w520_r2.08_fpx30.9_fpy50.jpg",
+          "publishedAt": "2026-11-30T18:00:00.000Z"
         },
         {
-          "title": "»Millennial Optimism«: Diese Vergangenheit wollen wir nicht zurück",
-          "link": "https://www.spiegel.de/kultur/millennial-optimism-diese-vergangenheit-wollen-wir-nicht-zurueck-a-3900e4e7-3bed-4ab4-a553-c79dc63401d2#ref=rss",
-          "image": "https://cdn.prod.www.spiegel.de/images/f13fc121-10bd-42c1-8f40-99f98a6b90c1_w520_r2.08_fpx37_fpy54.jpg",
-          "publishedAt": "2026-11-30T04:35:00.000Z",
-          "titleEn": "⁇ Millennial optimism ⁇ : We do not want to go back to this past"
+          "title": "Silvester-Feuerwerk: Warum ein bundesweites Böllerverbot unwahrscheinlich bleibt",
+          "link": "https://www.spiegel.de/panorama/gesellschaft/silvester-feuerwerk-warum-ein-bundesweites-boellerverbot-unwahrscheinlich-bleibt-a-48cedc39-e7cc-428c-8c29-820142efa721#ref=rss",
+          "summary": "Die Schweizer haben für ein weitreichendes Verbot von lautem Feuerwerk gestimmt, in den Niederlanden wird dieses Jahr erstmals gar nicht geböllert. In Deutschland bleibt ein bundesweites Verbot unwahrscheinlich. Warum…",
+          "image": "https://cdn.prod.www.spiegel.de/images/352ff88d-f7fa-4a0e-8942-dfea8dd5b4f1_w520_r2.08_fpx68.7_fpy55.jpg",
+          "publishedAt": "2026-11-30T17:31:00.000Z"
         }
       ]
     }
