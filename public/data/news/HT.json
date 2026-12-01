@@ -8,7 +8,7 @@
         "homepage": "https://lenouvelliste.com",
         "lang": "fr-HT"
       },
-      "fetchedAt": "2026-12-01T08:01:10.204Z",
+      "fetchedAt": "2026-12-01T19:47:48.481Z",
       "items": [
         {
           "title": "665 new soldiers reinforce the FADH",
@@ -19,14 +19,19 @@
         {
           "title": "Grand-Ravine: police strikes at Ti Lapli's stronghold",
           "link": "https://lenouvelliste.com/article/274423/grand-ravine-police-strikes-at-ti-laplis-stronghold",
-          "publishedAt": "2026-11-30T22:39:59.000Z",
+          "publishedAt": "2026-11-30T05:24:43.000Z",
           "titleEn": "Grand-Ravine: police strikes at Ti Lapli's stronghold"
         },
         {
           "title": "Bukele reports on the enthusiasm of his soldiers to go to Haiti and calls on gangs to lay down their arms",
           "link": "https://lenouvelliste.com/article/274422/bukele-reports-on-the-enthusiasm-of-his-soldiers-to-go-to-haiti-and-calls-on-gangs-to-lay-down-their-arms",
-          "publishedAt": "2026-11-30T22:29:51.000Z",
+          "publishedAt": "2026-11-30T05:28:27.000Z",
           "titleEn": "Bukele reports on the enthusiasm of his soldiers to go to Haiti and calls on gangs to lay down their arms"
+        },
+        {
+          "title": "Artisanat en fête reaches its 20th edition and Haiti's cut iron is inscribed in the UNESCO Intangible Cultural Heritage Register",
+          "link": "https://lenouvelliste.com/article/274432/artisanat-en-fete-reaches-its-20th-edition-and-haitis-cut-iron-is-inscribed-in-the-unesco-intangible-cultural-heritage-register",
+          "publishedAt": "2026-11-30T01:38:28.000Z"
         },
         {
           "title": "Between Progress and Perils, the Urgency of Not Losing the Course...",
@@ -63,12 +68,6 @@
           "link": "https://lenouvelliste.com/article/274388/designer-marjorie-alexis-chooses-haiti-after-studying-in-paris",
           "publishedAt": "2026-11-30T21:13:17.000Z",
           "titleEn": "Designer Marjorie Alexis Chooses Haiti After Studying in Paris"
-        },
-        {
-          "title": "The deadline for candidate paperwork extended to December 10...",
-          "link": "https://lenouvelliste.com/article/274418/the-deadline-for-candidate-paperwork-extended-to-december-10",
-          "publishedAt": "2026-11-30T21:54:16.000Z",
-          "titleEn": "The deadline for candidate paperwork extended to December 10..."
         }
       ]
     },
@@ -79,8 +78,65 @@
         "homepage": "https://www.haitilibre.com",
         "lang": "fr-HT"
       },
-      "fetchedAt": "2026-12-01T08:01:10.903Z",
+      "fetchedAt": "2026-12-01T19:47:49.263Z",
       "items": [
+        {
+          "title": "Haïti - FLASH : Maintenant 330 jeux à votre disposition sur «Quiz.HaitiLibre» (décembre 2026)",
+          "link": "https://www.haitilibre.com/article-49020-haiti-flash-maintenant-330-jeux-a-votre-disposition-sur-quizhaitilibre-decembre-2026.html",
+          "summary": "Notre plateforme de jeux exclusifs « Quiz.HaitiLibre » a été mise à jour comme chaque mois. 30 nouveaux jeux ont été ajoutés ce 1 décembre 2026",
+          "image": "https://www.haitilibre.com/images-a/p-49020.jpg",
+          "publishedAt": "2026-12-01T15:46:14.000Z"
+        },
+        {
+          "title": "Haïti - Actualité : Zapping...",
+          "link": "https://www.haitilibre.com/article-49019-haiti-actualite-zapping.html",
+          "summary": "Dépôt des dossiers des candidats, délai prorogé - Les FAd'H manquent d'armes - MSF : suspend ses activités au Centre d'urgence de Carrefour - Le téléphone de «Ti Lapli » entre les mains de la PNH - USA : 68 millions USD…",
+          "image": "https://www.haitilibre.com/images-a/p-49019.jpg",
+          "publishedAt": "2026-12-01T15:34:48.000Z",
+          "titleEn": "Haiti - News: Zapping..."
+        },
+        {
+          "title": "iciHaïti - ENP : Lancement des actvités académiques de la 38ème promotion de la PNH",
+          "link": "https://www.icihaiti.com/article-49018-icihaiti-enp-lancement-des-actvites-academiques-de-la-38eme-promotion-de-la-pnh.html",
+          "summary": "Lundi 30 novembre, l'École Nationale de Police (ENP) a organisé la cérémonie du « Premier lundi civique », marquant le début officiel des activités académiques de la 38e promotion des Aspirants policiers",
+          "image": "https://www.haitilibre.com/images-a/p-49018.jpg",
+          "publishedAt": "2026-12-01T14:30:02.000Z"
+        },
+        {
+          "title": "Haïti - Environnement : Lancement du Projet de restauration de 2,200 hectares de terres",
+          "link": "https://www.haitilibre.com/article-49017-haiti-environnement-lancement-du-projet-de-restauration-de-2-200-hectares-de-terres.html",
+          "summary": "Le Ministère de l'Environnement et le Ministère de l'Agriculture ont officiellement lancé le projet « Initiative pour la neutralité en matière de dégradation des terres dans le Sud d'Haïti »",
+          "image": "https://www.haitilibre.com/images-a/p-49017.jpg",
+          "publishedAt": "2026-12-01T14:23:26.000Z"
+        },
+        {
+          "title": "iciHaïti - Noailles : L'art du métal découpé inscrit au patrimoine culturel immatériel de l'UNESCO",
+          "link": "https://www.icihaiti.com/article-49016-icihaiti-noailles-l-art-du-metal-decoupe-inscrit-au-patrimoine-culturel-immateriel-de-l-unesco.html",
+          "summary": "Lundi 30 novembre 2026, Emmanuel Ménard, le Ministre de la Culture a salué l'entrée du fer découpé haïtien (originaire du village de Noailles, à Croix-des-Bouquets) au Registre du patrimoine culturel immatériel de…",
+          "image": "https://www.haitilibre.com/images-a/p-49016.jpg",
+          "publishedAt": "2026-12-01T14:13:16.000Z"
+        },
+        {
+          "title": "Haïti - FLASH : Attaque du fief de «Ti Lapli» au moins 30 terroristes tués, importante saisie d'armes et de munitions",
+          "link": "https://www.haitilibre.com/article-49015-haiti-flash-attaque-du-fief-de-ti-lapli-au-moins-30-terroristes-tues-importante-saisie-d-armes-et-de-munitions.html",
+          "summary": "Lundi 30 novembre, vers 3h00 a.m. la PNH, les FAd'H, la Task Force et des militaires du Salvador, ont lancé une attaque et repris le contrôle de l'école Maranatha et du secteur de Grand-Ravin/Bolosse, fief du Chef de…",
+          "image": "https://www.haitilibre.com/images-a/p-49015.jpg",
+          "publishedAt": "2026-12-01T14:04:09.000Z"
+        },
+        {
+          "title": "iciHaïti - Gerald Oriol Jr. : L'infatigable ancien secrétaire d'État du BSEIPH, candidat au Sénat",
+          "link": "https://www.icihaiti.com/article-49014-icihaiti-gerald-oriol-jr-l-infatigable-ancien-secretaire-d-etat-du-bseiph-candidat-au-senat.html",
+          "summary": "Gérald Oriol Jr., l'infatigable ancien Secrétaire d'État du Bureau à l'Intégration des Personnes Handicapée, annonce officiellement qu'il s'est porté candidat comme Sénateur",
+          "image": "https://www.haitilibre.com/images-a/p-49014.jpg",
+          "publishedAt": "2026-12-01T13:43:27.000Z"
+        },
+        {
+          "title": "Haïti - Sécurité : 665 nouveaux soldats gradués, objectifs 15,000 soldats sur 3 ans (vidéo)",
+          "link": "https://www.haitilibre.com/article-49013-haiti-securite-665-nouveaux-soldats-gradues-objectifs-15-000-soldats-sur-3-ans-video.html",
+          "summary": "Lundi 30 novembre 2026, le Premier Ministre Alix Didier Fils-Aimé a pris part, à la cérémonie de graduation de la cinquième promotion des Forces Armées d'Haïti (FAd'H), baptisée «Nicolas Geffrard», composée de 665…",
+          "image": "https://www.haitilibre.com/images-a/p-49013.jpg",
+          "publishedAt": "2026-12-01T13:16:30.000Z"
+        },
         {
           "title": "Haïti - Actualité : Zapping...",
           "link": "https://www.haitilibre.com/article-49012-haiti-actualite-zapping.html",
@@ -98,78 +154,6 @@
           "publishedAt": "2026-11-30T14:04:36.000Z",
           "titleEn": "Haiti - Policy: Haiti's progress in innovation and public investment management",
           "summaryEn": "At the World Summit of Governments for Latin America and the Caribbean, Sandra Paulemon, Minister of Planning, presented Haiti's key initiatives on innovation..."
-        },
-        {
-          "title": "iciHaïti - ONA : Intégration du Bureau d'Information sur le Crédit (BIC)",
-          "link": "https://www.icihaiti.com/article-49010-icihaiti-ona-integration-du-bureau-d-information-sur-le-credit-bic.html",
-          "summary": "L'Office National d'Assurance-Vieillesse (ONA) franchit une nouvelle étape dans sa modernisation avec son intégration du Bureau d'Information sur le Crédit (BIC)",
-          "image": "https://www.haitilibre.com/images-a/p-49010.jpg",
-          "publishedAt": "2026-11-30T13:41:17.000Z",
-          "titleEn": "HereHaiti - ONA: Integration of the Credit Information Bureau (BIC)",
-          "summaryEn": "The National Age Insurance Office (ONA) is taking a new step in its modernisation with its integration into the Credit Information Office (CII)."
-        },
-        {
-          "title": "Haïti - Élections : Le Président du CEP en tournée nationale",
-          "link": "https://www.haitilibre.com/article-49009-haiti-elections-le-president-du-cep-en-tournee-nationale.html",
-          "summary": "Le Conseil Électoral Provisoire (CEP) informe qu'une délégation de l'institution, conduite par son Président, Peterson Pierre-Louis, a entamé une tournée nationale à travers les dix départements du pays",
-          "image": "https://www.haitilibre.com/images-a/p-49009.jpg",
-          "publishedAt": "2026-11-30T13:37:13.000Z",
-          "titleEn": "Haiti - Elections: President of the CEP on a national tour",
-          "summaryEn": "The Provisional Electoral Council (CEP) informs that a delegation of the institution, led by its President, Peterson Pierre-Louis, has embarked on a national tour through the ten departments of the country."
-        },
-        {
-          "title": "iciHaïti - Économie : Vers un reprise des activités de la Brasserie Nationale",
-          "link": "https://www.icihaiti.com/article-49008-icihaiti-economie-vers-un-reprise-des-activites-de-la-brasserie-nationale.html",
-          "summary": "Le Ministre de l'Économie et des Finances a tenu la semaine écoulée, une réunion de travail par visioconférence avec les responsables du Groupe Keineken, entreprise mère de la Brasserie Nationale d'Haïti S.A",
-          "image": "https://www.haitilibre.com/images-a/p-49008.jpg",
-          "publishedAt": "2026-11-30T13:16:32.000Z",
-          "titleEn": "HereHaiti - Economy: Towards a resumption of the activities of the National Brewery",
-          "summaryEn": "Last week, the Minister of Economy and Finance held a working meeting via videoconference with the heads of the Keineken Group, the parent company of the Haitian National Brewery S.A."
-        },
-        {
-          "title": "Haïti - Investissements et coopération : Le MCI a rencontré des entreprises françaises",
-          "link": "https://www.haitilibre.com/article-49007-haiti-investissements-et-cooperation-le-mci-a-rencontre-des-entreprises-francaises.html",
-          "summary": "Vendredi 27 novembre 2026 James Monazard le Ministre du Commerce et de l'Industrie, a pris part à une réunion avec des dirigeants du Mouvement des entreprises de France (MEDEF) et des représentants d'entreprises…",
-          "image": "https://www.haitilibre.com/images-a/p-49007.jpg",
-          "publishedAt": "2026-11-30T13:01:07.000Z",
-          "titleEn": "Haiti - Investments and cooperation: MCI met with French companies",
-          "summaryEn": "On Friday 27 November 2026 James Monazard, Minister of Trade and Industry, took part in a meeting with leaders of the French Enterprise Movement (MEDEF) and representatives of companies..."
-        },
-        {
-          "title": "iciHaïti - Série d'ouverture D1 (2026-2027) : Résultats de la 5ème journée du Championnat et classement",
-          "link": "https://www.icihaiti.com/article-49006-icihaiti-serie-d-ouverture-d1-2026-2027-resultats-de-la-5eme-journee-du-championnat-et-classement.html",
-          "summary": "Cinquième journée de la série d'ouverture de la Ligue Haïtienne de Football D1 Paryaj Lakay et classement provisoire pour chacun des deux Groupes",
-          "image": "https://www.haitilibre.com/images-a/p-49006.jpg",
-          "publishedAt": "2026-11-30T08:53:08.000Z",
-          "titleEn": "hereHaiti - D1 Opening Series (2026-2027): Results of the 5th day of the Championship and ranking",
-          "summaryEn": "Fifth day of the opening series of the D1 Haitian Football League Paryaj Lakay and provisional ranking for each of the two groups"
-        },
-        {
-          "title": "Haïti - Actualité : Zapping...",
-          "link": "https://www.haitilibre.com/article-49005-haiti-actualite-zapping.html",
-          "summary": "«Barbecue» en Jamaïque ? - Rep.Dom : Arrestation d'un tueur en série haïtien - FAd'H : Graduation de la nouvelle promotion - UEH et sécurisation du Champ-de-Mars - Qatar : Signature prochaine de quatre mémorandums…",
-          "image": "https://www.haitilibre.com/images-a/p-49005.jpg",
-          "publishedAt": "2026-11-29T15:13:37.000Z",
-          "titleEn": "Haiti - News: Zapping...",
-          "summaryEn": "Barbecue in Jamaica? - Rep.Dom: Arrest of a Haitian serial killer - FAd'H: Graduation of the new promotion - UEH and security of the Field of Mars - Qatar: Next signing of four memoranda..."
-        },
-        {
-          "title": "iciHaïti - Commémoration : Jour de l'Indien et de la Culture",
-          "link": "https://www.icihaiti.com/article-49004-icihaiti-commemoration-jour-de-l-indien-et-de-la-culture.html",
-          "summary": "Le Ministère de la Culture rappelle au public que le 28 novembre a été décrété depuis 1983 « Jour de l'Indien et de la Culture »...",
-          "image": "https://www.haitilibre.com/images-a/p-49004.jpg",
-          "publishedAt": "2026-11-29T14:27:55.000Z",
-          "titleEn": "hereHaiti - Commemoration: Day of the Indian and Culture",
-          "summaryEn": "The Ministry of Culture reminds the public that November 28 has been declared since 1983  ⁇  Day of the Indian and Culture  ⁇ ..."
-        },
-        {
-          "title": "Haïti - Justice : Vers une collaboration entre le CSPJ et l'Unité de l'Inspection Judiciaire du MJSP",
-          "link": "https://www.haitilibre.com/article-49003-haiti-justice-vers-une-collaboration-entre-le-cspj-et-l-unite-de-l-inspection-judiciaire-du-mjsp.html",
-          "summary": "Dans un contexte où le fonctionnement de la justice appelle des mécanismes toujours plus efficaces, le Conseil Supérieur du Pouvoir Judiciaire et le Ministère de la Justice ont engagé une démarche de concertation visant…",
-          "image": "https://www.haitilibre.com/images-a/p-49003.jpg",
-          "publishedAt": "2026-11-29T14:14:47.000Z",
-          "titleEn": "Haiti - Justice: Towards a collaboration between the CSPJ and the MJSP Judicial Inspection Unit",
-          "summaryEn": "In a context where the functioning of the judiciary calls for increasingly efficient mechanisms, the High Council of the Judiciary and the Ministry of Justice have embarked on a concerted approach aimed at..."
         }
       ]
     },
@@ -180,8 +164,26 @@
         "homepage": "https://www.juno7.ht",
         "lang": "fr-HT"
       },
-      "fetchedAt": "2026-12-01T08:01:10.857Z",
+      "fetchedAt": "2026-12-01T19:47:49.176Z",
       "items": [
+        {
+          "title": "Fer découpé de Noailles : une initiative de sauvegarde inscrite au registre de l’UNESCO",
+          "link": "https://www.juno7.ht/fer-decoupe-noailles-sauvegarde-unesco/",
+          "summary": "Cette reconnaissance internationale salue les efforts pour préserver le savoir-faire des artisans de Noailles, durement touchés par les violences armées en octobre 2022. Elle met en lumière les initiatives engagées pour…",
+          "publishedAt": "2026-12-01T13:24:22.000Z"
+        },
+        {
+          "title": "L’UNATH envoie une délégation étudiante au Canada pour une mission éducative et culturelle",
+          "link": "https://www.juno7.ht/unath-au-canada-mission-etudiante-2026/",
+          "summary": "Du 1er au 8 décembre, des étudiants de l’Université des Atlantes d’Haïti participeront à des formations, des rencontres institutionnelles et des activités culturelles à Montréal et à Ottawa. Ce séjour s’inscrit dans un…",
+          "publishedAt": "2026-12-01T13:06:44.000Z"
+        },
+        {
+          "title": "Haïti – Taux de référence BRH : mardi 1er Décembre 2026",
+          "link": "https://www.juno7.ht/haiti-taux-de-reference-brh-lundi-1er-decembre-2026/",
+          "summary": "La Banque de la République d’Haïti (BRH) calcule le taux de référence du jour à 130,84 gourdes pour un dollar américain (USD). La BRH établit ce taux à partir des transactions et opérations d’achat de devises…",
+          "publishedAt": "2026-12-01T12:58:46.000Z"
+        },
         {
           "title": "Haïti : 665 nouveaux soldats intègrent les FAd’H, le gouvernement vise 15 000 militaires",
           "link": "https://www.juno7.ht/haiti-665-nouveaux-soldats-fadh/",
@@ -237,30 +239,6 @@
           "publishedAt": "2026-11-30T12:57:27.000Z",
           "titleEn": "Gran Ravin: law enforcement enters Maranatha, supposedly Ti Lapli fief",
           "summaryEn": "PNH and Task Force continue their offensive in Martissant and surrounding areas. According to the information collected, they reached this Monday morning the Maranatha College, presented as a strategic point..."
-        },
-        {
-          "title": "GeorGes Emmanuel Allen prend la tête d’ADIS-Haïti pour le mandat 2027-2029",
-          "link": "https://www.juno7.ht/georges-emmanuel-allen-direction-adis-haiti/",
-          "summary": "Journaliste à Radio Télévision Caraïbes, juriste et communicateur, il succède à Sandra Marcelin à la direction générale. Il souhaite faire de l’Action Diplomatique et Sociale d’Haïti une institution de référence.…",
-          "publishedAt": "2026-11-30T07:08:26.000Z",
-          "titleEn": "GeorGes Emmanuel Allen takes over as head of ADIS-Haiti for the term of office 2027-2029",
-          "summaryEn": "He is a journalist at Radio Télévision Caraïbes, a lawyer and a communicator. He succeeds Sandra Marcelin as general manager. It wishes to make the Diplomatic and Social Action of Haiti a reference institution...."
-        },
-        {
-          "title": "Haïti : Nayib Bukele conditionne le départ de ses soldats au désarmement des gangs et à la libération des techniciens",
-          "link": "https://www.juno7.ht/nayib-bukele-conditions-retrait-soldats-haiti/",
-          "summary": "Le président salvadorien propose aux membres des groupes armés de déposer les armes et de rendre les techniciens salvadoriens vivants. En échange, il affirme que ses forces quitteront Haïti, tout en menaçant de durcir…",
-          "publishedAt": "2026-11-29T18:19:52.000Z",
-          "titleEn": "Haiti: Nayib Bukele conditioned his troops to leave to disarm gangs and release technicians",
-          "summaryEn": "The President of El Salvador proposes to the members of the armed groups to lay down their weapons and bring the Salvadoran technicians back to life. In return, he says his forces will leave Haiti, while threatening to harden..."
-        },
-        {
-          "title": "Duval Ducasse, père du journaliste Djimy Ducasse, retrouvé mort après trois jours de disparition",
-          "link": "https://www.juno7.ht/duval-ducasse-retrouve-mort-disparition/",
-          "summary": "Disparu depuis le mercredi 25 novembre, le responsable de la DGI à Thomonde a été retrouvé sans vie samedi 28 novembre. Son fils a démenti les informations évoquant une décapitation et annoncé les funérailles pour lundi…",
-          "publishedAt": "2026-11-29T17:54:06.000Z",
-          "titleEn": "Duval Ducasse, father of journalist Djimy Ducasse, found dead after three days of disappearance",
-          "summaryEn": "Disappeared since Wednesday 25 November, the head of the DGI in Thomonde was found dead on Saturday 28 November. His son has denied reports of a beheaded man and announced a funeral for Monday..."
         }
       ]
     }
