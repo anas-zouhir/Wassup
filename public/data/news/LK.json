@@ -3,82 +3,143 @@
   "outlets": [
     {
       "outlet": {
+        "id": "ada-derana",
+        "name": "Ada Derana",
+        "homepage": "https://www.adaderana.lk",
+        "lang": "en-LK"
+      },
+      "fetchedAt": "2026-12-01T08:01:19.887Z",
+      "items": [
+        {
+          "title": "Ex-state minister Diana Gamage pleads guilty in two more visa overstay cases",
+          "link": "https://adaderana.lk/news/252538",
+          "publishedAt": "2026-12-01T07:41:18.000Z"
+        },
+        {
+          "title": "North Korea's Kim Jong Un arrives in China for state visit",
+          "link": "https://adaderana.lk/news/252537",
+          "publishedAt": "2026-12-01T07:21:17.000Z"
+        },
+        {
+          "title": "Govt expects to borrow Rs. 3,800 bln to meet 2027 expenditure commitments – President",
+          "link": "https://adaderana.lk/news/252536",
+          "publishedAt": "2026-12-01T07:16:25.000Z"
+        },
+        {
+          "title": "Heavy traffic reported near Parliament entry road amid protest",
+          "link": "https://adaderana.lk/news/252535",
+          "publishedAt": "2026-12-01T07:11:17.000Z"
+        },
+        {
+          "title": "Fuel import expenditure rises by 73.8% in October",
+          "link": "https://adaderana.lk/news/252534",
+          "publishedAt": "2026-12-01T06:58:32.000Z"
+        },
+        {
+          "title": "Victorious Sri Lanka ‘A’ team returns home with Rising Stars Asia Cup title",
+          "link": "https://adaderana.lk/news/252516",
+          "publishedAt": "2026-12-01T01:47:21.000Z"
+        },
+        {
+          "title": "New Zealand's Jordie Barrett named World Player of the Year",
+          "link": "https://adaderana.lk/news/252502",
+          "publishedAt": "2026-11-30T13:31:39.000Z"
+        },
+        {
+          "title": "50th National Sports Festival scheduled to begin on December 4",
+          "link": "https://adaderana.lk/news/252491",
+          "publishedAt": "2026-11-30T10:42:54.000Z"
+        },
+        {
+          "title": "Brazil legend Neymar passes 500 career goals",
+          "link": "https://adaderana.lk/news/252487",
+          "publishedAt": "2026-11-30T10:02:39.000Z"
+        },
+        {
+          "title": "France beat Springboks to win Nations Championship in all-time classic",
+          "link": "https://adaderana.lk/news/252477",
+          "publishedAt": "2026-11-30T08:08:06.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "daily-mirror-lk",
         "name": "Daily Mirror",
         "homepage": "https://www.dailymirror.lk",
         "lang": "en-LK"
       },
-      "fetchedAt": "2026-11-30T18:56:19.667Z",
+      "fetchedAt": "2026-12-01T08:01:19.701Z",
       "items": [
         {
-          "title": "Namal Rajapaksa accuses government of intimidating trade unions",
-          "link": "https://www.dailymirror.lk/breaking-news/Namal-Rajapaksa-accuses-government-of-intimidating-trade-unions/108-356107",
-          "summary": "Sri Lanka Podujana Peramuna (SLPP) National Organiser and MP Namal Rajapaksa has accused the government of attempting to intimidate protesting trade unions, teachers and Buddhist monks instead of addressing their…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_649072a846.jpg",
-          "publishedAt": "2026-11-30T20:33:00.000Z"
+          "title": "Ravi Karunanayake seeks temporary lifting of travel ban",
+          "link": "https://www.dailymirror.lk/breaking-news/Ravi-Karunanayake-seeks-temporary-lifting-of-travel-ban/108-356169",
+          "summary": "Parliamentarian Ravi Karunanayake, the second suspect in a case before the Colombo Magistrate’s Court, has sought the temporary relaxation of a foreign travel ban imposed on him to travel overseas with his family.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_b8f182cde8.jpg",
+          "publishedAt": "2026-12-01T13:28:00.000Z"
         },
         {
-          "title": "MEPA establishes 24-hour centre to respond to marine disasters",
-          "link": "https://www.dailymirror.lk/breaking-news/MEPA-establishes-24-hour-centre-to-respond-to-marine-disasters/108-356106",
-          "summary": "The Marine Environment Protection Authority (MEPA) has established a 24-hour operational centre to ensure a rapid response to marine disasters and minimise damage to Sri Lanka’s marine environment.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_7f3324aa5f.jpg",
-          "publishedAt": "2026-11-30T20:11:00.000Z"
+          "title": "NHDA warns public against fake housing assistance applications",
+          "link": "https://www.dailymirror.lk/breaking-news/NHDA-warns-public-against-fake-housing-assistance-applications/108-356168",
+          "summary": "The National Housing Development Authority (NHDA) has warned the public against fraudulent housing assistance schemes involving fake application forms circulating on social media.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_7d8e2975e3.jpg",
+          "publishedAt": "2026-12-01T13:26:00.000Z"
         },
         {
-          "title": "Namal Rajapaksa’s bail application in Airbus case to be taken up on December 2",
-          "link": "https://www.dailymirror.lk/breaking-news/Namal-Rajapaksa’s-bail-application-in-Airbus-case-to-be-taken-up-on-December-2/108-356105",
-          "summary": "The Colombo High Court Trial-at-Bar today ordered the prosecution to present its position on December 2 regarding the bail application filed by Parliamentarian Namal Rajapaksa, who is currently in remand custody over the…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_d43053543f.jpg",
-          "publishedAt": "2026-11-30T20:10:00.000Z"
+          "title": "President stands firm on 2027 budget amid calls for salary increases",
+          "link": "https://www.dailymirror.lk/breaking-news/President-stands-firm-on-2027-budget-amid-calls-for-salary-increases/108-356159",
+          "summary": "President Anura Kumara Dissanayake today reiterated that the government would not amend the 2027 Budget under any circumstances, maintaining that a balanced budget had been presented to meet the country’s needs.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_c385ffe82e.jpg",
+          "publishedAt": "2026-12-01T12:52:00.000Z"
         },
         {
-          "title": "6.8-magnitude earthquake strikes southern Mexico",
-          "link": "https://www.dailymirror.lk/international/6-8-magnitude-earthquake-strikes-southern-Mexico/107-356104",
-          "summary": "A 6.8-magnitude earthquake shook southern Mexico on Monday morning, according to the National Seismological Service.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_5849a0d1de.jpg",
-          "publishedAt": "2026-11-30T19:52:00.000Z"
+          "title": "North Korea’s Kim Jong-un arrives in China for first state visit with Xi Jinping",
+          "link": "https://www.dailymirror.lk/international/North-Korea’s-Kim-Jong-un-arrives-in-China-for-first-state-visit-with-Xi-Jinping/107-356156",
+          "summary": "Kim Jong Un arrived in Beijing on Tuesday for a first state visit to meet with President Xi Jinping, cementing ties as Beijing emerges as a potential intermediary for the North Korean leader and US President Donald…",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_ab42591fe6.jpg",
+          "publishedAt": "2026-12-01T12:32:00.000Z"
         },
         {
-          "title": "101 judges transferred under annual reshuffle",
-          "link": "https://www.dailymirror.lk/breaking-news/101-judges-transferred-under-annual-reshuffle/108-356102",
-          "summary": "A total of 101 judges have been transferred across the country under the annual judicial transfer programme, with the changes coming into effect from January 1, 2027.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_b3ea23990a.jpg",
-          "publishedAt": "2026-11-30T19:37:00.000Z"
+          "title": "Rs. 3.8 trillion borrowing planned for 2027",
+          "link": "https://www.dailymirror.lk/breaking-news/Rs--3-8-trillion-borrowing-planned-for-2027/108-356155",
+          "summary": "Sri Lanka expects to borrow Rs. 3,800 billion in 2027 to meet its budgetary requirements, including debt servicing, public sector pensions, capital expenditure and social welfare programmes, President Anura Kumara…",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_36b87d5e8c.jpg",
+          "publishedAt": "2026-12-01T12:28:00.000Z"
         },
         {
-          "title": "Parliament approves Buddha Sasana and Religious Affairs Ministry budget head",
-          "link": "https://www.dailymirror.lk/breaking-news/Parliament-approves-Buddha-Sasana-and-Religious-Affairs-Ministry-budget-head/108-356100",
-          "summary": "Parliament today approved the expenditure head of the Ministry of Buddha Sasana and Religious Affairs by a majority of 75 votes.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_e72eb70d80.jpg",
-          "publishedAt": "2026-11-30T18:38:00.000Z"
+          "title": "British High Commissioner praises Colombo Metro Bus service",
+          "link": "https://www.dailymirror.lk/breaking-news/British-High-Commissioner-praises-Colombo-Metro-Bus-service/108-356153",
+          "summary": "British High Commissioner to Sri Lanka Andrew Patrick has praised the Colombo Metro Bus service, describing it as impressive, clean and convenient following his recent experience travelling on one of its buses.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_3a731a188c.jpg",
+          "publishedAt": "2026-12-01T12:21:00.000Z"
         },
         {
-          "title": "CSE ends November on a positive monthly note despite late pullback",
-          "link": "https://www.dailymirror.lk/breaking-news/CSE-ends-November-on-a-positive-monthly-note-despite-late-pullback/108-356098",
-          "summary": "The Colombo Stock Exchange closed lower for a third consecutive session on 30 November 2026, with weakness in index-heavy counters pushing both benchmark indices lower.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_3a957815b0.jpg",
-          "publishedAt": "2026-11-30T17:49:00.000Z"
+          "title": "Janaki Siriwardena’s bail application rejected; further remanded till December 15",
+          "link": "https://www.dailymirror.lk/breaking-news/Janaki-Siriwardena’s-bail-application-rejected;-further-remanded-till-December-15/108-356149",
+          "summary": "Colombo Magistrate Asanga S. Bodaragama rejected the bail application of Janaki Siriwardena, a former director of the company, who has been remanded over the Krrish deal.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_42ce407865.jpg",
+          "publishedAt": "2026-12-01T12:16:00.000Z"
         },
         {
-          "title": "Stolen Japanese Prius found in Sri Lanka after crossing Asia",
-          "link": "https://www.dailymirror.lk/international/Stolen-Japanese-Prius-found-in-Sri-Lanka-after-crossing-Asia/107-356097",
-          "summary": "A Toyota Prius stolen in Japan has been recovered in Sri Lanka, months after Japanese police informed the country’s car-theft information bureau about its discovery.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_3a553f37f8.jpg",
-          "publishedAt": "2026-11-30T17:47:00.000Z"
+          "title": "Rowdy Israeli tourists spark concerns for Tourist Industry in Hiriketiya",
+          "link": "https://www.dailymirror.lk/breaking-news/Rowdy-Israeli-tourists-spark-concerns-for-Tourist-Industry-in-Hiriketiya/108-356142",
+          "summary": "On Friday 6th of November, a group of Israeli Tourists gathered outside the house of a local Sri Lankan man from Hiriketiya village to intimidate and harass him and his foreign spouse.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_ee2654741e.jpg",
+          "publishedAt": "2026-12-01T12:10:00.000Z"
         },
         {
-          "title": "Sri Lanka’s Looming Power Crisis Are We Heading Back into Darkness?",
-          "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka’s-Looming-Power-Crisis-Are-We-Heading-Back-into-Darkness-/108-356096",
-          "summary": "Sri Lanka is once again approaching a dangerous crossroads in its electricity sector. Delayed infrastructure, inadequate battery storage, regulatory uncertainty and unresolved institutional disagreements are raising…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_888548d796.jpg",
-          "publishedAt": "2026-11-30T17:35:00.000Z"
+          "title": "Dubai luxury leather brand sets sights on Sri Lanka, seeks local partners",
+          "link": "https://www.dailymirror.lk/breaking-news/Dubai-luxury-leather-brand-sets-sights-on-Sri-Lanka--seeks-local-partners/108-356144",
+          "summary": "Dubai-based Crown Leathers is setting its sights on Sri Lanka, with founder Aliakbar Fazal Saifuddin looking to tap into the country’s growing appetite for quality lifestyle products while exploring partnerships with…",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_91f3e0ed25.jpg",
+          "publishedAt": "2026-12-01T12:07:00.000Z"
         },
         {
-          "title": "Government faces massive opposition over ‘failed’ Budget, warns Saman Rathnapriya",
-          "link": "https://www.dailymirror.lk/breaking-news/Government-faces-massive-opposition-over-‘failed’-Budget--warns-Saman-Rathnapriya/108-356095",
-          "summary": "Government Nursing Officers’ Association (GNOA) President Saman Rathnapriya warned that the Government was facing growing opposition from trade unions across several sectors over the Budget, threatening to launch what he…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_913d6a1fa7.jpg",
-          "publishedAt": "2026-11-30T17:04:00.000Z"
+          "title": "Over 70 trade unions protest budget; Government says services normal",
+          "link": "https://www.dailymirror.lk/breaking-news/Over-70-trade-unions-protest-budget;-Government-says-services-normal/108-356135",
+          "summary": "More than 70 trade unions launched industrial action today demanding amendments to the 2027 Budget, disrupting several public services, including healthcare, passport and National Identity Card services. However,…",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_19aa06dceb.jpg",
+          "publishedAt": "2026-12-01T12:04:00.000Z"
         }
       ]
     },
@@ -89,77 +150,77 @@
         "homepage": "https://www.newswire.lk",
         "lang": "en-LK"
       },
-      "fetchedAt": "2026-11-30T18:56:19.040Z",
+      "fetchedAt": "2026-12-01T08:01:19.966Z",
       "items": [
         {
-          "title": "No more long waits? Consular appointments now available within a week across all 6 centres",
-          "link": "https://www.newswire.lk/2026/11/30/no-more-long-waits-consular-appointments-now-available-within-a-week-across-all-6-centres/",
-          "summary": "Deputy Minister of Foreign Affairs Arun Hemachandra says consular appointments are now available within a week across all six consularContinue Reading The post No more long waits? Consular appointments now available…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/11/FB_IMG_1796063107655.jpg",
-          "publishedAt": "2026-11-30T18:27:48.000Z"
+          "title": "Diana Gamage pleads guilty to two more visa-related charges",
+          "link": "https://www.newswire.lk/2026/12/01/diana-gamage-pleads-guilty-to-two-more-visa-related-charges/",
+          "summary": "By Newswire Editorial Former State Minister Diana Gamage pleaded guilty before the Colombo Magistrate’s Court today (01) to two moreContinue Reading The post Diana Gamage pleads guilty to two more visa-related charges…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2025/02/321802936_1212475039370269_9013607518533161054_n.jpg",
+          "publishedAt": "2026-12-01T07:51:58.000Z"
         },
         {
-          "title": "Uebert Angel sexual assault case: Court grants US$5,000 bail",
-          "link": "https://www.newswire.lk/2026/11/30/uebert-angel-sexual-assault-case-court-grants-us5000-bail/",
-          "summary": "Zimbabwean preacher and Ambassador-at-Large Uebert Angel has been granted US$5,000 bail after spending eight days in remand prison following hisContinue Reading The post Uebert Angel sexual assault case: Court grants…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Screenshot_20261201_022346_Chrome.jpg",
-          "publishedAt": "2026-11-30T18:24:19.000Z"
+          "title": "Shakespeare meets Sri Lankan music: Bilingual Romeo & Juliet at Lionel Wendt",
+          "link": "https://www.newswire.lk/2026/12/01/shakespeare-meets-sri-lankan-music-bilingual-romeo-juliet-at-lionel-wendt/",
+          "summary": "By Newswire Editorial The Remix Shakespeare Company is set to stage “Romeo & Juliet නාඩගම”, a bilingual Sri Lankan musicalContinue Reading The post Shakespeare meets Sri Lankan music: Bilingual Romeo & Juliet at Lionel…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Shakespear-drama.jpg",
+          "publishedAt": "2026-12-01T07:41:11.000Z"
         },
         {
-          "title": "Sri Lankans spend over $1 billion on overseas travel in 10 months",
-          "link": "https://www.newswire.lk/2026/11/30/sri-lankans-spend-over-1-billion-on-overseas-travel-in-10-months/",
-          "summary": "Sri Lanka’s expenditure on overseas travel surpassed US$1 billion during the first 10 months of 2026, according to the latestContinue Reading The post Sri Lankans spend over $1 billion on overseas travel in 10 months…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Screenshot_20261201_021436_ChatGPT.jpg",
-          "publishedAt": "2026-11-30T18:15:54.000Z"
+          "title": "Govt. expects to borrow Rs. 3,800 billion in 2027 to cover major expenditure: President",
+          "link": "https://www.newswire.lk/2026/12/01/govt-expects-to-borrow-rs-3800-billion-in-2027-to-cover-major-expenditure-president/",
+          "summary": "By Newswire Editorial President Anura Kumara Dissanayake says the government expects to borrow Rs. 3,800 billion in 2027 to bridgeContinue Reading The post Govt. expects to borrow Rs. 3,800 billion in 2027 to cover major…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/President-AKD.jpg",
+          "publishedAt": "2026-12-01T07:30:26.000Z"
         },
         {
-          "title": "Indian father’s unusual response to dowry demand goes viral",
-          "link": "https://www.newswire.lk/2026/11/30/indian-fathers-unusual-response-to-dowry-demand-goes-viral/",
-          "summary": "A father in northern India has called off the weddings of his two daughters after the prospective grooms’ family allegedlyContinue Reading The post Indian father’s unusual response to dowry demand goes viral appeared…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Screenshot_20261201_020528_Chrome-1.jpg",
-          "publishedAt": "2026-11-30T18:07:00.000Z"
+          "title": "EDOTCO signs US$ 10 million BOI deal to expand Sri Lanka’s digital infrastructure",
+          "link": "https://www.newswire.lk/2026/12/01/edotco-signs-us-10-million-boi-deal-to-expand-sri-lankas-digital-infrastructure/",
+          "summary": "By Newswire Editorial EDOTCO Sri Lanka has signed a US$ 10 million investment agreement with the Board of Investment (BOI)Continue Reading The post EDOTCO signs US$ 10 million BOI deal to expand Sri Lanka’s digital…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/EDOTCO-BOI.jpg",
+          "publishedAt": "2026-12-01T07:27:26.000Z"
         },
         {
-          "title": "From runways to crisis management: India trains Sri Lankan airport managers",
-          "link": "https://www.newswire.lk/2026/11/30/from-runways-to-crisis-management-india-trains-sri-lankan-airport-managers/",
-          "summary": "Ten airport managers from Airport and Aviation Services of Sri Lanka have completed a comprehensive capacity-building programme at the IndianContinue Reading The post From runways to crisis management: India trains Sri…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Screenshot_20261201_014642_Gmail.jpg",
-          "publishedAt": "2026-11-30T17:49:44.000Z"
+          "title": "Education sector trade unions stage protests at Polduwa Junction",
+          "link": "https://www.newswire.lk/2026/12/01/education-sector-trade-unions-stage-protests-at-polduwa-junction/",
+          "summary": "By Newswire Editorial The Association of Education Professionals has commenced a protest at the Polduwa Junction today (01), expressing oppositionContinue Reading The post Education sector trade unions stage protests at…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Teacher-protest.jpg",
+          "publishedAt": "2026-12-01T07:24:44.000Z"
         },
         {
-          "title": "Sinopec & RM Parks reduce Petrol & Super Diesel prices",
-          "link": "https://www.newswire.lk/2026/11/30/sinopec-rm-parks-reduce-petrol-super-diesel-prices/",
-          "summary": "Sinopec and RM Parks have announced fuel price reductions, effective from midnight today (30). The revised fuel prices are asContinue Reading The post Sinopec & RM Parks reduce Petrol & Super Diesel prices appeared first…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2023/08/Sinopec.jpg",
-          "publishedAt": "2026-11-30T16:09:49.000Z"
+          "title": "CBSL rates: Sri Lankan Rupee appreciates slightly against US Dollar",
+          "link": "https://www.newswire.lk/2026/12/01/cbsl-rates-sri-lankan-rupee-appreciates-slightly-against-us-dollar-3/",
+          "summary": "By Newswire Editorial The Sri Lankan Rupee has appreciated slightly against the US Dollar today (01), compared to Monday, withContinue Reading The post CBSL rates: Sri Lankan Rupee appreciates slightly against US Dollar…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2023/12/US-Dollar-1.jpg",
+          "publishedAt": "2026-12-01T06:25:44.000Z"
         },
         {
-          "title": "40- year old water pipeline bursts in Colombo: Update from Water Board",
-          "link": "https://www.newswire.lk/2026/11/30/40-year-old-water-pipeline-bursts-in-colombo-update-from-water-board/",
-          "summary": "A sudden burst on a more than 40-year-old main water supply pipeline running from Maligakanda to Colombo Port today (Nov.30)Continue Reading The post 40- year old water pipeline bursts in Colombo: Update from Water Board…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/11/932511147_1135634672790627_4684820326597817993_n.jpg",
-          "publishedAt": "2026-11-30T16:03:31.000Z"
+          "title": "Studying in Australia? Here’s what the new visa fee hike means for you",
+          "link": "https://www.newswire.lk/2026/12/01/studying-in-australia-heres-what-the-new-visa-fee-hike-means-for-you/",
+          "summary": "By Newswire Editorial Australia has increased visa application fees by AUD 1,500 across nine visa categories for eligible applicants applyingContinue Reading The post Studying in Australia? Here’s what the new visa fee…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Australia-visa.jpg",
+          "publishedAt": "2026-12-01T06:22:08.000Z"
         },
         {
-          "title": "Grandpass shooting: Gunmen flee in black car",
-          "link": "https://www.newswire.lk/2026/11/30/grandpass-shooting-gunmen-flee-in-black-car/",
-          "summary": "Unidentified assailants travelling in a black car opened fire at a house in the Kimbulaela area of Grandpass, within theContinue Reading The post Grandpass shooting: Gunmen flee in black car appeared first on Newswire.",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/09/Shooting-Police.jpg",
-          "publishedAt": "2026-11-30T16:00:13.000Z"
+          "title": "Cab driver arrested after concealing vehicle following fatal accident in Buttala",
+          "link": "https://www.newswire.lk/2026/12/01/cab-driver-arrested-after-concealing-vehicle-following-fatal-accident-in-buttala/",
+          "summary": "By Newswire Editorial Two suspects, including a cab driver, have been arrested in connection with a fatal road accident inContinue Reading The post Cab driver arrested after concealing vehicle following fatal accident in…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Buttala-accident.jpg",
+          "publishedAt": "2026-12-01T06:18:07.000Z"
         },
         {
-          "title": "Hospitality and marketing professional Nadia Issadeen passes away at 42",
-          "link": "https://www.newswire.lk/2026/11/30/hospitality-and-marketing-professional-nadia-issadeen-passes-away-at-42/",
-          "summary": "Nadia Issadeen, a respected figure in Sri Lanka’s hospitality and marketing industries, has passed away at the age of 42.Continue Reading The post Hospitality and marketing professional Nadia Issadeen passes away at 42…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/11/1f51c419-d9f2-40e3-9048-a6d7a7067382.jpeg",
-          "publishedAt": "2026-11-30T15:51:11.000Z"
+          "title": "Doctors in three provinces to launch 24-hour token strike tomorrow",
+          "link": "https://www.newswire.lk/2026/12/01/doctors-in-three-provinces-to-launch-24-hour-token-strike-tomorrow/",
+          "summary": "By Newswire Editorial Doctors in the Northern, North Central and North Western provinces will launch a 24-hour token strike tomorrowContinue Reading The post Doctors in three provinces to launch 24-hour token strike…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/08/Doctors.jpg",
+          "publishedAt": "2026-12-01T06:01:11.000Z"
         },
         {
-          "title": "Water thrown at Police in Jaffna? Police issue clarification",
-          "link": "https://www.newswire.lk/2026/11/30/water-thrown-at-police-in-jaffna-police-issue-clarification/",
-          "summary": "Sri Lanka Police have clarified that a video circulating on social media showing a group of individuals throwing water atContinue Reading The post Water thrown at Police in Jaffna? Police issue clarification appeared…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Screenshot_20261130_231820_WhatsApp.jpg",
-          "publishedAt": "2026-11-30T15:50:41.000Z"
+          "title": "Metro Bus trial runs begin on Kaduwela–Kollupitiya route",
+          "link": "https://www.newswire.lk/2026/12/01/metro-bus-trial-runs-begin-on-kaduwela-kollupitiya-route/",
+          "summary": "By Newswire Editorial Trial runs of the new Metro Bus service on the Kaduwela–Kollupitiya route commenced today (01), ahead ofContinue Reading The post Metro Bus trial runs begin on Kaduwela–Kollupitiya route appeared…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Metro-Asitha-Niroshana-2222.jpg",
+          "publishedAt": "2026-12-01T05:52:53.000Z"
         }
       ]
     }

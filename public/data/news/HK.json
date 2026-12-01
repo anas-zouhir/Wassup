@@ -8,87 +8,67 @@
         "homepage": "https://news.rthk.hk",
         "lang": "zh-HK"
       },
-      "fetchedAt": "2026-11-30T18:56:06.879Z",
+      "fetchedAt": "2026-12-01T08:01:09.867Z",
       "items": [
         {
-          "title": "個人資料私隱專員公署指卓健醫療事故或影響約30萬人個人資料",
-          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879831-20261130.htm",
-          "summary": "卓健醫療一個資料庫內的部分個人資料遭未經授權查閱。個人資料私隱專員公署回覆查詢時指，初步資料顯示，事故可能影響約30萬人的個人資料，或包括姓名、香港身份證號碼、出生日期、電話號碼、性別、醫療紀錄號碼但不包含健康資料、登記號碼及公司編號。 公署表示，上星期四接獲相關機構的資料外洩事故通報，該機構已封堵未經授權人士存取該伺服器的途徑，全面檢查受影響伺服器，並重設伺服器及資料庫存取憑證。…",
-          "publishedAt": "2026-11-30T15:56:14.000Z",
-          "titleEn": "Personal data privacy experts state that about 300,000 people have been affected by a health accident in Chongqing.",
-          "summaryEn": "Some of the personal data in a database of THOC Healthcare was accessed without authorization. In response to a questionnaire, the Office of Personnel Privacy Specialists said that preliminary data showed that the accident could have affected the personal information of about 300,000 people, including their name, Hong Kong ID number, date of birth, phone number, gender, medical record number but not health information, registration number and company number. The Public Prosecutor's Office said on Thursday that it had received reports of data breaches from relevant agencies that had blocked unauthorized access to the server, thoroughly inspected the affected server, and re-established the server and data repository for certification. I'm not sure."
+          "title": "粵港政府年底前簽東江水新協議 基本水價每年減1.27%",
+          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879916-20261201.htm",
+          "summary": "特區政府與廣東省政府就2027年至2029年東江水供水簽訂新協議。經磋商後，基本水價在新協議的3年期間，每年減1.27%，輸港東江水的水質標準將維持不變，繼續為《地表水環境質量標準》所訂的第II類標準，即適用於生活飲用水地表水的最高國家標準。雙方會在今年底前，簽訂新協議。 發展局向立法會發展事務委員會提交資料文件，簡介新協議內容，指新協議將沿用現行協議的供水量指標，包括維持每年8.2億立方米供水量保證上限不變。…",
+          "publishedAt": "2026-12-01T07:41:21.000Z"
         },
         {
-          "title": "卓健稱部分資料被未經授權查閱不涉健康紀錄 信用卡資料無被查閱",
-          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879828-20261130.htm",
-          "summary": "卓健醫療表示，近日發現一宗網絡安全事件，其中一個資料庫內的部分資料曾被未經授權查閱，事件不涉及用作處理病人診症及醫療紀錄的系統，病人健康紀錄、信用卡及付款資料無被查閱；並無發現任何證據顯示，涉事個人資料曾被不當使用或公開。 卓健醫療在網站發表重要通知指，截至目前調查，每名受影響人士涉及的資料不同，包括姓名、出生日期、香港身份證號碼及電話號碼。…",
-          "publishedAt": "2026-11-30T14:26:39.000Z",
-          "titleEn": "Some of the documents were accessed without authorization from non-health records and credit card records were not accessed.",
-          "summaryEn": "According to TZK Health, a recent cybersecurity incident has been detected in which some of the data in one of the databases was accessed without authorization, the incident did not involve systems used to process patients' diagnoses and medical records, the patient's health records, credit cards and payment information were not accessed, and no evidence was found to indicate that personal data were misused or disclosed. According to the official website of the Hong Kong Health Ministry, the data of each affected person, including their name, date of birth, identity card number and phone number, is different. I'm not sure what to do."
+          "title": "中醫醫院再推專病項目包括腫瘤協同治療 對象為完成西醫治療患者",
+          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879915-20261201.htm",
+          "summary": "香港中醫醫院今日起推出第三階段專病項目，涵蓋腫瘤協同治療、柏金遜治療、前列腺綜合症、季節性流感和小兒發育遲緩。 中醫醫院行政總監卞兆祥表示，專病項目的專家團隊將制定規範化診療流程、個案管理、後續照顧跟進等。他又說，早前推出的7種專病項目，累計服務近3000人次，連同今次推出的項目，今年合共已推出12種專病項目，形容這些服務很受病人歡迎；中醫醫院本月亦會推出24小時住院服務，相信能夠更好配合病人治療；未來亦會再推出11種專病項目。…",
+          "publishedAt": "2026-12-01T07:33:27.000Z"
         },
         {
-          "title": "卓健有資料庫遭未經授權查閱 醫衞局暫停卓健與醫健通系統連接",
-          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879826-20261130.htm",
-          "summary": "卓健醫療其中一個資料庫的部分個人資料遭未經授權查閱，包括姓名、出生日期、香港身份證號碼及電話號碼。卓健醫療會通知受影響人士，亦已通知相關執法及監管機構，調查仍在進行。 醫務衞生局及​衞生署高度關注事件，已即時暫停卓健醫療與「醫健通」系統連接，直至確認該機構系統安全風險已受控。當局說，涉事資料庫與「醫健通」並無直接連接，無證據顯示「醫健通」遭入侵或出現個人資料外洩。…",
-          "publishedAt": "2026-11-30T13:39:06.000Z",
-          "titleEn": "The medical bureau suspended the connection between the TKO and the TKO healthcare system",
-          "summaryEn": "Some of the personal data in one of the databases of TCM was accessed without authorization, including names, dates of birth, ID numbers and phone numbers in Hong Kong. In the meantime, THOC will notify the affected parties and the relevant law enforcement and regulatory agencies that the investigation is ongoing. The Health and Safety Executive (HHS) and the Health and Safety Administration (HSE) have immediately suspended connections to the health and safety system until they confirm that the system's security risks have been controlled. According to the authorities, the database of data involved is not directly linked to Health and Wellness and there is no evidence that Health and Well being has been compromised or that personal data has been leaked. I'm not sure what to do."
+          "title": "國際刑警組織通過銀色通告列永久通報 成員可跨境追蹤犯罪資產",
+          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879912-20261201.htm",
+          "summary": "國際刑警組織全體大會投票通過，將「銀色通告」列為永久警務通報，讓各成員能跨境追蹤並識別犯罪資產，是國際刑警組織超過20年來最新的顏色通告。 透過有關機制，成員可請求提供與詐欺、販毒等個人犯罪活動相關的資產資訊，收到「銀色通告」的成員可隨後查詢其資料庫，以搜尋與該人士相關的資產，從而協助定位，識別並獲取被盜或清洗資產的相關資訊。…",
+          "publishedAt": "2026-12-01T07:16:18.000Z"
         },
         {
-          "title": "國務院公布《跨境賭博防治條例》明年實施 司法部稱不適用於港澳",
-          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879822-20261130.htm",
-          "summary": "新華社報道，國務院總理李強日前簽署國務院令，明年1月1日起實施《跨境賭博防治條例》，保護中國公民和組織的財產安全，維護國家經濟安全和社會穩定。司法部表示，根據「一國兩制」方針和港澳《基本法》，條例不適用於香港、澳門特區。 條例訂明，中國公民到境外或於境內通過電話、視頻、賭博網站、應用程式等參與境外賭博，均屬跨境賭博。若中國公民在境外進行帶有少量財物輸贏的娛樂活動，則不屬規管範圍。…",
-          "publishedAt": "2026-11-30T13:09:11.000Z",
-          "titleEn": "The State Council has announced the implementation of the new rules against cross-border gambling next year, which the Justice Department says do not apply to Hong Kong and Australia.",
-          "summaryEn": "Prime Minister Li Zhengqi signed a State Council decree that will implement rules to prevent cross-border gambling from January 1 next year, protect the property security of Chinese citizens and organizations, and maintain national economic security and social stability. According to the Ministry of Justice, under the \"one country, two systems\" policy and the Basic Law of Hong Kong, the rules do not apply to Hong Kong and Macau. The rules stipulate that Chinese citizens who enter or enter the country to participate in gambling abroad via telephone, video, gambling websites, applications, etc. are cross-border gambling. In the case of a Chinese citizen who has lost a small amount of property while entertaining abroad, this is not regulated. I'm not sure what to do."
+          "title": "香港大律師公會訪京代表團拜訪國務院國資委及國家航天局",
+          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879906-20261201.htm",
+          "summary": "正訪問北京的香港大律師公會代表團，上午拜訪國務院國資委及國家航天局。公會主席毛樂禮表示，隨著航天業的發展，相信法律服務需求會增加，公會剛成立航天法專業委員會，負責研究航天技術知識產權、衛星數據分享及爭議解決的相關法律問題。…",
+          "publishedAt": "2026-12-01T06:41:04.000Z"
         },
         {
-          "title": "屯門工廈棚網日前起火 勞工處擬控承建商未有確保地盤內無人吸煙",
-          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879821-20261130.htm",
-          "summary": "屯門利通工業大廈日前有外牆棚架的棚網起火，勞工處表示，計劃向有關承建商提出檢控，指未有採取所有合理步驟，確保地盤內沒有人吸煙。 處方指出，火警發生後，已即時派員到場調查，並向有關承建商發出「暫時停工通知書」，停止在該地盤外牆棚架進行所有工作，直至處方信納已採取足夠安全措施消除有關危害，才可復工。 處方亦指，針對高火災風險工地的特別執法行動會維持一段時間，如發現火警風險管控措施不到位，定必嚴正執法。 編輯：任順熙",
-          "publishedAt": "2026-11-30T12:37:38.000Z",
-          "titleEn": "A fire broke out in front of the workplace, and contractors were not sure if anyone was smoking on the premises.",
-          "summaryEn": "The shelves on the outer walls of the Leighton Industrial Building were on fire, and the Ministry of Labour said it planned to file a complaint with the contractor concerned, saying that all reasonable steps had not been taken to ensure that no one smoked on the land. According to the complaint, the firefighters immediately went to the scene and issued a \"temporary shutdown notice\" to the contractors concerned, halting all work on the shelves outside the site until the firefighter had taken sufficient safety measures to remove the hazards and could resume work. The recipe also suggests that special enforcement actions for high-risk fire sites will be maintained for a period of time, and that strict enforcement will be required if the fire protection risk control measures are found to be inadequate. Editor's note: This is the last post."
+          "title": "大灣區跨境直通救護車雙向轉運安排即日起擴至南沙",
+          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879905-20261201.htm",
+          "summary": "政府表示，即日起，「大灣區跨境直通救護車試行計劃」雙向轉運安排擴展至南沙，並延續試行計劃一年，至明年11月29日，又會與粵澳政府探討恆常化試行計劃，香港聖約翰救護機構將為明年參與試行計劃做準備。…",
+          "publishedAt": "2026-12-01T06:39:44.000Z"
         },
         {
-          "title": "九巴和龍運管理層與兩工會會面 就薪酬檢討方案交流",
-          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879819-20261130.htm",
-          "summary": "九巴和龍運管理層分別與兩個工會代表會面，就今年薪酬檢討方案進行交流。 九巴和龍運表示，設有恆常機制檢討薪酬，會考慮和平衡營運情況、財政狀況、通脹指數和業務發展預算的因素，並參考政府和其他公營機構指標，制定員工薪酬調整方案。 發言人表示，持續的中東危機已導致國際燃油價格急劇飆升及高位波動，營運成本因而大幅上漲，雖然已經實施多項成本控制措施，但對財務表現仍無可避免產生不利影響，集團已發出盈利警告向外界解釋有關情況。…",
-          "publishedAt": "2026-11-30T12:09:43.000Z",
-          "titleEn": "Nineba and Dragon transport managers met with the two unions to discuss payroll schemes",
-          "summaryEn": "In the meantime, the leaders of the 9BA and the Dragon Transportation Council met with representatives of the two unions to discuss the payroll plans for this year. According to the company, there is a permanent mechanism for reviewing wages, which takes into account and balances the operational situation, financial situation, demand index and business development budgets, and uses government and other public sector indicators to develop employee compensation adjustments. A spokesperson for the group said that the ongoing Middle East crisis has led to a sharp rise in international fuel prices and high volatility, which has led to significant increases in operating costs, although several cost controls have been implemented, which are unavoidably detrimental to financial performance, and that the group has issued a profit warning to explain the situation to the outside world. I'm not sure."
+          "title": "華富邨工業意外 男工疑被從吊船墮下鐵枝插傷大腿",
+          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879904-20261201.htm",
+          "summary": "華富邨發生工業意外，一名男工人懷疑被一根從高處墮下的鐵枝插傷大腿，送往瑪麗醫院治理。 事發早上近11時，男工人當時在華翠樓地下工作，一條鐵枝懷疑由上空的吊船墮下，插傷他的大腿。 警方及勞工處人員到場調查。 編輯：譚佩貞",
+          "publishedAt": "2026-12-01T06:37:52.000Z"
         },
         {
-          "title": "六福：發現有人在「暗網」兜售客戶記錄 正展開調查",
-          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879814-20261130.htm",
-          "summary": "六福集團公布，發現一篇由「威脅行為者」在「暗網」發布的帖文，宣稱能夠訪問集團若干客戶記錄，並兜售有關記錄。 六福表示，已立即採取行動以查明情況，正著手委聘一間領先網絡安全顧問公司調查，範圍包括事件的屬實性及根本原因，並全面檢視系統及伺服器的安全性。 集團指，調查仍未結束，未能確定客戶記錄是否外洩，以及一旦外洩的來源、性質、程度和客戶資料類別。調查完成後會採取適當行動。…",
-          "publishedAt": "2026-11-30T11:51:26.000Z",
-          "titleEn": "Sixfold: Investigations are underway for the discovery of someone selling customer records on the \"Dark Web\".",
-          "summaryEn": "Six Fo Group has released a post posted on the dark net by \"threat actors\" claiming to be able to access the records of several of the group's customers and sell related records. According to the report, a leading cybersecurity consultancy is in the process of hiring an investigative team to investigate the authenticity and root causes of the incident, as well as a comprehensive review of the security of the system and server. According to the group, the investigation has not yet been completed and it is not yet known whether customers have recorded leaks, as well as the source, nature, extent and category of customer data once leaked. After the investigation is completed, appropriate action will be taken. I'm not sure."
+          "title": "蔡天鳳案法官引導陪審團指重點在有否計劃殺害 合謀者均有罪",
+          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879900-20261201.htm",
+          "summary": "蔡天鳳被殺及肢解案在高等法院續審。法官開始引導陪審團。 暫委法官祁彥輝表示，案件在本港及外國均受關注，有不少傳媒報道、在社交媒體亦有不少評論，但提醒陪審團只考慮庭上證據、證人供詞。 法官指，就蔡天鳳如何被殺，三名被告互相指控，包括指鄺港智或鄺球殺害蔡天鳳，陪審團可以裁定部分被告罪成、全部罪成或全部罪脫。…",
+          "publishedAt": "2026-12-01T05:33:36.000Z"
         },
         {
-          "title": "李家超稱香港要全力落實「一五」規劃 以北都作為發展新引擎",
-          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879815-20261130.htm",
-          "summary": "行政長官李家超表示，未來要實現高質量發展，香港要全力落實「一五」規劃，持續推進「四中心、一高地」建設，以北部都會區作為發展的新引擎，並深化粵港澳大灣區合作。…",
-          "publishedAt": "2026-11-30T11:48:55.000Z",
-          "titleEn": "Li Xi Jinping called on Hong Kong to fully implement the \"Five\" plan as a new engine for development in the north",
-          "summaryEn": "Hong Kong's chief executive, Lee Geun-hye, said that in order to achieve high-quality development in the future, Hong Kong should do its utmost to implement the \"Five\" plan, continue to promote the construction of \"Four Centers, One Highlands\", as a new engine for development in the northern metropolitan area, and deepen cooperation in the Hong Kong-Australia Bay Area. I'm not sure."
+          "title": "運輸署邀運輸業界親身了解中九龍繞道(九龍灣段)行車路線設計",
+          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879896-20261201.htm",
+          "summary": "中九龍繞道（九龍灣段）本月6日正式開通，運輸署表示，在開通前，邀請約50名來自貨車、非專營巴士及的士業界代表親身了解 ，認識通車安排和行車路線設計，並聽取意見。業界表示沿路指示清晰，有助準確掌握不同駕駛路線，以便可精準計劃行車路線，更有效和便捷。 署方表示，期待全面通車後，為運輸業界帶來更省時、暢順的旅程，提升整體運輸效率。 編輯：譚佩貞",
+          "publishedAt": "2026-12-01T05:04:51.000Z"
         },
         {
-          "title": "國際刑警組織第94屆全體大會在香港舉行",
-          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879813-20261130.htm",
-          "summary": "國際刑警組織第94屆全體大會，一連四日在香港舉行，行政長官李家超致辭時表示，香港作為「超級聯繫人」和「超級增值人」的角色，在安全方面優勢更加突出，並強調主動瓦解策略必須透過跨地域協作。 國務委員王小洪致辭時就表示，中方願在國際刑警組織框架下繼續秉持共同、綜合、合作可持續的安全觀。 編輯：王濱南",
-          "publishedAt": "2026-11-30T11:42:20.000Z",
-          "titleEn": "The 94th General Assembly of the Interpol was held in Hong Kong",
-          "summaryEn": "Speaking at the 94th Interpol General Assembly in Hong Kong on Thursday, Chief Executive Lee said that Hong Kong's role as a \"super connector\" and \"super value-added person\" is more prominent in terms of security, and stressed that proactive dismantling strategies must be implemented through cross-regional cooperation. In a speech, State Affairs Commissioner Wang Xiao Hong said that China is willing to continue to maintain a common, cohesive, and sustainable security vision of cooperation within the framework of the Interpol. Editor: Wang Yun-nan"
+          "title": "行政長官反恐督導組第二次會議 李家超稱須居安思危",
+          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879894-20261201.htm",
+          "summary": "行政長官李家超日前主持行政長官反恐督導組第二次會議，審視多項重要議題，包括三層防範機制下各個組別的工作進度、環球及本地恐怖主義威脅形勢。同時亦就加強反恐公眾教育與宣傳、深化跨部門情報交流等進行深入討論。…",
+          "publishedAt": "2026-12-01T04:30:20.000Z"
         },
         {
-          "title": "【重溫】2026年11月30日新聞天地",
-          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879807-20261130.htm",
-          "summary": "詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。",
-          "publishedAt": "2026-11-30T11:36:49.000Z",
-          "titleEn": "News and world on 30 November 2026.",
-          "summaryEn": "In the meantime, we're going to have to keep up-to-date with local news, big-China news, international news, and the latest news."
+          "title": "本地聖誕截郵12月22日 聖誕空郵截郵日期可瀏覽香港郵政網站",
+          "link": "https://news.rthk.hk/rthk/ch/component/k2/1879891-20261201.htm",
+          "summary": "​香港郵政宣布，本地聖誕郵件的截郵日期為12月22日。由於預期節日前郵件量會有所增加，在截郵日期以後投寄的本地聖誕郵件或未能及時寄達收件人，呼籲市民盡早投寄聖誕郵件。 香港郵政又提醒，為確保空郵郵件可於聖誕節前寄達目的地，市民需於截郵日期前寄件。今年的聖誕空郵截郵日期一覽表已張貼於各郵政局。市民亦可瀏覽香港郵政網站 www.hongkongpost.hk或致電香港郵政查詢熱線29212222查詢。 編輯：譚佩貞",
+          "publishedAt": "2026-12-01T04:05:59.000Z"
         }
       ]
     },
@@ -99,77 +79,77 @@
         "homepage": "https://www.scmp.com",
         "lang": "en-HK"
       },
-      "fetchedAt": "2026-11-30T18:56:04.753Z",
+      "fetchedAt": "2026-12-01T08:01:08.299Z",
       "items": [
         {
-          "title": "Homeless pair plead guilty to cufflink theft at Prince and Princess of Wales’ mansion",
-          "link": "https://www.scmp.com/news/world/europe/article/3376347/homeless-pair-plead-guilty-cufflink-theft-prince-and-princess-wales-mansion",
-          "summary": "Two homeless Albanian men pleaded guilty on Monday to breaking into the country home of Prince William and Princess Catherine in eastern England. Mirgen Doku, 34, and Arilen Ndoci, 32, pleaded guilty to burglary for…",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/818ce1a4-6fb1-4cdc-b4e9-cba279aacbda_23572890.jpg?itok=xFqD-NUZ&v=1796064901",
-          "publishedAt": "2026-11-30T18:40:01.000Z"
+          "title": "Israel’s Eisenkot speaks to Trump as Netanyahu fights to stay in power",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3376404/israels-eisenkot-speaks-trump-netanyahu-fights-stay-power",
+          "summary": "Gadi Eisenkot, who hopes to form Israel’s next government within days, said Tuesday he had a friendly call with US President Donald Trump as incumbent Prime Minister Benjamin Netanyahu called supporters to a rally in a…",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/33864f7a-c9ee-420f-8c28-95a7fa4aa15c_57976f8a.jpg?itok=ymOv2EM4&v=1796110049",
+          "publishedAt": "2026-12-01T07:27:31.000Z"
         },
         {
-          "title": "Estonia closes Russia border over Ukraine war, alleged sabotage",
-          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3376346/estonia-prepares-shut-russia-border-amid-ukraine-war-tensions",
-          "summary": "Estonia on Monday shut its border crossings with Russia for at least six months, citing national security reasons, closing one of the few land links between the European Union and Russia during the Ukraine war. Agence…",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/e97f006e-2b3f-4099-a37d-7b1189a9fd3a_282dc0f9.jpg?itok=IDtdVJJI&v=1796060654",
-          "publishedAt": "2026-11-30T17:45:15.000Z"
+          "title": "Power, temptation and why China will press on with the fight against corruption",
+          "link": "https://www.scmp.com/news/china/politics/article/3376403/power-temptation-and-why-china-will-press-fight-against-corruption",
+          "summary": "China’s fight against corruption must be sustained and strengthened or the country risks more cases like that of Shanghai Communist Party chief Chen Jining, according to a former deputy head of the party’s top cadre…",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/e5319eab-3eed-44fd-8c0e-9ca918e4085c_40a70fb9.jpg?itok=sg9H1xZj&v=1796109164",
+          "publishedAt": "2026-12-01T07:21:09.000Z"
         },
         {
-          "title": "EU backs Netherlands in fight over US curbs on ASML’s China business: ‘agreed not imposed’",
-          "link": "https://www.scmp.com/news/china/diplomacy/article/3376345/agreed-not-imposed-eu-backs-netherlands-fight-over-us-curbs-asmls-china-business",
-          "summary": "The European Union (EU) has thrown its support behind the Netherlands in a row over planned US legislation that could further curtail Dutch lithography giant ASML Holding’s business in China. “Controls between allies…",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/2ffae751-0e0e-4171-83c3-2e7f27197d43_484bd6cf.jpg?itok=INgQqZMY&v=1796059763",
-          "publishedAt": "2026-11-30T17:29:30.000Z"
+          "title": "Troops to Saudi Arabia, outreach to Iran: Pakistan’s ‘calculated risks’",
+          "link": "https://www.scmp.com/week-asia/politics/article/3376399/troops-saudi-arabia-outreach-iran-pakistans-calculated-risks",
+          "summary": "Pakistan’s decision to deploy troops to Saudi Arabia appears to be a calculated attempt to honour its commitments to a long-standing ally while preserving its role as a diplomatic intermediary in the Middle East…",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/f7587749-80ff-4982-9961-759bdb80a90e_c561dd42.jpg?itok=rAQW7hm5&v=1796108659",
+          "publishedAt": "2026-12-01T07:19:09.000Z"
         },
         {
-          "title": "Nvidia adds AI chip tracking, security chiefs ahead of Jensen Huang’s hearings",
-          "link": "https://www.scmp.com/news/world/united-states-canada/article/3376344/nvidia-adds-ai-chip-tracking-security-chiefs-ahead-jensen-huangs-hearings",
-          "summary": "Nvidia will use chip-tracking technology and has created ⁠three senior security roles, ⁠strengthening its oversight on how advanced ⁠AI chips are exported and used globally ahead of congressional hearings on CEO Jensen…",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/d8daa24b-5b55-4fc1-bbf1-ed9e620f28d4_1070bfe5.jpg?itok=tlfqhNpz&v=1796058943",
-          "publishedAt": "2026-11-30T17:17:03.000Z"
+          "title": "Hong Kong to stage counterterrorism drill amid ‘complex and volatile’ global threats",
+          "link": "https://www.scmp.com/news/hong-kong/society/article/3376397/hong-kong-stage-counterterrorism-drill-amid-complex-and-volatile-global-threats",
+          "summary": "Hong Kong will stage its second large-scale interdepartmental counterterrorism exercise early next year, simulating attacks on critical infrastructure, as the city’s leader urges vigilance amid a “complex and volatile”…",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/2825b4fd-739c-4aa2-abac-c331de3c89d2_9a20b503.jpg?itok=07jX7YjY&v=1796108152",
+          "publishedAt": "2026-12-01T06:55:59.000Z"
         },
         {
-          "title": "France prosecutors seek 17 years in prison for Islamic State propagandist",
-          "link": "https://www.scmp.com/news/world/europe/article/3376343/france-prosecutors-seek-17-years-prison-islamic-state-propagandist",
-          "summary": "French prosecutors on Monday demanded 17 years in prison for a French woman accused of becoming a propagandist for Islamic State in Syria. Emilie König, a 41-year-old mother of five, is on UN and US blacklists of…",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/b3490f94-73d7-4356-b644-e7ae2c0ea6e3_f88f86e2.jpg?itok=RHnKe2va&v=1796057724",
-          "publishedAt": "2026-11-30T16:57:13.000Z"
+          "title": "Interpol passes ‘silver notice’ allowing criminal assets to be traced across borders",
+          "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376394/interpol-passes-silver-notice-allowing-criminal-assets-be-traced-across-borders",
+          "summary": "Interpol has unanimously voted to make the “silver notice” - which allows member states to track and identify suspected criminal assets across borders - a permanent measure during its general assembly in Hong Kong.…",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/a9908d39-37d0-4bd5-a6aa-9694f8fe510c_9e36bb5c.jpg?itok=GQjeKoJ6&v=1796108366",
+          "publishedAt": "2026-12-01T06:33:25.000Z"
         },
         {
-          "title": "UK’s Burnham warns AI could outpace human control, calls for global action",
-          "link": "https://www.scmp.com/news/world/europe/article/3376342/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action",
-          "summary": "British Prime Minister ⁠Andy Burnham warned on Monday ⁠that AI capabilities could advance faster than humans’ ability to control them, saying the prospect of systems improving themselves without human involvement had…",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/7d17096e-b351-4323-b7ce-01773dab7f0d_19bd91ee.jpg?itok=0-A8o1Od&v=1796056316",
-          "publishedAt": "2026-11-30T16:32:47.000Z"
+          "title": "Anti-corruption drive: China takes another swing at golf, closing dozens of courses",
+          "link": "https://www.scmp.com/news/china/politics/article/3376387/anti-corruption-drive-china-takes-another-swing-golf-closing-dozens-courses",
+          "summary": "Chinese authorities have shut down dozens of golf courses, long seen as a symbol of extravagance by Beijing, in what observers believe is a renewed effort to clamp down on corruption. Golf courses in Beijing, Shanghai,…",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/ffaba42d-4a5f-4eac-b5e4-aa6678324ff1_4f5755f3.jpg?itok=oUR4sqy2&v=1796103015",
+          "publishedAt": "2026-12-01T06:00:14.000Z"
         },
         {
-          "title": "Hong Kong to prosecute contractors over fire at Tuen Mun industrial building",
-          "link": "https://www.scmp.com/news/hong-kong/society/article/3376340/hong-kong-prosecute-contractors-over-fire-tuen-mun-industrial-building",
-          "summary": "Hong Kong labour authorities will prosecute maintenance contractors working at a Tuen Mun industrial building where scaffolding caught fire on Saturday, after numerous cigarette butts were found at the scene despite a…",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/6220f176-a98f-412e-aa15-f4d01e52650a_602f7892.jpg?itok=6kv4xJtq&v=1796054004",
-          "publishedAt": "2026-11-30T15:54:57.000Z"
+          "title": "Xi Jinping meets foreign leaders: tracker, November 2026",
+          "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3376372/xi-jinping-meets-foreign-leaders-tracker-november-2026",
+          "summary": "Chinese President Xi Jinping met 17 overseas leaders in November, the highest monthly total this year, as foreign officials flew into Shenzhen for the Apec summit. The month included an unprecedented trilateral meeting…",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/cd58ad12-bc17-4cd8-965b-67fd4a6ae8c3_c810f89f.jpg?itok=czcstIeN&v=1796097882",
+          "publishedAt": "2026-12-01T04:48:44.000Z"
         },
         {
-          "title": "Ex-teacher accused of UK sex abuse sentenced in South Africa",
-          "link": "https://www.scmp.com/news/world/africa/article/3376339/ex-teacher-accused-uk-sex-abuse-sentenced-south-africa",
-          "summary": "A South African court on Monday handed a retired teacher, wanted in Britain over dozens of allegations of sexual abuse, a five-year suspended sentence for indecently assaulting a pupil in Cape Town decades ago. The…",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/8fd234b6-aeb1-4273-8d5c-c81945b6f9cd_970d9c2d.jpg?itok=FBkhJ6cC&v=1796053086",
-          "publishedAt": "2026-11-30T15:38:11.000Z"
+          "title": "Cruise boom lifts Ocean Terminal passenger numbers by 50% amid Hong Kong tourism recovery",
+          "link": "https://www.scmp.com/business/article/3376381/cruise-boom-lifts-ocean-terminal-passenger-numbers-50-amid-hong-kong-tourism-recovery",
+          "summary": "Hong Kong’s Ocean Terminal recorded a 50 per cent surge in passenger numbers in the first three quarters of the year on the back of a booming cruise business and broader recovery in the tourism sector. From January to…",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/ff54e693-6703-4896-b9ac-a099478cf61d_27c8602b.jpg?itok=g_j7Uy9Q&v=1796099822",
+          "publishedAt": "2026-12-01T04:38:10.000Z"
         },
         {
-          "title": "Hong Kong jeweller Luk Fook probes dark web data threat as clinic operator hit by breach",
-          "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376338/hong-kong-jeweller-probes-dark-web-data-sale-threat-clinic-operator-hit-breach",
-          "summary": "Hong Kong jewellery chain Luk Fook is investigating a dark web data-sale claim while Quality HealthCare Medical Services faces fallout from a data breach, amid a jump in reported incidents in the city. In a filing with…",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/b5a9a025-f422-4b02-bba1-0a9e2b960421_3995d8e2.jpg?itok=ZflC4z7u&v=1796050625",
-          "publishedAt": "2026-11-30T15:12:25.000Z"
+          "title": "Indonesia adds mangroves to its US$80 billion sea wall plan. Can it save sinking Java?",
+          "link": "https://www.scmp.com/week-asia/health-environment/article/3376378/indonesia-adds-mangroves-its-us80-billion-sea-wall-plan-can-it-save-sinking-java",
+          "summary": "Indonesia’s long-delayed plan for a giant sea wall to stop its capital city sinking into the ocean has grown into a larger, more ambitious project under President Prabowo Subianto with the goal of protecting 575km (357…",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/e0115893-bcb6-4e17-9ae5-6605241d6a3c_65d9015a.jpg?itok=k3Xjndpq&v=1796099309",
+          "publishedAt": "2026-12-01T04:32:26.000Z"
         },
         {
-          "title": "Hong Kong youngsters get D-minus for physical activity, lagging Singapore, study finds",
-          "link": "https://www.scmp.com/news/hong-kong/education/article/3376335/hong-kong-children-get-d-minus-physical-activity-lagging-singapore-study-finds",
-          "summary": "Hong Kong’s young people are not getting enough exercise, with their overall physical activity levels continuing to fall short of international benchmarks and lagging behind peers in Japan, Singapore and Thailand, a…",
-          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/655d20fd-c9fd-4753-b31b-668a640ef311_8266f20e.jpg?itok=xRBs_DfQ&v=1796049351",
-          "publishedAt": "2026-11-30T14:35:59.000Z"
+          "title": "New Beijing gambling rules lead investors to rethink stock bets",
+          "link": "https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets",
+          "summary": "Shares of major Macau casino operators fell on Tuesday as China’s new regulations on cross-border gambling raised investor concerns that tighter scrutiny of mainland Chinese gamblers could weigh on the world’s largest…",
+          "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/4780124d-196a-4102-9145-23b679a02355_f29e87a6.jpg?itok=Dqn2e6cB&v=1796098862",
+          "publishedAt": "2026-12-01T04:21:08.000Z"
         }
       ]
     }

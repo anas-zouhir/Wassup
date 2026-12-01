@@ -3,62 +3,123 @@
   "outlets": [
     {
       "outlet": {
+        "id": "sun-online",
+        "name": "Sun Online",
+        "homepage": "https://en.sun.mv",
+        "lang": "en-MV"
+      },
+      "fetchedAt": "2026-12-01T08:01:27.475Z",
+      "items": [
+        {
+          "title": "President: Every person with HIV should be able to live free of fear and discrimination",
+          "link": "https://see.mv/110894",
+          "publishedAt": "2026-12-01T07:06:47.000Z"
+        },
+        {
+          "title": "Deputy Speaker: This isn't an 'animal farm', won't allow questions intended to humiliate ministers",
+          "link": "https://see.mv/110893",
+          "publishedAt": "2026-12-01T07:03:53.000Z"
+        },
+        {
+          "title": "Sameer appointed to Supreme Court",
+          "link": "https://see.mv/110892",
+          "publishedAt": "2026-12-01T06:38:33.000Z"
+        },
+        {
+          "title": "Ihusan: MVR 3M spent on postmortems in four years; service to begin locally next year",
+          "link": "https://see.mv/110891",
+          "publishedAt": "2026-12-01T06:28:34.000Z"
+        },
+        {
+          "title": "High Court orders review of bank account freeze in alleged MVR 294K Aasandha fraud",
+          "link": "https://see.mv/110890",
+          "publishedAt": "2026-12-01T06:26:01.000Z"
+        },
+        {
+          "title": "State decides to appeal Sealife Ammaty’s acquittal at Supreme Court, asks for travel ban",
+          "link": "https://see.mv/110889",
+          "publishedAt": "2026-12-01T05:49:02.000Z"
+        },
+        {
+          "title": "Former MP Nasheed ordered to pay over MVR 26,000 to law firm",
+          "link": "https://see.mv/110888",
+          "publishedAt": "2026-12-01T05:27:09.000Z"
+        },
+        {
+          "title": "Air quality deteriorates to unhealthy levels in Maldivian capital as haze returns",
+          "link": "https://see.mv/110887",
+          "publishedAt": "2026-12-01T05:08:14.000Z"
+        },
+        {
+          "title": "Trump meets Board of Peace envoys, remains committed to Gaza plan",
+          "link": "https://see.mv/110886",
+          "publishedAt": "2026-12-01T04:21:10.000Z"
+        },
+        {
+          "title": "Israeli attacks on Gaza kill three more Palestinians including woman and child, wound others",
+          "link": "https://see.mv/110885",
+          "publishedAt": "2026-12-01T04:18:32.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "psm-news",
         "name": "PSM News",
         "homepage": "https://psmnews.mv",
         "lang": "dv"
       },
-      "fetchedAt": "2026-11-30T18:56:28.887Z",
+      "fetchedAt": "2026-12-01T08:01:53.585Z",
       "items": [
         {
-          "title": "ފަސްޓްލޭޑީ ދޯހާއަށް ކުރެއްވި ދަތުރުފުޅު ނިންމަވާލައްވައިފި",
-          "link": "https://psmnews.mv/193531",
-          "publishedAt": "2026-11-30T18:42:28.000Z"
+          "title": "ސްކޭމްތަކުގައި ގެއްލުނު 3 ލައްކަ ރުފިޔާ ހޯދައިފި",
+          "link": "https://psmnews.mv/193560",
+          "publishedAt": "2026-12-01T07:32:46.000Z"
         },
         {
-          "title": "ނެއްލައިދޫގައި ފެނާއި ނަރުދަމާގެ ޚިދުމަތް ރަސްމީކޮށް ފަށައިފި",
-          "link": "https://psmnews.mv/193529",
-          "publishedAt": "2026-11-30T18:44:06.000Z"
+          "title": "ޔަހޫދީންގެ ވަރުގަދަ ހަމަލާތަކެއް އަނެއްކާވެސް ލުބުނާނަށް",
+          "link": "https://psmnews.mv/193559",
+          "publishedAt": "2026-12-01T07:50:32.000Z"
         },
         {
-          "title": "ފޮޓޯ: މޯލްޑިވްސް މީޑިއާ އެންޑް ބްރޯޑްކާސްޓިން ކޮމިޝަނުން މިނިވަން މުއައްސަސާތަކާބެހޭ ކޮމިޓީއާ ބައްދަލުކުރުން",
-          "link": "https://psmnews.mv/193527",
-          "publishedAt": "2026-11-30T18:24:17.000Z"
+          "title": "ސިއްހީ ފަރުވާ ދިނުމަކީ އިންސާނުންގެ ކަރާމާތާ ގުޅިފައިވާ ކަމެއް: ފަސްޓް ލޭޑީ",
+          "link": "https://psmnews.mv/193558",
+          "publishedAt": "2026-12-01T07:45:34.000Z"
         },
         {
-          "title": "އަހަރުގެ މޮޅު އެތުލީޓުގެ އެވޯޑް އެލިސަންއާއި މަސާއިއަށް",
-          "link": "https://psmnews.mv/193526",
-          "publishedAt": "2026-11-30T17:47:59.000Z"
+          "title": "ވިސާ ދޫކުރުމުގެ ކޮންޓްރޯލް ގެއްލޭ ކަމެއް ސަރުކާރުން ނުކުރާނެ: ވަޒީރު އިޙްސާން",
+          "link": "https://psmnews.mv/193555",
+          "publishedAt": "2026-12-01T07:08:23.000Z"
         },
         {
-          "title": "ޖެހިޖެހިގެން 4 ވަނަ ފަހަރަށް ޑޭވިސް ކަޕްގެ ތަށި އިޓަލީއަށް",
-          "link": "https://psmnews.mv/193525",
-          "publishedAt": "2026-11-30T17:49:31.000Z"
+          "title": "ސުޕްރީމް ކޯޓުގެ ފަނޑިޔާރުކަމަށް ޢަލީ ސަމީރު އައްޔަންކުރައްވައިފި",
+          "link": "https://psmnews.mv/193553",
+          "publishedAt": "2026-12-01T06:13:11.000Z"
         },
         {
-          "title": "2400 އަށްވުރެ ގިނަ ފަތުރުވެރިނާއެކު ކްރޫޒްލައިނަރއެއް ރާއްޖެއަށް",
-          "link": "https://psmnews.mv/193524",
-          "publishedAt": "2026-11-30T18:22:18.000Z"
+          "title": "ޑޮލަރުން އަނބުރާ ދައްކާ ގެސްޓްހައުސް ފައިނޭންސިންގ ފެސިލިޓީގެ މުއްދަތު އިތުރުކޮށްފި",
+          "link": "https://psmnews.mv/193552",
+          "publishedAt": "2026-12-01T06:51:59.000Z"
         },
         {
-          "title": "އީރާނުގެ ބައެއް އެއާލައިންތައް ތުރުކީވިލާތުން ސަސްޕެންޑުކޮށްފި",
-          "link": "https://psmnews.mv/193523",
-          "publishedAt": "2026-11-30T17:29:58.000Z"
+          "title": "އަޙްމަދު މޫސާގެ މައްސަލަ ސުޕްރީމް ކޯޓުގައި އިސްތިއުނާފުކޮށް ޕާސްޕޯޓް ހިފަހައްޓަނީ",
+          "link": "https://psmnews.mv/193551",
+          "publishedAt": "2026-12-01T06:02:08.000Z"
         },
         {
-          "title": "ހައުސިން އެހީގެ ސްކީމަށް 24ގަޑިއިރުތެރޭގައި 556 އެޕްލިކޭޝަން",
-          "link": "https://psmnews.mv/193522",
-          "publishedAt": "2026-11-30T16:46:18.000Z"
+          "title": "2013ގެ ކެމިކަލް ހަމަލާ ދިން ސޫރިޔާގެ ކުރީގެ ޖެނެރަލް ލުބުނާނުން ހައްޔަރުކޮށްފި",
+          "link": "https://psmnews.mv/193550",
+          "publishedAt": "2026-12-01T06:07:08.000Z"
         },
         {
-          "title": "ވެޓް މާކެޓް ކޮމްޕްލެކްސްގެ މަސައްކަތް ވަޒީރު ބައްލަވާލައްވައިފި",
-          "link": "https://psmnews.mv/193521",
-          "publishedAt": "2026-11-30T16:31:17.000Z"
+          "title": "އިހުތިރާމް އަދާކުރުމުގެ މަޝްރޫއު ފަތުރުވެރިކަމުގެ ސިނާއަތަށް މުހިންމު",
+          "link": "https://psmnews.mv/193549",
+          "publishedAt": "2026-12-01T06:15:39.000Z"
         },
         {
-          "title": "ސާކޯޒީގެ ފަސް އަހަރުގެ ޖަލު ހުކުމް އިސްތިއުނާފީ ކޯޓުން ދަމަހައްޓައިފި",
-          "link": "https://psmnews.mv/193520",
-          "publishedAt": "2026-11-30T15:58:40.000Z"
+          "title": "ގައުމީ ފުރަތަމަ ބީޗް ހޭންޑު ބޯޅަ މުބާރާތް ކުޅުދުއްފުށީގައި ފަށައިފި",
+          "link": "https://psmnews.mv/193548",
+          "publishedAt": "2026-12-01T06:40:59.000Z"
         }
       ]
     },
@@ -69,8 +130,57 @@
         "homepage": "https://atolltimes.mv",
         "lang": "en-MV"
       },
-      "fetchedAt": "2026-11-30T18:56:29.346Z",
+      "fetchedAt": "2026-12-01T08:01:55.136Z",
       "items": [
+        {
+          "title": "State to withhold SeaLife owner's passport following acquittal",
+          "link": "https://atolltimes.mv/post/news/17841",
+          "summary": "The High Court on Monday upheld the Criminal Court's verdict, affirming his acquittal.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/11/30/86ab751f-5e4a-41e5-b323-a8642e6db548.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-01T06:26:28.000Z"
+        },
+        {
+          "title": "November pension payments to be completed Tuesday: Pension Office",
+          "link": "https://atolltimes.mv/post/news/17840",
+          "summary": "The Pension Office said all pension funds for November had been transferred to banks before the end of the month.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/01/57d37e30-2cc1-4c66-903e-3550274e2eb4.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-01T06:24:16.000Z"
+        },
+        {
+          "title": "Maldives to begin conducting post-mortem examinations in 2027",
+          "link": "https://atolltimes.mv/post/news/17839",
+          "summary": "The minister said the Maldives was also technically prepared to introduce the service, with doctors qualified to conduct post-mortem examinations.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/01/9dc8624d-b5a0-41f6-aa7f-5793be3e02f3.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-01T06:22:45.000Z"
+        },
+        {
+          "title": "Supreme Court Justice Ali Rasheed retires after nearly 20 years",
+          "link": "https://atolltimes.mv/post/news/17838",
+          "summary": "Rasheed presided over the five-judge Criminal Court bench that sentenced former President Abdulla Yameen Abdul Gayoom to imprisonment in 2019.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/01/e95da86b-f6a5-4370-bd8b-2c66842fd200.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-01T04:03:05.000Z"
+        },
+        {
+          "title": "Man remanded for 5 days following Ras Malé protest",
+          "link": "https://atolltimes.mv/post/news/17837",
+          "summary": "Mohamed Shamin, 41, of Ma. Virahu, was arrested on Sunday night and remanded in custody for five days.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/01/dd36b4cf-712d-4766-8c52-595f83bf10a1.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-01T04:01:56.000Z"
+        },
+        {
+          "title": "Maldives records highest annual number of HIV cases in 2026",
+          "link": "https://atolltimes.mv/post/news/17836",
+          "summary": "According to the HPA, 21 new HIV cases were reported between January and the end of November 2026.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/01/36ca7f2c-0e01-48ef-80e3-caa55a075b87.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-01T04:00:31.000Z"
+        },
+        {
+          "title": "PNC MPs call for dissolution of Malé City Council",
+          "link": "https://atolltimes.mv/post/news/17835",
+          "summary": "Musthafa Ibrahim said there was no need to establish city councils in islands serving as seats of government, including Malé.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/01/9085d84d-c24f-4eeb-a9ae-b8ce4fb08f6d.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-01T03:58:40.000Z"
+        },
         {
           "title": "PNC says council funding amendments aimed at preventing misuse",
           "link": "https://atolltimes.mv/post/news/17834",
@@ -91,55 +201,6 @@
           "summary": "The state filed 42 counts of fraud against him in 42 separate cases on 30 May 2021. The Criminal Court acquitted him of all charges on 9 April this year.",
           "image": "https://cdn.atolltimes.mv/media/s3/media/2026/11/30/86ab751f-5e4a-41e5-b323-a8642e6db548.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
           "publishedAt": "2026-11-30T09:50:45.000Z"
-        },
-        {
-          "title": "Govt proposes extending vehicle lifespan to 25 years",
-          "link": "https://atolltimes.mv/post/news/17831",
-          "summary": "The bill also proposes changes to the multiple vehicle ownership fee.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/11/30/ae5cf9a6-8ec7-4b4f-8708-1d01e5633ead.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-11-30T08:26:04.000Z"
-        },
-        {
-          "title": "Govt proposes limits on recurrent expenditure of local councils",
-          "link": "https://atolltimes.mv/post/news/17830",
-          "summary": "Under the bill, the Local Government Authority (LGA) would be responsible for monitoring councils' compliance with the expenditure limits.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/11/30/b2f631b7-8f9a-471f-ad20-2b98fb488a4b.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-11-30T06:48:02.000Z"
-        },
-        {
-          "title": "4 apply for vacant seat on Maldives media commission",
-          "link": "https://atolltimes.mv/post/news/17829",
-          "summary": "The vacancy arose following the resignation of Mohamed Farshath, who served as president of the commission, on 28 October.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/11/30/e740e2e3-02a8-49e5-a337-f6b33e0c4419.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-11-30T06:43:52.000Z"
-        },
-        {
-          "title": "MFDA warns of health risks from consuming electrolyte drinks",
-          "link": "https://atolltimes.mv/post/news/17828",
-          "summary": "In a statement, the MFDA said these beverages are commonly labelled and marketed as energy or hydration drinks.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/11/29/3300a5a0-1584-4f19-9f17-1009a6f35e9f.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-11-29T18:10:10.000Z"
-        },
-        {
-          "title": "Nearly 1 in 5 Maldivian youth not in education, employment: UN",
-          "link": "https://atolltimes.mv/post/news/17827",
-          "summary": "The report notes that despite the Maldives having a literacy rate of 98%, systemic barriers continue to limit opportunities for young people to progress.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/11/29/e46249c0-94b0-41cd-96e0-e8f65c91f9fc.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-11-29T18:08:12.000Z"
-        },
-        {
-          "title": "Ex-minister Ali Waheed returns to MDP National Council",
-          "link": "https://atolltimes.mv/post/news/17826",
-          "summary": "Five candidates contested the two National Council seats allocated to the constituency, with Ali Waheed receiving the highest number of votes.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/11/29/81efafc2-abb8-4018-94a9-467f9b1208f2.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-11-29T14:23:09.000Z"
-        },
-        {
-          "title": "Bangladeshi seriously injured in speedboat fire in Thimarafushi",
-          "link": "https://atolltimes.mv/post/news/17825",
-          "summary": "A resident of Thimarafushi said two foreign nationals were aboard the vessel when the fire broke out, with one sustaining serious injuries.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/11/29/d25506ed-4577-4399-b887-2663cafdd037.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-11-29T14:21:14.000Z"
         }
       ]
     }
