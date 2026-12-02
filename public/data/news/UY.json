@@ -8,96 +8,76 @@
         "homepage": "https://www.elobservador.com.uy",
         "lang": "es-UY"
       },
-      "fetchedAt": "2026-12-02T08:00:26.221Z",
+      "fetchedAt": "2026-12-02T19:48:06.110Z",
       "items": [
         {
-          "title": "Caso República Ganadera: Fiscalía pidió imputación con prisión preventiva de Jasidakis, Mussio y hermanas Fynn",
-          "link": "https://www.elobservador.com.uy/nacional/caso-republica-ganadera-fiscalia-pidio-imputacion-prision-preventiva-jasidakis-mussio-y-hermanas-fynn-n6065707",
-          "summary": "La Fiscalía pidió la imputación de los exsocios por delitos de apropiación indebida, estafa y lavado de activos",
+          "title": "Detuvieron al hermano del exintendente de Cerro Largo por irregularidades denunciadas por la actual administración",
+          "link": "https://www.elobservador.com.uy/nacional/detuvieron-al-hermano-del-exintendente-cerro-largo-irregularidades-denunciadas-la-actual-administracion-n6065920",
+          "summary": "Mauricio Yurramendi pasó la noche en la jefatura y declara ante Fiscalía este miércoles; la investigación surge de la auditoría encargada por Christian Morel, actual jefe comunal",
+          "image": "https://media.elobservador.com.uy/p/ff0ae28d47d3cee74f530f6776452276/adjuntos/362/imagenes/100/791/0100791442/1200x675/smart/mauricio-yurramendi.jpg",
+          "publishedAt": "2026-12-02T16:37:00.000Z"
+        },
+        {
+          "title": "Aventura Shopping: así fue la apertura del shopping más grande de Uruguay, construido en tiempo récord",
+          "link": "https://www.elobservador.com.uy/cafe-y-negocios/aventura-shopping-asi-fue-la-apertura-del-shopping-mas-grande-uruguay-construido-tiempo-record-n6065826",
+          "summary": "En solo 16 meses se materializó el centro comercial concebido por Grupo Novick y Estudio Lecueder, el primer paso de un proyecto comercial y residencial que demandará una inversión de US$ 200 millones.",
+          "image": "https://media.elobservador.com.uy/p/9a2272a4f2e058377f949d48bd4fec1f/adjuntos/362/imagenes/100/791/0100791293/1200x675/smart/img_5863.jpeg",
+          "publishedAt": "2026-12-02T08:00:00.000Z"
+        },
+        {
+          "title": "Ciclón bomba se formará frente a Uruguay y tendrá una intensificación explosiva: Metsul prevé rachas de hasta 100 km/h en la costa",
+          "link": "https://www.elobservador.com.uy/nacional/ciclon-bomba-se-formara-frente-uruguay-y-tendra-una-intensificacion-explosiva-metsul-preve-rachas-100-kmh-la-costa-n6065854",
+          "summary": "El fenómeno será uno de los de más rápida intensificación de los últimos años en la región, según Metsul",
+          "image": "https://media.elobservador.com.uy/p/40806f1ebf9be026df79397b5089bb4c/adjuntos/362/imagenes/100/791/0100791338/1200x675/smart/image.png",
+          "publishedAt": "2026-12-02T11:17:00.000Z"
+        },
+        {
+          "title": "\"Se hizo el carpincho rengo\": Da Silva contó cómo siguió al auto de Bergara a 150 km/h por Ruta 5 y cuestionó su \"doble vara\" con los radares",
+          "link": "https://www.elobservador.com.uy/nacional/se-hizo-el-carpincho-rengo-da-silva-conto-como-siguio-al-auto-bergara-150-kmh-ruta-5-y-cuestiono-su-doble-vara-los-radares-n6065885",
+          "summary": "El senador nacionalista contó que siguió al vehículo oficial desde Canelones hasta Montevideo, increpó al chofer del intendente y admitió que también excedió la velocidad permitida",
+          "image": "https://media.elobservador.com.uy/p/42d35bf3acb47c1618e79fea2f33ed56/adjuntos/362/imagenes/100/791/0100791397/1200x675/smart/bergaradasilva.png",
+          "publishedAt": "2026-12-02T14:06:00.000Z"
+        },
+        {
+          "title": "Tribunal de Apelaciones revocó el fallo contra el programa de Ignacio Álvarez por el informe sobre un hogar del INAU",
+          "link": "https://www.elobservador.com.uy/nacional/revocaron-el-fallo-contra-el-programa-ignacio-alvarez-el-informe-un-hogar-del-inau-n6065912",
+          "summary": "La sentencia de segunda instancia dejó sin efecto la decisión de la jueza Andrea La Paz Camacho, desestimando la acción de amparo resuelta por ella tras la denuncia del hogar Tulipanes del Inau por un informe del…",
+          "image": "https://media.elobservador.com.uy/p/6c91f9fc61fb4bb0f9268b108520b008/adjuntos/362/imagenes/100/703/0100703506/1200x675/smart/ignacio-alvarez.jpg",
+          "publishedAt": "2026-12-02T19:26:00.000Z"
+        },
+        {
+          "title": "Spotify Wrapped 2026: los artistas y las canciones más escuchadas por los uruguayos en la plataforma",
+          "link": "https://www.elobservador.com.uy/cultura-y-espectaculos/spotify-wrapped-2026-los-artistas-y-las-canciones-mas-escuchadas-los-uruguayos-la-plataforma-n6065930",
+          "summary": "La plataforma de streaming musical reveló la lista de artistas, canciones y podcasts más escuchados en Uruguay durante el 2026",
+          "image": "https://media.elobservador.com.uy/p/42b2d254cc5cbc70e36b790da58974f4/adjuntos/362/imagenes/100/718/0100718992/1200x675/smart/afp__20260209__96me222__v6__midres__applemusicsuperbowllxhalftimeshow.jpg",
+          "publishedAt": "2026-12-02T17:38:29.000Z"
+        },
+        {
+          "title": "Diputados aprobó iniciativa que permite a padres ausentarse del trabajo para asistir a actividades educativas de sus hijos",
+          "link": "https://www.elobservador.com.uy/nacional/diputados-aprobo-iniciativa-que-permite-padres-faltar-al-trabajo-asistir-actividades-educativas-sus-hijos-n6065921",
+          "summary": "La ley contempla que los padres puedan ausentarse hasta por ocho horas anuales al trabajo, que serán fraccionables en un máximo de cuatro horas por jornada, sin pérdida salarial",
+          "publishedAt": "2026-12-02T16:49:00.000Z"
+        },
+        {
+          "title": "El pedido de imputación para los socios de República Ganadera: empresas satélite, sobreprecios de hasta 25% y el desvío de millones de dólares",
+          "link": "https://www.elobservador.com.uy/nacional/el-pedido-imputacion-los-socios-republica-ganadera-empresas-satelite-sobreprecios-25-y-el-desvio-millones-dolares-n6065822",
+          "summary": "La Fiscalía solicitó la imputación de los fundadores Nicolás Jasidakis y Mauro Mussio, junto a las hermanas María Elina y María del Carmen Fynn, por asociación para delinquir, estafa, apropiación indebida y lavado de…",
           "image": "https://media.elobservador.com.uy/p/b5fcab824e144aaf784ff9ab3ec7d034/adjuntos/362/imagenes/100/701/0100701281/1200x675/smart/mauro-mussio-y-nicolas-jasidakis-fiscalia.jpeg",
-          "publishedAt": "2026-12-01T18:16:00.000Z",
-          "titleEn": "Republic of Ganadera case: Prosecutor's office asked for imprisonment of Jasidakis, Mussio and Fynn sisters",
-          "summaryEn": "The prosecutor's office called for the ex-partners to be charged with misconduct, fraud and laundering of assets."
+          "publishedAt": "2026-12-02T08:00:00.000Z"
         },
         {
-          "title": "Cuatro integrantes de la barra de Peñarol fueron imputados por violencia previo al clásico ante Nacional de agosto en el Campeón del Siglo",
-          "link": "https://www.elobservador.com.uy/futbol/cuatro-integrantes-la-barra-penarol-fueron-imputados-violencia-previo-al-clasico-nacional-agosto-el-campeon-del-siglo-n6065810",
-          "summary": "El trabajo de inteligencia de la policía aportó los elementos que la Justicia utiliza como pruebas",
-          "image": "https://media.elobservador.com.uy/p/7c0883aa60b50876a52733874dca0ffd/adjuntos/362/imagenes/100/767/0100767699/1200x675/smart/la-hinchada-penarol-la-previa-del-clasico-contra-nacional-20260830.jpeg",
-          "publishedAt": "2026-12-01T22:57:00.000Z",
-          "titleEn": "Four members of the Peñarol bar were charged with pre-classic violence before National of August in the Champion of the Century",
-          "summaryEn": "The police intelligence work provided the elements that the Justice uses as evidence"
+          "title": "Primaria revisó el reajuste de cargos tras reclamo de maestros: \"De los 22 casos, en la mitad se recuperó\"",
+          "link": "https://www.elobservador.com.uy/nacional/primaria-reviso-el-reajuste-cargos-docentes-reclamos-los-maestros-de-los-22-casos-la-mitad-se-recupero-n6065927",
+          "summary": "Ante una caída \"dramática\" de la matrícula —que las autoridades pronostican que pasará de 310.000 a 233.000 niños al final del período—, Primaria propuso a la FUM-TEP conformar un grupo de trabajo para \"estudiar\" el…",
+          "image": "https://media.elobservador.com.uy/p/15fecd753e17aeb0cb633083003a2e1d/adjuntos/362/imagenes/100/787/0100787956/1200x675/smart/utiles-escolares-utiles-geometria-escuela-publica-alumnos-escolares-educacion-publica.jpg",
+          "publishedAt": "2026-12-02T18:10:00.000Z"
         },
         {
-          "title": "Hallazgo en la Biblioteca Nacional: del folleto de la piedra fundacional hasta libros del siglo XVI, encontraron ejemplares sin catalogar en el tercer piso y comienza su recuperación",
-          "link": "https://www.elobservador.com.uy/cultura-y-espectaculos/hallazgo-la-biblioteca-nacional-del-folleto-la-piedra-fundacional-libros-del-siglo-xvi-encontraron-ejemplares-catalogar-el-tercer-piso-y-comienza-su-recuperacion-n6065799",
-          "summary": "La Biblioteca Nacional de Uruguay recupera materiales del depósito de su tercer piso, donde estiman que hay alrededor de 100.000 volúmenes y muchos de ellos sin catalogar, con el objetivo de volver a ponerlos a…",
-          "image": "https://media.elobservador.com.uy/p/eb99ee281a050be3811b45a34794f96c/adjuntos/362/imagenes/100/791/0100791222/1200x675/smart/de-puno-y-letra.jpg",
-          "publishedAt": "2026-12-01T20:36:00.000Z",
-          "titleEn": "Finding in the National Library: From the foundation stone booklet to 16th century books, uncataloged copies were found on the third floor and their recovery begins",
-          "summaryEn": "The National Library of Uruguay retrieves materials from its third-floor warehouse, where it estimates there are around 100,000 volumes and many of them uncataloged, with the aim of putting them back to..."
-        },
-        {
-          "title": "El Ministerio de Educación y Cultura intervino a Cerro luego de las denuncias de supuestas irregularidades presentadas por un grupo de socios",
-          "link": "https://www.elobservador.com.uy/futbol/el-ministerio-educacion-y-cultura-intervino-cerro-luego-las-denuncias-supuestas-irregularidades-presentadas-un-grupo-socios-n6065800",
-          "summary": "El interventor, que acompañará a la directiva, tendrá hasta seis meses para redactar un nuevo estatuto, regularizar el padrón social del club y convocar a elecciones",
-          "publishedAt": "2026-12-01T20:06:00.000Z",
-          "titleEn": "The Ministry of Education and Culture intervened in Cerro after allegations of alleged irregularities filed by a group of partners",
-          "summaryEn": "The participant, who will accompany the directive, will have up to six months to draft a new charter, regularize the club's social pattern and call elections."
-        },
-        {
-          "title": "Valeria Ripoll agradeció el apoyo tras denunciar violencia de género: \"Romper el silencio es fundamental\"",
-          "link": "https://www.elobservador.com.uy/nacional/valeria-ripoll-agradecio-el-apoyo-denunciar-violencia-genero-romper-el-silencio-es-fundamental-n6065814",
-          "summary": "La dirigente blanca destacó los mensajes de solidaridad recibidos desde distintos ámbitos y llamó a otras mujeres a pedir ayuda sin miedo",
-          "image": "https://media.elobservador.com.uy/p/6eca7e4fc9c0a1e410d39c631a2e28e0/adjuntos/362/imagenes/100/777/0100777752/1200x675/smart/valeria-ripoll-todo-un-tema.jpg",
-          "publishedAt": "2026-12-01T22:42:00.000Z",
-          "titleEn": "Valeria Ripoll thanked the support after denouncing gender-based violence: \"Breaking the silence is fundamental\"",
-          "summaryEn": "The white leader highlighted the messages of solidarity received from different areas and called on other women to ask for help without fear"
-        },
-        {
-          "title": "Accidente fatal en ruta 5: un hombre de 39 años murió tras despistar y chocar contra una columna",
-          "link": "https://www.elobservador.com.uy/nacional/accidente-fatal-ruta-5-un-hombre-39-anos-murio-chocar-contra-una-columna-n6065812",
-          "summary": "El automóvil despistó e impactó contra una columna en el kilómetro 134; su acompañante, un joven de 18 años, permanece internado en estado grave",
-          "image": "https://media.elobservador.com.uy/p/f153f1f975dfbd0945c50b16bd33e6be/adjuntos/362/imagenes/100/652/0100652498/1200x675/3582x1881:3602x1901/20250716-policia-caminera.jpg",
-          "publishedAt": "2026-12-01T22:28:00.000Z",
-          "titleEn": "Fatal road accident 5: 39-year-old man killed after derailing and colliding with a spine",
-          "summaryEn": "The car derailed and hit a column at kilometer 134; his companion, an 18-year-old, remains in critical condition"
-        },
-        {
-          "title": "Murió Warren Buffett a los 96 años: la vida austera del hombre que construyó un imperio de un billón de dólares",
-          "link": "https://www.elobservador.com.uy/mundo/murio-el-legendario-inversionista-estadounidense-warren-buffet-los-96-anos-n6065823",
-          "summary": "Buffett \"falleció pacíficamente hoy\", dijo Berkshire en un comunicado. Su fortuna personal alcanzaba 157.500 millones de dólares. A lo largo de más de 50 años, convirtió una pequeña empresa textil en un conglomerado…",
-          "image": "https://media.elobservador.com.uy/p/a98ce731b78eb3f41a3828bf5d86727a/adjuntos/367/imagenes/100/625/0100625852/1200x675/smart/warren-buffett-afpjpg.jpg",
-          "publishedAt": "2026-12-01T23:33:00.000Z",
-          "titleEn": "Warren Buffett died at the age of 96, the austere life of the man who built a billion-dollar empire.",
-          "summaryEn": "Buffett \"passed away peacefully today\", Berkshire said in a statement. His personal fortune amounted to $157.5 billion. Over the course of more than 50 years, he turned a small textile company into a conglomerate..."
-        },
-        {
-          "title": "Barrera y Rey coinciden en la orientación: el \"sudor de la frente\" que ha faltado es el del Estado",
-          "link": "https://www.elobservador.com.uy/opinion/barrera-y-rey-coinciden-la-orientacion-el-sudor-la-frente-que-ha-faltado-es-el-del-estado-n6065786",
-          "summary": "La reforma del Código del Proceso Penal es una buena oportunidad para que la cárcel deje de ser un depósito de personas y cumpla un fin real de reinserción social. Compartimos el diagnóstico de fondo: la seguridad se…",
-          "image": "https://media.elobservador.com.uy/p/d0609c188244fe17c807cd9312862261/adjuntos/362/imagenes/100/746/0100746008/1200x675/smart/carcel-santiago-vazquez-comcar-modulos-1-al-3.jpg",
-          "publishedAt": "2026-12-01T17:50:00.000Z",
-          "titleEn": "Barrera and Rey agree on the orientation: the \"sweat on the forehead\" that has been missing is that of the State",
-          "summaryEn": "The reform of the Code of Criminal Procedure is a good opportunity for the prison to stop being a people's depository and fulfill a real purpose of social reintegration. We share the underlying diagnosis: security is..."
-        },
-        {
-          "title": "Piden la expulsión de niños de escuelas públicas: \"Es la fractura de un pacto social\"",
-          "link": "https://www.elobservador.com.uy/nacional/piden-la-expulsion-ninos-escuelas-publicas-es-la-fractura-un-pacto-social-n6065678",
-          "summary": "La presión de las familias para apartar a alumnos con problemas de conducta preocupa a Primaria, mientras un estudio revela los beneficios de educarse en la diversidad",
-          "image": "https://media.elobservador.com.uy/p/ccd817cddf35eef056c24a46237a020e/adjuntos/362/imagenes/100/613/0100613849/1200x675/smart/whatsapp-image-2025-03-28-at-73647-pmjpeg.jpeg",
-          "publishedAt": "2026-12-01T08:00:00.000Z",
-          "titleEn": "They call for the expulsion of children from public schools: \"It's the breaking of a social pact\"",
-          "summaryEn": "Pressure from families to turn away students with behavioural problems worries Primary, while a study reveals the benefits of being educated in diversity"
-        },
-        {
-          "title": "Lula elige a su vice para encabezar el nuevo Ministerio de Seguridad de Brasil: los desafíos que enfrentará Alckmin",
-          "link": "https://www.elobservador.com.uy/estados-unidos/america-latina/lula-elige-su-vice-encabezar-el-nuevo-ministerio-seguridad-brasil-los-desafios-que-enfrentara-alckmin-n6065789",
-          "summary": "La creación del Ministerio de Seguridad fue una de las promesas de campaña de Lula, frente a la \"mano dura\" que promovía su rival Flávio Bolsonaro. La inseguridad es una de las principales preocupaciones de los…",
-          "image": "https://media.elobservador.com.uy/p/c00a91fdf49e3612836683e9c505e661/adjuntos/367/imagenes/100/791/0100791213/alckmin-lula-afp.jpg",
-          "publishedAt": "2026-12-01T19:19:00.000Z",
-          "titleEn": "Lula chooses his vice president to head the new Brazilian Ministry of Security: the challenges Alckmin will face",
-          "summaryEn": "The creation of the Ministry of Security was one of Lula's campaign promises, against the \"hard hand\" promoting his rival Flávio Bolsonaro. Insecurity is one of the main concerns of the..."
+          "title": "Nuevo sistema de DGI para pagar el IVA: cómo funciona la alerta para evitar errores y a quiénes alcanza",
+          "link": "https://www.elobservador.com.uy/economia-y-empresas/nuevo-sistema-dgi-pagar-el-iva-como-funciona-la-alerta-evitar-errores-y-quienes-alcanza-n6065929",
+          "summary": "Desde el 4 de diciembre la DGI habilita un asistente conectado a la factura electrónica para calcular el IVA mensual y alertar inconsistencias previas",
+          "image": "https://media.elobservador.com.uy/p/6e1af93509eff1fe3a2dcc47ae00dce6/adjuntos/362/imagenes/100/729/0100729427/1200x675/smart/dgi-y-bps.png",
+          "publishedAt": "2026-12-02T17:51:00.000Z"
         }
       ]
     },
@@ -108,87 +88,67 @@
         "homepage": "https://ladiaria.com.uy",
         "lang": "es-UY"
       },
-      "fetchedAt": "2026-12-02T08:00:26.415Z",
+      "fetchedAt": "2026-12-02T19:48:06.077Z",
       "items": [
         {
-          "title": "“Definitivamente soy un cocinero con la raigambre culinaria argentina, pero formado en el mundo”",
-          "link": "https://ladiaria.com.uy/cotidiana/articulo/2026/12/definitivamente-soy-un-cocinero-con-la-raigambre-culinaria-argentina-pero-formado-en-el-mundo/",
-          "summary": "Javier Rodríguez, chef de El Papagayo, el restaurante más estrecho y con más reputación de Córdoba, que el viernes acerca su cocina a La Huella. No hay papagayos en Santiago del Estero, provincia de origen de Javier…",
-          "publishedAt": "2026-12-02T03:17:07.000Z",
-          "titleEn": "⁇ I'm definitely a cook with Argentine culinary roots, but trained in the world ⁇",
-          "summaryEn": "Javier Rodríguez, chef of El Papagayo, the narrowest and most reputable restaurant in Córdoba, who on Friday brings his kitchen closer to La Huella. There are no parrots in Santiago del Estero, province of Javier's origin..."
+          "title": "Foro Empresarial Mercosur-UE: Lubetkin llamó al sector privado a “apropiarse” del acuerdo comercial y “darle vida”",
+          "link": "https://ladiaria.com.uy/politica/articulo/2026/12/foro-empresarial-mercosur-ue-lubetkin-llamo-al-sector-privado-a-apropiarse-del-acuerdo-comercial-y-darle-vida/",
+          "summary": "“Estamos listos para trabajar con nuestros amigos del Mercosur para construir asociaciones económicas más fuertes y cadenas de suministro resilientes”, afirmó el comisario de Comercio y Seguridad Económica de la UE. Hace…",
+          "publishedAt": "2026-12-02T19:27:57.000Z"
         },
         {
-          "title": "El fracaso internacional que hizo de Bukele un héroe popular en Haití",
-          "link": "https://ladiaria.com.uy/mundo/articulo/2026/12/el-fracaso-internacional-que-hizo-de-bukele-un-heroe-popular-en-haiti/",
-          "summary": "Tras años de violencia de las pandillas y de intervenciones extranjeras fallidas, el despliegue de más de 2.000 soldados salvadoreños fue celebrado en las calles de Haití; el cineasta Arnold Antonin explica este…",
-          "publishedAt": "2026-12-02T03:17:03.000Z",
-          "titleEn": "The international failure that made Bukele a popular hero in Haiti",
-          "summaryEn": "After years of gang violence and failed foreign interventions, the deployment of more than 2,000 Salvadoran soldiers was celebrated in the streets of Haiti; filmmaker Arnold Antonin explains this..."
+          "title": "Juan Pandolfo reflexiona sobre los temas que marcarán la agenda de Paysandú en 2027",
+          "link": "https://ladiaria.com.uy/paysandu/articulo/2026/12/juan-pandolfo-reflexiona-sobre-los-temas-que-marcaran-la-agenda-de-paysandu-en-2027/",
+          "summary": "Según el asesor técnico y consultor empresarial, la agenda 2027 del departamento se basa en tres pilares: transición energética, innovación y cómo aprovechar los cambios productivos. En diálogo con la diaria, Juan José…",
+          "publishedAt": "2026-12-02T19:03:06.000Z"
         },
         {
-          "title": "Un adiós con sonrisa",
-          "link": "https://ladiaria.com.uy/articulo/2026/12/un-adios-con-sonrisa/",
-          "summary": "Tal como lo había anunciado Danubio, Sebastián Papelito Fernández se despidió del fútbol profesional en el partido del lunes ante Juventud de Las Piedras por la Copa Uruguay. El delantero de 41 años, que comenzó su…",
-          "publishedAt": "2026-12-02T03:17:01.000Z",
-          "titleEn": "A goodbye with a smile",
-          "summaryEn": "As announced by Danubio, Sebastián Papelito Fernández said goodbye to professional football in the Monday match against Juventus de Las Piedras for the Uruguay Cup. The 41-year-old forward, who started his..."
+          "title": "La Fiesta del Cordero llega a Colonia Lavalleja para rescatar las tradiciones rurales y fortalecer el encuentro familiar",
+          "link": "https://ladiaria.com.uy/salto/articulo/2026/12/la-fiesta-del-cordero-llega-a-colonia-lavalleja-para-rescatar-las-tradiciones-rurales-y-fortalecer-el-encuentro-familiar/",
+          "summary": "Se busca reunir a pobladores rurales y visitantes en una jornada de tradiciones camperas. Se destacó el valor de estos encuentros para generar arraigo y movimiento económico en el interior profundo de Salto. Colonia…",
+          "publishedAt": "2026-12-02T18:43:03.000Z"
         },
         {
-          "title": "Dirigentes del Partido Nacional reclaman que se le dé una cuarta oportunidad a Lorena Roqueta",
-          "link": "https://ladiaria.com.uy/humor/articulo/2026/12/dirigentes-del-partido-nacional-reclaman-que-se-le-de-una-cuarta-oportunidad-a-lorena-roqueta/",
-          "summary": "Los nacionalistas quieren que el caso de la representante electa por los trabajadores en el directorio del BPS sea tomado “en su contexto” y no se la juzgue “como al resto de los pichis” Desde el Partido Nacional siguen…",
-          "publishedAt": "2026-12-02T03:17:01.000Z",
-          "titleEn": "National Party leaders demand that Lorena Roqueta be given a fourth chance",
-          "summaryEn": "The nationalists want the case of the representative elected by the workers in the BPS board to be taken  ⁇ in context ⁇  and not judged  ⁇ like the rest of the pits ⁇  Since the National Party continues..."
+          "title": "Diversidad en la cultura: menos varones y más justicia",
+          "link": "https://ladiaria.com.uy/opinion/articulo/2026/12/diversidad-en-la-cultura-menos-varones-y-mas-justicia/",
+          "summary": "Es necesario, urgente y justo que Uruguay asegure por ley un 30% mínimo obligatorio de presencia artística de mujeres y disidencias en todos los escenarios financiados por el Estado. Vivimos en un mundo globalizado, con…",
+          "publishedAt": "2026-12-02T18:05:33.000Z"
         },
         {
-          "title": "Presidencia de la República abrió un llamado para ministros que quieran cometer actos cuestionables o errores innecesarios",
-          "link": "https://ladiaria.com.uy/humor/articulo/2026/12/presidencia-de-la-republica-abrio-un-llamado-para-ministros-que-quieran-cometer-actos-cuestionables-o-errores-innecesarios/",
-          "summary": "“Estoy loco de la vida con mis ministros”, aseguró Yamandú Orsi el lunes cuando se le consultó si seguía respaldando a la ministra de Salud Pública, Cristina Lustemberg, cuyas explicaciones durante la interpelación a la…",
-          "publishedAt": "2026-12-02T03:17:01.000Z",
-          "titleEn": "The Presidency of the Republic has launched an appeal to ministers who want to commit questionable acts or unnecessary mistakes",
-          "summaryEn": "⁇ I am crazy about life with my ministers ⁇ , Yamandu Orsi said on Monday when asked if he was still supporting the Minister of Public Health, Cristina Lustemberg, whose explanations during the interrogation of the..."
+          "title": "El gobierno reglamentó una rebaja del 50% para determinadas multas de tránsito",
+          "link": "https://ladiaria.com.uy/politica/articulo/2026/12/el-gobierno-reglamento-una-rebaja-del-50-para-determinadas-multas-de-transito/",
+          "summary": "La reducción se aplicará a las infracciones que sean abonadas al contado antes del vencimiento de la primera cuota de la patente de rodados del año siguiente, y el pago será considerado como aceptación de la infracción.…",
+          "publishedAt": "2026-12-02T17:57:13.000Z"
         },
         {
-          "title": "Denuncian que el corpus doctrinario del narcoterrorismo incluye a Marx, Lenin y Gramsci",
-          "link": "https://ladiaria.com.uy/humor/articulo/2026/12/denuncian-que-el-corpus-doctrinario-del-narcoterrorismo-incluye-a-marx-lenin-y-gramsci/",
-          "summary": "La oposición se está mostrando alineada con Donald Trump y su “guerra contra el narcoterrorismo”, que incluyó medidas como la propuesta de aplicar el Tratado Interamericano de Asistencia Recíproca. Con respecto a este…",
-          "publishedAt": "2026-12-02T03:17:01.000Z",
-          "titleEn": "They denounce that the doctrinal corpus of narco-terrorism includes Marx, Lenin and Gramsci",
-          "summaryEn": "The opposition is aligning with Donald Trump and his \"war on narco-terrorism\", which included measures such as the proposal to implement the Inter-American Treaty on Mutual Assistance. As for this..."
+          "title": "Los antecedentes del año entre Liverpool y Peñarol",
+          "link": "https://ladiaria.com.uy/deporte/articulo/2026/12/los-antecedentes-del-ano-entre-liverpool-y-penarol/",
+          "summary": "Jugaron tres encuentros en 2026 con dos triunfos negriazules y uno del carbonero; en todos hubo expulsados en el primer tiempo. Las finales entre Liverpool y Peñarol tienen su guía pronta. Entre jueves y domingo se…",
+          "publishedAt": "2026-12-02T17:10:39.000Z"
         },
         {
-          "title": "Camino empinado a la cumbre",
-          "link": "https://ladiaria.com.uy/articulo/2026/12/camino-empinado-a-la-cumbre/",
-          "summary": "Buenos días. Les comentamos algunas noticias que pueden leer hoy en la diaria. Montevideo se prepara para ser sede de la 69ª Cumbre de Jefes de Estado del Mercosur y Estados Asociados, en un contexto regional marc...…",
-          "publishedAt": "2026-12-02T03:17:00.000Z",
-          "titleEn": "Steep Path to the Top",
-          "summaryEn": "Good morning to you. We're talking about some news you can read today in the paper. Montevideo is preparing to host the 69th Summit of Heads of State of the Mercosur and Associated States, in a regional context."
+          "title": "La Suprema Corte confirmó que el BPS debe pagar créditos laborales posconcursales a grupo de extrabajadores de Casa de Galicia",
+          "link": "https://ladiaria.com.uy/salud/articulo/2026/12/la-suprema-corte-confirmo-que-el-bps-debe-pagar-creditos-laborales-posconcursales-a-grupo-de-extrabajadores-de-casa-de-galicia/",
+          "summary": "Por mayoría, desestimó un recurso del organismo y ratificó que el Fondo de Garantía de Créditos Laborales también comprende las deudas generadas después de la declaración del concurso de la mutualista. La Suprema Corte…",
+          "publishedAt": "2026-12-02T16:21:26.000Z"
         },
         {
-          "title": "El problema de la representación de los trabajadores en un mundo del trabajo diversificado",
-          "link": "https://ladiaria.com.uy/opinion/articulo/2026/12/el-problema-de-la-representacion-de-los-trabajadores-en-un-mundo-del-trabajo-diversificado/",
-          "summary": "El resultado de la elección de representantes de trabajadores y trabajadoras para el Directorio del Banco de Previsión Social (BPS) puso en juego una serie de interpretaciones sobre el revés de la candidatura sindical; a…",
-          "publishedAt": "2026-12-02T03:16:07.000Z",
-          "titleEn": "The problem of workers' representation in a diverse world of work",
-          "summaryEn": "The result of the election of workers' representatives to the Board of Directors of the Bank for Social Security (BPS) put at stake a number of interpretations on the reversal of the trade union candidacy; a..."
+          "title": "Eduardo Bottinelli sobre el gobierno: “Está en una fase de estabilización habiendo pasado el peor momento”",
+          "link": "https://ladiaria.com.uy/politica/articulo/2026/12/eduardo-bottinelli-sobre-el-gobierno-esta-en-una-fase-de-estabilizacion-habiendo-pasado-el-peor-momento/",
+          "summary": "El director de Factum afirmó que en los últimos meses el oficialismo logró “tomar control de la agenda” y ordenarse, pero que “lo perdió” debido a la centralidad que adquirió la interpelación a Lustemberg. En entrevista…",
+          "publishedAt": "2026-12-02T16:19:20.000Z"
         },
         {
-          "title": "¿Quién paga el precio de la gobernabilidad en Brasil?",
-          "link": "https://ladiaria.com.uy/mundo/articulo/2026/12/quien-paga-el-precio-de-la-gobernabilidad-en-brasil/",
-          "summary": "Ante el peso de la bancada ruralista en el Congreso, la movilización indígena y el apoyo de la sociedad son decisivos para que avancen las demarcaciones y los pueblos originarios tengan la posesión plena de sus…",
-          "publishedAt": "2026-12-02T03:16:06.000Z",
-          "titleEn": "Who pays the price for governance in Brazil?",
-          "summaryEn": "Given the weight of the ruralist banking in Congress, indigenous mobilisation and the support of society are decisive for advancing demarcation and for the indigenous peoples to have full possession of their..."
+          "title": "Área protegida de Casupá será menor a la prevista inicialmente, y Fratti asegura que “prácticamente no hay afectación” productiva",
+          "link": "https://ladiaria.com.uy/politica/articulo/2026/12/area-protegida-de-casupa-sera-menor-a-la-prevista-inicialmente-y-fratti-asegura-que-practicamente-no-hay-afectacion-productiva/",
+          "summary": "El ministro de Ambiente, Edgardo Ortuño, dijo que habrá una extensión de la zona que se incorporará al Sistema Nacional de Áreas Protegidas y que se está “ajustando su dimensión en un tercio” El Ministerio de Ambiente…",
+          "publishedAt": "2026-12-02T15:41:49.000Z"
         },
         {
-          "title": "Diputados aprobó financiamiento para Inale con descontento de Fratti, INAC y gremiales cárnicas",
-          "link": "https://ladiaria.com.uy/politica/articulo/2026/12/diputados-aprobo-financiamiento-para-inale-con-descontento-de-fratti-inac-y-gremiales-carnicas/",
-          "summary": "La propuesta implica la reasignación tributaria de 25% en impuesto que grava exportación de lácteos y que recibía en su totalidad el LATU; también se otorgarán 21,5 millones de pesos provenientes del INAC. El Poder…",
-          "publishedAt": "2026-12-02T01:24:32.000Z",
-          "titleEn": "Deputies approved financing for Inale with discontent from Fratti, INAC and meat guilds",
-          "summaryEn": "The proposal involves a 25% tax rebalancing on milk exports, which was received in full by the LATU; 21.5 million pesos from the INAC will also be granted. The Power..."
+          "title": "Otra más para la colección: Deportivo Táchira campeón de la Copa de Venezuela con muchos uruguayos",
+          "link": "https://ladiaria.com.uy/deporte/articulo/2026/12/otra-mas-para-la-coleccion-deportivo-tachira-campeon-de-la-copa-de-venezuela-con-muchos-uruguayos/",
+          "summary": "Fue la segunda copa en tres días para el equipo de Álvaro Recoba, que volvió a coronarse en el certamen después de 44 años; a partir del sábado jugará las finales de temporada. El cierre de año viene siendo espectacular…",
+          "publishedAt": "2026-12-02T14:51:13.000Z"
         }
       ]
     },
@@ -199,79 +159,63 @@
         "homepage": "https://www.montevideo.com.uy",
         "lang": "es-UY"
       },
-      "fetchedAt": "2026-12-02T08:00:27.129Z",
+      "fetchedAt": "2026-12-02T19:48:06.727Z",
       "items": [
         {
-          "title": "Testigos afirman que vecina inició quema, se le fue de control y un comercio perdió todo",
-          "link": "https://www.montevideo.com.uy/auc.aspx?984158",
-          "summary": "Las llamas consumieron la madera almacenada en el galpón de Newton y camino Edison. Una mujer fue trasladada por una “crisis nerviosa”. Las llamas consumieron la madera almacenada en el galpón de Newton y camino Edison.…",
-          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202612/_W620/981370.jpeg",
-          "publishedAt": "2026-12-01T21:26:00.000Z",
-          "titleEn": "Witnesses say a neighbor started a fire, went out of control and a business lost everything.",
-          "summaryEn": "The flames consumed the wood stored in Newton's shed and Edison Road. A woman was moved by a nervous breakdown. The flames consumed the wood stored in the shed at Newton and Edison Road."
+          "title": "Lubetkin prevé un ahorro de casi US$ 100 millones en aranceles por el acuerdo con la UE",
+          "link": "https://www.montevideo.com.uy/auc.aspx?984267",
+          "summary": "El canciller destacó que el comercio de Uruguay con Europa creció 12% y confió en que el Parlamento Europeo ratifique el tratado. El canciller destacó que el comercio de Uruguay con Europa creció 12% y confió en que el…",
+          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202509/_W620/931767.jpg",
+          "publishedAt": "2026-12-02T19:18:00.000Z"
         },
         {
-          "title": "De un estado de WhatsApp al conflicto de Adeom: la polémica por 44 contratos en Lavalleja",
-          "link": "https://www.montevideo.com.uy/auc.aspx?984148",
-          "summary": "El edil Enzo Lima pidió saber qué criterios usó la comuna para resolver las no renovaciones y qué rol tuvo Hacienda. El edil Enzo Lima pidió saber qué criterios usó la comuna para resolver las no renovaciones y qué rol…",
-          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202612/_W620/981357.jpg",
-          "publishedAt": "2026-12-01T20:28:00.000Z",
-          "titleEn": "From a WhatsApp status to the Adeom conflict: the controversy over 44 contracts in Lavalleja",
-          "summaryEn": "The mayor Enzo Lima asked to know what criteria the commune used to resolve the non-renewments and what role the Hacienda had. Mayor Enzo Lima asked what criteria the commune used to resolve non-renewals and what role..."
+          "title": "Inumet cesó alerta amarilla por vientos fuertes y persistentes emitida esta mañana",
+          "link": "https://www.montevideo.com.uy/auc.aspx?984212",
+          "summary": "La advertencia alcanzó a seis departamentos; para lo que resta del día se esperan precipitaciones escasas y rachas de hasta 70 km/h. La advertencia alcanzó a seis departamentos; para lo que resta del día se esperan…",
+          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202308/_W620/853255.jpg",
+          "publishedAt": "2026-12-02T13:54:00.000Z"
         },
         {
-          "title": "El MEC intervino Cerro por seis meses tras denuncia de socios: qué implica",
-          "link": "https://www.montevideo.com.uy/auc.aspx?984137",
-          "summary": "Juan Pablo Pío deberá acompañar la reforma del estatuto, que data de 1940, actualizar el padrón de socios y supervisar las elecciones. Juan Pablo Pío deberá acompañar la reforma del estatuto, que data de 1940, actualizar…",
-          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202605/_W620/957931.jpeg",
-          "publishedAt": "2026-12-01T19:20:00.000Z",
-          "summaryEn": "Juan Pablo Pío must accompany the reform of the statute, which dates back to 1940, update the partnership pattern and supervise the elections. Juan Pablo Pío must accompany the reform of the statute, which dates from 1940, update...",
-          "titleEn": "The MEC intervened Cerro for six months after a complaint from partners: what does it involve"
+          "title": "Cerro Largo: detuvieron a exjerarca y hermano del exintendente tras las denuncias de Morel",
+          "link": "https://www.montevideo.com.uy/auc.aspx?984208",
+          "summary": "Mauricio Yurramendi será conducido este miércoles a Fiscalía; el caso surgió de una auditoría que detectó presuntas irregularidades. Mauricio Yurramendi será conducido este miércoles a Fiscalía; el caso surgió de una…",
+          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202612/_W620/981403.jpg",
+          "publishedAt": "2026-12-02T13:25:00.000Z"
         },
         {
-          "title": "Brutal golpiza en Rocha: mujer trans mostró las heridas y pidió que los agresores “paguen”",
-          "link": "https://www.montevideo.com.uy/auc.aspx?984093",
-          "summary": "La víctima, de 31 años, iba en bicicleta cuando la embistieron con un auto; dijo reconocer entre los atacantes a un vecino al que denunció. La víctima, de 31 años, iba en bicicleta cuando la embistieron con un auto; dijo…",
-          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202612/_W620/981264.jpg",
-          "publishedAt": "2026-12-01T15:01:00.000Z",
-          "titleEn": "Brutal beating in Rocha: trans woman showed the wounds and asked the aggressors  ⁇ paguen ⁇",
-          "summaryEn": "The 31-year-old victim was cycling when she was hit by a car; she said she recognized among the attackers a neighbor she reported. The 31-year-old victim was riding her bicycle when she was hit by a car; she said..."
+          "title": "Da Silva acusó que auto de Bergara iba a 150 km/h y dijo: “Lo encaré en un semáforo”",
+          "link": "https://www.montevideo.com.uy/auc.aspx?984207",
+          "summary": "El nacionalista reclamó por la política de radares tras cruzarse con el intendente en la ruta 5. El nacionalista reclamó por la política de radares tras cruzarse con el intendente en la ruta 5.",
+          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202612/_W620/981401.jpg",
+          "publishedAt": "2026-12-02T13:14:00.000Z"
         },
         {
-          "title": "Ejecutaron de un disparo en la cabeza a un adolescente de 16 años que dormía con su madre",
-          "link": "https://www.montevideo.com.uy/auc.aspx?984087",
-          "summary": "La mujer relató que un hombre rompió la puerta, disparó al joven y huyó. La Policía halló seis casquillos calibre 9 milímetros en el lugar. La mujer relató que un hombre rompió la puerta, disparó al joven y huyó. La…",
-          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202612/_W620/981256.jpg",
-          "publishedAt": "2026-12-01T14:21:00.000Z",
-          "titleEn": "A 16-year-old boy who was sleeping with his mother was shot in the head.",
-          "summaryEn": "The woman reported that a man broke the door, shot the young man and fled. Police found six 9-millimeter helmets at the scene. The woman reported that a man broke the door, shot the young man and fled. The..."
+          "title": "Embarazadas de bajos recursos recibirán un kilo de carne por semana: los detalles del plan",
+          "link": "https://www.montevideo.com.uy/auc.aspx?984202",
+          "summary": "El piloto comenzará en el Cerro y llegará a 1.000 mujeres por año. La iniciativa costará US$ 2,56 millones y será financiada por el INAC. El piloto comenzará en el Cerro y llegará a 1.000 mujeres por año. La iniciativa…",
+          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202511/_W620/937355.jpeg",
+          "publishedAt": "2026-12-02T12:53:00.000Z"
         },
         {
-          "title": "Testigos afirman que vecina inició quema, se le fue de control y un comercio perdió todo",
-          "link": "https://www.montevideo.com.uy/auc.aspx?984158",
-          "summary": "Las llamas consumieron la madera almacenada en el galpón de Newton y camino Edison. Una mujer fue trasladada por una “crisis nerviosa”. Las llamas consumieron la madera almacenada en el galpón de Newton y camino Edison.…",
-          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202612/_W620/981370.jpeg",
-          "publishedAt": "2026-12-01T21:26:00.000Z",
-          "titleEn": "Witnesses say a neighbor started a fire, went out of control and a business lost everything.",
-          "summaryEn": "The flames consumed the wood stored in Newton's shed and Edison Road. A woman was moved by a nervous breakdown. The flames consumed the wood stored in the shed at Newton and Edison Road."
+          "title": "Aeropuerto de Rocha: Junta cambia categoría del suelo y da el “primer paso” para la obra",
+          "link": "https://www.montevideo.com.uy/auc.aspx?984250",
+          "summary": "Los predios elegidos están cerca de La Paloma, fuera del área protegida, y el proyecto aún requiere el aval del Ministerio de Ambiente. Los predios elegidos están cerca de La Paloma, fuera del área protegida, y el…",
+          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202612/_W620/981462.jpg",
+          "publishedAt": "2026-12-02T17:24:00.000Z"
         },
         {
-          "title": "Desde un auto asesinaron a tiros a un joven que estaba sentado en la vereda",
-          "link": "https://www.montevideo.com.uy/auc.aspx?984127",
-          "summary": "El hecho se dio en el barrio Lavalleja de Montevideo. La víctima, de 25 años, fue trasladada a un centro asistencial, donde murió. El hecho se dio en el barrio Lavalleja de Montevideo. La víctima, de 25 años, fue…",
-          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202610/_W620/974877.jpg",
-          "publishedAt": "2026-12-01T18:26:00.000Z",
-          "titleEn": "From a car, a young man was shot dead sitting on the sidewalk.",
-          "summaryEn": "The incident took place in the Lavalleja neighborhood of Montevideo. The 25-year-old victim was taken to a nursing home, where she died. The incident took place in the Lavalleja neighborhood of Montevideo. The 25-year-old victim was..."
+          "title": "Balearon a un hombre en pleno centro de Montevideo: pasaron y le dispararon en la cabeza",
+          "link": "https://www.montevideo.com.uy/auc.aspx?984171",
+          "summary": "El ataque ocurrió en Rondeau y Uruguay; los vecinos afirman que la víctima es una persona que vivía en la calle. El ataque ocurrió en Rondeau y Uruguay; los vecinos afirman que la víctima es una persona que vivía en la…",
+          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202612/_W620/981380.jpg",
+          "publishedAt": "2026-12-02T09:38:00.000Z"
         },
         {
-          "title": "“Se la juegan y arriesgan”: Orsi destacó a empresarios en la apertura de Aventura Shopping",
-          "link": "https://www.montevideo.com.uy/auc.aspx?984112",
-          "summary": "El centro comercial de Sayago tendrá más de 100 locales y, según Edgardo Novick, dará trabajo a 2.000 personas de la zona. El centro comercial de Sayago tendrá más de 100 locales y, según Edgardo Novick, dará trabajo a…",
-          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202612/_W620/981284.jpeg",
-          "publishedAt": "2026-12-01T16:27:00.000Z",
-          "titleEn": "⁇ They play it and they risk ⁇ : Orsi highlighted entrepreneurs at the opening of Aventura Shopping",
-          "summaryEn": "Sayago Mall will have more than 100 locations and, according to Edgardo Novick, will employ 2,000 people in the area. The Sayago Mall will have more than 100 locations and, according to Edgardo Novick, will employ..."
+          "title": "Rige norma para que buses con aire acondicionado lo usen: en qué horario y cómo denunciar",
+          "link": "https://www.montevideo.com.uy/auc.aspx?984174",
+          "summary": "La IM busca una modificación normativa para extender la obligación del encendido del aire acondicionado a todo el año. La IM busca una modificación normativa para extender la obligación del encendido del aire…",
+          "image": "https://imagenes.montevideo.com.uy/imgnoticias/202612/_W620/981383.jpg",
+          "publishedAt": "2026-12-02T10:25:00.000Z"
         }
       ]
     }
