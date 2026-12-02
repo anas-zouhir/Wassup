@@ -8,8 +8,21 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-01T19:47:31.956Z",
+      "fetchedAt": "2026-12-02T07:59:23.020Z",
       "items": [
+        {
+          "title": "Håndboldstjernen Emil Nielsen er den første finalist til stor pris",
+          "link": "https://www.dr.dk/sporten/seneste-sport/haandboldstjernen-emil-nielsen-er-den-foerst-finalist-til-stor-pris",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/ensgxpe4/20260319-221516-l_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-02T06:39:51.000Z"
+        },
+        {
+          "title": "Westernskuespillers navn fjernes fra californisk lufthavn",
+          "link": "https://www.dr.dk/nyheder/seneste/westernskuespillers-navn-fjernes-fra-californisk-lufthavn",
+          "summary": "Den legendariske westernskuespiller John Wayne kommer ikke længere til at have en lufthavn opkaldt efter sig.",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/404hy5qw/20261202-015239-3-5931x3954ma.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-02T04:56:23.000Z"
+        },
         {
           "title": "28-årig mand idømt forvaring",
           "link": "https://www.dr.dk/nyheder/seneste/28-aarig-mand-idoemt-forvaring",
@@ -58,18 +71,6 @@
           "image": "https://asset.dr.dk/drdk/umbraco-images/pvkefct1/20261201-082758-4.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
           "publishedAt": "2026-12-01T15:32:05.000Z",
           "titleEn": "At least 100 migrants drowned after shipwreck at sea off West Africa"
-        },
-        {
-          "title": "Ny sms-service skal hjælpe skadestuepatienter",
-          "link": "https://www.dr.dk/nyheder/seneste/ny-sms-service-skal-hjaelpe-skadestuepatienter",
-          "publishedAt": "2026-12-01T14:16:20.000Z",
-          "titleEn": "New SMS service to help trauma patients"
-        },
-        {
-          "title": "Politiet advarer mod lommetyve - slår til på julemarkeder",
-          "link": "https://www.dr.dk/nyheder/seneste/politiet-advarer-mod-lommetyve-slaar-til-paa-julemarkeder",
-          "publishedAt": "2026-12-01T13:31:10.000Z",
-          "titleEn": "Police warn against pocket thieves, hit Christmas markets"
         }
       ]
     },
@@ -80,93 +81,77 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-01T19:47:32.521Z",
+      "fetchedAt": "2026-12-02T07:59:28.486Z",
       "items": [
         {
-          "title": "Nu er de to nye julekalendere her. Det tegner julet og lovende",
-          "link": "https://politiken.dk/kultur/film_og_tv/tvanmeldelser/art11077212/Nu-er-de-to-nye-julekalendere-her.-Det-tegner-julet-og-lovende",
-          "summary": "De unge medvirkende gør det glimrende i både DR og TV 2’s julekalendere. Og selv om de er lidt længe om at komme i gang for alvor, forekommer det indtil videre, som om opgaven er løst ganske tilfredsstillende.",
-          "publishedAt": "2026-12-01T19:29:01.000Z",
-          "titleEn": "Now the two new Christmas calendars are here. It's Christmas and promising.",
-          "summaryEn": "The young actors are doing great in both DR and TV2's Christmas calendars. And while they have a little time to get serious, so far it seems that the task has been quite satisfactorily completed."
+          "title": "»Det er rystende«: Vi er nødt til at råde patienter til at sætte telefonen på flytilstand",
+          "link": "https://politiken.dk/kultur/medier/art11051052/%C2%BBDet-er-rystende%C2%AB-Vi-er-n%C3%B8dt-til-at-r%C3%A5de-patienter-til-at-s%C3%A6tte-telefonen-p%C3%A5-flytilstand",
+          "summary": "Bedst som børn og unge ramt af en alvorlig spiseforstyrrelse kommer i behandling, kan TikTok og Instagram begynde at tilbyde dem endnu mere skadeligt indhold, oplever sundhedspersonale.",
+          "image": "https://politiken.dk/incoming/img11058708.aziu0b/ORIGINALS/original_960/Psykiatrisk%20afdeling%20advarer%20indlagte%20mod%20sociale%20medier",
+          "publishedAt": "2026-12-02T07:11:23.000Z"
         },
         {
-          "title": "Dansk læge idømt fængsel i USA i sag om forskningsmidler",
-          "link": "https://politiken.dk/internationalt/art11082362/Dansk-l%C3%A6ge-id%C3%B8mt-f%C3%A6ngsel-i-USA-i-sag-om-forskningsmidler",
-          "summary": "Læge og forsker Poul Thorsen idømmes fængsel og millionerstatning i sag om svindel med midler.",
-          "image": "https://politiken.dk/incoming/img10966780.kq7i96/ORIGINALS/original_960/Poul%20Bak%20Thorsen",
-          "publishedAt": "2026-12-01T19:19:28.000Z",
-          "titleEn": "Danish doctor sentenced to prison in the United States for research money",
-          "summaryEn": "Doctor and researcher Poul Thorsen is sentenced to prison and a million-dollar fine for money laundering."
+          "title": "Pighajen er tilbage i danske farvande efter årtiers tilbagegang",
+          "link": "https://politiken.dk/danmark/art11082507/Pighajen-er-tilbage-i-danske-farvande-efter-%C3%A5rtiers-tilbagegang",
+          "summary": "Særligt kysten ud for Sæby og området omkring Læsø har ifølge DTU Aqua udviklet sig til hotspot for pighajer.",
+          "image": "https://politiken.dk/incoming/img11082528.e5fsvb/ORIGINALS/original_960/5WE0W01C",
+          "publishedAt": "2026-12-02T06:40:53.000Z"
         },
         {
-          "title": "Dansk dommer skal høre vidnesbyrd om folkedrab: »Selvfølgelig bliver det voldsomt«",
-          "link": "https://politiken.dk/internationalt/art11081732/Dansk-dommer-skal-h%C3%B8re-vidnesbyrd-om-folkedrab-%C2%BBSelvf%C3%B8lgelig-bliver-det-voldsomt%C2%AB",
-          "summary": "Mette Lyster Knudsen har erfaring fra sager om de mest alvorlige forbrydelser i Danmark. Nu er hun valgt som den første danske dommer ved Den Internationale Straffedomstol i Haag.",
-          "image": "https://politiken.dk/incoming/img11081823.pp25c8/ORIGINALS/original_960/Kandidat%20til%20et%20dommerembede%20ved%20Den%20Internationale%20Straffedomstol%20ICC",
-          "publishedAt": "2026-12-01T19:06:04.000Z",
-          "titleEn": "Danish judge to hear testimony on genocide:",
-          "summaryEn": "Mette Lyster Knudsen has experience in cases involving the most serious crimes in Denmark. Now she has been elected as the first Danish judge at the International Criminal Court in The Hague."
+          "title": "Emil Nielsen udpeges som første finalist til stor pris",
+          "link": "https://politiken.dk/sport/haandbold/art11082517/Emil-Nielsen-udpeges-som-f%C3%B8rste-finalist-til-stor-pris",
+          "summary": "Emil Nielsen var en af de bærende kræfter, da håndboldherrerne vandt EM. Han er nu nomineret til en stor pris.",
+          "image": "https://politiken.dk/incoming/img11082524.bapyh0/ORIGINALS/original_960/EM%20i%20h%C3%A5ndbold%20Finale%20Danmark-Tyskland",
+          "publishedAt": "2026-12-02T06:37:53.000Z"
         },
         {
-          "title": "»Alvorligt problem« får ekspert og tandlæger til at tvivle på effekten af gratis tandpleje",
-          "link": "https://politiken.dk/danmark/politik/art11080787/%C2%BBAlvorligt-problem%C2%AB-f%C3%A5r-ekspert-og-tandl%C3%A6ger-til-at-tvivle-p%C3%A5-effekten-af-gratis-tandpleje",
-          "summary": "Der er et alvorligt problem i modellen for gratis tandpleje, advarer en professor og Tandlægeforeningen. Minister og Enhedslisten håber, kommunerne vil løse problemet.",
-          "image": "https://politiken.dk/incoming/img11082360.x5p2mo/ORIGINALS/original_960/Kapitalfonde%20s%C3%A6tter%20sig%20p%C3%A5%20tandl%C3%A6gemarkedet",
-          "publishedAt": "2026-12-01T18:40:04.000Z",
-          "titleEn": "⁇ Serious problem ⁇  causes experts and dentists to doubt the effectiveness of free dental care",
-          "summaryEn": "There is a serious problem with the free dental care model, warns a professor and the Association of Dentists. The Minister and the List of Entities hope that the municipalities will solve the problem."
+          "title": "November slår igen rekord i Københavns Lufthavn",
+          "link": "https://politiken.dk/rejser/art11082505/November-sl%C3%A5r-igen-rekord-i-K%C3%B8benhavns-Lufthavn",
+          "summary": "Med 2,6 millioner rejsende blev novembers passagertal det største for måneden i Københavns Lufthavns historie.",
+          "image": "https://politiken.dk/incoming/img11082522.x5nvrp/ORIGINALS/original_960/Kastrup%20Lufthavn",
+          "publishedAt": "2026-12-02T06:32:29.000Z"
         },
         {
-          "title": "Endnu en vægtig arkitekt melder sig i debatten: Noget er ikke, som det bør være i hovedstaden",
-          "link": "https://politiken.dk/kultur/arkitektur/art11068664/Endnu-en-v%C3%A6gtig-arkitekt-melder-sig-i-debatten-Noget-er-ikke-som-det-b%C3%B8r-v%C3%A6re-i-hovedstaden",
-          "summary": "Han indbydes til arkitektkonkurrencer i hovedstaden og vinder igen og igen. Alligevel mener han, at Københavns Kommune er på et galt spor.",
-          "image": "https://politiken.dk/incoming/img11075594.zajdrq/ORIGINALS/original_960/Det%20nye%20Palads",
-          "publishedAt": "2026-12-01T18:02:08.000Z",
-          "titleEn": "Another important architect joins the debate: Something is not as it should be in the capital",
-          "summaryEn": "He's been invited to architectural competitions in the capital and wins again and again. Nevertheless, he believes that the Copenhagen Municipality is on the wrong track."
+          "title": "Unges valg af boform definerer deres livskvalitet",
+          "link": "https://politiken.dk/danmark/art11061015/Unges-valg-af-boform-definerer-deres-livskvalitet",
+          "summary": "Danmark er verdensførende i at få unge til at flyve fra reden. Hvor vingerne tager dem hen, ser ud til at være en afgørende faktor for deres trivsel.",
+          "image": "https://politiken.dk/incoming/img11077316.lrf45j/ORIGINALS/original_960/Levi%20Coermann%20Nygaard",
+          "publishedAt": "2026-12-02T06:20:23.000Z"
         },
         {
-          "title": "Skuespiller og Oscarvinder Michael Caine er død",
-          "link": "https://politiken.dk/kultur/art11082260/Skuespiller-og-Oscarvinder-Michael-Caine-er-d%C3%B8d",
-          "image": "https://politiken.dk/incoming/img11082259.lo7kkn/ORIGINALS/original_960/ITALY-CINEMA-VENICE-FILM-FESTIVAL-MOSTRA",
-          "publishedAt": "2026-12-01T17:13:18.000Z",
-          "titleEn": "Actor and Oscar winner Michael Caine is dead."
+          "title": "»Det svarer til, at man dengang droppede bilen, fordi heste var det bedste«",
+          "link": "https://politiken.dk/internationalt/art11077612/%C2%BBDet-svarer-til-at-man-dengang-droppede-bilen-fordi-heste-var-det-bedste%C2%AB",
+          "summary": "Ny analyse advarer om store konsekvenser for klima og energipriser ved tredobling af datacenterkapaciteten i EU. Men inde i Europa-Parlamentets forhandlingslokaler er stemningen positiv.",
+          "image": "https://politiken.dk/incoming/img11081909.u39vxj/ORIGINALS/original_960/FILES-EU-IRELAND-ECONOMY-TECHNOLOGY-COMPUTING-ENVIRONMENT-DATA",
+          "publishedAt": "2026-12-02T05:46:14.000Z"
         },
         {
-          "title": "På papiret står de stærkere, end Enhedslisten gør i Danmark. I realiteten står de meget svagere",
-          "link": "https://politiken.dk/internationalt/art11081034/P%C3%A5-papiret-st%C3%A5r-de-st%C3%A6rkere-end-Enhedslisten-g%C3%B8r-i-Danmark.-I-realiteten-st%C3%A5r-de-meget-svagere",
-          "summary": "Vänsterpartiets benhårde satsning på ministerbiler blokerede for en rødgrøn svensk regering. Det står i skarp kontrast til Enhedslistens strategi i Danmark.",
-          "image": "https://politiken.dk/incoming/img11082165.9fs0lo/ORIGINALS/original_960/20261130-125650-4",
-          "publishedAt": "2026-12-01T17:07:01.000Z",
-          "titleEn": "On paper, they're stronger than the Device List does in Denmark. In reality they are much weaker",
-          "summaryEn": "The left-wing party's hardline bet on minister cars blocked a Swedish government. This contrasts sharply with the strategy of the Danish Unit List."
+          "title": "Man kunne næsten ikke høre ham. Alligevel fyldte han hele rummet",
+          "link": "https://politiken.dk/kultur/musik/koncertanmeldelser/art11002887/Man-kunne-n%C3%A6sten-ikke-h%C3%B8re-ham.-Alligevel-fyldte-han-hele-rummet",
+          "summary": "Jakob Bros mindekoncert for Marilyn Mazur understregede den danske guitarists format – i hvert fald som mand for at lave en scene.",
+          "image": "https://politiken.dk/incoming/img11082437.62lcla/ORIGINALS/original_960/Loveland%20Music%20Festival",
+          "publishedAt": "2026-12-02T05:34:25.000Z"
         },
         {
-          "title": "Juleaften får alle en gave sendt fra himlen, som kan blive årets Instagram-øjeblik",
-          "link": "https://politiken.dk/viden/viden/art10656992/Juleaften-f%C3%A5r-alle-en-gave-sendt-fra-himlen-som-kan-blive-%C3%A5rets-Instagram-%C3%B8jeblik",
-          "summary": "Midt i julestressen skal du huske at kigge op sammen med dine kære. For stjernehimlen disker op med lækkerbiskner i årets sidste måned.",
-          "image": "https://politiken.dk/incoming/img11075857.wby7hi/ORIGINALS/original_960/Stjernehimmel-Dce-26-Topillu2",
-          "publishedAt": "2026-12-01T17:06:54.000Z",
-          "titleEn": "Christmas Eve, everyone gets a gift from heaven that could be the Instagram event of the year.",
-          "summaryEn": "In the midst of Christmas stress, remember to look up with your loved ones. Because the starry skies will be filled with delicious biscuits in the last month of the year."
+          "title": "Storbritannien undersøger melding om mistænkelig pakke på militærbase",
+          "link": "https://politiken.dk/internationalt/art11082448/Storbritannien-unders%C3%B8ger-melding-om-mist%C3%A6nkelig-pakke-p%C3%A5-milit%C3%A6rbase",
+          "summary": "Det amerikanske luftforsvar benytter britisk militærbase, hvor der er meldinger om fund af mistænkelig pakke.",
+          "image": "https://politiken.dk/incoming/img11082490.vyc6qo/ORIGINALS/original_960/BRITAIN-SECURITY-MOLESWORTH",
+          "publishedAt": "2026-12-02T05:29:57.000Z"
         },
         {
-          "title": "Deltagere i 3F-demo sigtes for kanonslag og pyroteknik i København",
-          "link": "https://politiken.dk/danmark/art11082238/Deltagere-i-3F-demo-sigtes-for-kanonslag-og-pyroteknik-i-K%C3%B8benhavn",
-          "summary": "Nogle hundrede demonstranter deltog i demonstration, hvor der ifølge politiet blev kastet med kanonslag.",
-          "publishedAt": "2026-12-01T16:36:26.000Z",
-          "titleEn": "Participants in 3F demonstration charged with cannon fire and pyrotechnics in Copenhagen",
-          "summaryEn": "Some hundreds of protesters took part in a demonstration where, according to police, cannon fire was fired."
+          "title": "Magasin har identificeret flere berørte efter datalæk",
+          "link": "https://politiken.dk/danmark/art11082439/Magasin-har-identificeret-flere-ber%C3%B8rte-efter-datal%C3%A6k",
+          "summary": "Tidligere ansatte kan have fået kompromitteret alt fra CPR-numre og bankoplysninger til helbredsoplysninger.",
+          "image": "https://politiken.dk/incoming/img11082489.y5gg16/ORIGINALS/original_960/Hovedstadens%20Letbane",
+          "publishedAt": "2026-12-02T05:27:22.000Z"
         },
         {
-          "title": "Regeringen åbner for at bygge nyt nationalstadion i hovedstadsområdet",
-          "link": "https://politiken.dk/danmark/art11082152/Regeringen-%C3%A5bner-for-at-bygge-nyt-nationalstadion-i-hovedstadsomr%C3%A5det",
-          "summary": "Et nyt nationalstadion i hovedstadsområdet kræver politisk velvilje, og det er regeringen klar til at se på.",
-          "image": "https://politiken.dk/incoming/img11082228.soclmu/ORIGINALS/original_960/energi",
-          "publishedAt": "2026-12-01T16:28:09.000Z",
-          "titleEn": "The government opens to build a new national stadium in the capital area",
-          "summaryEn": "A new national stadium in the capital region requires political will, and the government is ready to look at it."
+          "title": "Westernskuespillers navn fjernes fra californisk lufthavn efter kritik",
+          "link": "https://politiken.dk/kultur/art11082470/Westernskuespillers-navn-fjernes-fra-californisk-lufthavn-efter-kritik",
+          "summary": "John Waynes udtalelser om blandt andet sorte amerikanere i 1971 er blevet genstand for omfattende kritik.",
+          "image": "https://politiken.dk/incoming/img11082486.rv0aic/ORIGINALS/original_960/PEOPLE-JOHN%20WAYNE-AIRPORT",
+          "publishedAt": "2026-12-02T05:25:12.000Z"
         }
       ]
     },
@@ -177,95 +162,74 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-01T19:47:32.375Z",
+      "fetchedAt": "2026-12-02T07:59:23.065Z",
       "items": [
         {
-          "title": "Forfatter bag ordet »befolkningsudskiftning« ser Mette Frederiksen som helten i dansk eventyr",
-          "link": "https://www.berlingske.dk/internationalt/forfatter-bag-ordet-befolkningsudskiftning-ser-mette-frederiksen-som-helten-i-dansk-eventyr?referrer=RSS",
-          "summary": "Interview. I det sydvestlige Frankrig sidder manden bag udtrykket »befolkningsudskiftning« og glæder sig. At netop en socialdemokratisk statsminister bruger hans begreber, giver god mening: Kampen imod…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168632276.webp?t[strip]=true&t[quality]=70&accessToken=0582eb340748437eccee9c642a7c8cf7c20dfdd34d1222b5b06ba1cb3527d4ad",
-          "publishedAt": "2026-12-01T19:38:29.000Z",
-          "titleEn": "The author behind the word \"population change\" sees Mette Frederiksen as the hero of Danish adventure.",
-          "summaryEn": "I'm going to interview you. In the southwest of France, the man behind the term 'population change' is cheering. The fact that a social democratic prime minister uses his concepts makes perfect sense: the fight against..."
+          "title": "Tilsyn ser flere sager om deling af personoplysninger med AI",
+          "link": "https://www.berlingske.dk/danmark/tilsyn-ser-flere-sager-om-deling-af-personoplysninger-med-ai?referrer=RSS",
+          "summary": "Borgeres personoplysninger bliver i flere tilfælde delt med tjenester som ChatGPT, viser tal fra Datatilsynet.",
+          "publishedAt": "2026-12-02T07:48:47.000Z"
         },
         {
-          "title": "De ved alt om trends og har kåret årets julegave for Berlingske: Her er den overraskende vinder",
-          "link": "https://www.berlingske.dk/kulturkommentar/de-ved-alt-om-trends-og-har-kaaret-aarets-julegave-for-berlingske-her-er-den-overraskende-vinder?referrer=RSS",
-          "summary": "To af Danmarks skarpeste livsstilseksperter og trendforskere har fældet dom over tidsånden i 2026. I fællesskab udpeger de årets julegave 2026. Mens halvdelen af USA går på vægttabsmedicin, og vi køber robotter for at…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168275909.webp?t[strip]=true&t[quality]=70&accessToken=da03f747b0360fb3fbf3f4fc2cf836521e040f3bb85a87b4925e7e7f3ab6e4e7",
-          "publishedAt": "2026-12-01T19:31:32.000Z",
-          "titleEn": "They know all about trends and have chosen this year's Christmas gift for Berlingske: Here's the surprising winner",
-          "summaryEn": "Two of Denmark's most brilliant lifestyle experts and trend researchers have condemned the timing in 2026. Together, they shall designate Christmas gifts for the year 2026. While half of the United States is on weight-loss meds, and we're buying robots to..."
+          "title": "Løkke: Danmark vil indkøbe langtrækkende angrebsdroner",
+          "link": "https://www.berlingske.dk/internationalt/loekke-danmark-vil-indkoebe-langtraekkende-angrebsdroner?referrer=RSS",
+          "summary": "Danmark skal have langtrækkende angrebsdroner for at kunne afskrække andre fra at angribe, siger Løkke.",
+          "publishedAt": "2026-12-02T07:48:44.000Z"
         },
         {
-          "title": "Dansk læge idømt fængsel i sag om forskningsmidler i USA",
-          "link": "https://www.berlingske.dk/indland/dansk-laege-idoemt-faengsel-i-sag-om-forskningsmidler-i-usa?referrer=RSS",
-          "summary": "Læge og forsker Poul Thorsen idømmes fængsel og millionerstatning i sag om svindel med midler.",
-          "publishedAt": "2026-12-01T19:23:43.000Z",
-          "titleEn": "Danish doctor sentenced to prison in US research fund case",
-          "summaryEn": "Doctor and researcher Poul Thorsen is sentenced to prison and a million-dollar fine for money laundering."
+          "title": "Ejendomsskatter løber op i 29 milliarder i år",
+          "link": "https://www.berlingske.dk/danmark/ejendomsskatter-loeber-op-i-29-milliarder-i-aar?referrer=RSS",
+          "summary": "Stigninger i grundskylden betyder, at statens indtægter på ejendomsskat stiger med 2,1 milliard kroner.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168640754.webp?t[strip]=true&t[quality]=70&accessToken=9fc0e4393828966fedb0c6f520f10abb405ef767ed436a229a0c07bba650bde8",
+          "publishedAt": "2026-12-02T07:38:44.000Z"
         },
         {
-          "title": "Libanon vil udlevere tidligere Assad-toprådgiver til Frankrig",
-          "link": "https://www.berlingske.dk/internationalt/libanon-vil-udlevere-tidligere-assad-topraadgiver-til-frankrig?referrer=RSS",
-          "summary": "Toprådgiver for Bashar al-Assad beskyldes for rolle i forbindelse med angreb med kemiske våben i Syrien.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168633928.webp?t[strip]=true&t[quality]=70&accessToken=9d0a928a1f3e18002c3ebc863243fdfc42f29cfea87e46c875f08701c6fdd8d3",
-          "publishedAt": "2026-12-01T18:56:46.000Z",
-          "titleEn": "Lebanon to extradite former Assad top adviser to France",
-          "summaryEn": "The top adviser to Bashar al-Assad is accused of being involved in chemical weapons attacks in Syria."
+          "title": "Jørn Hjorting medvirker i Det sidste ord på TV 2",
+          "link": "https://www.berlingske.dk/danmark/joern-hjorting-medvirker-i-det-sidste-ord-paa-tv-2?referrer=RSS",
+          "summary": "Jørn Hjorting døde i en alder af 95 år den 27. november. Inden da medvirkede radioværten i \"Det sidste ord\".",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168639539.webp?t[strip]=true&t[quality]=70&accessToken=2e0fccd5f1aa5fc8066f4f8b0ca50096bfbfcc1a5bfe0bc71c6668cd35e932d5",
+          "publishedAt": "2026-12-02T07:28:45.000Z"
         },
         {
-          "title": "Det begyndte med en mystisk mission. Nu går danske soldater glip af julen og træner ved grænsen til Rusland",
-          "link": "https://www.berlingske.dk/indland/det-begyndte-med-en-mystisk-mission-nu-gaar-danske-soldater-glip-af-julen-og-traener-ved-graensen-til-rusland?referrer=RSS",
-          "summary": "800 danske soldater troede, at de skulle fire måneder til Letland for at træne ved dansk lejr ligesom holdene før dem. Men da de skulle afsted, stod det klart, at turen koster dem julen og er rykket frem til NATOs…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168579109.webp?t[strip]=true&t[quality]=70&accessToken=19270f9f04761a2841966adc831f6f031af4357112706078f2cbd1f974ca85a2",
-          "publishedAt": "2026-12-01T18:49:29.000Z",
-          "titleEn": "It started with a mysterious mission. Now Danish soldiers miss Christmas and train at the border with Russia",
-          "summaryEn": "800 Danish soldiers thought they would have to go to Latvia for four months to train at a Danish camp like the teams before them. But when they were about to leave, it was clear that the trip would cost them Christmas and have moved on to NATO's..."
+          "title": "Danmark køber langtrækkende angrebsdroner – »et gevaldigt skridt« ind i en ny tidsalder, siger forsvarsjournalist",
+          "link": "https://www.berlingske.dk/indland/danmark-koeber-langtraekkende-angrebsdroner--et-gevaldigt-skridt-ind-i-en-ny-tidsalder-siger-forsvarsjournalist?referrer=RSS",
+          "summary": "Danmark køber såkaldte deep strike droner af typen »AlphaWing«. Producenten er ukendt og selve dronen måske uprøvet i kamp, og det rejser en række spørgsmål, siger Berlingskes forsvarsjournalist.",
+          "image": "https://cdn.jwplayer.com/v2/media/gzN4Dsin/poster.jpg?width=720",
+          "publishedAt": "2026-12-02T07:27:21.000Z"
         },
         {
-          "title": "Den britiske skuespiller Michael Caine er død - 93 år",
-          "link": "https://www.berlingske.dk/internationalt/den-britiske-skuespiller-michael-caine-er-doed-93-aar?referrer=RSS",
-          "summary": "Michael Caine medvirkede i omkring 160 film og vandt to Oscar-priser i sin lange karriere. Han blev 93 år.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168631381.webp?t[strip]=true&t[quality]=70&accessToken=18ea0f7539e0ab15356740b816b381d51894b20dbde2666dbb859ee1a5dd4a31",
-          "publishedAt": "2026-12-01T18:15:43.000Z",
-          "titleEn": "British actor Michael Caine has died aged 93",
-          "summaryEn": "Michael Caine appeared in about 160 films and won two Academy Awards in his long career. He turned 93."
+          "title": "Han var ligefrem, tålmodig og »helt anderledes«. Nu er »Oraklet fra Omaha« død",
+          "link": "https://www.berlingske.dk/internationalt/han-var-ligefrem-taalmodig-og-helt-anderledes-nu-er-oraklet-fra-omaha-doed?referrer=RSS",
+          "summary": "»Oraklet fra Omaha« var ikke blot en rigmand, men en mentor, ven og filantrop. Nu er Warren Buffett død, og historien fra hjembyen afslører det måske mest sigende om manden, som »var en ener på mange måder«, siger…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168638587.webp?t[strip]=true&t[quality]=70&accessToken=b0238d947071792b33f82b50a19587383141973cc77afd5bde00b2457ecc3f4f",
+          "publishedAt": "2026-12-02T07:16:53.000Z"
         },
         {
-          "title": "Det er helt normalt at blive tiltrukket af andre end sin partner, siger psykolog. I sin praksis stiller hun et vigtigt spørgsmål",
-          "link": "https://www.berlingske.dk/vores-liv/det-er-helt-normalt-at-blive-tiltrukket-af-andre-end-sin-partner-siger-psykolog-i-sin-praksis-stiller-hun-et-vigtigt-spoergsmaal?referrer=RSS",
-          "summary": "Bare fordi forelskelsen aftager, og intimiteten forsvinder, betyder det ikke, du skal lede efter en ny partner, siger Anja Gundelach Brems. Nu deler hun sine bedste råd til at overkomme de tre største udfordringer i et…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168585730.webp?t[strip]=true&t[quality]=70&accessToken=033af7d4688ad084ee850fb1010b20725c5929a698a43bd48ea9f8b2321e5bda",
-          "publishedAt": "2026-12-01T18:13:37.000Z",
-          "titleEn": "It's perfectly normal to be attracted to someone other than your partner, says a psychologist. In her practice, she asks an important question",
-          "summaryEn": "\"Just because you're falling in love and your intimacy is gone doesn't mean you have to find a new partner\", says Anja Gundelach Brems. Now she's sharing her best advice on how to overcome the three biggest challenges in one..."
+          "title": "Kritik af forslag til den nye finanslov: kulturministeren respekterer hverken historien eller kulturen",
+          "link": "https://www.berlingske.dk/laesere/kritik-af-forslag-til-den-nye-finanslov-kulturministeren-respekterer-hverken-historien-eller-kulturen?referrer=RSS",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168120969.webp?t[strip]=true&t[quality]=70&accessToken=af244a1f53bb1327dae6bef89bfae2d6f49e5850cdd1e89322b8dd1ab4c9a7d5",
+          "publishedAt": "2026-12-02T07:12:01.000Z"
         },
         {
-          "title": "Væltet lastbil med slagteriaffald spærrer motorvej ved Haderslev",
-          "link": "https://www.berlingske.dk/indland/vaeltet-lastbil-med-slagteriaffald-spaerrer-motorvej-ved-haderslev?referrer=RSS",
-          "summary": "Et uheld med en lastbil blev efterfulgt af et nyt uheld på motorvej, og nu er et spor blevet spærret.",
-          "publishedAt": "2026-12-01T18:08:45.000Z",
-          "titleEn": "A truckload of slaughterhouse waste blocks the highway at Haderslev",
-          "summaryEn": "A truck accident was followed by another accident on the highway, and now a track has been blocked."
+          "title": "Danskere svømmer sig i semifinalerne ved VM",
+          "link": "https://www.berlingske.dk/sport/danskere-svoemmer-sig-i-semifinalerne-ved-vm?referrer=RSS",
+          "summary": "Martine Damborg og Clara Rybak-Andersen gik begge videre til semifinalerne ved VM i svømning.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168638804.webp?t[strip]=true&t[quality]=70&accessToken=073a8fd26411ce4aeb2b4934368f209e6212478435a1d3bd65f2741c0050466a",
+          "publishedAt": "2026-12-02T07:01:51.000Z"
         },
         {
-          "title": "Business-update: SAS og Norwegian er under mistanke for ulovligt prissamarbejde",
-          "link": "https://www.berlingske.dk/business/business-updatesas-og-norwegian-er-under-mistanke-for-ulovligt-prissamarbejde?referrer=RSS",
-          "summary": "Silvan får nye svenske ejere, den tidligere chef for Den Europæiske Centralbank spås til ny toppost, og to flyselskaber granskes af den norske konkurrencemyndighed. Velkommen til dagens Business-update.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168615326.webp?t[strip]=true&t[quality]=70&accessToken=2788a8a82ab76f6a07f81b18c86c4dae950a23fb113285376f42e56ee451874e",
-          "publishedAt": "2026-12-01T17:40:10.000Z",
-          "titleEn": "Business update: SAS and Norwegian are suspected of illegal price cooperation",
-          "summaryEn": "Silvan is getting new Swedish owners, the former head of the European Central Bank is predicted to be a new top dog, and two airlines are being reviewed by the Norwegian Competition Authority. Welcome to today's business update."
+          "title": "Udsolgt på syv minutter: Nemt at sætte sig op mod AGF",
+          "link": "https://www.berlingske.dk/sport/udsolgt-paa-syv-minutter-nemt-at-saette-sig-op-mod-agf?referrer=RSS",
+          "summary": "Lokalopgøret mod AGF i pokalkvartfinalen er for Brabrands spillere mere end blot en almindelig fodboldkamp.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168638798.webp?t[strip]=true&t[quality]=70&accessToken=51d50fd7682170e21828070f101ba476533c3d0f072c1fbd6a56440db49cf1b4",
+          "publishedAt": "2026-12-02T07:01:45.000Z"
         },
         {
-          "title": "Minister: Fransk olieselskab har trukket ansøgning om Tyra-oliefelt",
-          "link": "https://www.berlingske.dk/politik/minister-fransk-olieselskab-har-trukket-ansoegning-om-tyra-oliefelt?referrer=RSS",
-          "summary": "TotalEnergies siger, at selskabet fortsat kan se Tyra Nord-feltet som en mulighed på et senere tidspunkt.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168629698.webp?t[strip]=true&t[quality]=70&accessToken=b17c1217e739f69ba9cd6ebf9632a8afe52e1ee6bac45a41459c6dd1aa2eff4d",
-          "publishedAt": "2026-12-01T17:37:45.000Z",
-          "titleEn": "Minister: French oil company withdraws application for the Tyra oilfield",
-          "summaryEn": "TotalEnergies says that the company can continue to see the Tyra Nord field as an option at a later date."
+          "title": "Det er hipt blandt københavnere. Men ifølge professor kan kun én plantedrik måle sig med komælk",
+          "link": "https://www.berlingske.dk/vores-liv/det-er-hipt-blandt-koebenhavnere-men-ifoelge-professor-kan-kun-en-plantedrik-maale-sig-med-komaelk?referrer=RSS",
+          "summary": "Københavnerne køber markant mere plantedrik end i resten af landet. Ulla Toft forsker i folkesundhed og fremhæver ét pejlemærke, du bør være opmærksom på, næste gang du står foran køledisken.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168342348.webp?t[strip]=true&t[quality]=70&accessToken=47208214fb5012a5e5b47d3357f85df905882099995cf08259a0e71606ddac61",
+          "publishedAt": "2026-12-02T06:33:15.000Z"
         }
       ]
     }
