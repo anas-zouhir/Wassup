@@ -3,123 +3,62 @@
   "outlets": [
     {
       "outlet": {
-        "id": "sun-online",
-        "name": "Sun Online",
-        "homepage": "https://en.sun.mv",
-        "lang": "en-MV"
-      },
-      "fetchedAt": "2026-12-01T08:01:27.475Z",
-      "items": [
-        {
-          "title": "President: Every person with HIV should be able to live free of fear and discrimination",
-          "link": "https://see.mv/110894",
-          "publishedAt": "2026-12-01T07:06:47.000Z"
-        },
-        {
-          "title": "Deputy Speaker: This isn't an 'animal farm', won't allow questions intended to humiliate ministers",
-          "link": "https://see.mv/110893",
-          "publishedAt": "2026-12-01T07:03:53.000Z"
-        },
-        {
-          "title": "Sameer appointed to Supreme Court",
-          "link": "https://see.mv/110892",
-          "publishedAt": "2026-12-01T06:38:33.000Z"
-        },
-        {
-          "title": "Ihusan: MVR 3M spent on postmortems in four years; service to begin locally next year",
-          "link": "https://see.mv/110891",
-          "publishedAt": "2026-12-01T06:28:34.000Z"
-        },
-        {
-          "title": "High Court orders review of bank account freeze in alleged MVR 294K Aasandha fraud",
-          "link": "https://see.mv/110890",
-          "publishedAt": "2026-12-01T06:26:01.000Z"
-        },
-        {
-          "title": "State decides to appeal Sealife Ammaty’s acquittal at Supreme Court, asks for travel ban",
-          "link": "https://see.mv/110889",
-          "publishedAt": "2026-12-01T05:49:02.000Z"
-        },
-        {
-          "title": "Former MP Nasheed ordered to pay over MVR 26,000 to law firm",
-          "link": "https://see.mv/110888",
-          "publishedAt": "2026-12-01T05:27:09.000Z"
-        },
-        {
-          "title": "Air quality deteriorates to unhealthy levels in Maldivian capital as haze returns",
-          "link": "https://see.mv/110887",
-          "publishedAt": "2026-12-01T05:08:14.000Z"
-        },
-        {
-          "title": "Trump meets Board of Peace envoys, remains committed to Gaza plan",
-          "link": "https://see.mv/110886",
-          "publishedAt": "2026-12-01T04:21:10.000Z"
-        },
-        {
-          "title": "Israeli attacks on Gaza kill three more Palestinians including woman and child, wound others",
-          "link": "https://see.mv/110885",
-          "publishedAt": "2026-12-01T04:18:32.000Z"
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "psm-news",
         "name": "PSM News",
         "homepage": "https://psmnews.mv",
         "lang": "dv"
       },
-      "fetchedAt": "2026-12-02T19:47:22.662Z",
+      "fetchedAt": "2026-12-03T08:03:14.116Z",
       "items": [
         {
-          "title": "ޔޫއޭއީގެ ޤައުމީ ދުވަސް ފާހަގަކުރަން ރާއްޖޭގެ ފަރުތަކުގައި މުރަކަ އިންދަނީ",
-          "link": "https://psmnews.mv/193691",
-          "publishedAt": "2026-12-02T18:26:06.000Z"
+          "title": "504 ހައުސިން ޔުނިޓް އެޅުމަށް ޗައިނާ ސަރުކާރުން 45 މިލިޔަން ޑޮލަރުގެ ލޯނެއް",
+          "link": "https://psmnews.mv/193726",
+          "publishedAt": "2026-12-03T08:02:12.000Z"
         },
         {
-          "title": "ފަހު މެޗުގައި އޮސްޓްރޭލިއާއިން އިންގްލަންޑްގެ މައްޗަށް ކުރި ހޯދައިފި",
-          "link": "https://psmnews.mv/193690",
-          "publishedAt": "2026-12-02T19:33:54.000Z"
+          "title": "އެމްއެމްއޭގެ ކޮންފަރެންސް: ރާއްޖޭގެ މާލީ ހަމަޖެހުން ދެމެހެއްޓޭނެ ގޮތްތަކާމެދު މަޝްވަރާކުރާނެ",
+          "link": "https://psmnews.mv/193722",
+          "publishedAt": "2026-12-03T07:25:22.000Z"
         },
         {
-          "title": "ޔޫއޭއީއާއި ރާއްޖޭގެ ގުޅުން ދަނީ ތަރައްގީގެ އައު ދާއިރާތަކުން ފުޅާވަމުން\"",
-          "link": "https://psmnews.mv/193689",
-          "publishedAt": "2026-12-02T18:13:09.000Z"
+          "title": "ރިއަލް އެސްޓޭޓް ބިލުގައި ހިމެނެނީ ގާނޫނީ ނިޒާމުގައި ހިމެނޭ ކަންކަން: ބަންޑާރަނައިބު",
+          "link": "https://psmnews.mv/193721",
+          "publishedAt": "2026-12-03T07:56:40.000Z"
         },
         {
-          "title": "ތެޔޮ ބޯޓުތަކަށް ދޭ ހަމަލާތައް އިތުރުވެ، އެކްސްޕޯޓަށް އަސަރުކުރަނީ",
-          "link": "https://psmnews.mv/193688",
-          "publishedAt": "2026-12-02T17:05:46.000Z"
+          "title": "\"ބިލުން ރިއަލް އެސްޓޭޓް މަޝްރޫއުތަކުން ރައްޔިތުންނަށް ގެއްލުންވުން ހުއްޓުވޭނެ\"",
+          "link": "https://psmnews.mv/193720",
+          "publishedAt": "2026-12-03T07:56:59.000Z"
         },
         {
-          "title": "ވިއްސާރައިގައި ޣައްޒާގެ 20،000 ފޭލިގެ ފެންބޮޑުވެ، ހާލަތު ގޯހުން ގޯހަށް",
-          "link": "https://psmnews.mv/193684",
-          "publishedAt": "2026-12-02T15:47:34.000Z"
+          "title": "ޢުމްރާ ދަތުރެއް ހިމެނޭހެން އަގުބޮޑު އިނާމުތަކަކާއެކު މީޑިއާ މައުރަޒު މާދަމާ",
+          "link": "https://psmnews.mv/193718",
+          "publishedAt": "2026-12-03T07:25:40.000Z"
         },
         {
-          "title": "\"ރައީސްގެ މަސައްކަތްޕުޅާއެކު ޝޫޓިންއަށް ބޮޑު ކުރިއެރުމެއް ލިބިއްޖެ\"",
-          "link": "https://psmnews.mv/193683",
-          "publishedAt": "2026-12-02T15:46:17.000Z"
+          "title": "\"ރިއަލް އެސްޓޭޓަށް ރަނގަޅު ޤާނޫނީ އޮނިގަނޑެއް މުހިންމު\"",
+          "link": "https://psmnews.mv/193717",
+          "publishedAt": "2026-12-03T06:31:35.000Z"
         },
         {
-          "title": "ބޮޑުތަކުރުފާނުމަގު: 3ވަނަ ފިޔަވަހީގެ ގިނަ މަސައްކަތްތަކެއް ނިމިފައި",
-          "link": "https://psmnews.mv/193682",
-          "publishedAt": "2026-12-02T15:34:12.000Z"
+          "title": "ގެއްލުމުގައި ހިންގި މިފްކޯ ފައިދާވާ ކުންފުންޏަކަށް، ފައިދާ 30 މިލިޔަނުގައި",
+          "link": "https://psmnews.mv/193716",
+          "publishedAt": "2026-12-03T06:52:49.000Z"
         },
         {
-          "title": "އެންތަނީ ލޯކް އަލުން ވަޒީރުކަމަށް ގެންނަން މެލޭޝިއާގެ ރަސްގެފާނު އަމުރުކުރައްވައިފި",
-          "link": "https://psmnews.mv/193681",
-          "publishedAt": "2026-12-02T15:47:01.000Z"
+          "title": "3 އަހަރު ތެރޭ ބޭންކުން ލޯނު ދޫކުރި މިންވަރު 3 ގުނަ އިތުރުވެއްޖެ: ބީއެމްއެލް",
+          "link": "https://psmnews.mv/193714",
+          "publishedAt": "2026-12-03T06:16:03.000Z"
         },
         {
-          "title": "\"އެކިޓީކޭގެ އެނބުރިއައުން ލަސްވާކަމަށް ދެކެވޭ ވާހަކައިގައި އަސްލެއްނެތް\"",
-          "link": "https://psmnews.mv/193679",
-          "publishedAt": "2026-12-02T19:34:58.000Z"
+          "title": "މާލޭގެ ބޮޑެތި މަގުތައް ހެދުން އަންނަ އަހަރު ކުރީކޮޅު ފެށުމަށް ތައްޔާރުވަނީ",
+          "link": "https://psmnews.mv/193713",
+          "publishedAt": "2026-12-03T05:57:26.000Z"
         },
         {
-          "title": "ޒަމާނީ ފެންވަރަށް ތަރައްގީކުރި ޝޫޓިން ރޭންޖު ހުޅުވައިފި",
-          "link": "https://psmnews.mv/193677",
-          "publishedAt": "2026-12-02T14:16:27.000Z"
+          "title": "ހަނިމާދޫގައި ތަރައްގީކުރާ 500 ހައުސިން ޔުނިޓުގެ ބިންގާ އަޅައިފި",
+          "link": "https://psmnews.mv/193711",
+          "publishedAt": "2026-12-03T05:27:54.000Z"
         }
       ]
     },
@@ -130,7 +69,7 @@
         "homepage": "https://atolltimes.mv",
         "lang": "en-MV"
       },
-      "fetchedAt": "2026-12-02T19:47:23.014Z",
+      "fetchedAt": "2026-12-03T08:03:14.309Z",
       "items": [
         {
           "title": "2 men jailed over theft of BML's dollar briefcase from airport",

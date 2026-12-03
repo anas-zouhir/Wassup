@@ -3,12 +3,29 @@
   "outlets": [
     {
       "outlet": {
+        "id": "zizonline",
+        "name": "ZIZ Online",
+        "homepage": "https://zizonline.com",
+        "lang": "en-KN"
+      },
+      "fetchedAt": "2026-12-03T08:03:03.840Z",
+      "items": [
+        {
+          "title": "Punching Above Their Weight: What the Region and World Can Learn from the Republic of China (Taiwan)",
+          "link": "https://zizonline.com/punching-above-their-weight-what-the-region-and-world-can-learn-from-the-republic-of-china-taiwan/",
+          "summary": "TAIPEI – Taiwan’s work is ubiquitous in St. Kitts and Nevis — and has been for more than four decades. From education to social development, to…",
+          "publishedAt": "2026-12-02T21:40:03.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "sknis",
         "name": "SKNIS",
         "homepage": "https://www.sknis.gov.kn",
         "lang": "en-KN"
       },
-      "fetchedAt": "2026-12-02T19:47:09.895Z",
+      "fetchedAt": "2026-12-03T08:03:04.274Z",
       "items": [
         {
           "title": "Twelve Families Receive Keys to New Homes at Gillards as Government Advances Housing Programme",

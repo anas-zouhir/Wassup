@@ -3,203 +3,82 @@
   "outlets": [
     {
       "outlet": {
-        "id": "thairath",
-        "name": "Thairath (ไทยรัฐ)",
-        "homepage": "https://www.thairath.co.th",
-        "lang": "th"
-      },
-      "fetchedAt": "2026-12-01T08:01:59.017Z",
-      "items": [
-        {
-          "title": "“บางจาก” เปิดแผนใหญ่ จ่อย้ายหน่วยกลั่น Hydrocracker จากพระโขนงไปศรีราชา",
-          "link": "https://www.thairath.co.th/news/local/bangkok/2975665",
-          "summary": "“บางจาก” เปิดแผนใหญ่ จ่อย้ายหน่วยกลั่น Hydrocracker จากพระโขนงไปศรีราชา หลังไฟไหม้เจ็บ 9 เสียชีวิต 1 ราย ดึงผู้เชี่ยวชาญสหรัฐฯ สอบปมอุปกรณ์แตก ระบุ ขณะนี้ยังอยู่ระหว่างตรวจสอบสาเหตุ",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xZdVp3HjzTCfsS8e.jpg",
-          "publishedAt": "2026-12-01T07:46:00.000Z",
-          "titleEn": "Somehow, he opened up a big plan to move the Hydrocracker rotating unit from the knee to the rear.",
-          "summaryEn": "Somehow, a major plan was to move the Hydrocracker rotor unit from Newark to Sri Lanka after the fire, nine people were injured, one person was killed, and U.S. specialists pulled the pump out of the cracked equipment, which is still under investigation."
-        },
-        {
-          "title": "“จุลพันธ์” เผย ครม. เห็นชอบยกระดับสิทธิแรงงานรัฐวิสาหกิจ กำหนดเงินคงเหลือหลังหักหนี้",
-          "link": "https://www.thairath.co.th/news/politic/2975661",
-          "summary": "“จุลพันธ์” ดัน ครม. เห็นชอบยกระดับสิทธิแรงงานรัฐวิสาหกิจ กำหนดเงินคงเหลือหลังหักหนี้ไม่น้อยกว่า 30% พร้อมเพิ่มสิทธิกรณีเสียชีวิตในปีเกษียณ",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xZdVp2uLFL8UgsqL.jpg",
-          "publishedAt": "2026-12-01T07:28:56.000Z",
-          "titleEn": "I'm going to tell you what I'm doing. Approve the promotion of workers' rights, the state of the industry, set the balance sheet after the debt default.",
-          "summaryEn": "I'm going to be a little bit more careful. Approved to increase the rights of workers state-owned establish fixed after-tax liabilities of not less than 30 percent with an increase in the right to death in retirement years"
-        },
-        {
-          "title": "“ไอติม” ซัด “โสภณ” พฤติการณ์ส่อช่วยคนในพรรค หลังดองคดี “ศักดิ์สยาม” 170 วัน",
-          "link": "https://www.thairath.co.th/news/politic/2975660",
-          "summary": "“พริษฐ์” โต้ “โสภณ” ปมเร่งตรวจคำร้องสอบ ป.ป.ช. คดี “ศักดิ์สยาม” ซัดหากเร่งจริงคงไม่ดองถึง 170 วัน เทียบเคียงคดีเก่าทำเสร็จใน 40 วัน ชี้พฤติการณ์ส่อเจตนาถ่วงเวลาช่วยคนในพรรค",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xZdVp2xX57Uc5m1H.jpg",
-          "publishedAt": "2026-12-01T07:11:58.000Z",
-          "titleEn": "I.T.S.S.C.C.E.A.A.P. Attitude after a 170-day trial",
-          "summaryEn": "The State Department is investigating the P.P.H. The case, if it were really urgent, would not have lasted more than 170 days, compared to the old case, which was completed in 40 days."
-        },
-        {
-          "title": "หนุ่มจีนผลักสาวญี่ปุ่นวัย 19 ตกชานชลาให้รถไฟชนเสียชีวิต อ้างทำเพราะอาจได้พบแม่",
-          "link": "https://www.thairath.co.th/news/foreign/2975658",
-          "summary": "นักศึกษาชายชาวจีนผลักนักศึกษาสาวญี่ปุ่นวัย 19 ปี ตกรางรถไฟเสียชีวิต สารภาพ \"จงใจเลือกสถานีที่ไม่มีประตูกั้นชานชาลา\" และ \"ใครก็ได้ที่เป็นผู้หญิง\"",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xZdVo2O3ovxv4IVI.jpg",
-          "publishedAt": "2026-12-01T07:08:39.000Z",
-          "titleEn": "A young Chinese man pushed a 19-year-old Japanese girl, Shan Shala, to the death of a train, claiming to have met her mother.",
-          "summaryEn": "A Chinese male student forced a 19-year-old Japanese schoolgirl to die in a train wreck, saying, \"Choose a station that doesn't have a shanga shanga\" and \"Anyone who's a woman\"."
-        },
-        {
-          "title": "ปภ.-ออมสิน โอนเงินเยียวยาน้ำท่วมเพิ่ม 12 ล้านบาท ครอบคลุมพื้นที่ 6 จังหวัด",
-          "link": "https://www.thairath.co.th/news/society/2975655",
-          "summary": "ปภ.-ออมสิน โอนเงินเยียวยาน้ำท่วมเพิ่ม 12 ล้านบาท ครอบคลุมพื้นที่ 6 จังหวัด พร้อมเร่งประสานผู้ที่ยังคงอยู่ระหว่างการยืนยันข้อมูล ให้ได้รับเงินอย่างรวดเร็ว",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xZdVo3UOzifvepDn.jpg",
-          "publishedAt": "2026-12-01T06:59:00.000Z",
-          "titleEn": "Municipality-Oman, flood relief funds have increased by 12 million baht covering six provinces.",
-          "summaryEn": "The city's flood relief fund has raised 12 million baht covering six provinces, speeding up those still in the process of confirming the data to get the money quickly."
-        },
-        {
-          "title": "เลขาฯ กฤษฎีกา ชี้ ขยายเวลาต่อได้ หากยังควบคุมสารพิษในแม่น้ำไม่ได้",
-          "link": "https://www.thairath.co.th/news/politic/2975653",
-          "summary": "เลขาฯ กฤษฎีกา แจง ระงับนำเข้า-ส่งออกสารเคมีทำเหมืองแร่ แค่ 2 เดือน รอประเมินผล หากควบคุมสารพิษไม่ได้ สามารถขยายเวลาต่อได้",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xZdVo3Muq8i6wDWp.jpg",
-          "publishedAt": "2026-12-01T06:57:21.000Z",
-          "titleEn": "The Attorney General has indicated further extension if the river's toxicity is not controlled.",
-          "summaryEn": "The secretary of state explains the import and export of mining chemicals, only two months to evaluate, if the toxins are not controlled, it can be extended."
-        },
-        {
-          "title": "พ่อ “บุ๋ม ปนัดดา” พบตำรวจ ปอศ. แจงเส้นเงินมูลนิธิองค์กรทำดี ยันไม่เครียด",
-          "link": "https://www.thairath.co.th/news/crime/2975657",
-          "summary": "พ่อ “บุ๋ม ปนัดดา” พบตำรวจ ปอศ. หอบเอกสารแจงเส้นเงินมูลนิธิองค์กรทำดี ตามหมายเรียกในฐานะพยาน ยันไม่เครียด รับห่วงลูกสาว แต่ยังไม่ได้เข้าเยี่ยม",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xZdVo3hEE1kPoKc7.jpg",
-          "publishedAt": "2026-12-01T06:56:17.000Z",
-          "titleEn": "Dad, I'm going to call the police. The foundation's budget is good.",
-          "summaryEn": "Dad, I'm going to call the police. The foundation's financial records are well done, it's called in as a witness, it doesn't worry about the daughter, but it hasn't been visited."
-        },
-        {
-          "title": "“นายกฯ” แจง “โซลาร์ภาคประชาชน” ยอดไม่ถึงเป้า ไม่กระทบงบเงินกู้",
-          "link": "https://www.thairath.co.th/news/politic/2975656",
-          "summary": "“นายกฯ” แจง “โซลาร์ภาคประชาชน” ยอดไม่ถึงเป้า ไม่กระทบงบเงินกู้ ยันจ่ายตามใช้จริง เงินเหลือโยกทำประโยชน์ประเทศ ยัน Vendor List ไม่เอื้อรายใหญ่ เหตุประชาชนเลือกของตัวเองได้",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xZdVo3cCRwZGhON7.jpg",
-          "publishedAt": "2026-12-01T06:56:03.000Z",
-          "titleEn": "The general said that the public sector's solar sector is not reaching its target, not even the loan budget.",
-          "summaryEn": "\"Solar sector public sector not reaching the target, not even the budget of loans to actually pay off the remaining money for the country's benefit, the vendor list is not big, because the people can choose their own."
-        },
-        {
-          "title": "“กำนันมะโน” บุก สตช. จี้ยุติวงจรยาเสพติด จ่อยกระดับการชุมนุม แม้ติดคุกก็ไม่กลัว",
-          "link": "https://www.thairath.co.th/news/local/bangkok/2975654",
-          "summary": "“กำนันมะโน” นำกลุ่ม นปผ. บุกสำนักงานตำรวจแห่งชาติ จี้แก้ปัญหายาเสพติดจริงจัง-ซื้อขายตำแหน่ง บ่ายเตรียมสมทบม็อบรถบรรทุก",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xZdVo3TxuYu2FdAa.jpg",
-          "publishedAt": "2026-12-01T06:44:39.000Z",
-          "titleEn": "I'm not going to be able to do this. Drug trafficking, mass rallies, not even prison.",
-          "summaryEn": "The birth of Noah led the group of captains. They broke into the National Police Department, pointed to a serious drug problem-- selling seats, preparing a truck bomb."
-        },
-        {
-          "title": "กกต. เปิดรับฟังความเห็น พ.ร.บ.ออกเสียงประชามติ ผ่านช่องทางออนไลน์ถึง 31 ธ.ค. 69",
-          "link": "https://www.thairath.co.th/news/politic/2975647",
-          "summary": "สำนักงาน กกต. เปิดรับฟังความคิดเห็น พ.ร.บ.ว่าด้วยการออกเสียงประชามติ พ.ศ. 2564 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2568 ผ่านช่องทางออนไลน์ตั้งแต่วันนี้ถึง 31 ธ.ค. 2569",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xZdVpbWLedsnO1ad.jpg",
-          "publishedAt": "2026-12-01T06:38:12.000Z",
-          "titleEn": "The vote was held online until 31st July. 69 years old.",
-          "summaryEn": "The Getty Office. Open to the opinion that by the referendum of 2564 and as amended (2nd ed.) 2568 online from today to 31st. 2569 is what happened."
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "matichon",
         "name": "Matichon (มติชน)",
         "homepage": "https://www.matichon.co.th",
         "lang": "th"
       },
-      "fetchedAt": "2026-12-02T19:47:56.571Z",
+      "fetchedAt": "2026-12-03T08:03:39.341Z",
       "items": [
         {
-          "title": "กกท. ร่วมเชิดชูเกียรติพนักงานนักกีฬาเดอะมอลล์ กรุ๊ป หลังสร้างผลงานคว้า 37 เหรียญ ในศึก เอเชียนพาราเกมส์ 2026",
-          "link": "https://www.matichon.co.th/sport/thai-sport/news_5999123",
-          "summary": "กกท. ร่วมเชิดชูเกียรติพนักงานนักกีฬาเดอะมอลล์ กรุ๊ป หลั […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/111111.jpg",
-          "publishedAt": "2026-12-02T17:02:15.000Z",
-          "titleEn": "G.C. Cheechou honors the staff of The Mall Group after winning 37 medals at the 2026 Asian Games.",
-          "summaryEn": "G.C. Shedchu honors the athletic staff of The Mall Group."
+          "title": "สมช. แจงปม แฮกข้อมูลทำเนียบฯ สั่ง สกมช. ตรวจ-ซีลระบบแล้ว ขอปชช. อย่าส่งต่อหวั่น",
+          "link": "https://www.matichon.co.th/politics/news_6001150",
+          "summary": "เลขาฯสมช. เผย สกมช. ส่งทีมงานตรวจสอบ-ซีลระบบ หลังข้อมูล […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/555.jpg",
+          "publishedAt": "2026-12-03T08:00:25.000Z"
         },
         {
-          "title": "ภัยไซเบอร์ยุค AI ระลอกใหม่ เร่งองค์กรไทยยกระดับระบบป้องกันภัยคุกคาม",
-          "link": "https://www.matichon.co.th/lifestyle/tech/news_5999605",
-          "summary": "ภัยไซเบอร์ยุค AI ระลอกใหม่ เร่งองค์กรไทยยกระดับระบบป้อง […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/gc12.jpg",
-          "publishedAt": "2026-12-02T16:03:18.000Z",
-          "titleEn": "The cyber threat of AI, the re-engineering, is accelerating the organization's threat prevention system.",
-          "summaryEn": "The cyber threat of the AI era, the re-emergence of a cyber-security system, has prompted the Thai government to increase its [...]"
+          "title": "สุชาติ เดินหน้า ปราจีนโมเดล เร่งปราบขยะกากอุตสาหกรรม 160 โรงงาน ใน 60วัน",
+          "link": "https://www.matichon.co.th/local/news_6001154",
+          "summary": "“รมว.ทส.สุชาติ” เปิดเกมรุก “ปราจีนโมเดล” ลุยปราบขยะพิษ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/cats-41.jpg",
+          "publishedAt": "2026-12-03T07:58:53.000Z"
         },
         {
-          "title": "เปิดกิจกรรมและบรรยายพิเศษ กิจกรรมการพัฒนาเครือข่ายผู้นำออกกำลังกายเพื่อสุขภาพดี BMI สมส่วน",
-          "link": "https://www.matichon.co.th/sport/thai-sport/news_5999116",
-          "summary": "เปิดกิจกรรมและบรรยายพิเศษ กิจกรรมการพัฒนาเครือข่ายผู้นำ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1111.jpg",
-          "publishedAt": "2026-12-02T16:00:23.000Z",
-          "titleEn": "Open events and special lectures, network development activities for healthy bodybuilding leaders BMI equation",
-          "summaryEn": "Opening special events and lectures, network development activities for leaders [...]"
+          "title": "มท. ผนึก ‘สุชาติ’ ขานรับนายกฯ ประกาศสงครามมลพิษ ตั้ง 2 อนุกรรมการฯ ปราบขยะพิษ 8 จว.",
+          "link": "https://www.matichon.co.th/politics/news_6001129",
+          "summary": "เจเศรษฐ์ นำมท.ผนึก ‘สุชาติ’ ขานรับนายกฯ ประ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/165165321.jpg",
+          "publishedAt": "2026-12-03T07:54:01.000Z"
         },
         {
-          "title": "หมอสรณ ยันยังไม่มีพระบรมราชโองการโปรดเกล้าฯ พ้นตำแหน่ง สถานะประธาน กสทช.ยังอยู่ มีอำนาจสมบูรณ์",
-          "link": "https://www.matichon.co.th/economy/news_6000483",
-          "summary": "‘หมอสรณ’ ออกแถลงการณ์ยืนยันสถานะทางกฎหมายยั […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/5410225487451.jpg",
-          "publishedAt": "2026-12-02T15:50:23.000Z",
-          "titleEn": "Dr. Srinjan has not yet been appointed to the Royal Court, the position of Chairman of the Joint Chiefs of Staff is still in full force.",
-          "summaryEn": "The medical examiner issued a statement confirming the legal status of the [...]"
+          "title": "อัครวัฒน์ เลื่อนยื่นแก้ฟ้องฮั้วสว. ยัน 9 ธค.พร้อมแน่ ดึงกกต.ข้างน้อยเป็นพยาน",
+          "link": "https://www.matichon.co.th/politics/news_6001159",
+          "summary": "อัครวัฒน์ เลื่อนยื่นแก้ฟ้องฮั้วสว. ยัน 9 ธค.พร้อมแน่ ดึ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/134.jpg",
+          "publishedAt": "2026-12-03T07:50:25.000Z"
         },
         {
-          "title": "สหัสวัต มองคดี 112 ทักษิณ ไม่ควรเกิดตั้งแต่แรก เหมือนไอซ์-อานนท์ ยันควรแก้กม. จำเลยทุกคนได้สิทธิประกัน",
-          "link": "https://www.matichon.co.th/politics/news_6000476",
-          "summary": "‘สหัสวัต’ มองคดี ม.112 ‘ทักษิณ’ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/852147822.jpg",
-          "publishedAt": "2026-12-02T15:19:18.000Z",
-          "titleEn": "Well, Watson, look at the 112th expert case. It shouldn't have happened in the first place, like Ice-Ante. Remember, everyone has insurance.",
-          "summaryEn": "I'm going to have to go to the police."
+          "title": "ปิดฉากคดี 14 ปี! ศาลฎีกาพิพากษา ค่ายมือถือไม่มีสิทธิบังคับเติมเงิน-ริบเบอร์ขายต่อ ถ้ายังมีเงินค้างในระบบ",
+          "link": "https://www.matichon.co.th/local/crime/news_6001113",
+          "summary": "ปิดฉากคดี 14 ปี! ศาลฎีกาพิพากษา ค่ายมือถือไม่มีสิทธิ์บั […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/165165152.jpg",
+          "publishedAt": "2026-12-03T07:44:23.000Z"
         },
         {
-          "title": "ลัคนาราศีใด เรื่องเงินไม่มีปัญหา แต่ควรระวังตัวให้ห่างจากการใช้อำนาจเกินขอบเขต ทำงานทางไกลจะได้ลาภ",
-          "link": "https://www.matichon.co.th/lifestyle/horoscope-lifestyle/news_5997426",
-          "summary": "ดาวกับดวง ประจำวันพฤหัสบดีที่ 3 ธันวาคม 2569 ท่านผู้อ่า […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/5.thu_.jpg",
-          "publishedAt": "2026-12-02T15:10:38.000Z",
-          "titleEn": "Any businessman with money is fine, but he should be careful not to exaggerate his power, work remotely for luxury.",
-          "summaryEn": "With the sun on Thursday, December 3, 2569, the old man [...]"
+          "title": "โรม จ่อฟ้อง ม.157 โสภณ หลังจบซักฟอก เหตุขวางกมธ.ใช้อำนาจเรียก อนุทิน-นฤชา ให้ข้อมูล",
+          "link": "https://www.matichon.co.th/politics/news_6001122",
+          "summary": "‘โสภณ’ โดนอีก ‘รังสิมันต์’ จ่อฟ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/675410453780-2.jpg",
+          "publishedAt": "2026-12-03T07:43:35.000Z"
         },
         {
-          "title": "จัดอบรม Active Classroom ชวนครูออกแบบกิจกรรมให้เด็กขยับมากขึ้นทั้งในห้องเรียนและหลังเลิกเรียน",
-          "link": "https://www.matichon.co.th/sport/thai-sport/news_5999105",
-          "summary": "จัดอบรม Active Classroom ชวนครูออกแบบกิจกรรมให้เด็กขยับ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/11-1.jpg",
-          "publishedAt": "2026-12-02T15:00:28.000Z",
-          "titleEn": "Active Classroom training encourages teachers to design activities to move children more, both in and out of class.",
-          "summaryEn": "Active Classroom, encouraging teachers to design activities for children to move [...]"
+          "title": "จิ๊บ โพธิ์สามต้น แทงเบรกสูงสุด เข้ารอบ 32 คน สอยคิวลีโอฟีโน่",
+          "link": "https://www.matichon.co.th/sport/thai-sport/news_6001140",
+          "summary": "จิ๊บ โพธิ์สามต้น แทงเบรกสูงสุด เข้ารอบ 32 คน สอยคิวลีโอ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/punsong3-3.jpg",
+          "publishedAt": "2026-12-03T07:41:13.000Z"
         },
         {
-          "title": "ณัฐวุฒิ โพสต์ยินดี ‘ทักษิณ’ ก้าวผ่านอุปสรรค ยกเป็นนายกฯ ที่เก่งสุดในรอบ 100 ปี",
-          "link": "https://www.matichon.co.th/politics/news_6000464",
-          "summary": "ณัฐวุฒิ โพสต์ยินดี ‘ทักษิณ’ ก้าวผ่านอุปสรรค […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/posttt1.jpg",
-          "publishedAt": "2026-12-02T14:53:25.000Z",
-          "titleEn": "Sen. Post is pleased to have the skills to overcome the hurdles as the best general in 100 years.",
-          "summaryEn": "Sen. Post approved the skills needed to overcome the obstacles [...]"
+          "title": "กำนันโขงเจียม-ชาวบ้านบุก! สำนักพุทธตรวจสอบเจ้าอาวาสวัด ส่อไม่โปร่งใสกรณีเงินจากพิธีถวายผ้าพระกฐินประทาน",
+          "link": "https://www.matichon.co.th/region/news_6001097",
+          "summary": "กำนันโขงเจียม-ชาวบ้านบุก! สำนักพุทธตรวจสอบเจ้าอาวาสวัด […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/news178071_PiU67lJyZi1796279935.jpg",
+          "publishedAt": "2026-12-03T07:40:53.000Z"
         },
         {
-          "title": "เปิดภาพ DSI บุกค้นบริษัทไทยคิงดี พบบะหมี่ – ข้าวสาร กันจอมพลัง",
-          "link": "https://www.matichon.co.th/local/crime/news_6000438",
-          "summary": "เปิดภาพ DSI บุกค้นบริษัทไทยคิงดี พบบะหมี่ – ข้าวส […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/boookkon1.jpg",
-          "publishedAt": "2026-12-02T14:26:32.000Z",
-          "titleEn": "Open the DSI, search the Tai Qing company, finds potatoes, fertilizer, gas and energy.",
-          "summaryEn": "Open the DSI image, search the Tai Qing company, find the rice, the rice, and the..."
+          "title": "โรม ขู่ใช้ พ.ร.บ.อำนาจเรียกฯ หลัง ทร.เบี้ยว ส่งผลสอบปืน คดีลอบยิง สส.กมลศักดิ์",
+          "link": "https://www.matichon.co.th/politics/news_6001125",
+          "summary": "โรม ขู่ใช้ พ.ร.บ.อำนาจเรียกฯ หลัง ทร.เบี้ยวส่งผลสอบปืนค […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/5-2.jpg",
+          "publishedAt": "2026-12-03T07:39:11.000Z"
         },
         {
-          "title": "โปรดเกล้าฯ พระราชทานเครื่องราชอิสริยาภรณ์ 17,260 ราย ยศชนัน-ศุภจี ชั้นมหาวชิรมงกุฎ",
-          "link": "https://www.matichon.co.th/politics/news_6000457",
-          "summary": "โปรดเกล้าฯ พระราชทานเครื่องราชอิสริยาภรณ์ 17,260 ราย ยศ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/03/Ratchakitcha_newwww.png",
-          "publishedAt": "2026-12-02T14:25:22.000Z",
-          "titleEn": "Please, Lord, give me the royal crown of Revelation 17,260 Yashnan-Shubhji, the highest rank of crown prince.",
-          "summaryEn": "Please, Lord, give me the royal gift of Revelation 17,260 copies of the [...]"
+          "title": "โฆษกรบ. ระดมทีม ตั้งวอร์รูมเกาะติดศึกซักฟอก ช่วยรมต.แจงข้อมูล เตือน ‘ฝ่ายค้าน’ รับผิดชอบคำพูด",
+          "link": "https://www.matichon.co.th/politics/news_6001061",
+          "summary": "โฆษกรัฐบาล เผย ตั้งวอร์รูมเก็บข้อมูลช่วยรัฐบาลแจงศึกซัก […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/4654132.jpg",
+          "publishedAt": "2026-12-03T07:29:29.000Z"
         }
       ]
     },
@@ -210,67 +89,67 @@
         "homepage": "https://www.bangkokpost.com",
         "lang": "en-TH"
       },
-      "fetchedAt": "2026-12-02T19:47:57.232Z",
+      "fetchedAt": "2026-12-03T08:03:41.365Z",
       "items": [
         {
-          "title": "Malaysia links military officers to drug smuggling",
-          "link": "https://www.bangkokpost.com/world/3365160/malaysia-links-military-officers-to-drug-smuggling",
-          "summary": "Malaysia’s anti-corruption agency launched an investigation on Wednesday following the arrest of more than 20 suspects, including air force officers, accused of aiding a drug-smuggling syndicate.",
-          "publishedAt": "2026-12-02T14:07:00.000Z"
+          "title": "Rama II Road construction marathon nearly over",
+          "link": "https://www.bangkokpost.com/thailand/general/3365691/rama-ii-road-construction-marathon-nearly-over",
+          "summary": "The seemingly never-ending construction on accident-plagued Rama II, dubbed the “seven-generation road” from Bangkok to the South, will finish within this month, according to Transport Minister Phiphat Ratchakitprakarn.",
+          "publishedAt": "2026-12-03T07:50:00.000Z"
         },
         {
-          "title": "New pension formula to take effect in September 2027",
-          "link": "https://www.bangkokpost.com/thailand/general/3365131/new-pension-formula-to-take-effect-in-september-2027",
-          "summary": "Labour Minister Julapun Amornvivat has signed the new Career Average Revalued Earnings (Care) formula for calculating old-age pensions, with the regulation awaiting publication in the Royal Gazette before taking effect…",
-          "publishedAt": "2026-12-02T12:14:00.000Z"
+          "title": "City Hall prepares for PM2.5 season in Bangkok",
+          "link": "https://www.bangkokpost.com/thailand/general/3365676/city-hall-prepares-for-pm25-season-in-bangkok",
+          "summary": "The Bangkok Metropolitan Administration (BMA) has ordered all district offices to step up inspections of pollution sources and strictly enforce a ban on open burning as people in the capital brace for the onset of the…",
+          "publishedAt": "2026-12-03T07:29:00.000Z"
         },
         {
-          "title": "Parliament rejects bid to let public sue politicians directly",
-          "link": "https://www.bangkokpost.com/thailand/general/3365121/parliament-rejects-bid-to-let-public-sue-politicians-directly",
-          "summary": "Parliament on Wednesday rejected a bill seeking to allow members of the public who suffer harm from the exercise of state power to directly initiate criminal proceedings against politicians, with opponents arguing that…",
-          "publishedAt": "2026-12-02T10:04:00.000Z"
+          "title": "Malaysia steps up border patrols after ‘Mossad’ comments",
+          "link": "https://www.bangkokpost.com/thailand/general/3365666/malaysia-steps-up-border-patrols-after-mossad-comments",
+          "summary": "Malaysian authorities are intensifying border patrols opposite Narathiwat province after their prime minister expressed concerns about possible security threats from Israelis staying in southern Thailand.",
+          "publishedAt": "2026-12-03T05:42:00.000Z"
         },
         {
-          "title": "Bill proposed to check foreign funding of NGOs",
-          "link": "https://www.bangkokpost.com/thailand/politics/3365041/bill-proposed-to-check-foreign-funding-of-ngos",
-          "summary": "A Thai civic group is proposing a bill to require non-governmental organisations to publicly disclose their funding sources, with an emphasis on funding from abroad, to determine if they are being influenced to…",
-          "publishedAt": "2026-12-02T08:13:00.000Z"
+          "title": "Chinese tourists’ safety worries continue to bite Thailand",
+          "link": "https://www.bangkokpost.com/business/general/3365659/chinese-tourists-safety-worries-continue-to-bite-thailand",
+          "summary": "Chinese tourist arrivals to Thailand continue to fall sharply, reflecting the impact of safety warning issued by Beijing.",
+          "publishedAt": "2026-12-03T04:48:00.000Z"
         },
         {
-          "title": "Court rejects bail for hunger striker as supporters launch online campaign",
-          "link": "https://www.bangkokpost.com/thailand/general/3364986/court-rejects-bail-for-hunger-striker-as-supporters-launch-online-campaign",
-          "summary": "Political activist Wanwalee “Tee Phayao” Thammasatya, who has been on hunger strike for 29 days, was denied temporary release by the Appeal Court on Wednesday, despite being in intensive care at the Corrections Hospital…",
-          "publishedAt": "2026-12-02T06:46:00.000Z"
+          "title": "South Koreans embrace imaginary ‘dopamine shopping’",
+          "link": "https://www.bangkokpost.com/life/social-and-lifestyle/3365646/south-koreans-embrace-imaginary-dopamine-shopping",
+          "summary": "SEOUL - In an online shopping spree lasting just 30 minutes, South Korean student Jennifer Kang placed a string of orders on her phone for fried chicken, pizza, expensive clothes and high-end accessories worth $2,000.",
+          "publishedAt": "2026-12-03T03:45:00.000Z"
         },
         {
-          "title": "Unesco officially recognises Chud Thai as national costume",
-          "link": "https://www.bangkokpost.com/thailand/general/3365011/unesco-officially-recognises-chud-thai-as-national-costume",
-          "summary": "Thailand’s traditional costume, known as Chud Thai (ชุดไทย), has been recognised by the United Nations Educational, Scientific and Cultural Organisation (Unesco) as an Intangible Cultural Heritage of Humanity and as the…",
-          "publishedAt": "2026-12-02T04:59:00.000Z"
+          "title": "Mauerberger’s wife targeted over shares",
+          "link": "https://www.bangkokpost.com/business/general/3365434/mauerbergers-wife-targeted-over-shares",
+          "summary": "The Securities and Exchange Commission (SEC) has filed a criminal complaint against Cattaliya Beevor, the wife of businessman Benjamin Mauerberger, for failing to report changes in her shareholdings in Bangchak…",
+          "publishedAt": "2026-12-03T03:45:00.000Z"
         },
         {
-          "title": "Appeal Court upholds lese majeste acquittal for Thaksin",
-          "link": "https://www.bangkokpost.com/thailand/politics/3365004/appeal-court-upholds-lese-majeste-acquittal-for-thaksin",
-          "summary": "The Appeal Court upheld acquittal for former prime minister Thaksin Shinawatra on his lese majeste case concerning his interview in South Korea in 2015.",
-          "publishedAt": "2026-12-02T04:59:00.000Z"
+          "title": "Exporters face wide range of tariff losses",
+          "link": "https://www.bangkokpost.com/business/general/3365274/exporters-face-wide-range-of-tariff-losses",
+          "summary": "Thai exports could suffer losses ranging from US$190 million to $3.6 billion, depending on the outcome of trade negotiations with the US and competing countries under Section 301 measures, according to the University of…",
+          "publishedAt": "2026-12-02T23:04:00.000Z"
         },
         {
-          "title": "Ready for jail, not done fighting: Rukchanok’s race against the Supreme Court",
-          "link": "https://www.bangkokpost.com/thailand/special-reports/3364250/ready-for-jail-not-done-fighting-rukchanoks-race-against-the-supreme-court",
-          "summary": "Rukchanok “Ice” Srinork is already bracing for a prison cell, yet the People’s Party lawmaker is treating her remaining days in parliament as a sprint.",
-          "publishedAt": "2026-12-02T01:00:00.000Z"
+          "title": "ICAO unveils future aviation roadmap",
+          "link": "https://www.bangkokpost.com/thailand/general/3365409/icao-unveils-future-aviation-roadmap",
+          "summary": "The International Civil Aviation Organisation (ICAO) has unveiled the Bangkok Statement on Advanced Air Mobility (AAM), establishing a global reference framework to guide the development of next-generation air transport.",
+          "publishedAt": "2026-12-02T22:45:00.000Z"
         },
         {
-          "title": "Investing legend Warren Buffett dead at 96",
-          "link": "https://www.bangkokpost.com/business/general/3364949/investing-legend-warren-buffett-dead-at-96",
-          "summary": "WASHINGTON (UNITED STATES) - US billionaire Warren Buffett, who turned a failing New England textile mill into Berkshire Hathaway and became one of the most successful investors in history, died Tuesday at age 96, the…",
-          "publishedAt": "2026-12-01T23:45:00.000Z"
+          "title": "Waiting times at state hospitals set for shake-up",
+          "link": "https://www.bangkokpost.com/thailand/general/3365359/waiting-times-at-state-hospitals-set-for-shakeup",
+          "summary": "The Ministry of Public Health has instructed state-run hospitals to introduce a two-hour medical service system by March next year, aiming to reduce patients' waiting times and ease pressure on medical staff.",
+          "publishedAt": "2026-12-02T22:22:00.000Z"
         },
         {
-          "title": "Bank of Thailand wants to shorten bad loan records",
-          "link": "https://www.bangkokpost.com/business/general/3364599/bank-of-thailand-wants-to-shorten-bad-loan-records",
-          "summary": "The Bank of Thailand is considering shortening the retention period for non-performing loan (NPL) records in the National Credit Bureau (NCB) system to improve borrowers' access to credit and better align credit…",
-          "publishedAt": "2026-12-01T22:45:00.000Z"
+          "title": "Judiciary urges closer cooperation on sentencing",
+          "link": "https://www.bangkokpost.com/thailand/general/3365399/judiciary-urges-closer-cooperation-on-sentencing",
+          "summary": "The judiciary is moving to fix weaknesses in sentence enforcement by strengthening cooperation among justice agencies to ensure court rulings are carried out.",
+          "publishedAt": "2026-12-02T22:18:00.000Z"
         }
       ]
     }
