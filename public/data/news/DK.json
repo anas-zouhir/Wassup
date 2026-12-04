@@ -8,13 +8,42 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-03T19:41:27.243Z",
+      "fetchedAt": "2026-12-04T06:55:47.808Z",
       "items": [
         {
-          "title": "Vinterbergs Netflix-serie om Kennedy-familien kan ses til marts",
-          "link": "https://www.dr.dk/nyheder/seneste/vinterbergs-netflix-serie-om-kennedy-familien-kan-ses-til-marts",
-          "publishedAt": "2026-12-03T19:35:48.000Z",
-          "titleEn": "Winterberg's Netflix series about the Kennedy family is available in March."
+          "title": "15 mister livet i Indien efter alkoholindtag",
+          "link": "https://www.dr.dk/nyheder/seneste/15-mister-livet-i-indien-efter-alkoholindtag",
+          "publishedAt": "2026-12-04T06:41:41.000Z"
+        },
+        {
+          "title": "GLS-kunders mobilnumre lækket",
+          "link": "https://www.dr.dk/nyheder/seneste/gls-kunders-mobilnumre-laekket",
+          "publishedAt": "2026-12-04T06:07:02.000Z"
+        },
+        {
+          "title": "FN-chef beder Israel åbne for nødhjælp til Gaza efter kraftig regn",
+          "link": "https://www.dr.dk/nyheder/seneste/fn-chef-beder-israel-aabne-noedhjaelp-til-gaza-efter-kraftig-regn",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/nrujlfrd/20261202-145611-3_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-04T05:47:40.000Z"
+        },
+        {
+          "title": "Kim Jong-un er hjemme igen efter historisk statsbesøg i Kina",
+          "link": "https://www.dr.dk/nyheder/seneste/kim-jong-un-er-hjemme-igen-efter-historisk-statsbesoeg-i-kina",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/w2wnvrdt/20261203-224648-5.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-03T22:31:58.000Z"
+        },
+        {
+          "title": "Bizar afslutning på Lyngbys ydmygelse af lokalrivaler",
+          "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12971311#liveblog-embed",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/yl4hp3wb/20261030-211233-l_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-03T21:17:56.000Z"
+        },
+        {
+          "title": "Heindahl fik drømmen om comeback opfyldt",
+          "link": "https://www.dr.dk/sporten/haandbold/em/danmark-aabner-em-spanien-venter-bag-foerste-laage?focusId=12971052#liveblog-embed",
+          "summary": "Stregspilleren har massevis af landskampe under bæltet. Alligevel var kampen mod Spanien en af de mere specielle.",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/yhil1b0j/20261203-202148-7_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-03T20:28:05.000Z"
         },
         {
           "title": "Danmark ydmyger Spanien i formodet gruppefinale",
@@ -40,37 +69,6 @@
           "link": "https://www.dr.dk/nyheder/seneste/sas-kommende-ejer-vil-skifte-navn",
           "publishedAt": "2026-12-03T17:31:54.000Z",
           "titleEn": "The future owner of SAS will change his name"
-        },
-        {
-          "title": "Dansk svømmer ender langt fra medaljerne i VM-finale",
-          "link": "https://www.dr.dk/nyheder/seneste/dansk-svoemmer-ender-langt-fra-medaljerne-i-vm-finale",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/m5vbv05a/20260817-070503-l_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-03T13:47:01.000Z",
-          "titleEn": "Danish swimmers are far from medals in the World Cup finals"
-        },
-        {
-          "title": "Microsoft Danmark ansætter ny chef",
-          "link": "https://www.dr.dk/nyheder/seneste/microsoft-danmark-ansaetter-ny-chef",
-          "publishedAt": "2026-12-03T11:27:36.000Z",
-          "titleEn": "Microsoft Denmark appoints a new manager"
-        },
-        {
-          "title": "Brand i vaskehal på Avedøre Holme",
-          "link": "https://www.dr.dk/nyheder/seneste/brand-i-vaskehal-paa-avedoere-holme",
-          "publishedAt": "2026-12-03T11:05:55.000Z",
-          "titleEn": "Fire in the laundry room at Avedøre Holme"
-        },
-        {
-          "title": "Utilstrækkeligt indeklima bringer DM i svømning i fare",
-          "link": "https://www.dr.dk/nyheder/seneste/utilstraekkeligt-indeklima-bringer-dm-i-svoemning-i-fare",
-          "publishedAt": "2026-12-03T10:17:59.000Z",
-          "titleEn": "Inadequate indoor climate puts swimming DM at risk"
-        },
-        {
-          "title": "Dansk aktieindeks sætter rekord",
-          "link": "https://www.dr.dk/nyheder/seneste/dansk-aktieindeks-saetter-rekord",
-          "publishedAt": "2026-12-03T08:28:58.000Z",
-          "titleEn": "Danish stock index sets record"
         }
       ]
     },
@@ -81,97 +79,76 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-03T19:41:27.729Z",
+      "fetchedAt": "2026-12-04T06:55:48.254Z",
       "items": [
         {
-          "title": "Hackere fik adgang til oplysninger om kunder hos JP/Politikens Hus",
-          "link": "https://politiken.dk/kultur/medier/art11085824/Hackere-fik-adgang-til-oplysninger-om-kunder-hos-JPPolitikens-Hus",
-          "summary": "Oplysninger om mange hundredetusinder af kunder er blevet lækket ved angreb.",
-          "image": "https://politiken.dk/incoming/img11085785.3m683l/ORIGINALS/original_960/Politikens%20Hus%20p%C3%A5%20R%C3%A5dhuspladsen-til%20arkiv",
-          "publishedAt": "2026-12-03T19:25:54.000Z",
-          "titleEn": "Hackers gained access to customer information at JP/Politics House",
-          "summaryEn": "Data on hundreds of thousands of customers have been leaked in attacks."
+          "title": "Vi taler 338 færre ord om dagen hvert år. Og går glip af noget meget vigtigt",
+          "link": "https://politiken.dk/kultur/art11023830/Vi-taler-338-f%C3%A6rre-ord-om-dagen-hvert-%C3%A5r.-Og-g%C3%A5r-glip-af-noget-meget-vigtigt",
+          "summary": "Egentlig var to amerikanske forskere i gang med at undersøge, om kvinder taler mere end mænd. Det, de fandt ud af i stedet, er alarmerende, siger sprogforskere.",
+          "image": "https://politiken.dk/incoming/img11085799.gsuw13/ORIGINALS/original_960/mund_jus",
+          "publishedAt": "2026-12-04T06:53:17.000Z"
         },
         {
-          "title": "Ansat prøvede i otte år, men det lykkedes ikke at trænge igennem til Rane Willerslevs ledelse",
-          "link": "https://politiken.dk/kultur/art11079418/Ansat-pr%C3%B8vede-i-otte-%C3%A5r-men-det-lykkedes-ikke-at-tr%C3%A6nge-igennem-til-Rane-Willerslevs-ledelse",
-          "summary": "I årevis har målinger afsløret, at staben af forskere og museumsinspektører på Nationalmuseet grundlæggende ikke havde tillid til deres ledelse. Nu fortæller forskningsprofessor, der indtil for nylig havde en kernerolle…",
-          "image": "https://politiken.dk/incoming/img11085327.u0h0z0/ORIGINALS/original_960/WEB%20justeret%20Bjarne%20Gr%C3%B8nnow%202-3",
-          "publishedAt": "2026-12-03T19:00:31.000Z",
-          "titleEn": "Employees tried for eight years, but failed to penetrate Rane Willerslev's leadership.",
-          "summaryEn": "For years, measurements have revealed that the staff of researchers and museum inspectors at the National Museum did not have basic confidence in their leadership. Now, a research professor who until recently held a key role..."
+          "title": "Biolog troede ikke sine egne øjne. Mystisk »freak«-hændelse har reddet livet i Østersøen i år",
+          "link": "https://politiken.dk/danmark/art11068964/Biolog-troede-ikke-sine-egne-%C3%B8jne.-Mystisk-%C2%BBfreak%C2%AB-h%C3%A6ndelse-har-reddet-livet-i-%C3%98sters%C3%B8en-i-%C3%A5r",
+          "summary": "Marinebiologen Marie Storr-Paulsen forventede det værste, da hun sejlede mod Bornholm for at undersøge iltsvindet øst for øen. Men hun fandt noget, der kan få stor betydning for torsken.",
+          "image": "https://politiken.dk/incoming/img11084771.iu08y2/ORIGINALS/original_960/file88qlh78qtue2owz1cl6",
+          "publishedAt": "2026-12-04T06:37:47.000Z"
         },
         {
-          "title": "Ekstra Bladet måtte gerne kalde erhvervsmand møgmilliardær",
-          "link": "https://politiken.dk/kultur/medier/art11085828/Ekstra-Bladet-m%C3%A5tte-gerne-kalde-erhvervsmand-m%C3%B8gmilliard%C3%A6r",
-          "summary": "Erhvervsmand klagede over krænkelse af privatlivet, men Pressenævnet frikender Ekstra Bladet for øgenavne.",
-          "image": "https://politiken.dk/incoming/img11085831.spco4y/ORIGINALS/original_960/Ekstra%20Bladet",
-          "publishedAt": "2026-12-03T18:11:23.000Z",
-          "titleEn": "The newspaper might call the businessman a billionaire.",
-          "summaryEn": "Businessman complained of violating privacy, but the press office acquits Ekstra Bladet of pseudonyms."
+          "title": "Uvedkommende har fået adgang til GLS-kunders mobilnumre",
+          "link": "https://politiken.dk/danmark/art11086074/Uvedkommende-har-f%C3%A5et-adgang-til-GLS-kunders-mobilnumre",
+          "summary": "Vær opmærksom på svindelbeskeder og -opkald, lyder det fra GLS efter brud på persondatasikkerheden.",
+          "image": "https://politiken.dk/incoming/img11086067.nkwf13/ORIGINALS/original_960/Pakker",
+          "publishedAt": "2026-12-04T06:00:58.000Z"
         },
         {
-          "title": "Live: Danmark spiller mod Spanien til EM i håndbold for kvinder",
-          "link": "https://politiken.dk/sport/haandbold/art11084603/Danmark-spiller-mod-Spanien-til-EM-i-h%C3%A5ndbold-for-kvinder",
-          "summary": "De danske håndboldkvinder tager hul på EM-slutrunden med en nøglekamp mod Spanien. Følg kampen i denne liveblog.",
-          "image": "https://politiken.dk/incoming/img11084641.s6h76b/ORIGINALS/original_960/EM%20kvindeh%C3%A5ndbold%20Danmark%20tr%C3%A6ner%20i%20Antalya",
-          "publishedAt": "2026-12-03T17:50:30.000Z",
-          "titleEn": "Live: Denmark playing Spain in the Women's Handball Championship",
-          "summaryEn": "The Danish women's handball team is making their way to the final of the European Championship with a key match against Spain. Follow the fight on this live blog."
+          "title": "Det er regnskabets time for tech-milliardæren, og Trump har ikke tænkt sig at være med til at betale",
+          "link": "https://politiken.dk/internationalt/art11085188/Det-er-regnskabets-time-for-tech-milliard%C3%A6ren-og-Trump-har-ikke-t%C3%A6nkt-sig-at-v%C3%A6re-med-til-at-betale",
+          "summary": "Tech-fænomenet Jensen Huang står tilbage som en utroværdig mand, der troede, at reglerne ikke gjaldt for ham. Men noget føles anderledes i USA, skriver korrespondent Bo Søndergaard i denne analyse.",
+          "image": "https://politiken.dk/incoming/img11086001.kvfrn2/ORIGINALS/original_960/NVIDIA-CEO-CONGRESS",
+          "publishedAt": "2026-12-04T05:33:49.000Z"
         },
         {
-          "title": "Mette Frederiksen: »Det er noget af det, man fra Kremls side virkelig lægger mærke til«",
-          "link": "https://politiken.dk/internationalt/art11081828/%C2%BBDet-er-noget-af-det-man-fra-Kremls-side-virkelig-l%C3%A6gger-m%C3%A6rke-til%C2%AB",
-          "summary": "Mette Frederiksen har torsdag underskrevet en »hensigtserklæring« med Emmanuel Macron om atomar afskrækkelse. Men aftalen risikerer ikke at være meget værd, når landet snart skal vælge ny præsident.",
-          "image": "https://politiken.dk/incoming/img11085193.dizisu/ORIGINALS/original_960/FRANCE-DENMARK-POLITICS-DIPLOMACY",
-          "publishedAt": "2026-12-03T17:47:33.000Z",
-          "titleEn": "Mette Frederiksen: This is something that the Kremlin really notices.",
-          "summaryEn": "Mr Frederiksen on Thursday signed a \"declaration of confidence\" with Mr Emmanuel Macron on nuclear deterrence. But the deal may not be worth much when the country is about to elect a new president."
+          "title": "Russell Brand søger om tilladelse til at anke overgrebsdom",
+          "link": "https://politiken.dk/kultur/film_og_tv/art11086000/Russell-Brand-s%C3%B8ger-om-tilladelse-til-at-anke-overgrebsdom",
+          "summary": "Brand blev i november idømt mere end ti års fængsel for voldtægt og seksuelle overgreb. Han forsøger at anke.",
+          "image": "https://politiken.dk/incoming/img11086059.yuu1xo/ORIGINALS/original_960/BRITAIN-COURT-BRAND",
+          "publishedAt": "2026-12-04T05:22:27.000Z"
         },
         {
-          "title": "Ekspert: Datatilsynet har kastet en bombe ind i influencerbranchen",
-          "link": "https://politiken.dk/kultur/medier/art11085291/Datatilsynet-har-kastet-en-bombe-ind-i-influencerbranchen",
-          "summary": "Ny afgørelse fra Datatilsynet vil gøre det overordentligt svært at drive en influencervirksomhed, der bygger på børnebilleder, lyder det fra forsker.",
-          "image": "https://politiken.dk/incoming/img11085816.4w99ch/ORIGINALS/original_960/H%C3%A6nder",
-          "publishedAt": "2026-12-03T16:58:47.000Z",
-          "titleEn": "Expert: Data surveillance has thrown a bomb into the influencer industry",
-          "summaryEn": "A new ruling by the Data Protection Authority will make it extremely difficult to run an influencer business based on children's images, according to researchers."
+          "title": "Tågen hænger over landet som en tyk dyne i weekenden",
+          "link": "https://politiken.dk/danmark/art11086054/T%C3%A5gen-h%C3%A6nger-over-landet-som-en-tyk-dyne-i-weekenden",
+          "summary": "Weekenden begynder med masser af tåge, men sidst på lørdagen begynder den fugtige luft at forsvinde.",
+          "image": "https://politiken.dk/incoming/img11086055.hqq1vw/ORIGINALS/original_960/T%C3%A6t%20t%C3%A5ge%20i%20den%20k%C3%B8benhavnske%20morgentrafik",
+          "publishedAt": "2026-12-04T05:14:50.000Z"
         },
         {
-          "title": "Anne Linnet fjerner ulovlig hæk ved Københavns havn",
-          "link": "https://politiken.dk/kultur/art11085771/Anne-Linnet-fjerner-ulovlig-h%C3%A6k-ved-K%C3%B8benhavns-havn",
-          "summary": "Anne Linnet har ifølge sin datter fjernet en ulovlig hæk ’under protest’. Hækken spærrede for havnefront.",
-          "image": "https://politiken.dk/incoming/img11085776.m2t4ec/ORIGINALS/original_960/Kvindestatue",
-          "publishedAt": "2026-12-03T16:36:14.000Z",
-          "titleEn": "Anne Linnet removes illegal traffic at Copenhagen port",
-          "summaryEn": "Anne Linnet said her daughter had removed an illegal hike in protest. The hill was blocked from the harbour front."
+          "title": "Demokratiforkæmper i Hongkong anker dom på ti års fængsel",
+          "link": "https://politiken.dk/internationalt/art11086048/Demokratifork%C3%A6mper-i-Hongkong-anker-dom-p%C3%A5-ti-%C3%A5rs-f%C3%A6ngsel",
+          "summary": "Joshua Wong vil have omstødt den dom, som han fik for at have samarbejdet med udenlandske kræfter.",
+          "image": "https://politiken.dk/incoming/img11086057.8l9zkc/ORIGINALS/original_960/FILES-US-HONG%20KONG-CHINA-POLITICS-COURT-WONG",
+          "publishedAt": "2026-12-04T05:13:53.000Z"
         },
         {
-          "title": "Jeg har et enkelt, vigtigt råd til alle, der skal i biografen for at se denne charmerende film",
-          "link": "https://politiken.dk/kultur/film_og_tv/filmanmeldelser/art11050706/Jeg-har-et-enkelt-vigtigt-r%C3%A5d-til-alle-der-skal-i-biografen-for-at-se-denne-charmerende-film",
-          "summary": "Hovedrolleindehaverne i det, som nok er en dokumentarfilm, er faktisk skuespillere, men historien er deres egen. Forvirret? Ja, men også berørt.",
-          "image": "https://politiken.dk/incoming/img11073208.w3c023/ORIGINALS/original_960/3-A-bicyclette-MES-Productions_F-comme-Film_Emmanuel-Guimier",
-          "publishedAt": "2026-12-03T16:08:42.000Z",
-          "titleEn": "I have a simple, important piece of advice for anyone who goes to the cinema to see this charming movie.",
-          "summaryEn": "The main characters in what is probably a documentary are actually actors, but the story is their own. Confused? Yes, but also touched."
+          "title": "Afgået præsidents parti vil skippe nyt præsidentvalg i Serbien",
+          "link": "https://politiken.dk/internationalt/art11085969/Afg%C3%A5et-pr%C3%A6sidents-parti-vil-skippe-nyt-pr%C3%A6sidentvalg-i-Serbien",
+          "summary": "Serbiens tidligere regeringsparti har besluttet, at det ikke stiller med en præsidentkandidat til valg.",
+          "image": "https://politiken.dk/incoming/img11085971.jflbf2/ORIGINALS/original_960/SERBIA-PARLIAMENT",
+          "publishedAt": "2026-12-03T22:03:54.000Z"
         },
         {
-          "title": "»Kilder siger, at dette er grunden til, at deres favoritpræsident, MIG(!), ikke fik Nobels fredspris«",
-          "link": "https://politiken.dk/internationalt/art11085383/%C2%BBKilder-siger-at-dette-er-grunden-til-at-deres-favoritpr%C3%A6sident-MIG-ikke-fik-Nobels-fredspris%C2%AB",
-          "summary": "USA’s præsident langer ud efter den norske regering, der netop har vraget Nobelkomitéens formand. Ifølge Trump beviser sagen, at Nobelkomitéen er politisk styret.",
-          "image": "https://politiken.dk/incoming/img11085752.f4ovpp/ORIGINALS/original_960/USA-TRUMP",
-          "publishedAt": "2026-12-03T15:52:24.000Z",
-          "titleEn": "⁇ Sources say this is the reason their favorite president, MIG ⁇ !), did not win the Nobel Peace Prize ⁇",
-          "summaryEn": "The President of the United States is longing for the Norwegian government, which has just beaten the chairman of the Nobel Committee. According to Trump, the case proves that the Nobel Committee is politically governed."
+          "title": "Ansatte er målløse: Regeringen vil spare millioner på fødevarekontrollanter",
+          "link": "https://politiken.dk/danmark/art11079705/Regeringen-vil-spare-millioner-p%C3%A5-f%C3%B8devarekontrollanter",
+          "summary": "Ansatte er rystede og kalder det en misforstået spareøvelse, der vil forringe fødevaresikkerheden på et tidspunkt, hvor der er brug for at styrke den. Minister fastholder planen.",
+          "image": "https://politiken.dk/incoming/img11074111.iq9mhc/ORIGINALS/original_960/F%C3%B8devare%20kontrol%20Danish%20Agro%20Dalmose",
+          "publishedAt": "2026-12-03T20:59:47.000Z"
         },
         {
-          "title": "Det er ikke småting, Institut for Menneskerettigheder slår sig på i Rwanda-forslag",
-          "link": "https://politiken.dk/danmark/politik/art11083378/Det-er-ikke-sm%C3%A5ting-Institut-for-Menneskerettigheder-sl%C3%A5r-sig-p%C3%A5-i-Rwanda-forslag",
-          "summary": "Institut for Menneskerettigheder ønsker flere forsikringer i lovforslag om udrejsecenter. Blandt andet foreslår instituttet et uafhængigt, dansk tilsyn med forholdene på centeret.",
-          "image": "https://politiken.dk/incoming/img11071555.bcbbnc/ORIGINALS/original_960/L%C3%B8kke%20m%C3%B8des%20med%20Rwandas%20udenrigsminister",
-          "publishedAt": "2026-12-03T15:02:58.000Z",
-          "titleEn": "It is not a small matter that the Human Rights Office is intervening in Rwanda's proposals",
-          "summaryEn": "The Department of Human Rights wants more assurances in travel centre legislation. Among other things, the Institute proposes an independent Danish oversight of the situation at the centre."
+          "title": "Ustyrlige Elver førte an, da Danmark åbnede skydetelt mod sagesløse spaniere",
+          "link": "https://politiken.dk/sport/haandbold/art11081051/Ustyrlige-Elver-f%C3%B8rte-an-da-Danmark-%C3%A5bnede-skydetelt-mod-sagesl%C3%B8se-spaniere",
+          "image": "https://politiken.dk/incoming/img11085851.mxkxrp/ORIGINALS/original_960/EM%20kvindeh%C3%A5ndbold%20Danmark-Spanien",
+          "publishedAt": "2026-12-03T20:11:06.000Z"
         }
       ]
     },
@@ -182,97 +159,77 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-03T19:41:27.372Z",
+      "fetchedAt": "2026-12-04T06:55:48.038Z",
       "items": [
         {
-          "title": "Sprudlende danskere basker Spanien i formodet gruppefinale",
-          "link": "https://www.berlingske.dk/sport/sprudlende-danskere-basker-spanien-i-formodet-gruppefinale?referrer=RSS",
-          "summary": "Danmark fik en drømmestart på EM med overlegen sejr over Spanien. De to point kan vise sig at blive afgørende.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168846241.webp?t[strip]=true&t[quality]=70&accessToken=7bad34a9be6231f1cce1e6bf34ae07746d9e7b2ee737e2356ec2064c4225eb8a",
-          "publishedAt": "2026-12-03T19:38:47.000Z",
-          "titleEn": "Scattered Danes beat Spain in the supposed group final",
-          "summaryEn": "Denmark got a dream start at the European Championship with a superior victory over Spain. Those two points could prove decisive."
+          "title": "Berinda fra Amager møder Danmark: Surrealistisk",
+          "link": "https://www.berlingske.dk/sport/berinda-fra-amager-moeder-danmark-surrealistisk?referrer=RSS",
+          "summary": "Sammen med Tyrkiets landshold skal danskfødte Berinda Tükenmez forsøge at drille Danmarks håndboldkvinder.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168849381.webp?t[strip]=true&t[quality]=70&accessToken=00bb62a4e468787e082b31a83e7f3c5ca00d0b8fc2965319b4491782a10e421a",
+          "publishedAt": "2026-12-04T06:50:44.000Z"
         },
         {
-          "title": "I Paris tog Mette Frederiksen »et skridt videre« med Macron. Men truslen fra Marine Le Pen spørger allerede",
-          "link": "https://www.berlingske.dk/internationalt/i-paris-tog-mette-frederiksen-et-skridt-videre-med-macron-men-truslen-fra-marine-le-pen-spoerger-allerede?referrer=RSS",
-          "summary": "Nu tager Danmark og Frankrig »et skridt videre« i samarbejdet om atomafskrækkelse. Men den aftale, som statsministeren netop har sat sin underskrift på, risikerer en uhyre kort levetid.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168844376.webp?t[strip]=true&t[quality]=70&accessToken=9418a834bdde3bdcaa71518e5f39be65c3d6aaa54e297263b9903315a44e14f3",
-          "publishedAt": "2026-12-03T19:37:48.000Z",
-          "titleEn": "In Paris, Mette Frederiksen took Macron a step further. But the threat from Marine Le Pen is already asking",
-          "summaryEn": "Denmark and France are now taking a step further in nuclear deterrence cooperation. But the agreement that the Prime Minister has just signed risks a tremendously short life span."
+          "title": "Trumps nye plan afslører, hvordan han kan blive i Washington efter 2029",
+          "link": "https://www.berlingske.dk/internationalt/trumps-nye-plan-afsloerer-hvordan-han-kan-blive-i-washington-efter-2029?referrer=RSS",
+          "summary": "Analyse: Folkene bag præsidentens bibliotek har vist interesse i Røde Kors-bygningen i Washington. Hvis Trump får bygningen, vil han sætte sit præg på USAs hovedstad for fremtiden – og dermed afslører han sin plan.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168844972.webp?t[strip]=true&t[quality]=70&accessToken=7710865ff61e00127e11f73ebb653accd5ca4e8f033760213ed5205540d35fe8",
+          "publishedAt": "2026-12-04T06:46:09.000Z"
         },
         {
-          "title": "Vinterbergs nye Netflix-serie om Kennedy-klanen får premiere til marts",
-          "link": "https://www.berlingske.dk/danmark/vinterbergs-nye-netflix-serie-om-kennedy-klanen-faar-premiere-til-marts?referrer=RSS",
-          "summary": "Thomas Vinterberg har instrueret to afsnit til ny Kennedy-serie, som kan ses fra 25. marts 2027 på Netflix.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168846164.webp?t[strip]=true&t[quality]=70&accessToken=b6c25a81474a064a2a82b1bdc4c3b92c9d84f18b5b25e276fa2740e394356f95",
-          "publishedAt": "2026-12-03T19:27:45.000Z",
-          "titleEn": "Winterberg's new Netflix series about the Kennedy clan is set to premiere in March.",
-          "summaryEn": "Thomas Vinterberg has directed two episodes of the new Kennedy series, which will air on Netflix from March 25, 2027."
+          "title": "Uvedkommende har fået adgang til GLS-kunders mobilnumre",
+          "link": "https://www.berlingske.dk/danmark/uvedkommende-har-faaet-adgang-til-gls-kunders-mobilnumre?referrer=RSS",
+          "summary": "Vær opmærksom på svindelbeskeder og -opkald, lyder det fra GLS efter brud på persondatasikkerheden.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168849154.webp?t[strip]=true&t[quality]=70&accessToken=3c441870abe557e3f957ce95cacedf0a9e1818663b1d1282eebee04fa5275586",
+          "publishedAt": "2026-12-04T06:44:43.000Z"
         },
         {
-          "title": "Søren Frank: Monstrøs velsmag. Ny über-bistro serverer den »forbudte« råvare i lange baner",
-          "link": "https://www.berlingske.dk/gastronomi/soeren-frank-monstroes-velsmag-ny-ueber-bistro-serverer-den-forbudte-raavare-i-lange-baner?referrer=RSS",
-          "summary": "Restaurant. Fejlfri klassisk luksusbistro på Papirøen kandiderer til titlen som byens mest frankofile restaurant.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168813562.webp?t[strip]=true&t[quality]=70&accessToken=aa458e3ffc04098784fe54f8a17cfcd0070dc3a66bc2008341162a6bc5518ef8",
-          "publishedAt": "2026-12-03T19:19:59.000Z",
-          "titleEn": "Søren Frank: That is a monstrous taste. New Uber-bistro serves the prohibited raw materials on long routes",
-          "summaryEn": "It's a restaurant. Flawlessly, the classic luxury bistro on Papiroen is a contender for the title of the city's most franco-fashioned restaurant."
+          "title": "Engang levede vi af olie og kul – i dag lever vi især af gode ideer. Det perspektiv mangler i debatten om techgiganterne",
+          "link": "https://www.berlingske.dk/kronikker/engang-levede-vi-af-olie-og-kul--i-dag-lever-vi-isaer-af-gode-ideer-det-perspektiv-mangler-i-debatten-om-techgiganterne?referrer=RSS",
+          "summary": "En tønde olie kan brændes af én gang. En idé kan bruges af milliarder af mennesker på samme tid uden at blive slidt op. Menneskets opfindsomhed har givet os computere, internettet og kunstig intelligens, og nu er det i…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168644705.webp?t[strip]=true&t[quality]=70&accessToken=77a2b29d083b1ea7309bc5bd37491e9eda273233072c9aca040453d3adce1a3d",
+          "publishedAt": "2026-12-04T06:38:53.000Z"
         },
         {
-          "title": "Isbjørn i dyrepark på Djursland får sjældne trillinger",
-          "link": "https://www.berlingske.dk/danmark/isbjoern-i-dyrepark-paa-djursland-faar-sjaeldne-trillinger?referrer=RSS",
-          "summary": "En isbjørn har i weekenden født trillinger. Dyrepark kalder det sjældent både i naturen og i zoologiske haver.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168845937.webp?t[strip]=true&t[quality]=70&accessToken=53f8cd4f6b1587fc47782c7ab0402000340d00f98ffa90e087fe41365a0147ea",
-          "publishedAt": "2026-12-03T19:14:44.000Z",
-          "titleEn": "Ice bears in the Zoo in Djursland rarely get trips",
-          "summaryEn": "A polar bear has given birth to triplets this weekend. It's rarely called that in nature or in zoos."
+          "title": "Dansk svømmer opfylder VM-mål med finaleplads",
+          "link": "https://www.berlingske.dk/sport/dansk-svoemmer-opfylder-vm-maal-med-finaleplads?referrer=RSS",
+          "summary": "Clara Rybak-Andersen er klar til finale ved kortbane-VM i svømning. Martine Damborg får en travl aften.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168848378.webp?t[strip]=true&t[quality]=70&accessToken=17320b38687a49c4bb4c57d684f390570e76b28cccfb4036222a661128c00f6c",
+          "publishedAt": "2026-12-04T06:19:45.000Z"
         },
         {
-          "title": "Rusland anklages for attentatforsøg på dansk grund, men ECCO holder fast: Det er et af vores vigtigste markeder",
-          "link": "https://www.berlingske.dk/virksomheder/rusland-anklages-for-attentatforsoeg-paa-dansk-grund-men-ecco-holder-fast-det-er-et-af-vores-vigtigste-markeder?referrer=RSS",
-          "summary": "Rusland er meget vigtig for forretningen, siger ECCO, mens Rusland blot skruer op for aggressionerne i ukrainekrigens femte år. Da Berlingske ringede til et profileret bestyrelsesmedlem for at høre mere, lå viljen til at…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168824603.webp?t[strip]=true&t[quality]=70&accessToken=280a2f2e7df41a9b1937de013e4e28804c974394220d6d92588e328295ce7f14",
-          "publishedAt": "2026-12-03T19:08:50.000Z",
-          "titleEn": "Russia is accused of attempted assassination on Danish grounds, but ECCO insists: It is one of our most important markets",
-          "summaryEn": "Russia is very important for business, ECCO says, while Russia is only ramping up aggression in the fifth year of the Ukrainian war. When Berlingske called a high-profile board member to hear more, the desire to..."
+          "title": "Business-overblik: Sortlistede erhvervsfolk står bag Eccos partnere i Rusland",
+          "link": "https://www.berlingske.dk/business/business-overblik-sortlistede-erhvervsfolk-staar-bag-eccos-partnere-i-rusland?referrer=RSS",
+          "summary": "Vi læser erhvervsnyhederne og tjekker aktiekurserne fra morgenstunden. Her er hele dit Business-overblik.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168848221.webp?t[strip]=true&t[quality]=70&accessToken=eadfbcc6f773511d99aa22fbd4e8abc0bb8c4e0c51bbbfbb1755af027639d2ab",
+          "publishedAt": "2026-12-04T06:14:12.000Z"
         },
         {
-          "title": "Minister vil undersøge kontrollen med havbrugs-forurening",
-          "link": "https://www.berlingske.dk/politik/minister-vil-undersoege-kontrollen-med-havbrugs-forurening?referrer=RSS",
-          "summary": "Opdræt af fisk i havet udleder næringsstoffer, som kan bidrage til algevækst og iltsvind.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168845699.webp?t[strip]=true&t[quality]=70&accessToken=872ca39be6d4893ad9628db5ed909d875831eed545118649027e68d6016f6b43",
-          "publishedAt": "2026-12-03T18:53:52.000Z",
-          "titleEn": "The Minister will examine the control of marine pollution",
-          "summaryEn": "Fish farming in the sea releases nutrients that can contribute to algal growth and oil recovery."
+          "title": "Krig i Europa – følg udviklingen her",
+          "link": "https://www.berlingske.dk/internationalt/krig-i-europa--foelg-udviklingen-her-76?referrer=RSS",
+          "summary": "Krigen i Ukraine og hybridkrigen i Europa fortsætter. Få seneste nyt her.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168848194.webp?t[strip]=true&t[quality]=70&accessToken=051e763d77af2f41910caf75c0704acfa5e80b4bcfdbb2e64e8c3b3bfbf43a51",
+          "publishedAt": "2026-12-04T06:03:09.000Z"
         },
         {
-          "title": "Medie: Rubio ser ikke Rusland som seriøs i fredsforhandlinger",
-          "link": "https://www.berlingske.dk/internationalt/medie-rubio-ser-ikke-rusland-som-serioes-i-fredsforhandlinger?referrer=RSS",
-          "summary": "Både Trump og udsendingene Kushner og Witkoff har flere gange sagt, at Putin ønsker Ukraine-krigen afsluttet.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168845609.webp?t[strip]=true&t[quality]=70&accessToken=1c119f9653603b7d5f3103544a8fe173bab4658c63562e06c009d5c39fd7542c",
-          "publishedAt": "2026-12-03T18:50:44.000Z",
-          "titleEn": "Media: Rubio does not take Russia seriously in peace negotiations",
-          "summaryEn": "Both Trump and broadcasters Kushner and Witkoff have repeatedly said that Putin wants the war in Ukraine to end."
+          "title": "Er du rigtig klog: Hvad ved du om kunstnernavne?",
+          "link": "https://www.berlingske.dk/kultur/er-du-rigtig-klog-hvad-ved-du-om-kunstnernavne-1?referrer=RSS",
+          "summary": "Berlingskes journalister udfordrer dagligt med 10 nye spørgsmål inden for spændende emner.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168379561.webp?t[strip]=true&t[quality]=70&accessToken=073a7b3138e12bb764de7cb799fe880031502ffd75be4ca20c947b07ff772c5c",
+          "publishedAt": "2026-12-04T06:02:41.000Z"
         },
         {
-          "title": "MRSA er skyld i flere alvorlige blodinfektioner",
-          "link": "https://www.berlingske.dk/danmark/mrsa-er-skyld-i-flere-alvorlige-blodinfektioner?referrer=RSS",
-          "summary": "Trods en 50 procent større andel af alvorlige blodinfektioner grundet MRSA er andelen lav ifølge professor.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168845579.webp?t[strip]=true&t[quality]=70&accessToken=e210c6a1888d95b813ffe569554099e7ff0da6d60ee440182112856d5a66555c",
-          "publishedAt": "2026-12-03T18:47:45.000Z",
-          "titleEn": "MRSA is responsible for several serious blood infections",
-          "summaryEn": "Despite a 50 percent higher rate of serious blood infections due to MRSA, the rate is low, according to the professor."
+          "title": "Seneste nyt om dansk politik – følg med her",
+          "link": "https://www.berlingske.dk/politik/seneste-nyt-om-dansk-politik--foelg-med-her-121?referrer=RSS",
+          "summary": "Få de seneste nyheder om dansk politik her.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168848189.webp?t[strip]=true&t[quality]=70&accessToken=2b28f566f4302f59cd07b86c5b0c926182af8a1add138b9be47a1c4ca8bb4618",
+          "publishedAt": "2026-12-04T06:01:29.000Z"
         },
         {
-          "title": "Skattelettelser forsvinder i eksplosion af boligskatter og rentestraf",
-          "link": "https://www.berlingske.dk/kommentar/skattelettelser-forsvinder-i-eksplosion-af-boligskatter-og-rentestraf?referrer=RSS",
-          "summary": "Titusindvis af boligejere med dyre huse og høj gæld får en regning, der langt overstiger gevinsten ved at fjerne top- og mellemskatten.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168840154.webp?t[strip]=true&t[quality]=70&accessToken=9fd9d613212e34938a0370900b7d4f75701060a189cb7afc9c0a9e15bec37c6f",
-          "publishedAt": "2026-12-03T18:46:07.000Z",
-          "titleEn": "Tax cuts disappear in the explosion of housing taxes and interest rates",
-          "summaryEn": "Tens of thousands of homeowners with expensive homes and high debt are receiving a bill that far exceeds the profits by removing the top and middle taxes."
+          "title": "Høring af Nvidia-topchef var brutal",
+          "link": "https://www.berlingske.dk/dagens-overblik/hoering-af-nvidia-topchef-var-brutal?referrer=RSS",
+          "summary": "Her er alt, du skal vide for at komme i gang med dagen.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168845966.webp?t[strip]=true&t[quality]=70&accessToken=8d97d2d2b5873f9045711712a2c1ce5cb25b4475fa1af838fb43bfbfd982a70d",
+          "publishedAt": "2026-12-04T05:44:24.000Z"
         }
       ]
     }
