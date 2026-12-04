@@ -8,14 +8,42 @@
         "homepage": "https://www.rte.ie/news/",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-04T06:55:59.487Z",
+      "fetchedAt": "2026-12-04T18:55:02.930Z",
       "items": [
         {
-          "title": "Fórsa to announce result of public sector pay deal vote",
+          "title": "Minister 'got this one wrong' says Harris on CUH dealings",
+          "link": "https://www.rte.ie/news/politics/2026/1204/1601666-carroll-macneill-health/",
+          "summary": "Minister for Health Jennifer Carroll MacNeill \"got this one wrong\", Tánaiste Simon Harris has said, but went on to back his Fine Gael colleague, saying he has full confidence in her.",
+          "image": "https://www.rte.ie/images/002572a3-800.jpg",
+          "publishedAt": "2026-12-04T06:55:08.000Z"
+        },
+        {
+          "title": "Fórsa votes in favour of draft public sector pay deal",
           "link": "https://www.rte.ie/news/business/2026/1204/1601636-forsa-pay-deal/",
-          "summary": "The country's largest public sector trade union, Fórsa, is to announce if its members have accepted or rejected the draft public sector pay deal that was agreed last month.",
+          "summary": "Members of Fórsa, the country's largest public sector trade union, have voted to accept the draft public sector pay deal that was agreed last month.",
           "image": "https://www.rte.ie/images/00247c9a-800.jpg",
           "publishedAt": "2026-12-04T00:01:00.000Z"
+        },
+        {
+          "title": "Jonathan Anderson on his 'surreal' Dior homecoming",
+          "link": "https://www.rte.ie/entertainment/2026/1204/1601731-jonathan-anderson-dior-dublin/",
+          "summary": "Jonathan Anderson has described bringing Dior to Dublin as a \"very humbling\" experience, as the internationally acclaimed Irish designer presented a collection rooted in Irish craftsmanship.",
+          "image": "https://www.rte.ie/images/0025742d-800.jpg",
+          "publishedAt": "2026-12-04T18:00:17.000Z"
+        },
+        {
+          "title": "Gardaí recover stolen data following credit union breach",
+          "link": "https://www.rte.ie/news/2026/1204/1601740-credit-union-data/",
+          "summary": "Gardaí have identified and recovered the dataset stolen from Wellington IT's systems which led to 40 data breach notifications from Credit Unions last month.",
+          "image": "https://www.rte.ie/images/0010365e-800.jpg",
+          "publishedAt": "2026-12-04T16:55:24.000Z"
+        },
+        {
+          "title": "5 dead after explosion at Russian nuclear research centre",
+          "link": "https://www.rte.ie/news/2026/1204/1601679-russian-nuclear-centre/",
+          "summary": "Five staff at a Russian nuclear-weapons research centre were killed after a powder charge at a manufacturing facility for conventional ammunition spontaneously detonated and started a fire, Russian officials have said.",
+          "image": "https://www.rte.ie/images/002573e2-800.jpg",
+          "publishedAt": "2026-12-04T09:06:06.000Z"
         },
         {
           "title": "The Late Late Toy Show goes Back to the Future",
@@ -25,60 +53,32 @@
           "publishedAt": "2026-12-04T06:00:00.000Z"
         },
         {
-          "title": "Nvidia CEO faces ridicule, rebuke over affair scandal",
-          "link": "https://www.rte.ie/news/world/2026/1204/1601660-nvidia-jensen-huang/",
-          "summary": "US politicians excoriated Nvidia CEO Jensen Huang for believing a woman accused by US officials of ties to Chinese intelligence was not seeking to benefit from their affair, and criticised him for jeopardising ⁠US…",
-          "image": "https://www.rte.ie/images/00257346-800.jpg",
-          "publishedAt": "2026-12-04T01:11:07.000Z"
+          "title": "Ex-Trump adviser Bolton sentenced to six months in prison",
+          "link": "https://www.rte.ie/news/2026/1204/1601752-john-bolton-jailed/",
+          "summary": "John Bolton, a former national security adviser ⁠to Donald Trump who later became a persistent critic of the US president, has been sentenced to six months in federal prison on for illegally retaining classified…",
+          "image": "https://www.rte.ie/images/000f9474-800.jpg",
+          "publishedAt": "2026-12-04T18:43:26.000Z"
         },
         {
-          "title": "Income poverty declines in eight years up to 2023 - ESRI",
-          "link": "https://www.rte.ie/news/business/2026/1204/1601638-esri-poverty/",
-          "summary": "Income poverty declined considerably during the eight years up to 2023, according to a report from the Economic and Social Research Institute.",
-          "image": "https://www.rte.ie/images/00251c84-800.jpg",
-          "publishedAt": "2026-12-04T00:00:01.000Z"
+          "title": "Two held over alleged financial irregularities at Bóthar",
+          "link": "https://www.rte.ie/news/2026/1204/1601747-bothar-financial-irregularities/",
+          "summary": "Gardaí have arrested two women as part of an ongoing criminal investigation into alleged financial irregularities at the charity Bóthar.",
+          "image": "https://www.rte.ie/images/0024c981-800.jpg",
+          "publishedAt": "2026-12-04T18:07:32.000Z"
         },
         {
-          "title": "Describing the magic of the Late Late Toy Show",
-          "link": "https://www.rte.ie/entertainment/2026/1204/1601657-describing-the-magic-of-the-late-late-toy-show/",
-          "summary": "How do you describe the colour, chaos and excitement of The Late Late Toy Show without talking over the very children who make it so special?",
-          "image": "https://www.rte.ie/images/0025733f-800.jpg",
-          "publishedAt": "2026-12-04T06:00:00.000Z"
+          "title": "Rooney inquest told of complaints about armoured vehicles",
+          "link": "https://www.rte.ie/news/2026/1204/1601739-rooney-inquest/",
+          "summary": "A former technical Transport Sergeant with the Defence Forces has said he was aware of a number of complaints from people serving in Lebanon, following the deployment of a new fleet of armoured vehicles to Lebanon in…",
+          "image": "https://www.rte.ie/images/001cff81-800.jpg",
+          "publishedAt": "2026-12-04T16:59:08.000Z"
         },
         {
-          "title": "New Russian attacks on Kyiv amid diplomatic hostilities",
-          "link": "https://www.rte.ie/news/world/2026/1204/1601661-ukraine-russia-strike/",
-          "summary": "Russia launched more deadly strikes on Kyiv that killed at least 10 people as Russia summoned the UK and French ambassadors over an alleged transcript of a conversation between the British and French leaders that the…",
-          "image": "https://www.rte.ie/images/0025734c-800.jpg",
-          "publishedAt": "2026-12-04T01:35:19.000Z"
-        },
-        {
-          "title": "New appeal over disappearance of Sandra Collins in 2000",
-          "link": "https://www.rte.ie/news/2026/1204/1601644-new-appeal-over-disappearance-of-sandra-collins-in-2000/",
-          "summary": "Gardaí investigating the disappearance and murder of Sandra Collins in 2000 have renewed their appeal for information.",
-          "image": "https://www.rte.ie/images/0023937b-800.jpg",
-          "publishedAt": "2026-12-04T00:00:00.000Z"
-        },
-        {
-          "title": "Former opposition leader Gonzalez returns to Venezuela",
-          "link": "https://www.rte.ie/news/world/2026/1204/1601662-gonzalez-venezuela-return/",
-          "summary": "Former Venezuelan opposition presidential candidate Edmundo González returned home after fleeing to Spain two years ago because of what the former diplomat said were risks to his safety from the socialist government.",
-          "image": "https://www.rte.ie/images/0025734d-800.jpg",
-          "publishedAt": "2026-12-04T04:28:36.000Z"
-        },
-        {
-          "title": "More needed to protect customers from fraud - report",
-          "link": "https://www.rte.ie/news/business/2026/1204/1601640-fraud-central-bank/",
-          "summary": "Companies must do more to protect customers as payment fraud continues to rise, a new report from the Central Bank has found.",
-          "image": "https://www.rte.ie/images/0023f06d-800.jpg",
-          "publishedAt": "2026-12-04T00:00:01.000Z"
-        },
-        {
-          "title": "Consumer sentiment fell to six-month low in November",
-          "link": "https://www.rte.ie/news/business/2026/1204/1601590-consumer-sentiment-november/",
-          "summary": "Consumer sentiment fell to its lowest level in six months in November, according to the latest survey from the Irish League of Credit Unions and Core Research.",
-          "image": "https://www.rte.ie/images/000621f3-800.jpg",
-          "publishedAt": "2026-12-04T00:01:00.000Z"
+          "title": "New facilities as part of €200m Cork Airport expansion",
+          "link": "https://www.rte.ie/news/2026/1204/1601724-cork-airport-opens-new-facilities-part-of-200m-project/",
+          "summary": "A new mezzanine floor, arrivals area and a new passenger security screening facility have been opened at Cork Airport, part of a €200 million expansion of the airport.",
+          "image": "https://www.rte.ie/images/0025745d-800.jpg",
+          "publishedAt": "2026-12-04T15:46:13.000Z"
         }
       ]
     },
@@ -89,77 +89,77 @@
         "homepage": "https://www.irishtimes.com",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-04T06:55:59.612Z",
+      "fetchedAt": "2026-12-04T18:55:02.866Z",
       "items": [
         {
-          "title": "Church services",
-          "link": "https://www.irishtimes.com/ireland/social-affairs/2026/12/04/church-services/",
-          "summary": "Week beginning Saturday, December 5th, 2026",
-          "image": "https://www.irishtimes.com/resizer/v2/IN7OZZ6E2NGO5KX2KLF2SIQGJU.png?auth=d4b9e121d137a9aeef92fc18438df403b5c177f6a3855de62a93ccfae6ccb05d&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-04T06:00:01.000Z"
+          "title": "Man involved in St Valentine’s night violence last year receives suspended sentence",
+          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/04/man-involved-in-st-valentines-night-violence-last-year-receives-suspended-sentence/",
+          "summary": "Seán Forde (24) of Bath Road, Balbriggan, placed under probation supervision for 12 months",
+          "image": "https://www.irishtimes.com/resizer/v2/A6SKAXHHABDZHKL2XIY5YMVPNY.jpg?auth=092ad3247dd7fca8bf43954ed3437b9fd775377a7d6eb24036568edafc3ee1f8&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-04T18:47:13.000Z"
         },
         {
-          "title": "Woman (20s) dies and teenage girl injured in Co Louth road crash",
-          "link": "https://www.irishtimes.com/ireland/2026/12/03/woman-20s-dies-and-teenage-girl-injured-in-co-louth-road-crash/",
-          "summary": "Driver of other car, a woman in her 50s, taken to hospital as ‘precaution’",
-          "image": "https://www.irishtimes.com/resizer/v2/6LQAQSQTDFGVFEGUUMPEP3GV6Y?auth=86554834a837a9970d11d3900aea5be7f132fb20cd100aad92b59f042ef27a00&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-03T23:06:58.000Z"
+          "title": "Arrests in Bóthar charity fraud probe as estimated theft jumps to €1.4m",
+          "link": "https://www.irishtimes.com/crime-law/2026/12/04/two-arrests-in-bothar-charity-fraud-investigation-as-estimated-theft-jumps-to-14m/",
+          "summary": "Two women (40s) detained as gardaí contact police forces in Spain, Britain, Tanzania and Rwanda",
+          "image": "https://www.irishtimes.com/resizer/v2/W7XQITTU7HZOZDYBPEKL4566W4.jpg?auth=53078a84314b94f4813ab5bd7ea0fdc2db1a9502a6d0907cfddd6c33304a7532&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-04T18:27:36.000Z"
         },
         {
-          "title": "Wild Atlantic salmon face extinction in Ireland if illegal netting doesn’t stop – judge",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/03/wild-atlantic-salmon-face-extinction-in-ireland-if-illegal-netting-doesnt-stop-judge/",
-          "summary": "Neilly Minihane (69) fined €3,500 for taking 34 salmon illegally off West Cork coast",
-          "image": "https://www.irishtimes.com/resizer/v2/XDEXHSWY2FCABMVEULC6KBQNKU.jpeg?auth=86e0c34d9eb725a362a5685b843343cb60f7609fdb0157b5ef5af3aff691d926&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-03T22:22:02.000Z"
+          "title": "Witness ‘disgusted’ when Cameron Reilly performed sex act beside him, murder trial told",
+          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/04/witness-disgusted-when-cameron-reilly-performed-sex-act-beside-him-murder-trial-told/",
+          "summary": "Alleged incident possibly ‘triggered’ deceased to come out as bisexual to his friend group, defence lawyers told",
+          "image": "https://www.irishtimes.com/resizer/v2/6MAYQM3Q4PQJO6SAAVMJMEOKHM.jpg?auth=4baad5a1fbcba0fcfe9978796dd60d97b6153488ded6e4855af170154b247790&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-04T18:21:50.000Z"
         },
         {
-          "title": "Man involved in three violent incidents on St Valentine’s night jailed",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/03/man-involved-in-three-violent-incidents-on-st-valentines-night-jailed/",
-          "summary": "Bakuani Diasivi sentenced to four years and nine months for assault and violent disorder in Dublin in February 2025",
-          "image": "https://www.irishtimes.com/resizer/v2/V46QE2ARXBDM5G7NUCYT4YZOUA.JPG?auth=eb9ffdfe4f5c1dfc279576f2e194fc2596be7843c9fc1c26002577b8f2e8e528&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-03T21:44:20.000Z"
+          "title": "Man already jailed for possession of child abuse images has sentence extended",
+          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/04/man-already-jailed-for-possession-of-child-abuse-images-has-sentence-extended/",
+          "summary": "Man (22) pleaded guilty to six further offences of possession and distribution of material and inciting a child to perform same",
+          "image": "https://www.irishtimes.com/resizer/v2/52MR6WUKE76PPXQDD3Z7PCFO4E.jpg?auth=af17753f259603b0c25da40ac750d73bf512dfa3aa3cc1ac7e3a68ead6a59b71&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-04T18:16:17.000Z"
         },
         {
-          "title": "Domestic violence perpetrators could be more easily evicted if new legislation goes ahead",
-          "link": "https://www.irishtimes.com/ireland/social-affairs/2026/12/03/domestic-violence-perpetrators-could-be-more-easily-evicted-if-new-legislation-goes-ahead/",
-          "summary": "New Oireachtas committee on gender-based violence hears issue is ‘epidemic’ and ‘getting worse’ at first meeting",
-          "image": "https://www.irishtimes.com/resizer/v2/XRVGXGA5L5JVEQKCZBITPCF3BM.JPG?auth=ede1e9b34f9d8cd01a4739f755f0c8a0718e54e5f3b9d3d3db62418bc972729e&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-03T21:12:05.000Z"
+          "title": "Suspended sentence for drone delivery of drugs to prison unduly lenient, court hears",
+          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/04/suspended-sentence-for-drone-delivery-of-drugs-to-prison-unduly-lenient-court-hears/",
+          "summary": "DPP seeks jail for Karl Widdess (46), who also stored over €180,000 of criminal proceeds in his home",
+          "image": "https://www.irishtimes.com/resizer/v2/AETWZVL44VHAS2Q43U4BWL45ZE.jpg?auth=904753d6c47c02d0ea7543c77904df30ebbe6849a6e28138d74b6a0d1994fbce&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-04T17:23:27.000Z"
         },
         {
-          "title": "Minister for Health ‘retains my full confidence’ and that of Government, says Simon Harris",
-          "link": "https://www.irishtimes.com/ireland/2026/12/03/minister-for-health-retains-my-full-confidence-and-that-of-government-says-simon-harris/",
-          "summary": "Tánaiste defends Jennifer Carroll MacNeill against Opposition onslaught demanding her removal",
-          "image": "https://www.irishtimes.com/resizer/v2/S3HPZFR6PDXRFB444R42DQB2GI.JPG?auth=99fd59be9d0ba484357d8fbee2630ae03427f45262eaa456054ac0347207328a&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-03T19:55:50.000Z"
+          "title": "Complaints made about military vehicles used in Lebanon, Seán Rooney inquest hears",
+          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/04/complaints-made-about-military-vehicles-used-in-lebanon-sean-rooney-inquest-hears/",
+          "summary": "UN peacekeeper (24) was killed in attack in Lebanon in 2022",
+          "image": "https://www.irishtimes.com/resizer/v2/ZZ4GQVW44ROARQQLL2KSPBQE74.jpg?auth=cb3288c58bc88cb65e5f73ba3267140015d19cfba6320461a8912abccaed1d27&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-04T17:14:39.000Z"
         },
         {
-          "title": "Seán Rooney inquest shown video of fatal attack",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/03/sean-rooney-inquest-shown-video-of-fatal-attack/",
-          "summary": "Vehicle likely shot at by powerful rifle during December 2022 attack in Lebanon, court hears",
-          "image": "https://www.irishtimes.com/resizer/v2/WJWPOXFF4VDHTO2W7VFBLTQXZE.jpg?auth=b9e5256f91281d742930610621c9af8d97ad342a28e8df76f0e556eed7bf2cfc&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-03T19:10:04.000Z"
+          "title": "Ireland to seek €600m in loans for military equipment under EU defence fund",
+          "link": "https://www.irishtimes.com/ireland/2026/12/04/ireland-to-seek-600m-in-loans-for-military-equipment-under-eu-defence-fund/",
+          "summary": "Money would be used to strengthen sea-based security amid growing threats to infrastructure",
+          "image": "https://www.irishtimes.com/resizer/v2/IXP325N3MNBNTMCPYZEYDWIGFI.jpg?auth=69b19f315296caf22a624952ffed00c757f6a3c6696f53a6cb72cc4fcf707abf&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-04T16:43:15.000Z"
         },
         {
-          "title": "Man who kicked and punched pregnant partner and told child he would burn down home jailed",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/03/man-who-kicked-and-punched-pregnant-partner-and-told-child-he-would-burn-down-home-jailed/",
-          "summary": "Woman subjected to ‘horrific’ assault and threats to kill her and her unborn baby",
-          "image": "https://www.irishtimes.com/resizer/v2/FX7E6LOV5NE6HKSLB3LEHN7AFM.jpg?auth=a9de88e727ee47489786d3258aea5ea52f1b939fa648e007304270cb77e4ecdd&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-03T18:18:58.000Z"
+          "title": "Letter bomb sent to Derry police officer draws condemnation",
+          "link": "https://www.irishtimes.com/crime-law/2026/12/04/letter-bomb-sent-to-derry-police-officer-draws-condemnation/",
+          "summary": "Attack follows Ebrington incident, sparking claims of ‘clear and disturbing pattern’",
+          "image": "https://www.irishtimes.com/resizer/v2/DDQACLPI75F53OCCGOLOBPRNCA.jpg?auth=f464e27f95e56065e2689c54f4d48194c768d8f560fa2345e29faaf7ee56654c&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-04T16:37:59.000Z"
         },
         {
-          "title": "Man charged with drug offences after investigation into Waterford crime group",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/03/man-charged-with-drug-offences-after-investigation-into-waterford-crime-group/",
-          "summary": "Gardaí describe Jacub Zajac (28) of Dungarvan as ‘leading figure’ in group",
-          "image": "https://www.irishtimes.com/resizer/v2/FY3TAOYRLNE4FKAKSIZ764WYHM.jpg?auth=d8189f860facb47528f74dbeb437499b1672e30e9df34ad565a390e39635640a&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-03T18:05:01.000Z"
+          "title": "Country’s largest public sector union votes to accept national pay deal",
+          "link": "https://www.irishtimes.com/ireland/2026/12/04/countrys-largest-public-sector-union-votes-to-accept-national-pay-deal/",
+          "summary": "More than 77% of Fórsa voters backed agreement while other unions including Siptu yet to weigh in",
+          "image": "https://www.irishtimes.com/resizer/v2/ZFDYK5CCJ46JN5QPYQLLE5ODTA.JPG?auth=967c28cdd4aa2bd5da81edef49a066857868b4d9fbd39f6c074db2a6395726f5&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-04T16:00:00.000Z"
         },
         {
-          "title": "Man who stole €190,000 to feed gambling habit told he owes his freedom to wife and family",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/03/man-who-stole-190000-to-feed-gambling-habit-told-he-owes-his-freedom-to-wife-and-family/",
-          "summary": "Judge highlights ‘powerful’ victim impact statement of wife, who sold family home to repay stolen money",
-          "image": "https://www.irishtimes.com/resizer/v2/QFVRZJMASVBWZOW2COZQVYAYYU.jpg?auth=c43dbeaac88ca866f779decb76046354886680956feaed922eaaf3e12c126f19&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-03T17:48:19.000Z"
+          "title": "Teacher arrested during Joe Biden Dublin visit secures access to Garda ‘use of force’ report",
+          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/04/teacher-arrested-during-joe-biden-dublin-visit-secures-access-to-garda-use-of-force-report/",
+          "summary": "Ken Powell (53) of Maryland, Dublin 8, charged with public order offence during visit of former US president",
+          "image": "https://www.irishtimes.com/resizer/v2/SQOSXSBOAU4GI4Q5PCW7NFWJHY.jpg?auth=c8ccb3899be93d570aef92f12dd08ac8aecc08786be24c2d2055102ee9f01156&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-04T15:22:02.000Z"
         }
       ]
     },
@@ -170,71 +170,70 @@
         "homepage": "https://www.independent.ie",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-04T06:55:59.892Z",
+      "fetchedAt": "2026-12-04T18:55:03.552Z",
       "items": [
         {
-          "title": "Norway sounds alarm over surge in Russian-speaking women joining dating app Tinder near key weapons plant",
-          "link": "https://www.independent.ie/world-news/norway-sounds-alarm-over-surge-in-russian-speaking-women-joining-dating-app-tinder-near-key-weapons-plant/a/165530708.html",
-          "summary": "Experts unconventional warfare tactics are efforts to get information about European rearmament",
-          "image": "https://prod-img.independent.ie/public/incoming/8h4djf-tinder-logo-on-the-smartphone-screen-in-mans-hand.-man-using-tinder-application-for-dating-and-looking-for-love-july-2020-prague-czech-republic./alternates/BASE_SIXTEEN_NINE/Tinder%20logo%20on%20the%20smartphone%20screen%20in%20mans%20hand.%20Man%20using%20tinder%20application%20for%20dating%20and%20looking%20for%20love%20July%202020%20Prague%20Czech%20Republic.",
-          "publishedAt": "2026-12-04T06:40:00.000Z"
+          "title": "Paramedic and mother of five found dead at home was ‘wonderful role model for women’",
+          "link": "https://www.independent.ie/county/limerick/paramedic-and-mother-of-five-found-dead-at-home-was-wonderful-role-model-for-women/a/165580599.html",
+          "image": "https://prod-img.independent.ie/public/incoming/6g8gp1-ellissa-holmes.jpg/alternates/BASE_SIXTEEN_NINE/ellissa%20holmes.jpg",
+          "publishedAt": "2026-12-04T18:32:51.000Z"
         },
         {
-          "title": "Shelmaliers song adds to Leinster Final fever as Wexford club prepares for Croke Park showdown",
-          "link": "https://www.independent.ie/county/wexford/shelmaliers-song-adds-to-leinster-final-fever-as-wexford-club-prepares-for-croke-park-showdown/a/165500194.html",
+          "title": "Evan Bailey sets lifetime best in Beijing but expresses disappointment with time",
+          "link": "https://www.independent.ie/county/wexford/evan-bailey-sets-lifetime-best-in-beijing-but-expresses-disappointment-with-time/a/165577975.html",
+          "image": "https://prod-img.independent.ie/public/incoming/9qq4ro-sp-63eb49.jpg/alternates/BASE_SIXTEEN_NINE/sp%2063eb49.jpg",
+          "publishedAt": "2026-12-04T18:30:00.000Z"
+        },
+        {
+          "title": "‘Sun City brought its teeth today’ — Davis Bryant leads as Bryson DeChambeau trails by eight at Nedbank Golf Challenge",
+          "link": "https://www.independent.ie/sport/golf/sun-city-brought-its-teeth-today-davis-bryant-leads-as-bryson-dechambeau-trails-by-eight-at-nedbank-golf-challenge/a/165577410.html",
+          "image": "https://prod-img.independent.ie/public/incoming/1nh45y-file88igmm3im8k1laochfem/alternates/BASE_SIXTEEN_NINE/file88igmm3im8k1laochfem",
+          "publishedAt": "2026-12-04T18:23:24.000Z"
+        },
+        {
+          "title": "Gardaí identify chief suspect following cyber attack on credit unions",
+          "link": "https://www.independent.ie/irish-news/gardai-identify-chief-suspect-following-cyber-attack-on-credit-unions/a/165578117.html",
+          "image": "https://prod-img.independent.ie/public/incoming/nkhw7y-gettyimages-2220429772.jpg/alternates/BASE_SIXTEEN_NINE/GettyImages-2220429772.jpg",
+          "publishedAt": "2026-12-04T18:07:41.000Z"
+        },
+        {
+          "title": "Seán Rooney inquest hears of concerns over potential issues with vehicle fleet",
+          "link": "https://www.independent.ie/irish-news/courts/sean-rooney-inquest-hears-of-concerns-over-potential-issues-with-vehicle-fleet/a/165531476.html",
+          "image": "https://prod-img.independent.ie/public/incoming/j9p8ey-79b91cc5-3513-4936-95e8-83.jpg/alternates/BASE_SIXTEEN_NINE/79b91cc5_3513_4936_95e8_83.jpg",
+          "publishedAt": "2026-12-04T18:06:24.000Z"
+        },
+        {
+          "title": "Limerick CCTV service saved from closure after months of uncertainty over jobs",
+          "link": "https://www.independent.ie/county/limerick/limerick-cctv-service-saved-from-closure-after-months-of-uncertainty-over-jobs/a/165576220.html",
+          "image": "https://prod-img.independent.ie/public/incoming/yqadrn-educom-ltd-are-the-successful-contractors-for-the-project./alternates/BASE_SIXTEEN_NINE/Educom%20Ltd%20are%20the%20successful%20contractors%20for%20the%20project.",
+          "publishedAt": "2026-12-04T18:00:00.000Z"
+        },
+        {
+          "title": "Explainer: How heat storms fuel terrifying ‘apocalypse fires’",
+          "link": "https://www.independent.ie/world-news/explainer-how-heat-storms-fuel-terrifying-apocalypse-fires/a/165549779.html",
+          "summary": "Scientists once thought these “fire clouds” could only form from a volcano or an atomic bomb",
+          "image": "https://prod-img.independent.ie/public/incoming/1p8r8h-2026-12-04t110031z-671868003-rc2x19a9o1fa-rtrmadp-3-climate-heat-storms-pyrocb.jpg/alternates/BASE_SIXTEEN_NINE/2026-12-04T110031Z_671868003_RC2X19A9O1FA_RTRMADP_3_CLIMATE-HEAT-STORMS-PYROCB.JPG",
+          "publishedAt": "2026-12-04T18:00:00.000Z"
+        },
+        {
+          "title": "Duals in the Wexford crown — how Shelmaliers became a force in two codes and now dream of ‘unbelievable’ ending against Ballyhale",
+          "link": "https://www.independent.ie/sport/gaa/duals-in-the-wexford-crown-how-shelmaliers-became-a-force-in-two-codes-and-now-dream-of-unbelievable-ending-against-ballyhale/a/165514890.html",
           "image": "https://prod-img.independent.ie/public/incoming/8yb98g-sports3631305.jpg/alternates/BASE_SIXTEEN_NINE/Sports3631305.jpg",
-          "publishedAt": "2026-12-04T06:40:00.000Z"
+          "publishedAt": "2026-12-04T18:00:00.000Z"
         },
         {
-          "title": "Wexford man (37) appears in court on explosives charge",
-          "link": "https://www.independent.ie/county/wexford/wexford-man-37-appears-in-court-on-explosives-charge/a/165486016.html",
-          "image": "https://prod-img.independent.ie/public/incoming/hj9fd-fe-tone-explosives.jpg/alternates/BASE_SIXTEEN_NINE/fe%20Tone%20explosives.jpg",
-          "publishedAt": "2026-12-04T06:40:00.000Z"
+          "title": "Two women arrested in probe into misuse of €1.4m funds at Bóthar charity",
+          "link": "https://www.independent.ie/irish-news/crime/two-women-arrested-in-probe-into-misuse-of-1.4m-funds-at-bothar-charity/a/165579177.html",
+          "summary": "More arrests to follow as at least seven suspects identified in lengthy fraud investigation",
+          "image": "https://prod-img.crimeworld.com/public/incoming/g31rg9-file8750tpe7u4679i59n8a/alternates/BASE_SIXTEEN_NINE/file8750tpe7u4679i59n8a",
+          "publishedAt": "2026-12-04T17:59:24.000Z"
         },
         {
-          "title": "New consultancy-led Galway Health Planning Study gets HSE green light in Tuam",
-          "link": "https://www.independent.ie/county/galway/new-consultancy-led-galway-health-planning-study-gets-hse-green-light-in-tuam/a/165476146.html",
-          "image": "https://prod-img.independent.ie/public/incoming/y2osfn-file87ztw9vu7ab3a9mt9ic/alternates/BASE_SIXTEEN_NINE/file87ztw9vu7ab3a9mt9ic",
-          "publishedAt": "2026-12-04T06:40:00.000Z"
-        },
-        {
-          "title": "Wexford musicians all set for ‘Late Late Toy Show’ debut with special performance",
-          "link": "https://www.independent.ie/county/wexford/wexford-musicians-all-set-for-late-late-toy-show-debut-with-special-performance/a/165443353.html",
-          "image": "https://prod-img.independent.ie/public/incoming/w2mykm-young-performers-from-the-tuaisceart-loch-garman-cce-will-perform-in-friday-nights-late-late-toy-show./alternates/BASE_SIXTEEN_NINE/Young%20performers%20from%20the%20Tuaisceart%20Loch%20Garman%20CC%C3%89%20will%20perform%20in%20Friday%20nights%20%E2%80%98Late%20Late%20Toy%20Show.%E2%80%99",
-          "publishedAt": "2026-12-04T06:40:00.000Z"
-        },
-        {
-          "title": "Wexford man who was told he’d never walk honoured with emotional documentary screening",
-          "link": "https://www.independent.ie/county/wexford/wexford-man-who-was-told-hed-never-walk-honoured-with-emotional-documentary-screening/a/165426294.html",
-          "summary": "Born with cerebral palsy, Dermot Asple has made a habit of defying the odds",
-          "image": "https://prod-img.independent.ie/public/incoming/clc1fo-file88lg263r01vvupe91aq/alternates/BASE_SIXTEEN_NINE/file88lg263r01vvupe91aq",
-          "publishedAt": "2026-12-04T06:40:00.000Z"
-        },
-        {
-          "title": "Which Galway towns will offer free parking this Christmas?",
-          "link": "https://www.independent.ie/county/galway/which-galway-towns-will-offer-free-parking-this-christmas/a/165424370.html",
-          "image": "https://prod-img.independent.ie/public/incoming/ey2nrg-car-park-stock-image/alternates/BASE_SIXTEEN_NINE/Car%20park%20stock%20image",
-          "publishedAt": "2026-12-04T06:40:00.000Z"
-        },
-        {
-          "title": "US Army prepares for Fort Hood execution as killer makes final appeal",
-          "link": "https://www.independent.ie/world-news/us-army-prepares-for-fort-hood-execution-as-killer-makes-final-appeal/a/165530585.html",
-          "summary": "Hasan is set to die at Texas base where he opened fire on fellow soldiers",
-          "image": "https://prod-img.independent.ie/public/incoming/v7bpc5-featureimage.jpg/alternates/BASE_SIXTEEN_NINE/featureimage.jpg",
-          "publishedAt": "2026-12-04T06:30:00.000Z"
-        },
-        {
-          "title": "Patrick Kielty pays tribute to fellow comedian PJ Gallagher: ‘It broke my heart’",
-          "link": "https://www.independent.ie/entertainment/celebrity/patrick-kielty-pays-tribute-to-fellow-comedian-pj-gallagher-it-broke-my-heart/a/165527224.html",
-          "image": "https://prod-img.independent.ie/public/incoming/7e8e1y-gettyimages-73285200.jpg/alternates/BASE_SIXTEEN_NINE/GettyImages_73285200.jpg",
-          "publishedAt": "2026-12-04T06:30:00.000Z"
-        },
-        {
-          "title": "Keel can be driven by 2007 defeat and 2013 victory to become Junior champions of Munster again",
-          "link": "https://www.independent.ie/county/kerry/keel-can-be-driven-by-2007-defeat-and-2013-victory-to-become-junior-champions-of-munster-again/a/165398617.html",
-          "summary": "Keel manager Willie Evans is keenly aware of how good a Canovee team his side are meeting in the Munster Club JFC final, but the Kerry champions have won the provincial title 20 out of the 24 finals played",
-          "image": "https://prod-img.independent.ie/public/incoming/4yp8fo-keel-v-shamrocks/alternates/BASE_SIXTEEN_NINE/Keel%20v%20Shamrocks",
-          "publishedAt": "2026-12-04T06:30:00.000Z"
+          "title": "The sports quiz of the week — are you ready to tackle our latest trivia challenge?",
+          "link": "https://www.independent.ie/sport/the-sports-quiz-of-the-week-are-you-ready-to-tackle-our-latest-trivia-challenge/a/165524037.html",
+          "summary": "Another chance to pit your wits against 10 questions — plus a bonus brain teaser — inspired by stories from the Irish Independent",
+          "image": "https://prod-img.independent.ie/public/incoming/ymcfzq-kate-murray-kilmacud-crokes/alternates/BASE_SIXTEEN_NINE/Kate%20Murray%20Kilmacud%20Crokes",
+          "publishedAt": "2026-12-04T17:50:00.000Z"
         }
       ]
     }

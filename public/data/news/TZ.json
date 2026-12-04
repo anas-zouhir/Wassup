@@ -3,234 +3,72 @@
   "outlets": [
     {
       "outlet": {
-        "id": "citizen-tz",
-        "name": "The Citizen",
-        "homepage": "https://www.thecitizen.co.tz",
-        "lang": "en-TZ"
-      },
-      "fetchedAt": "2026-12-02T08:00:24.868Z",
-      "items": [
-        {
-          "title": "Yanga leave for Tunisia banking on past Club Africain victory",
-          "link": "https://www.thecitizen.co.tz/tanzania/sports/football/yanga-leave-for-tunisia-banking-on-past-club-africain-victory-5691622",
-          "summary": "Young Africans (Yanga) have departed for Tunisia determined to revive their CAF Champions...",
-          "publishedAt": "2026-12-02T06:25:51.000Z"
-        },
-        {
-          "title": "Tanzania emerges as Afcon 2027 hub as preparations enter final stretch",
-          "link": "https://www.thecitizen.co.tz/tanzania/sports/football/tanzania-emerges-as-afcon-2027-hub-as-preparations-enter-final-stretch-5691618",
-          "summary": "Tanzania is entering the decisive phase of preparations for the 2027 Africa Cup of Nations...",
-          "publishedAt": "2026-12-02T06:23:03.000Z"
-        },
-        {
-          "title": "The women helping businesses turn clients’ enquiries into sales",
-          "link": "https://www.thecitizen.co.tz/tanzania/news/national/the-women-helping-businesses-turn-clients-enquiries-into-sales-5691614",
-          "summary": "A hotel guest called to ask whether a room was available. When no one answered, she sent a...",
-          "publishedAt": "2026-12-02T06:17:56.000Z"
-        },
-        {
-          "title": "US billionaire investor Warren Buffett dies at 96",
-          "link": "https://www.thecitizen.co.tz/tanzania/news/international/us-billionaire-investor-warren-buffett-dies-at-96-5691594",
-          "summary": "Warren Buffett, the billionaire investor who transformed Berkshire Hathaway from a struggling...",
-          "publishedAt": "2026-12-02T06:14:12.000Z"
-        },
-        {
-          "title": "Ugandan music icon Jose Chameleone dies at 47",
-          "link": "https://www.thecitizen.co.tz/tanzania/news/entertainment/ugandan-music-icon-jose-chameleone-dies-at-47-5691602",
-          "summary": "Ugandan music star Jose Chameleone, born Joseph Mayanja, has died at the age of 47, his...",
-          "publishedAt": "2026-12-02T06:13:02.000Z"
-        },
-        {
-          "title": "Waste pickers seek recognition and better prices for plastics",
-          "link": "https://www.thecitizen.co.tz/tanzania/news/national/waste-pickers-seek-recognition-and-better-prices-for-plastics-5691592",
-          "summary": "Plastic waste collectors in Msasani have called on the government and other stakeholders to...",
-          "publishedAt": "2026-12-02T06:10:13.000Z"
-        },
-        {
-          "title": "Exporters outbid local butchers, pushing up beef prices locally",
-          "link": "https://www.thecitizen.co.tz/tanzania/business/exporters-outbid-local-butchers-pushing-up-beef-prices-locally-5691570",
-          "summary": "A growing contest for cattle between local butchers, livestock exporters and meat-processing...",
-          "publishedAt": "2026-12-02T06:01:12.000Z"
-        },
-        {
-          "title": "Why Tanzanian billionaires are taking their investments to Kenya",
-          "link": "https://www.thecitizen.co.tz/tanzania/business/why-tanzanian-billionaires-are-taking-their-investments-to-kenya-5690084",
-          "summary": "Tanzanian businessman Ally Edha Awadh’s reported acquisition of Nairobi’s Waterfront Karen...",
-          "publishedAt": "2026-12-02T06:14:08.000Z"
-        },
-        {
-          "title": "Why Korogwe forest reserve encroachers had to be evicted",
-          "link": "https://www.thecitizen.co.tz/tanzania/news/national/why-korogwe-forest-reserve-encroachers-had-to-be-evicted-5691562",
-          "summary": "For more than half a century, Korogwe Fuel Forest Reserve has been an important environmental...",
-          "publishedAt": "2026-12-02T05:53:36.000Z"
-        },
-        {
-          "title": "Military colleges urged to embrace emerging technologies",
-          "link": "https://www.thecitizen.co.tz/tanzania/news/national/military-colleges-urged-to-embrace-emerging-technologies-5691260",
-          "summary": "Defence Minister Rhimo Nyansaho has urged military training institutions to regularly review...",
-          "publishedAt": "2026-12-01T16:09:32.000Z"
-        }
-      ]
-    },
-    {
-      "outlet": {
-        "id": "mwananchi-tz",
-        "name": "Mwananchi",
-        "homepage": "https://www.mwananchi.co.tz",
-        "lang": "sw"
-      },
-      "fetchedAt": "2026-12-02T08:00:25.125Z",
-      "items": [
-        {
-          "title": "Mahakama ilivyochambua kauli ya Lissu, ushahidi wa nia ya uhaini- 20",
-          "link": "https://www.mwananchi.co.tz/mw/habari/kitaifa/-mahakama-ilivyochambua-kauli-ya-lissu-ushahidi-wa-nia-ya-uhaini-20-5691382",
-          "summary": "Soma zaidi hapa...",
-          "publishedAt": "2026-12-02T04:00:00.000Z",
-          "summaryEn": "Read more here...",
-          "titleEn": "The court examined Lissu's statement, evidence of treason-"
-        },
-        {
-          "title": "NEC kukutana kwa dharura kukiwa na mambo haya...",
-          "link": "https://www.mwananchi.co.tz/mw/habari/siasa/nec-kukutana-kwa-dharura-kukiwa-na-mambo-haya--5691358",
-          "summary": "Soma zaidi hapa...",
-          "publishedAt": "2026-12-02T03:15:00.000Z",
-          "summaryEn": "Read more here...",
-          "titleEn": "NEC meeting of emergency with these matters..."
-        },
-        {
-          "title": "Hizi hapa bei mpya za mafuta, yatoa ahueni",
-          "link": "https://www.mwananchi.co.tz/mw/habari/biashara/hizi-hapa-bei-mpya-za-mafuta-yatoa-ahueni-5691464",
-          "summary": "Soma hapa...",
-          "publishedAt": "2026-12-01T21:00:00.000Z",
-          "summaryEn": "Read here...",
-          "titleEn": "These here new oil prices, give recovery"
-        },
-        {
-          "title": "DCI Kenya matatani kesi ya Mwaipaya",
-          "link": "https://www.mwananchi.co.tz/mw/habari/kitaifa/dci-kenya-matatani-kesi-ya-mwaipaya-5691398",
-          "summary": "Soma hapa...",
-          "publishedAt": "2026-12-01T18:00:33.000Z",
-          "summaryEn": "Read here...",
-          "titleEn": "DCI Kenya problems case of Mwaipaya"
-        },
-        {
-          "title": "Saa saba za kikao kusaka suluhu mgogoro CCM Kilimanjaro",
-          "link": "https://www.mwananchi.co.tz/mw/habari/siasa/saa-saba-za-kikao-kusaka-suluhu-mgogoro-ccm-kilimanjaro-5691394",
-          "summary": "Soma zaidi hapa...",
-          "publishedAt": "2026-12-01T18:00:00.000Z",
-          "summaryEn": "Read more here...",
-          "titleEn": "Seven-hour session to find a solution to the crisis at CCM Kilimanjaro"
-        },
-        {
-          "title": "Mahakama yaamuru wafuasi, viongozi Chadema waachiwe",
-          "link": "https://www.mwananchi.co.tz/mw/habari/siasa/mahakama-yaamuru-wafuasi-viongozi-chadema-waachiwe-5691364",
-          "summary": "Soma hapa...",
-          "publishedAt": "2026-12-01T17:45:00.000Z",
-          "summaryEn": "Read here...",
-          "titleEn": "Court orders followers, Chadema leaders to be released"
-        },
-        {
-          "title": "Hiki hapa kiini ongezeko maambukizi ya VVU Nyanda za Juu Kusini",
-          "link": "https://www.mwananchi.co.tz/mw/habari/kitaifa/hiki-hapa-kiini-ongezeko-maambukizi-ya-vvu-nyanda-za-juu-kusini-5691308",
-          "summary": "Soma zaidi hapa...",
-          "publishedAt": "2026-12-01T16:45:00.000Z",
-          "summaryEn": "Read more here...",
-          "titleEn": "This is here the core increase in HIV infections South Highlands"
-        },
-        {
-          "title": "CCM, Kanisa Katoliki wazozana upya kuhusu ardhi ya ekari 62 Uvinza",
-          "link": "https://www.mwananchi.co.tz/mw/habari/kitaifa/ccm-kanisa-katoliki-wazozana-upya-kuhusu-ardhi-ya-ekari-62-uvinza-5691288",
-          "summary": "Mgogoro wa muda mrefu wa ardhi kati ya Kanisa Katoliki Jimbo la Kigoma na Chama cha Mapinduzi...",
-          "publishedAt": "2026-12-01T16:30:00.000Z",
-          "titleEn": "CCM, Catholic Church re-dispute over 62 acres of land",
-          "summaryEn": "The long-running land dispute between the Catholic Church and the Goma State Revolutionary Party..."
-        },
-        {
-          "title": "‘Chuo cha mafunzo ya kijeshi kijipange kukabili teknolojia mpya’",
-          "link": "https://www.mwananchi.co.tz/mw/habari/kitaifa/-chuo-cha-mafunzo-ya-kijeshi-kijipange-kukabili-teknolojia-mpya--5691254",
-          "summary": "Waziri wa Ulinzi na Jeshi la Kujenga Taifa, Dk Rhimo Nyansaho amekitaka Chuo cha Mafunzo ya...",
-          "publishedAt": "2026-12-01T16:00:00.000Z",
-          "titleEn": "⁇ Military training college prepares to face new technology ⁇",
-          "summaryEn": "Minister of Defence and the Army of National Reconstruction, Dr. Rhimo Nyansaho has requested the Training Academy of..."
-        },
-        {
-          "title": "Ukaguzi wafichua udhaifu vyama vya ushirika, Chongolo asema hatua zichukuliwe",
-          "link": "https://www.mwananchi.co.tz/mw/habari/biashara/ukaguzi-wafichua-udhaifu-vyama-vya-ushirika-chongolo-asema-hatua-zichukuliwe-5691204",
-          "summary": "Shirika la Ukaguzi na Usimamizi wa Vyama vya Ushirika (COASCO) limebaini dosari 5,553 zenye...",
-          "publishedAt": "2026-12-01T15:50:00.000Z",
-          "titleEn": "Audits reveal weaknesses in the trade unions, Chongolo says action should be taken",
-          "summaryEn": "The Organization for the Audit and Management of Associations (COASCO) has identified 5,553 defects with..."
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "dailynews-tz",
         "name": "Daily News",
         "homepage": "https://dailynews.co.tz",
         "lang": "en-TZ"
       },
-      "fetchedAt": "2026-12-04T06:56:55.988Z",
+      "fetchedAt": "2026-12-04T18:56:02.035Z",
       "items": [
         {
-          "title": "Govt advances disability welfare",
-          "link": "https://dailynews.co.tz/govt-advances-disability-welfare/",
-          "summary": "MWANZA: THE government has directed public institutions to identify and address barriers limiting access to essential services and economic opportunities for persons with disabilities, in a renewed push to improve their…",
-          "publishedAt": "2026-12-04T06:44:20.000Z"
+          "title": "TADB invests 17.5bil/- in 59 agricultural projects in Zanzibar",
+          "link": "https://dailynews.co.tz/tadb-invests-17-5bil-in-59-agricultural-projects-in-zanzibar/",
+          "summary": "ZANZIBAR: The Tanzania Agricultural Development Bank (TADB) has disbursed 17.5bil/- in direct loans to finance 59 agricultural, livestock and fisheries projects across Unguja and Pemba. TADB Director of Planning,…",
+          "publishedAt": "2026-12-04T13:38:50.000Z"
         },
         {
-          "title": "Tanzania sets sights on cement exports",
-          "link": "https://dailynews.co.tz/tanzania-sets-sights-on-cement-exports/",
-          "summary": "MBEYA: TANZANIA is set to strengthen its position in the regional cement market as a 400bn/- expansion of Mbeya Cement factory is expected to boost production and create greater opportunities for exports to neighbouring…",
-          "publishedAt": "2026-12-04T06:39:15.000Z"
+          "title": "Tanzania moves to prioritise investment, technological expertise to attain its Vision 2050 goals",
+          "link": "https://dailynews.co.tz/tanzania-moves-to-prioritise-investment-technological-expertise-to-attain-its-vision-2050-goals/",
+          "summary": "DAR ES SALAAM: THE Tanzanian government has announced plans to transform its cooperation framework with development partners by prioritising investment, technology, expertise and trade rather than relying heavily on…",
+          "publishedAt": "2026-12-04T12:59:18.000Z"
         },
         {
-          "title": "PM calls Tanzanians to defend national unity",
-          "link": "https://dailynews.co.tz/pm-calls-tanzanians-to-defend-national-unity/",
-          "summary": "DAR ES SALAAM: PRIME Minister Dr Mwigulu Nchemba has called on Tanzanians to actively participate in community activities planned to mark 65 years of Tanzania Mainland’s independence, urging citizens to safeguard peace,…",
-          "publishedAt": "2026-12-04T06:33:51.000Z"
+          "title": "SINOTASHIP strengthens Tanzania-China economic ties through maritime transport",
+          "link": "https://dailynews.co.tz/sinotaship-strengthens-tanzania-china-economic-ties-through-maritime-transport/",
+          "summary": "DAR ES SALAAM: THE arrival of MV CHANG SHUN II at the Port of Dar es Salaam has marked another milestone in strengthening economic cooperation between Tanzania and China, particularly in maritime transport and…",
+          "publishedAt": "2026-12-04T12:44:29.000Z"
         },
         {
-          "title": "Samia pledges electoral reforms",
-          "link": "https://dailynews.co.tz/samia-pledges-electoral-reforms/",
-          "summary": "DAR ES SALAAM: PRESIDENT Dr Samia Suluhu Hassan has outlined plans to strengthen national reconciliation and improve future electoral processes following the 2025 General Election, pledging to review recommendations…",
-          "publishedAt": "2026-12-04T06:26:09.000Z"
+          "title": "Tanzania deepens ties with World Bank, GFF to advance healthcare services for its citizens",
+          "link": "https://dailynews.co.tz/tanzania-deepens-ties-with-world-bank-gff-to-advance-healthcare-services-for-its-citizens/",
+          "summary": "WASHINGTON: THE Ministry of Health has continued to strengthen its partnership with the World Bank and the Global Financing Facility (GFF) in implementing key health sector reform priorities aimed at improving access to…",
+          "publishedAt": "2026-12-04T12:41:32.000Z"
         },
         {
-          "title": "Tanzania’s electric railway puts uranium on the energy agenda",
-          "link": "https://dailynews.co.tz/tanzanias-electric-railway-puts-uranium-on-the-energy-agenda/",
-          "summary": "KIGOMA: For decades, Kigoma, on the shores of Lake Tanganyika, has been the last stop on Tanzania’s Central Line. In 2026, President Samia Suluhu Hassan laid the foundation stone there for the next section of the…",
-          "publishedAt": "2026-12-03T19:12:37.000Z"
+          "title": "Dr Samia takes a baton to lead BUMBY initiative in bolstering maternal, child health in Africa",
+          "link": "https://dailynews.co.tz/dr-samia-takes-a-baton-to-lead-bumby-initiative-in-bolstering-maternal-child-health-in-africa/",
+          "summary": "ACCRA: PRESIDENT Samia Suluhu Hassan has been tasked with leading efforts to strengthen maternal, child and youth health in workplaces and business activities across Africa and the Global South through the Business…",
+          "publishedAt": "2026-12-04T12:30:09.000Z"
         },
         {
-          "title": "Fast growing Dar population rises water demand to 772m litres as production capacity remains 553m litres",
-          "link": "https://dailynews.co.tz/fast-growing-dar-population-rises-water-demand-to-772m-litres-as-production-capacity-remains-553m-litres/",
-          "summary": "DAR ES SALAAM: WATER demand in areas served by the Dar es Salaam Water Supply and Sanitation Authority (DAWASA) has risen to more than 772 million litres per day, against a production capacity of 553 million litres,…",
-          "publishedAt": "2026-12-03T18:17:46.000Z"
+          "title": "ICTC calls for removal of restrictions to streamline the use of AI in creating jobs",
+          "link": "https://dailynews.co.tz/tcra-calls-for-removal-of-restrictions-to-streamline-the-use-of-ai-in-creating-jobs/",
+          "summary": "DAR ES SALAAM: THE Infomation and Communication Technology Commission (ICTC) Director General, Dr Nkundwe Mwasaga, has called for guidelines that will enable young people to use Artificial Intelligence (AI) to create…",
+          "publishedAt": "2026-12-04T12:26:47.000Z"
         },
         {
-          "title": "Tanzania explores alternative sources of financing to strengthen its water infrastructure",
-          "link": "https://dailynews.co.tz/tanzania-explores-alternative-sources-of-financing-to-strengthen-its-water-infrastructure/",
-          "summary": "DAR ES SALAAM: THE Tanzanian government has begun exploring alternative sources of financing to strengthen the country’s water infrastructure, including plans to introduce water infrastructure bonds through the Water…",
-          "publishedAt": "2026-12-03T18:15:18.000Z"
+          "title": "SCCULT, TCDC hold national conference to assess the performance of SACCOS sector",
+          "link": "https://dailynews.co.tz/sccult-tcdc-hold-national-conference-to-assess-the-performance-of-saccos-sector/",
+          "summary": "DAR ES SALAAM: THE Tanzania Savings and Credit Co-operative Union (SCCULT 1992 Ltd), in collaboration with the Tanzania Cooperative Development Commission (TCDC), is holding a national conference bringing together…",
+          "publishedAt": "2026-12-04T12:21:00.000Z"
         },
         {
-          "title": "Call for DAWASA to involve renewable energy firms in its water-pumping systems",
-          "link": "https://dailynews.co.tz/call-for-dawasa-to-involve-renewable-energy-firms-in-its-water-pumping-systems/",
-          "summary": "DAR ES SALAAM: THE Minister of State in the President’s Office for Planning and Investment, Kitila Mkumbo, has urged the Dar es Salaam Water and Sewerage Authority (DAWASA) to engage the private sector in renewable…",
-          "publishedAt": "2026-12-03T18:07:51.000Z"
+          "title": "Tanzania zeroes in on technology to improve auditors’ capacity, auditing efficiency",
+          "link": "https://dailynews.co.tz/tanzania-zeroes-in-on-technology-to-improve-auditors-capacity-auditing-efficiency/",
+          "summary": "MOROGORO: THE Acting Government Internal Auditor General in the Ministry of Finance, Engineer Kenneth Nindie, has emphasised the need to strengthen the use of technology, audit systems and internal auditors’ capacity to…",
+          "publishedAt": "2026-12-04T12:16:33.000Z"
         },
         {
-          "title": "Dr Samia receives INEC’s 2025 General Elections report",
-          "link": "https://dailynews.co.tz/dr-samia-receives-inecs-2025-general-elections-report/",
-          "summary": "DAR ES SALAAM: PRESIDENT Samia Suluhu Hassan has received the 2025 General Election Report covering the presidential, parliamentary and council elections from the Chairperson of the Independent National Electoral…",
-          "publishedAt": "2026-12-03T13:46:51.000Z"
+          "title": "TANESCO announces power outage in parts of Dar es Salaam",
+          "link": "https://dailynews.co.tz/tanesco-announces-power-outage-in-parts-of-dar-es-salaam/",
+          "summary": "DAR ES SALAAM: THE Tanzania Electric Supply Company (TANESCO) has announced a temporary power outage in some areas of Dar es Salaam on December 5 and 6, 2026, to facilitate the installation of electricity transmission…",
+          "publishedAt": "2026-12-04T11:51:13.000Z"
         },
         {
-          "title": "SINOTASHIP eyes global trade opportunities through arrival of major vessel",
-          "link": "https://dailynews.co.tz/sinotaship-eyes-global-trade-opportunities-through-arrival-of-major-vessel/",
-          "summary": "DAR ES SALAAM: THE Tanzania-China joint shipping company, SINOTASHIP, says the arrival of its large cargo vessel in Tanzania is expected to open up new international trade and shipping opportunities for local businesses,…",
-          "publishedAt": "2026-12-03T13:08:30.000Z"
+          "title": "Why healthy soil matters for Tanzania to realise Dira 2050",
+          "link": "https://dailynews.co.tz/why-healthy-soil-matters-for-tanzania-to-realise-dira-2050/",
+          "summary": "DODOMA: Tanzania is betting on agriculture as one of the key transformative sectors expected to elevate the East African nation into an upper-middle-income country of more than 118 million people, boasting a…",
+          "publishedAt": "2026-12-04T11:18:41.000Z"
         }
       ]
     }

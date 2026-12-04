@@ -3,84 +3,41 @@
   "outlets": [
     {
       "outlet": {
-        "id": "monitor-ug",
-        "name": "Daily Monitor",
-        "homepage": "https://www.monitor.co.ug",
-        "lang": "en-UG"
-      },
-      "fetchedAt": "2026-12-02T08:00:25.512Z",
-      "items": [
-        {
-          "title": "UOC launch fun day to teach GBV survivors' rights",
-          "link": "https://www.monitor.co.ug/uganda/sports/other-sport/uoc-launch-fun-day-to-teach-gbv-survivors-rights-5691624",
-          "summary": "Visitors can try cricket, badminton or football.",
-          "publishedAt": "2026-12-02T06:36:11.000Z"
-        },
-        {
-          "title": "Proactive road safety: Curb overloaded cargo tricycles before they claim lives",
-          "link": "https://www.monitor.co.ug/uganda/oped/letters/proactive-road-safety-curb-overloaded-cargo-tricycles-before-they-claim-lives-5691630",
-          "summary": "These tricycles are frequently overloaded because the primary distributor might decide that...",
-          "publishedAt": "2026-12-02T06:31:30.000Z"
-        },
-        {
-          "title": "Uganda's gig economy is growing, but who is protecting the workers?",
-          "link": "https://www.monitor.co.ug/uganda/oped/commentary/uganda-s-gig-economy-is-growing-but-who-is-protecting-the-workers--5691572",
-          "summary": "Investing in worker safety is not charity but a responsible and sustainable business practice.",
-          "publishedAt": "2026-12-02T06:17:55.000Z"
-        },
-        {
-          "title": "How the long holiday turns vulnerable girls into casualties",
-          "link": "https://www.monitor.co.ug/uganda/oped/commentary/how-the-long-holiday-turns-vulnerable-girls-into-casualties-5691538",
-          "summary": "By the time schools reopen next year, some desks will remain empty. Some girls will return...",
-          "publishedAt": "2026-12-02T06:03:13.000Z"
-        },
-        {
-          "title": "What is king Oyo’s legacy to the people of Tooro?",
-          "link": "https://www.monitor.co.ug/uganda/oped/commentary/what-is-king-oyo-s-legacy-to-the-people-of-tooro--5691558",
-          "summary": "King Oyo's legacy means embedding his contributions in the kingdom's institutional memory to...",
-          "publishedAt": "2026-12-02T05:55:52.000Z"
-        },
-        {
-          "title": "Chameleone: The music doctor who changed Ugandan pop",
-          "link": "https://www.monitor.co.ug/uganda/lifestyle/entertainment/chameleone-the-music-doctor-who-changed-ugandan-pop-5691510",
-          "summary": "In his lifetime, Chameleone sang about almost every facet of the human experience—love and...",
-          "publishedAt": "2026-12-02T05:50:02.000Z"
-        },
-        {
-          "title": "Final Chapter: How Jose Chameleone spent his last hours before sudden death",
-          "link": "https://www.monitor.co.ug/uganda/news/national/final-chapter-how-jose-chameleone-spent-his-last-hours-before-sudden-death-5691554",
-          "summary": "Capt. Mukula lamented the tragic irony of grieving at the same venue where thousands were...",
-          "publishedAt": "2026-12-02T05:47:04.000Z"
-        },
-        {
-          "title": "Beyond the classroom: Exploring Germany’s vocational training pathway for Ugandan youth",
-          "link": "https://www.monitor.co.ug/uganda/news/education/beyond-the-classroom-exploring-germany-s-vocational-training-pathway-for-ugandan-youth-5691546",
-          "summary": "For many Ugandan families, university education has traditionally been regarded as a pathway to...",
-          "publishedAt": "2026-12-02T05:46:45.000Z"
-        },
-        {
-          "title": "Who among us is truly Ugandan?",
-          "link": "https://www.monitor.co.ug/uganda/oped/columnists/charles-onyango-obbo/who-among-us-is-truly-ugandan--5691532",
-          "summary": "Uganda is a sprawling human collage, assembled by geography and history.",
-          "publishedAt": "2026-12-02T05:10:55.000Z"
-        },
-        {
-          "title": "Bubutu: School where lessons are conducted under tree shades",
-          "link": "https://www.monitor.co.ug/uganda/news/national/bubutu-school-where-lessons-are-conducted-under-tree-shades-5691516",
-          "summary": "School enrolment stands at 2,383 students. It has 72 teachers, with only 25 on government payroll.",
-          "publishedAt": "2026-12-02T04:41:13.000Z"
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "observer-ug",
         "name": "The Observer",
         "homepage": "https://observer.ug",
         "lang": "en-UG"
       },
-      "fetchedAt": "2026-12-04T06:56:54.699Z",
+      "fetchedAt": "2026-12-04T18:55:58.961Z",
       "items": [
+        {
+          "title": "Lightning kills two children in Hoima",
+          "link": "https://observer.ug/news/lightning-kills-two-children-in-hoima/",
+          "summary": "Two 10-year-olds, Faika Kyomugisa and Emmanuel, both residents of Kibaali village, Buraru Parish in Hoima district, were struck and killed by lightning during a heavy evening downpour on Thursday. Emmanuel was herding…",
+          "image": "https://i0.wp.com/observer.ug/wp-content/uploads/2025/05/Lightning-bolt.jpg?fit=800%2C533&ssl=1",
+          "publishedAt": "2026-12-04T15:03:12.000Z"
+        },
+        {
+          "title": "Chameleone’s brother says goodbye to icon who refused to live by any rules",
+          "link": "https://observer.ug/news/chameleones-brother-says-goodbye-to-icon-who-refused-to-live-by-any-rules/",
+          "summary": "On December 1, 2026, Uganda lost a music legend, Joseph Mayanja, aka Dr Jose Chameleone, plunging the nation and continent into mourning. So much has been said about Chameleone, but nobody knows him like his brother,…",
+          "image": "https://i0.wp.com/observer.ug/wp-content/uploads/2026/12/Henry-Kasozi-and-Jose-Chameleone.png?fit=600%2C534&ssl=1",
+          "publishedAt": "2026-12-04T14:46:00.000Z"
+        },
+        {
+          "title": "Katazza targets Jinja comeback after Hoima crash",
+          "link": "https://observer.ug/sports/katazza-targets-jinja-comeback-after-hoima-crash/",
+          "summary": "Haruna Katazza is determined to turn his disappointment at the recent KCB Kabalega Rally in Hoima into a strong comeback when the 2026 National Rally Championship (NRC) concludes in Jinja from December 10 to 12.…",
+          "image": "https://i0.wp.com/observer.ug/wp-content/uploads/2026/12/Haruna-Katazza.png?fit=773%2C376&ssl=1",
+          "publishedAt": "2026-12-04T10:05:58.000Z"
+        },
+        {
+          "title": "Judiciary staff raise concerns over poor working conditions",
+          "link": "https://observer.ug/news/judiciary-staff-raise-concerns-over-poor-working-conditions/",
+          "summary": "Staff at the High court’s International Crimes, Anti-Corruption and Family Divisions have complained of poor working conditions, delayed promotions, inadequate pay and security problems at their shared premises on…",
+          "image": "https://i0.wp.com/observer.ug/wp-content/uploads/2026/08/Guards-at-High-court.jpg?fit=800%2C525&ssl=1",
+          "publishedAt": "2026-12-04T07:07:38.000Z"
+        },
         {
           "title": "Ugandan students stranded in Algeria as stipends dry up",
           "link": "https://observer.ug/education/ugandan-students-stranded-in-algeria-as-stipends-dry-up/",
@@ -122,34 +79,6 @@
           "summary": "Death row inmate Christopher Okello Onyum has asked the Court of Appeal for permission to introduce fresh evidence suggesting he was mentally ill when he allegedly killed four children at Ggaba Early Childhood Learning…",
           "image": "https://i0.wp.com/observer.ug/wp-content/uploads/2026/12/Christopher-Onyum.png?fit=800%2C569&ssl=1",
           "publishedAt": "2026-12-03T06:47:45.000Z"
-        },
-        {
-          "title": "Sudhir, lead Uganda’s class, culture and identity makeover",
-          "link": "https://observer.ug/viewpoint/sudhir-lead-ugandas-class-culture-and-identity-makeover/",
-          "summary": "Many times, when I go for business trips abroad, the friends I meet always ask me: “What are the marvels to look out for when we come to Uganda?” Apart from the natural wonders – gorillas, River Nile, the lakes,…",
-          "image": "https://i0.wp.com/observer.ug/wp-content/uploads/2026/10/Immanuel-Ben-Missaga.jpg?fit=200%2C216&ssl=1",
-          "publishedAt": "2026-12-03T06:28:38.000Z"
-        },
-        {
-          "title": "Unregulated surrogacy opens exploitation, trafficking of women",
-          "link": "https://observer.ug/viewpoint/unregulated-surrogacy-opens-exploitation-trafficking-of-women/",
-          "summary": "Uganda lives with a quiet contradiction. On one hand, the 2024 National Population and Housing Census places our total fertility rate at 4.5 children per woman, one of the highest in the world. On the other hand, the…",
-          "image": "https://i0.wp.com/observer.ug/wp-content/uploads/2026/12/Titus-Asiimwe.png?fit=204%2C214&ssl=1",
-          "publishedAt": "2026-12-03T04:58:08.000Z"
-        },
-        {
-          "title": "National dialogue or state dialogue? Uganda can’t negotiate reconciliation while its critics continue to disappear",
-          "link": "https://observer.ug/viewpoint/national-dialogue-or-state-dialogue-uganda-cant-negotiate-reconciliation-while-its-critics-continue-to-disappear/",
-          "summary": "On June 3, 2019, the disappearance of John Bosco Kibalama, an accountant and committed supporter of the People Power Movement, marked another troubling chapter in Uganda’s history of political disappearances. His…",
-          "image": "https://i0.wp.com/observer.ug/wp-content/uploads/2026/12/Richard-Mbayo.jpg?fit=400%2C400&ssl=1",
-          "publishedAt": "2026-12-03T04:45:58.000Z"
-        },
-        {
-          "title": "Ugandans should brace for tough festive season",
-          "link": "https://observer.ug/news/ugandans-should-brace-for-tough-festive-season/",
-          "summary": "Two weeks ago, Bank of Uganda governor Dr Michael Atingi-Ego told the Parliamentary Committee on Statutory Authorities and State Enterprises (COSASE) that they had withdrawn at least Shs 1.3 trillion from the economy as…",
-          "image": "https://i0.wp.com/observer.ug/wp-content/uploads/2026/09/Bank-of-Uganda-Michael-Atingi-Ego-in-parliament.jpg?fit=800%2C533&ssl=1",
-          "publishedAt": "2026-12-02T17:45:35.000Z"
         }
       ]
     }
