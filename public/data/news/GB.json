@@ -8,8 +8,36 @@
         "homepage": "https://www.bbc.co.uk/news",
         "lang": "en-GB"
       },
-      "fetchedAt": "2026-12-04T18:54:53.789Z",
+      "fetchedAt": "2026-12-05T06:51:21.110Z",
       "items": [
+        {
+          "title": "Regulate AI worldwide or risk extinction, Anthropic investor warns",
+          "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+          "publishedAt": "2026-12-05T06:46:26.000Z"
+        },
+        {
+          "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+          "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+          "summary": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9107/live/27d32010-f000-11f1-8e99-17a57ee02872.png",
+          "publishedAt": "2026-12-05T06:05:01.000Z"
+        },
+        {
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+          "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
+          "publishedAt": "2026-12-05T03:44:06.000Z"
+        },
+        {
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+          "publishedAt": "2026-12-05T03:57:42.000Z"
+        },
         {
           "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
           "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
@@ -18,67 +46,39 @@
           "publishedAt": "2026-12-04T15:32:43.000Z"
         },
         {
-          "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
-          "link": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss",
-          "summary": "Benjamin Day was obsessed with the US drama and smirked when police linked his crime to the show.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d193/live/952da440-efed-11f1-99b6-a35a62fa4264.jpg",
-          "publishedAt": "2026-12-04T13:27:20.000Z"
-        },
-        {
-          "title": "Five killed in explosion at Russian nuclear centre, officials say",
-          "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a2/live/0d5088d0-efca-11f1-99b6-a35a62fa4264.jpg",
-          "publishedAt": "2026-12-04T18:19:52.000Z"
-        },
-        {
-          "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
-          "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-          "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
-          "publishedAt": "2026-12-04T14:19:25.000Z"
-        },
-        {
-          "title": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
-          "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-          "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
-          "publishedAt": "2026-12-04T18:34:47.000Z"
-        },
-        {
           "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
           "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-          "summary": "Trump's former national security adviser is sentenced to six months in prison.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a73f/live/10945470-f012-11f1-b798-c3540079c0bd.jpg",
-          "publishedAt": "2026-12-04T18:42:06.000Z"
+          "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
+          "publishedAt": "2026-12-05T03:48:08.000Z"
         },
         {
-          "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
-          "link": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
-          "summary": "Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2484/live/e56c56a0-efce-11f1-99a1-253766e7ad8b.jpg",
-          "publishedAt": "2026-12-04T13:30:23.000Z"
+          "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
+          "link": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
+          "summary": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff2/live/dbb26f80-f020-11f1-b5c0-67be8ccceb6a.jpg",
+          "publishedAt": "2026-12-04T20:19:27.000Z"
         },
         {
-          "title": "Man, 28, denies killing politician Ann Widdecombe",
-          "link": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
-          "summary": "Joshua Kerry denies killing the former Conservative minister and preparing terrorist acts against politicians.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac8/live/962b3190-f002-11f1-8e99-17a57ee02872.jpg",
-          "publishedAt": "2026-12-04T16:43:44.000Z"
+          "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+          "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
+          "summary": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3d/live/8cea8c90-e434-11f1-99a1-253766e7ad8b.png",
+          "publishedAt": "2026-12-05T01:00:02.000Z"
         },
         {
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-          "publishedAt": "2026-12-04T18:24:10.000Z"
+          "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+          "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+          "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30e5/live/091f2110-efff-11f1-99a1-253766e7ad8b.jpg",
+          "publishedAt": "2026-12-05T00:11:33.000Z"
         },
         {
-          "title": "Girl dies after Channel small boat crossing attempt",
-          "link": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss",
-          "summary": "The girl, believed to be of primary-school age, was airlifted to hospital but later pronounced dead.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b66/live/d2376260-efff-11f1-9413-21c989950c18.jpg",
-          "publishedAt": "2026-12-04T17:49:21.000Z"
+          "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+          "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+          "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71c9/live/8e920a30-efe9-11f1-99b6-a35a62fa4264.jpg",
+          "publishedAt": "2026-12-04T19:02:19.000Z"
         }
       ]
     },
@@ -89,17 +89,59 @@
         "homepage": "https://news.sky.com",
         "lang": "en-GB"
       },
-      "fetchedAt": "2026-12-04T18:54:53.954Z",
+      "fetchedAt": "2026-12-05T06:51:21.383Z",
       "items": [
         {
-          "title": "Trump's former adviser-turned-critic John Bolton jailed",
+          "title": "US fighter jet goes down over Strait of Hormuz",
+          "link": "https://news.sky.com/story/us-fighter-jet-goes-down-over-strait-of-hormuz-13618876",
+          "summary": "A US fighter jet has gone down over the Strait of Hormuz during a routine patrol.",
+          "image": "https://e3.365dm.com/26/12/1920x1080/skynews-usa-jet_7424684.jpg?20261204234341",
+          "publishedAt": "2026-12-04T00:01:00.000Z"
+        },
+        {
+          "title": "Execution of Fort Hood killer to go ahead today - after top court declines to intervene",
+          "link": "https://news.sky.com/story/firing-squad-execution-of-mass-killer-nidal-hasan-set-to-go-ahead-tomorrow-after-us-supreme-court-declines-to-stop-it-13620076",
+          "summary": "The execution of a former army major and psychiatrist who killed 13 people on a military base is set to go ahead today after the US Supreme Court declined to halt the firing squad.",
+          "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nidal-hasan-usa_7424697.jpg?20261205033445",
+          "publishedAt": "2026-12-04T19:18:00.000Z"
+        },
+        {
+          "title": "Nvidia's share price plunges",
+          "link": "https://news.sky.com/story/nvidia-share-price-plunges-8-as-tech-giant-will-delay-financial-report-13620046",
+          "summary": "Nvidia's share price plunged around 8% on Friday following reports that its quarterly financial filing was set to be delayed.",
+          "image": "https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang-nividia_7424450.jpg?20261204181004",
+          "publishedAt": "2026-12-04T17:48:00.000Z"
+        },
+        {
+          "title": "Reform mayor quits party",
+          "link": "https://news.sky.com/story/reform-mayor-quits-party-to-sit-as-independent-blaming-obstacles-in-national-politics-13620144",
+          "summary": "An Olympic boxing champion elected mayor of Hull and East Yorkshire has quit Reform UK and will instead sit as an independent.",
+          "image": "https://e3.365dm.com/26/12/1920x1080/skynews-luke-campbell-reform-uk_7424669.jpg?20261204224301",
+          "publishedAt": "2026-12-04T22:33:00.000Z"
+        },
+        {
+          "title": "Trump claims Cuba will soon be 'free' - as plane drops leaflets over Havana",
+          "link": "https://news.sky.com/story/trump-claims-cuba-will-soon-be-free-as-plane-drops-leaflets-over-havana-13620153",
+          "summary": "Donald Trump has said that Cuba will soon be \"free\", as a plane flew over Havana dropping leaflets calling for \"independence of the Cuban people\".",
+          "image": "https://e3.365dm.com/26/12/1920x1080/skynews-havana-cuba_7424699.jpg?20261205052553",
+          "publishedAt": "2026-12-05T04:35:00.000Z"
+        },
+        {
+          "title": "Donald Trump posthumously pardons singer Billie Holiday",
+          "link": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107",
+          "summary": "Donald Trump has handed a posthumous pardon to American jazz singer Billie Holiday for a federal drugs conviction she was given in 1947.",
+          "image": "https://e3.365dm.com/26/12/1920x1080/skynews-billie-holiday-singer_7424641.jpg?20261204222654",
+          "publishedAt": "2026-12-04T20:56:00.000Z"
+        },
+        {
+          "title": "Former Trump adviser John Bolton sentenced to prison",
           "link": "https://news.sky.com/story/trumps-former-national-security-adviser-john-bolton-jailed-for-illegally-holding-classified-information-13619940",
-          "summary": "Former US national security adviser John Bolton has been jailed for six months after admitting to illegally retaining classified information in order to write his memoir.",
+          "summary": "Former US national security adviser John Bolton has been sentenced to six months in prison for sending classified information to relatives.",
           "image": "https://e3.365dm.com/26/12/1920x1080/skynews-john-bolton-a-mishandling_7424215.jpg?20261204172222",
           "publishedAt": "2026-12-04T13:10:00.000Z"
         },
         {
-          "title": "Man pleads not guilty to murdering Ann Widdecombe and preparing terrorist acts against Nigel Farage",
+          "title": "Man pleads not guilty to murdering Ann Widdecombe",
           "link": "https://news.sky.com/story/man-pleads-not-guilty-to-murdering-ann-widdecombe-and-preparing-terrorist-acts-against-nigel-farage-13619888",
           "summary": "A man has pleaded not guilty to murdering former MP Ann Widdecombe and preparing terrorist acts against public figures including Reform UK leader Nigel Farage.",
           "image": "https://e3.365dm.com/26/07/1920x1080/skynews-ann-widdecombe-suspect_7303721.jpg?20261002194315",
@@ -118,34 +160,6 @@
           "summary": "Five people have been killed after gunpowder \"spontaneously detonated\" and triggered a fire at Russia's main nuclear arms research centre.",
           "image": "https://e3.365dm.com/26/12/1920x1080/skynews-scientific-research_7424027.jpg?20261204104331",
           "publishedAt": "2026-12-04T06:23:00.000Z"
-        },
-        {
-          "title": "Husband in drug rape case denies 'duping' other men into sex acts with his unconscious wife",
-          "link": "https://news.sky.com/story/husband-in-drug-rape-case-denies-duping-other-men-into-sex-acts-with-his-unconscious-wife-13619977",
-          "summary": "A man who drugged and raped his wife without her knowledge has denied that he \"duped\" strangers into sex acts with her while she was unconscious, a court has heard.",
-          "image": "https://e3.365dm.com/26/11/1920x1080/skynews-robert-stewart-jonathan-kirk_7395670.jpg?20261103114639",
-          "publishedAt": "2026-12-04T14:36:00.000Z"
-        },
-        {
-          "title": "Three men arrested in UK as part of major international people smuggling investigation",
-          "link": "https://news.sky.com/story/three-iraqi-nationals-arrested-in-uk-as-part-of-major-international-people-smuggling-investigation-13619980",
-          "summary": "Three men have been arrested in the UK as part of a major international people smuggling investigation.",
-          "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nca-immigration_7424306.jpg?20261204151625",
-          "publishedAt": "2026-12-04T15:00:00.000Z"
-        },
-        {
-          "title": "Man charged with more than 100 child sexual abuse offences",
-          "link": "https://news.sky.com/story/man-charged-with-more-than-100-child-sexual-abuse-offences-13619799",
-          "summary": "A man has been charged with 110 offences related to child sexual abuse and exploitation across the UK and internationally.",
-          "image": "https://e3.365dm.com/24/07/1920x1080/skynews-police-crime-police-officer_6628464.jpg?20261204113954",
-          "publishedAt": "2026-12-04T11:21:00.000Z"
-        },
-        {
-          "title": "HSBC scrambles tech staff amid fears of industry cybersecurity crisis",
-          "link": "https://news.sky.com/story/hsbc-scrambles-tech-staff-amid-fears-of-industry-cybersecurity-crisis-13619877",
-          "summary": "HSBC Holdings, the FTSE 100 banking giant, has ordered its entire technology workforce to focus on bolstering its defences against cyberattacks amid warnings about the risks posed by accelerating AI developments.",
-          "image": "https://e3.365dm.com/26/11/1920x1080/skynews-money-hsbc_7415090.jpg?20261124094154",
-          "publishedAt": "2026-12-04T09:59:00.000Z"
         }
       ]
     }
