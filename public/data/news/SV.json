@@ -3,103 +3,12 @@
   "outlets": [
     {
       "outlet": {
-        "id": "diario-co-latino",
-        "name": "Diario Co Latino",
-        "homepage": "https://www.diariocolatino.com",
-        "lang": "es-SV"
-      },
-      "fetchedAt": "2026-12-03T08:03:44.471Z",
-      "items": [
-        {
-          "title": "Comunidad educativa espera cambios tras renuncia de director",
-          "link": "https://www.diariocolatino.com/comunidad-educativa-espera-cambios-tras-renunciadirector/",
-          "summary": "Saúl Méndez Colaborador El Ministerio de Educación solicitó la renuncia de Manuel Dolores Nativí como director departamental de Educación de San Miguel, luego de que su gestión fuera objeto de diversas investigaciones y…",
-          "publishedAt": "2026-12-03T08:02:29.000Z",
-          "titleEn": "Educational community expects changes after director resignation",
-          "summaryEn": "Saúl Méndez Collaborator The Ministry of Education requested the resignation of Manuel Dolores Nativí as departmental director of Education of San Miguel, after his management was the subject of various investigations and..."
-        },
-        {
-          "title": "Victoria histórica: el Concejo de DC aprueba la Plaza San Romero",
-          "link": "https://www.diariocolatino.com/victoria-historica-el-concejo-de-dc-aprueba-la-plaza-san-romero/",
-          "summary": "Redacción Nacionales WASHINGTON, DC El Concejo del Distrito de Columbia aprobó este miércoles, en segunda lectura, la Ley de Designación de la Plaza San Romero de 2025 (B26-0533), asegurando el respaldo del Concejo para…",
-          "publishedAt": "2026-12-03T02:14:32.000Z",
-          "titleEn": "Historic victory: DC Council approves the Plaza San Romero",
-          "summaryEn": "WASHINGTON, DC The Council of the District of Columbia approved this Wednesday, in second reading, the Designation of San Romero Square Act of 2025 (B26-0533), securing the Council's support for..."
-        },
-        {
-          "title": "Irán destruirá instalaciones energéticas regionales si es atacado",
-          "link": "https://www.diariocolatino.com/iran-destruira-instalaciones-energeticas-regionales-si-es-atacado/",
-          "summary": "Teherán/Prensa Latina El jefe del Estado Mayor de las Fuerzas Armadas de Irán, Ali Abdollahi, advirtió que su país destruirá las instalaciones energéticas de toda la región si Estados Unidos ataca la infraestructura…",
-          "publishedAt": "2026-12-03T00:35:23.000Z",
-          "titleEn": "Iran will destroy regional energy facilities if attacked",
-          "summaryEn": "Tehran/Prensa Latina The head of the Iranian Armed Forces General Staff, Ali Abdollahi, warned that his country would destroy energy facilities throughout the region if the United States attacked the infrastructure..."
-        },
-        {
-          "title": "¡A un paso del Mundial! La Selecta Femenina doblega desde los once pasos a Costa Rica",
-          "link": "https://www.diariocolatino.com/a-un-paso-del-mundial-la-selecta-femenina-doblega-desde-los-once-pasos-a-costa-rica/",
-          "summary": "Redacción Deportes @DiarioCoLatino La Selección Femenina de El Salvador se puso a un paso de la Copa del Mundo Brasil 2027, luego de la histórica victoria de 3-1 desde el punto penal contra Costa Rica, para clasificar a…",
-          "publishedAt": "2026-12-03T00:10:15.000Z",
-          "titleEn": "One step away from the World Cup! The Selecta Femenina folds from the eleven steps to Costa Rica",
-          "summaryEn": "Redação Deportes @DiarioCoLatino The women's national team of El Salvador is set to step out of the World Cup Brazil 2027, after the historic 3-1 victory from the penalty spot against Costa Rica, to qualify for..."
-        },
-        {
-          "title": "Mujeres salvadoreñas marchan en solidaridad con las afganas y exigen respeto",
-          "link": "https://www.diariocolatino.com/mujeres-salvadorenas-marchan-en-solidaridad-con-las-afganas-y-exigen-respeto/",
-          "summary": "Sara Monroe Colaboradora Un grupo de mujeres marchó este martes en San Salvador en solidaridad con las mujeres de Afganistán, para denunciar la opresión, la violencia y las restricciones a sus derechos bajo el régimen…",
-          "publishedAt": "2026-12-02T11:06:01.000Z",
-          "titleEn": "Salvadoran women march in solidarity with Afghans and demand respect",
-          "summaryEn": "Sara Monroe Collaborator A group of women marched Tuesday in San Salvador in solidarity with Afghan women, denouncing the oppression, violence and restrictions on their rights under the regime..."
-        },
-        {
-          "title": "CDHES alerta sobre fallecimientos de personas detenidas sin condena",
-          "link": "https://www.diariocolatino.com/cdhes-alerta-sobre-fallecimientos-de-personas-detenidas-sin-condena/",
-          "summary": "Saúl Méndez Colaborador La Comisión de Derechos Humanos de El Salvador (CDHES) condenó la persistencia de fallecimientos de personas privadas de libertad en los centros penitenciarios del país y expresó su preocupación…",
-          "publishedAt": "2026-12-02T11:05:39.000Z",
-          "titleEn": "CDHES alert on deaths of persons detained without conviction",
-          "summaryEn": "Saúl Méndez Colaborador The Commission of Human Rights of El Salvador (CDHES) condemned the persistent deaths of persons deprived of liberty in the country's prison facilities and expressed its concern..."
-        },
-        {
-          "title": "Villatoro cuestiona uso de préstamos para gasto corriente",
-          "link": "https://www.diariocolatino.com/villatoro-cuestiona-uso-de-prestamos-para-gasto-corriente/",
-          "summary": "Redacción Nacionales @DiarioCoLatino La diputada de Alianza Republicana Nacionalista (ARENA), Marcela Villatoro, se refirió al Proyecto de Presupuesto 2027 y las deudas que contrae el Estado para los gastos corrientes.…",
-          "publishedAt": "2026-12-02T11:04:35.000Z",
-          "titleEn": "Villatoro questions the use of loans for current spending",
-          "summaryEn": "Redacción Nacionales @DiarioCoLatino The deputy of the Nationalist Republican Alliance (ARENA), Marcela Villatoro, referred to the Budget Project 2027 and the debts that the State contracts for current expenses...."
-        },
-        {
-          "title": "PGR revisa 9 mil casos de personas que no son pandilleros ni colaboradores",
-          "link": "https://www.diariocolatino.com/pgr-revisa-9-mil-casos-personas-no-pandillas-no-colaboradores/",
-          "summary": "Samuel Amaya @SamuelAmaya98 El procurador general de la República, René Escobar, reveló este lunes en la Comisión de Hacienda de la Asamblea que existe un equipo especializado que analiza los casos de personas detenidas…",
-          "publishedAt": "2026-12-02T11:03:55.000Z",
-          "titleEn": "PGR reviews 9 thousand cases of people who are not gang members or collaborators",
-          "summaryEn": "Samuel Amaya @SamuelAmaya98 The Attorney General of the Republic, René Escobar, revealed this Monday in the Assembly's Finance Commission that there is a specialized team that analyzes the cases of people detained..."
-        },
-        {
-          "title": "FMLN denuncia obstáculos administrativos en inscripción de candidaturas",
-          "link": "https://www.diariocolatino.com/fmln-denuncia-obstaculos-administrativos-en-inscripcion-de-candidaturas/",
-          "summary": "Redacción Nacionales @DiarioCoLatino El Frente Farabundo Martí para la Liberación Nacional (FMLN) informó que se han enfrentado a “dificultades administrativas y burocráticas” que obstaculizan la obtención y entrega de…",
-          "publishedAt": "2026-12-02T11:02:23.000Z",
-          "titleEn": "FMLN denounces administrative obstacles to registration of applications",
-          "summaryEn": "National editorial @DiarioCoLatino The Farabundo Martí Front for National Liberation (FMLN) reported that they have faced administrative and bureaucratic difficulties that hinder obtaining and delivering..."
-        },
-        {
-          "title": "Presupuesto de Cultura aumenta un 70 % respecto al de 2026",
-          "link": "https://www.diariocolatino.com/presupuesto-de-cultura-aumenta-un-70-respecto-al-de-2026/",
-          "summary": "Redacción Nacionales @DiarioCoLatino La Comisión de Hacienda y Especial del Presupuesto recibió al ministro de Cultura, Raúl Castillo, para conocer la distribución de los $53,158,221 asignados a esta cartera de Estado…",
-          "publishedAt": "2026-12-02T11:01:22.000Z",
-          "titleEn": "Culture budget increases by 70% compared to 2026",
-          "summaryEn": "Redacción Nacionales @DiarioCoLatino The Commission of Finance and Special Budget received the Minister of Culture, Raúl Castillo, to know the distribution of the $53,158,221 allocated to this State portfolio..."
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "la-pagina-sv",
         "name": "La Página",
         "homepage": "https://www.lapagina.com.sv",
         "lang": "es-SV"
       },
-      "fetchedAt": "2026-12-05T06:52:15.496Z",
+      "fetchedAt": "2026-12-05T18:42:07.920Z",
       "items": [
         {
           "title": "Feria ecuestre de 2027 abrirá oportunidades de exhibición y negocios para criadores de caballos PRE",
