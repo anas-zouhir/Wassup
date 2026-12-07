@@ -3,90 +3,143 @@
   "outlets": [
     {
       "outlet": {
+        "id": "roya",
+        "name": "Roya News (رؤيا)",
+        "homepage": "https://royanews.tv",
+        "lang": "ar"
+      },
+      "fetchedAt": "2026-12-07T18:57:57.366Z",
+      "items": [
+        {
+          "title": "طقس العرب عبر نبض البلد: زخات ثلجية عابرة فجرا وتراكمات متوقعة في الطفيلة والشوبك والهيشة",
+          "link": "https://royanews.tv/news/402669",
+          "summary": "طقس العرب: جبهة هوائية جديدة تجلب أمطارا غزيرة وتراكمات ثلجية لقمم الجنوب وذروة مطرية في غزة. متنبئ جوي: ذروة الأمطار في غزة بين 3 و6 فجرا وتقدم جبهة جديدة نحو الأردن وفلسطين. تُشِيرُ تَقْدِيرَاتُ الْمُتَنَبِّئِ…",
+          "publishedAt": "2026-12-07T18:27:08.000Z"
+        },
+        {
+          "title": "مَالِيَّةُ النُّوَّابِ تُنَاقِشُ مُوَازَنَةَ وِزَارَةِ النَّقْلِ وَالهَيْئَاتِ التَّابِعَةِ لَهَا لِعَامِ 2027.. 34 مِلْيُونَ دِينَارٍ لِلْوِزَارَةِ وَ22.7 مِلْيُوناً لِتَنْظِيمِ النَّقْلِ البَرِّيِّ",
+          "link": "https://royanews.tv/news/402668",
+          "summary": "نَاقَشَتِ اللَّجْنَةُ المَالِيَّةُ النِّيَابِيَّةُ، بِرِئَاسَةِ النَّائِبِ الدُّكْتُورِ سُلَيْمَان الخَرَابْشَة، خِلَالَ اجْتِمَاعِهَا يَوْمَ الِاثْنَيْنَ، مُوَازَنَةَ وِزَارَةِ النَّقْلِ وَالدَّوَائِرِ وَالهَيْئَاتِ…",
+          "publishedAt": "2026-12-07T16:46:16.000Z"
+        },
+        {
+          "title": "قَانُونِيَّةُ النُّوَّابِ تُقِرُّ مُعَدَّلَ قَانُونِ الأَحْدَاثِ لِسَنَةِ 2026 لِتَمْكِينِ الضَّابِطَةِ العَدْلِيَّةِ مِنْ مُلَاحَقَةِ الجَرَائِمِ الإِرْهَابِيَّةِ",
+          "link": "https://royanews.tv/news/402667",
+          "summary": "أَقَرَّتِ اللَّجْنَةُ القَانُونِيَّةُ النِّيَابِيَّةُ، بِرِئَاسَةِ النَّائِبِ المُحَامِي مُحَمَّد بَنِي مِلْحِم، خِلَالَ اجْتِمَاعٍ عَقَدَتْهُ يَوْمَ الِاثْنَيْنَ، مَشْرُوعَ القَانُونِ المُعَدِّلِ لِقَانُونِ الأَحْدَاثِ…",
+          "publishedAt": "2026-12-07T16:45:44.000Z"
+        },
+        {
+          "title": "هيئة تنظيم قطاع الطاقة والمعادن تكثف جولاتها على المحطات وتتابع بيع الكاز",
+          "link": "https://royanews.tv/news/402666",
+          "summary": "إجراءات تنظيمية تشمل الإغلاق بحق محطات مخالفة ضمن جولات هيئة الطاقة والمعادن. تُوَاصِلُ هَيْئَةُ تَنْظِيمِ قِطَاعِ الطَّاقَةِ وَالْمَعَادِنِ تَنْفِيذَ جَوْلَاتِهَا الرِّقَابِيَّةِ وَالتَّفْتِيشِيَّةِ الْمَيْدَانِيَّةِ…",
+          "publishedAt": "2026-12-07T16:39:57.000Z"
+        },
+        {
+          "title": "تصريح مهم من التربية بشأن دوام المدارس والجامعات في الأردن الثلاثاء",
+          "link": "https://royanews.tv/news/402665",
+          "summary": "كُلَّ مُدِيرِ تَرْبِيَةٍ يَمْلِكُ صَلَاحِيَةَ اتِّخَاذِ القَرَارِ المُنَاسِبِ وَفْقاً لِلْحَالَةِ الجَوِّيَّةِ السَّائِدَةِ فِي مَنْطِقَتِهِ. أَكَّدَتْ وِزَارَةُ التَّرْبِيَةِ وَالتَّعْلِيمِ وَتَنْمِيَةِ المَوَارِدِ…",
+          "publishedAt": "2026-12-07T16:05:48.000Z"
+        },
+        {
+          "title": "رئيس هيئة الأركان يبحث مع الوزيرين الياباني والتشيكي أوجه التعاون العسكري والتدريبي",
+          "link": "https://royanews.tv/news/402664",
+          "summary": "الوزيران الياباني والتشيكي يثمنان دور المملكة بقيادة الملك بدعم الأمن والاستقرار الإقليمي. الْتَقَى رَئِيسُ هَيْئَةِ الْأَرْكَانِ الْمُشْتَرَكَةِ، اللِّوَاءُ الرُّكْنُ مَجْدِي مُحَمَّد الْحَرَاسِيسُ، يَوْمَ…",
+          "publishedAt": "2026-12-07T15:55:30.000Z"
+        },
+        {
+          "title": "إِعْلَانُ صَوْنِ الإِنْسَانِيَّةِ فِي الحَرْبِ: مُكَافَحَةِ الإِفْلَاتِ مِنَ العِقَابِ وَإِخْضَاعِ الذَّكَاءِ الِاصْطِنَاعِيِّ العَسْكَرِيِّ لِتَحَكُّمِ البَشَرِ",
+          "link": "https://royanews.tv/news/402663",
+          "summary": "أَكَّدَ قَادَةُ وَمُمَثِّلُو الدُّوَلِ المُنْضَمَّةِ إِلَى المُبَادَرَةِ العَالَمِيَّةِ لِتَجْدِيدِ الِالْتِزَامِ السِّيَاسِيِّ بِالقَانُونِ الدَّوْلِيِّ الإِنْسَانِيِّ، فِي إِعْلَانٍ بِشَأْنِ صَوْنِ الإِنْسَانِيَّةِ فِي…",
+          "publishedAt": "2026-12-07T17:01:19.000Z"
+        },
+        {
+          "title": "إِطْلَاقُ اسْمِ الشَّهِيدِ جَوَاد السَّلَايْطَة عَلَى أَحَدِ شَوَارِعِ عَمَّانَ",
+          "link": "https://royanews.tv/news/402662",
+          "summary": "صَادَقَتْ لَجْنَةُ أَمَانَةِ عَمَّانَ الكُبْرَى، خِلَالَ جَلْسَتِهَا السَّادِسَةِ عَشْرَةَ العَادِيَّةِ الَّتِي عَقَدَتْهَا يَوْمَ الِاثْنَيْنَ بِرِئَاسَةِ رَئِيسِ اللَّجْنَةِ المُهَنْدِسِ أَحْمَد المَلْكَاوِي، عَلَى…",
+          "publishedAt": "2026-12-07T15:22:35.000Z"
+        },
+        {
+          "title": "طقس العرب: جبهة هوائية باردة جديدة تعبر الأردن فجر الثلاثاء وتشتد معها الأمطار والبرد",
+          "link": "https://royanews.tv/news/402661",
+          "summary": "تحذيرات من السيول وجريان الأودية في الأردن مع اقتراب جبهة باردة وتشبع التربة بالمياه. تَرْصُدُ آخِرُ صُوَرِ الْأَقْمَارِ الِاصْطِنَاعِيَّةِ فِي مَرْكَزِ \"طَقْسِ الْعَرَبِ\" اقْتِرَابَ جَبْهَةٍ هَوَائِيَّةٍ بَارِدَةٍ…",
+          "publishedAt": "2026-12-07T15:10:50.000Z"
+        },
+        {
+          "title": "حَمْلَةٌ وَطَنِيَّةٌ لِنَقَابَةِ أَطِبَّاءِ الأَسْنَانِ تَكْشِفُ تَجَاوُزَاتٍ امْتَدَّتْ لِسَنَوَاتٍ: إِغْلَاقُ عِيَادَاتٍ وَمُخْتَبَرَاتٍ وَضَبْطُ مُنْتَحِلِي صِفَةٍ",
+          "link": "https://royanews.tv/news/402660",
+          "summary": "تَضَمَّنَتْ ضَبْطَ وَإِغْلَاقَ مُخْتَبَرِ أَسْنَانٍ كَانَ يُمَارِسُ إِجْرَاءَاتٍ عِلَاجِيَّةً كَزِرَاعَةِ الأَسْنَانِ وَعِلَاجِ العَصَبِ مُنْذُ نَحْوِ سَبْعِ سَنَوَاتٍ. تَقُودُ نَقَابَةُ أَطِبَّاءِ الأَسْنَانِ…",
+          "publishedAt": "2026-12-07T14:33:50.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "alwakeel",
         "name": "Alwakeel News (الوكيل)",
         "homepage": "https://alwakeelnews.com",
         "lang": "ar"
       },
-      "fetchedAt": "2026-12-07T07:08:49.393Z",
+      "fetchedAt": "2026-12-07T18:57:57.275Z",
       "items": [
         {
-          "title": "عراقي يشعل النار في جسده وسط الشارع بسبب ظروفه المعيشية",
-          "link": "https://s.alwakeelnews.com/802070",
-          "summary": "شهدت منطقة المعالف في العاصمة العراقية بغداد واقعة مأساوية، بعدما حاول مواطن إنهاء حياته بإضرام النار في جسده، احتجاجاً على ظروفه المعيشية الصعبة.",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/122026710642206909081.jpg",
-          "publishedAt": "2026-12-07T10:07:01.000Z",
-          "titleEn": "An Iraqi burns himself in the middle of the street because of his living conditions.",
-          "summaryEn": "The al-Mafa area of the Iraqi capital Baghdad witnessed a tragic event, after a citizen tried to end his life by setting his body on fire, protesting his difficult living conditions."
+          "title": "ترامب: الإغلاق الحكومي سيجبر واشنطن على نقل قواتها ووقف المساعدات الخارجية",
+          "link": "https://s.alwakeelnews.com/802173",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/122026261615836519850.jpg",
+          "publishedAt": "2026-12-07T21:54:26.000Z"
         },
         {
-          "title": "دراسة: 625 مليون دينار إنفاق الطلبة الوافدين على السلع والخدمات في الأردن خلال 2025",
-          "link": "https://s.alwakeelnews.com/802069",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/12202629364449660058.jpg",
-          "publishedAt": "2026-12-07T10:05:41.000Z",
-          "titleEn": "Study: 625 million dinars spent by incoming students on goods and services in Jordan by 2025"
+          "title": "جامعة البلقاء التطبيقية تقرر تعديل الدوام الثلاثاء",
+          "link": "https://s.alwakeelnews.com/802172",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/72026267433359030597.jpg",
+          "publishedAt": "2026-12-07T21:41:50.000Z"
         },
         {
-          "title": "الملك يصل إلى مركز الملك الحسين بن طلال للمؤتمرات لترؤس مؤتمر صون الإنسانية في الحرب",
-          "link": "https://s.alwakeelnews.com/802068",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/7202631173752842324479.jpg",
-          "publishedAt": "2026-12-07T09:57:50.000Z",
-          "titleEn": "The King arrives at the center of King Hussein bin Talal for conferences to preside over the Humanitarian Defense Conference in War"
+          "title": "جامعة حكومية تعلن تحويل المحاضرة الأولى غدا الثلاثاء إلى التعليم عن بُعد",
+          "link": "https://s.alwakeelnews.com/802171",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/1220267212153375561174.jpg",
+          "publishedAt": "2026-12-07T21:22:24.000Z"
         },
         {
-          "title": "جامعة الحسين بن طلال تبدأ بتشغيل التدفئة في سكن البيداء للطالبات اعتبارا من اليوم",
-          "link": "https://s.alwakeelnews.com/802067",
-          "summary": "قال عميد شؤون الطلبة في جامعة الحسين بن طلال الدكتور محمد النعيمات إن الجامعة بدأت باتخاذ إجراءات لتشغيل التدفئة في سكن البيداء للطالبات، بالتزامن مع تأثر المنطقة بالمنخفض الجوي. وأوضح النعيمات،لـ \"برنامج الوكيل\" الذي…",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/12202679575751205538.jpg",
-          "publishedAt": "2026-12-07T09:57:18.000Z",
-          "titleEn": "Al-Hussein bin Talal University is starting to operate the heating in the initiation housing for the students from today .",
-          "summaryEn": "The dean of student affairs at Al-Hussein University, Dr. Muhammad Naimat, said that the university has begun taking measures to operate the heating in the initiation housing of the students, in parallel with the region's impact on the low air. And explained the blessings to the agent program that..."
+          "title": "الأمير علي يترأس اجتماع مجلس أمناء مؤسسة اتحاد غرب آسيا لكرة القدم للتنمية",
+          "link": "https://s.alwakeelnews.com/802170",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/122026721550754054188.jpg",
+          "publishedAt": "2026-12-07T21:06:00.000Z"
         },
         {
-          "title": "وفاة موسيقي ارتبطت أعماله بأشهر أغاني السبعينيات",
-          "link": "https://s.alwakeelnews.com/802066",
-          "summary": "توفي كيفن غودلي، عازف الطبول في فرقة البوب البريطانية \"10cc\"، التي اشتهرت خلال سبعينيات القرن الماضي، عن عمر ناهز 81 عاماً.",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/122026795142512964844.jpg",
-          "publishedAt": "2026-12-07T09:51:45.000Z",
-          "titleEn": "The death of a musician has been linked to some of the most famous songs of the '70s .",
-          "summaryEn": "Kevin Godley, drummer for the British pop band 10cc, who rose to fame in the 1970s, has died at the age of 81."
+          "title": "جامعة حكومية تؤخر دوام الموظفين والطلبة الثلاثاء",
+          "link": "https://s.alwakeelnews.com/802169",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/320262963411393209693.jpg",
+          "publishedAt": "2026-12-07T20:49:53.000Z"
         },
         {
-          "title": "وصول الرئيس السوري إلى عمان للمشاركة في مؤتمر \"صون الإنسانية في الحرب\"",
-          "link": "https://s.alwakeelnews.com/802065",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/820262512949223027234.jpg",
-          "publishedAt": "2026-12-07T09:51:08.000Z",
-          "titleEn": "The Syrian president arrives in Oman to participate in the Humanitarian Defence in War conference"
+          "title": "قرار بتأخير دوام جميع المدارس الخاصة في العاصمة الثلاثاء",
+          "link": "https://s.alwakeelnews.com/802168",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/1220267204743380393481.jpg",
+          "publishedAt": "2026-12-07T20:48:09.000Z"
         },
         {
-          "title": "المومني : مؤتمر صون الإنسانية وحماية المدنيين يعكس المكانة الدولية للأردن",
-          "link": "https://s.alwakeelnews.com/802064",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/6202621141554584759932.jpg",
-          "publishedAt": "2026-12-07T09:45:11.000Z",
-          "titleEn": "Ummni: The Humanitarian Protection and Civilian Protection Conference reflects the international status of Jordan"
+          "title": "الكهرباء الأردنية: هذه أكثر الأجهزة الكهربائية استهلاكا للطاقة",
+          "link": "https://s.alwakeelnews.com/802167",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/8202531131643244732897.jpg",
+          "publishedAt": "2026-12-07T20:30:21.000Z"
         },
         {
-          "title": "وفاة عروس يمنية في حادث مروري خلال توجهها إلى زوجها",
-          "link": "https://s.alwakeelnews.com/802063",
-          "summary": "توفيت عروس يمنية شابة وأصيب خمسة من أقاربها، بينهم اثنان من أشقائها، إثر حادث مروري وقع أثناء توجهها للالتحاق بزوجها المغترب في مدينة مكة المكرمة، ما حوّل رحلتها إلى مأساة.",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/122026794438408478432.jpg",
-          "publishedAt": "2026-12-07T09:44:54.000Z",
-          "titleEn": "The death of a Yemeni bride in a traffic accident while directing her husband .",
-          "summaryEn": "A young Yemeni bride died and five of her relatives, including two of her siblings, were injured in a passing accident while she was on her way to meet her ex-husband in the holy city of Mecca, turning her journey into a tragedy."
+          "title": "مدير عام الخدمات الطبية الملكية يتفقد مدينة الحسين الطبية",
+          "link": "https://s.alwakeelnews.com/802166",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/1220267202049145935567.jpg",
+          "publishedAt": "2026-12-07T20:21:12.000Z"
         },
         {
-          "title": "فيديو وصور .. متقدمون لامتحانات الكفاية الوظيفية يشكون الانتظار تحت الأمطار وفي البرد",
-          "link": "https://s.alwakeelnews.com/802062",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/122026794128190099871.jpg",
-          "publishedAt": "2026-12-07T09:41:31.000Z",
-          "titleEn": "Video and pictures . Candidates for the qualifying exams are hesitant to wait in the rain and in the cold."
+          "title": "الملك: الدول ذات الضمائر الحية لن تتخلى عن موقفها في حماية الإنسانية",
+          "link": "https://s.alwakeelnews.com/802165",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/122026720623934405366.jpg",
+          "publishedAt": "2026-12-07T20:06:45.000Z"
         },
         {
-          "title": "مفوضة أوروبية تشيد بمبادرة الأردن ودور الملك في دعم القانون الدولي الإنساني",
-          "link": "https://s.alwakeelnews.com/802061",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/22026623395704078962.jpg",
-          "publishedAt": "2026-12-07T09:39:59.000Z",
-          "titleEn": "A European Commissioner commends Jordan 's initiative and the King 's role in supporting international humanitarian law"
+          "title": "الملك يلتقي رئيس بنغلادش ورئيسي وزراء أرمينيا وجورجيا على هامش مؤتمر صون الإنسانية في الحرب",
+          "link": "https://s.alwakeelnews.com/802164",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/122026720054822831866.jpg",
+          "publishedAt": "2026-12-07T20:01:07.000Z"
         }
       ]
     },
@@ -97,87 +150,67 @@
         "homepage": "https://hala.jo",
         "lang": "ar"
       },
-      "fetchedAt": "2026-12-07T07:08:50.775Z",
+      "fetchedAt": "2026-12-07T18:57:57.642Z",
       "items": [
         {
-          "title": "المومني: مؤتمر صون الإنسانية في الحرب ينسجم مع منظومة القيم السياسية الأردنية القائمة على الاعتدال",
-          "link": "https://www.hala.jo/2026/12/%d8%a7%d9%84%d9%85%d9%88%d9%85%d9%86%d9%8a-%d9%85%d8%a4%d8%aa%d9%85%d8%b1-%d8%b5%d9%88%d9%86-%d8%a7%d9%84%d8%a5%d9%86%d8%b3%d8%a7%d9%86%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d9%8a/",
-          "summary": "هلا أخبار – قال وزير الاتصال الحكومي، الناطق الرسمي باسم الحكومة، الدكتور محمد المومني، إن مؤتمر صون الإنسانية وحماية المدنيين في النزاعات المسلحة الذي تبدأ أعماله اليوم الاثنين برعاية ملكية سامية، يحظى بأهمية كبيرة في…",
-          "publishedAt": "2026-12-07T06:50:10.000Z",
-          "titleEn": "Omni: The Conference for the Preservation of Humanity in War is aligned with Jordan's moderate political values system",
-          "summaryEn": "Minister of State for Communications, Government spokesman, Dr. Muhammad Mumni, said the Humanitarian Protection and Civilian Protection Conference in Armed Conflict, which begins its work on Monday under the auspices of the Sami royal family, is of great importance in..."
+          "title": "جامعة آل البيت: المحاضرة الأولى ليوم الثلاثاء بنظام التعليم عن بُعد",
+          "link": "https://www.hala.jo/2026/12/%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a2%d9%84-%d8%a7%d9%84%d8%a8%d9%8a%d8%aa-%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d8%b6%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d9%88%d9%84%d9%89-%d9%84%d9%8a%d9%88%d9%85-%d8%a7%d9%84/",
+          "summary": "هلا أخبار – قرر رئيس جامعة آل البيت، الدكتور أسامة نصير، تحويل المحاضرة الأولى ليوم غد الثلاثاء إلى نظام التعليم عن بعد، نظرا للظروف الجوية السائدة. وتضمن القرار أن يستأنف الدوام الوجاهي في الحرم الجامعي اعتبارا من…",
+          "publishedAt": "2026-12-07T18:47:11.000Z"
         },
         {
-          "title": "“من هولندا … إلى العقبة “",
-          "link": "https://www.hala.jo/2026/12/%d9%85%d9%86-%d9%87%d9%88%d9%84%d9%86%d8%af%d8%a7-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b9%d9%82%d8%a8%d8%a9/",
-          "summary": "ليست الجغرافيا وحدها ما يصنعُ مكانة الدول في عالمٍ تتسارع فيه حركة التجارة وتتبدل فيه موازين الاقتصاد ليصبح الفيصل القدرة على تحويل الموقع الجغرافي إلى فرصٍ والفرص إلى إنجازاتٍ ولتأتي زيارة سمو الأمير الحسين بن عبدالله…",
-          "publishedAt": "2026-12-07T06:46:11.000Z",
-          "titleEn": "From the Netherlands to the Aqaba.",
-          "summaryEn": "Geography alone does not make a country's position in a world where trade movements are accelerating and economic balances are shifting to the ability to turn geography into opportunities and opportunities into achievements and to the visit of His Highness Prince Hussein bin Abdullah."
+          "title": "شهيدة وإصابة آخرين جرّاء انهيار جدار على خيمة نازحين في غزة",
+          "link": "https://www.hala.jo/2026/12/%d8%b4%d9%87%d9%8a%d8%af%d8%a9-%d9%88%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-%d8%a2%d8%ae%d8%b1%d9%8a%d9%86-%d8%ac%d8%b1%d9%91%d8%a7%d8%a1-%d8%a7%d9%86%d9%87%d9%8a%d8%a7%d8%b1-%d8%ac%d8%af%d8%a7%d8%b1-%d8%b9/",
+          "summary": "هلا أخبار – استُشهدت فلسطينية وأصيب عدد من الفلسطينيين، اليوم الاثنين، جراء انهيار جدار على خيمة تؤوي نازحين قرب موقف جباليا في حي الدرج وسط مدينة غزة، بفعل تداعيات المنخفض الجوي الذي يضرب القطاع، وسط تفاقم المخاطر التي…",
+          "publishedAt": "2026-12-07T18:05:11.000Z"
         },
         {
-          "title": "وصول الرئيس السوري إلى عمان للمشاركة في مؤتمر “صون الإنسانية في الحرب”",
-          "link": "https://www.hala.jo/2026/12/%d9%88%d8%b5%d9%88%d9%84-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d8%b3%d9%88%d8%b1%d9%8a-%d8%a5%d9%84%d9%89-%d8%b9%d9%85%d8%a7%d9%86-%d9%84%d9%84%d9%85%d8%b4%d8%a7%d8%b1%d9%83%d8%a9-%d9%81/",
-          "summary": "هلبا أخبار- وصل رئيس الجمهورية العربية السورية أحمد الشرع إلى العاصمة عمان صباح اليوم الاثنين، للمشاركة في أعمال المؤتمر الدولي رفيع المستوى حول “صون الإنسانية في الحرب”. وكان في استقبال الرئيس الشرع والوفد المرافق، لدى…",
-          "publishedAt": "2026-12-07T06:42:25.000Z",
-          "titleEn": "Syrian President arrives in Oman to participate in the Humanitarian Defence Conference in War",
-          "summaryEn": "HELPA NEWS- President of the Syrian Arab Republic Ahmed al-Sharif arrived in the capital Amman on Monday morning, to participate in the work of the high-level international conference on the protection of humanity in war. And at the reception of the President and the delegation, I had..."
+          "title": "“قانونية النواب” تقر معدل قانون الأحداث لسنة 2026",
+          "link": "https://www.hala.jo/2026/12/%d9%82%d8%a7%d9%86%d9%88%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d9%86%d9%88%d8%a7%d8%a8-%d8%aa%d9%82%d8%b1-%d9%85%d8%b9%d8%af%d9%84-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d8%ad%d8%af%d8%a7/",
+          "summary": "هلا أخبار – أقرت اللجنة القانونية النيابية خلال اجتماعها اليوم الاثنين، برئاسة النائب محمد بني ملحم، مشروع القانون المعدل لقانون الأحداث لسنة 2026، بعد مناقشة مواده وإجراء تعديلات عليها، بحضور وزراء العدل الدكتور بسام…",
+          "publishedAt": "2026-12-07T17:59:07.000Z"
         },
         {
-          "title": "صلاة الفجر وغولدا مائير !",
-          "link": "https://www.hala.jo/2026/12/%d8%b5%d9%84%d8%a7%d8%a9-%d8%a7%d9%84%d9%81%d8%ac%d8%b1-%d9%88%d8%ba%d9%88%d9%84%d8%af%d8%a7-%d9%85%d8%a7%d8%a6%d9%8a%d8%b1/",
-          "summary": "كثيرًا ما يتم تلفيق أقوال، وترجمات، وتصريحات، وصور، وأشرطة مصورة لأغراض سياسية، حتى أنّ الإمام علي كرم الله وجهه لم يسلم من الافتئات عليه، فقد نُسب إليه أنه قال: «لا تعاشر نفسًا شبعت بعد جوع فإن الخير فيها دخيل، وعاشر…",
-          "publishedAt": "2026-12-07T06:35:59.000Z",
-          "titleEn": "Prayer of dawn and goldmair !",
-          "summaryEn": "Quotations, translations, statements, photographs, and videotapes are often made up for political purposes, so much so that Imam Ali Karim Allah did not give up his face from the virgins on him, it may be attributed to him that he said:"
+          "title": "الأردن: حين تتحوّل الإنسانية إلى موقف، وتصبح القيادة صوتاً للضمير العالمي",
+          "link": "https://www.hala.jo/2026/12/%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d8%ad%d9%8a%d9%86-%d8%aa%d8%aa%d8%ad%d9%88%d9%91%d9%84-%d8%a7%d9%84%d8%a5%d9%86%d8%b3%d8%a7%d9%86%d9%8a%d8%a9-%d8%a5%d9%84%d9%89-%d9%85%d9%88%d9%82%d9%81%d8%8c/",
+          "summary": "ليست مكانة الأوطان مرهونة باتساع جغرافيتها أو حجم مواردها، كما أن تأثير الدول لا يُقاس دائماً بما تمتلكه من أدوات القوة والنفوذ، بل بما تتبناه من مواقف، وما تحمله من رسائل، وما تتركه من أثر في حياة الإنسان. ومن هذا…",
+          "publishedAt": "2026-12-07T17:43:44.000Z"
         },
         {
-          "title": "تجويف الدولة",
-          "link": "https://www.hala.jo/2026/12/%d8%aa%d8%ac%d9%88%d9%8a%d9%81-%d8%a7%d9%84%d8%af%d9%88%d9%84%d8%a9/",
-          "summary": "هذه نظرية خطيرة تدعى تجويف الدولة، وهي تعتمد في اللغة على الخيال، أي تحويل أي دولة إلى مجرد فخارة طينية شبيهة بفخارة الماء، وإفراغها من الماء أو العسل أو القمح أو حتى الإسمنت المسلح بحيث تبدو جسما ماديا ظاهرا، لكنها…",
-          "publishedAt": "2026-12-07T06:33:04.000Z",
-          "titleEn": "The state cavern .",
-          "summaryEn": "This is a dangerous theory called state cavity, and it's based on language and imagination, which is to turn any state into a mere clay pottery like a water pottery, and empty it of water or honey or wheat or even cement so that it looks like a physical body, but it's..."
+          "title": "الملك: مؤتمر صون الإنسانية في الحرب يجسد موقفا دوليا واضحا لحماية الإنسان",
+          "link": "https://www.hala.jo/2026/12/%d8%a7%d9%84%d9%85%d9%84%d9%83-%d9%85%d8%a4%d8%aa%d9%85%d8%b1-%d8%b5%d9%88%d9%86-%d8%a7%d9%84%d8%a5%d9%86%d8%b3%d8%a7%d9%86%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%ad%d8%b1%d8%a8-%d9%8a%d8%ac%d8%b3/",
+          "summary": "هلا أخبار – أكد جلالة الملك عبدالله الثاني أن استضافة الأردن للمؤتمر الدولي حول صون الإنسانية في الحرب تجسد موقفا دوليا موحدا للتمسك بالمبادئ الإنسانية وحماية الإنسان من ويلات الحروب. وكتب جلالته على منصة “اكس ” : يفتخر…",
+          "publishedAt": "2026-12-07T17:39:49.000Z"
         },
         {
-          "title": "منتدى الدوحة.. كما لو أنهم في حفل تأبين",
-          "link": "https://www.hala.jo/2026/12/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d8%a7%d9%84%d8%af%d9%88%d8%ad%d8%a9-%d9%83%d9%85%d8%a7-%d9%84%d9%88-%d8%a3%d9%86%d9%87%d9%85-%d9%81%d9%8a-%d8%ad%d9%81%d9%84-%d8%aa%d8%a3%d8%a8%d9%8a%d9%86/",
-          "summary": "لاتتنظروا المجتمع الدولي. المجتمع الدولي فشل في حماية غزة. الأسرة الدولية غير قادرة على تغيير مسار الاحداث. العالم فشل بمحاسبة الحكومة الإسرائيلية، ولهذا وصلنا لوضع كارثي. غياب تطبيق القانون الدولي. الوضع الحالي في غزة…",
-          "publishedAt": "2026-12-07T06:30:08.000Z",
-          "titleEn": "The Doha Forum. It 's like they 're at a magic show .",
-          "summaryEn": "Don't look at the international community. The international community has failed to protect Gaza. The international family cannot change the course of events. The world has failed to hold the Israeli government accountable, and that's why we're in a disastrous situation. The absence of international law. The current situation in Gaza..."
+          "title": "ارتفاع إيرادات العبور الجوي إلى 27.88 مليون دينار خلال 2026",
+          "link": "https://www.hala.jo/2026/12/%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-%d8%a5%d9%8a%d8%b1%d8%a7%d8%af%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d8%a8%d9%88%d8%b1-%d8%a7%d9%84%d8%ac%d9%88%d9%8a-%d8%a5%d9%84%d9%89-27-88-%d9%85%d9%84%d9%8a%d9%88/",
+          "summary": "هلا أخبار – ارتفعت إيرادات هيئة تنظيم الطيران المدني من رسوم العبور الجوي إلى 27.88 مليون دينار خلال عام 2026، مقارنة بـ8.88 مليون دينار في عام 2025، مع توقع وصولها إلى 40 مليون دينار مع نهاية العام. وقال المفوض في…",
+          "publishedAt": "2026-12-07T17:37:47.000Z"
         },
         {
-          "title": "التلهوني يستقبل وزير العدل العراقي ويبحثان تعزيز التعاون القضائي والقانوني",
-          "link": "https://www.hala.jo/2026/12/%d8%a7%d9%84%d8%aa%d9%84%d9%87%d9%88%d9%86%d9%8a-%d9%8a%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d8%af%d9%84-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82%d9%8a-%d9%81%d9%8a/",
-          "summary": "هلا أخبار – استقبل وزير العدل الدكتور بسام التلهوني، في عمّان يوم أمس الأحد وزير العدل العراقي الدكتور خالد شواني، الذي يزور المملكة للمشاركة في المؤتمر الدولي رفيع المستوى حول ” صون الإنسانية في الحرب ” . وبحث الجانبان…",
-          "publishedAt": "2026-12-07T06:03:13.000Z",
-          "titleEn": "The Taliban are welcoming the Iraqi justice minister and they are looking to strengthen judicial and legal cooperation .",
-          "summaryEn": "Will you tell me? The Minister of Justice, Dr. Basam Tallouni, was greeted in Amman on Sunday by Iraqi Minister of Justice Dr. Khalid Shawani, who is visiting the Kingdom to participate in the high-level international conference on the protection of humanity in war. Looking both sides..."
+          "title": "إيرادات هيئة تنظيم النقل البري مرشحة للارتفاع إلى 25 مليون دينار في 2027",
+          "link": "https://www.hala.jo/2026/12/%d8%a5%d9%8a%d8%b1%d8%a7%d8%af%d8%a7%d8%aa-%d9%87%d9%8a%d8%a6%d8%a9-%d8%aa%d9%86%d8%b8%d9%8a%d9%85-%d8%a7%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a-%d9%85%d8%b1%d8%b4%d8%ad%d8%a9-%d9%84/",
+          "summary": "هلا أخبار – توقعت هيئة تنظيم النقل البري ارتفاع إيراداتها خلال عام 2027 إلى ما بين 21 و25 مليون دينار، مقارنة بنحو 19 مليون دينار خلال عام 2026، و12.2 مليون دينار في عام 2025. وقالت المدير المالي في الهيئة لينا العضايلة،…",
+          "publishedAt": "2026-12-07T17:34:56.000Z"
         },
         {
-          "title": "النفط يتراجع للجلسة الثالثة بفعل مخاوف من زيادة المعروض",
-          "link": "https://www.hala.jo/2026/12/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%8a%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d9%84%d9%84%d8%ac%d9%84%d8%b3%d8%a9-%d8%a7%d9%84%d8%ab%d8%a7%d9%84%d8%ab%d8%a9-%d8%a8%d9%81%d8%b9%d9%84-%d9%85%d8%ae%d8%a7%d9%88/",
-          "summary": "هلا أخبار- تراجعت أسعار النفط لجلسة ثالثة على التوالي اليوم الاثنين، إذ ركز المستثمرون على تحسن الإمدادات والمخاوف بشأن النمو الاقتصادي في الولايات المتحدة، على الرغم من الصراع المستمر في الشرق الأوسط. وانخفضت العقود…",
-          "publishedAt": "2026-12-07T05:54:46.000Z",
-          "titleEn": "Oil is retreating to its third session due to fears of increased supply.",
-          "summaryEn": "Oil prices fell for a third straight session on Monday, as investors focused on improving supplies and concerns about economic growth in the United States, despite the ongoing conflict in the Middle East. And the contracts went down..."
+          "title": "وزير النقل: 85 مليون مستخدم للباص سريع التردد والاستعداد لطرح عطاء مشروع عمّان – الزرقاء",
+          "link": "https://www.hala.jo/2026/12/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d9%86%d9%82%d9%84-85-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d9%85%d8%b3%d8%aa%d8%ae%d8%af%d9%85-%d9%84%d9%84%d8%a8%d8%a7%d8%b5-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a7%d9%84/",
+          "summary": "هلا أخبار – أعلن وزير النقل نضال القطامين أن عدد مستخدمي الباص سريع التردد تجاوز 85 مليون مستخدم، فيما نقل مشروع التردد السريع بين عمّان والزرقاء نحو 20 مليون شخص خلال مرحلة التشغيل التجريبي. وقال القطامين، خلال اجتماع…",
+          "publishedAt": "2026-12-07T17:31:29.000Z"
         },
         {
-          "title": "شهيدان ومصابون جراء قصف الاحتلال منزلا في حي الشيخ رضوان في مدينة غزة",
-          "link": "https://www.hala.jo/2026/12/%d8%b4%d9%87%d9%8a%d8%af%d8%a7%d9%86-%d9%88%d9%85%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d8%ac%d8%b1%d8%a7%d8%a1-%d9%82%d8%b5%d9%81-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d9%85%d9%86%d8%b2%d9%84/",
-          "summary": "هلا أخبار- استشهد فلسطينيان وأصيب آخرون، فجر اليوم الاثنين، جراء قصف طائرات الاحتلال الإسرائيلي منزلا في حي الشيخ رضوان شمال مدينة غزة. وأفاد شهود عيان نقلا عن مصادر طبية، بأن طائرات الاحتلال استهدفت منزلا في الحي، ما…",
-          "publishedAt": "2026-12-07T05:52:09.000Z",
-          "titleEn": "Two martyrs and wounded by the occupation bombing of a house in the Sheikh Rizwan neighborhood of Gaza City",
-          "summaryEn": "Could you tell me - Palestinians and others were killed and wounded, Monday morning, by Israeli aircraft bombing a home in Sheikh Rizwan neighborhood north of Gaza City. Eyewitnesses quoted medical sources as saying that the occupation planes targeted a neighborhood home, what..."
+          "title": "إعلاميون غربيون: الأردن يؤدي دورا مهما في تعزيز السلام والحوار وتحقيق الاستقرار",
+          "link": "https://www.hala.jo/2026/12/%d8%a5%d8%b9%d9%84%d8%a7%d9%85%d9%8a%d9%88%d9%86-%d8%ba%d8%b1%d8%a8%d9%8a%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d9%8a%d8%a4%d8%af%d9%8a-%d8%af%d9%88%d8%b1%d8%a7-%d9%85%d9%87%d9%85%d8%a7/",
+          "summary": "هلا أخبار – قال إعلاميون غربيون، إن الأردن يؤدي دورا مهما في تعزيز الحوار وتحقيق السلام والاستقرار في المنطقة، وإن استضافة المملكة لمثل هذا النوع من المؤتمرات تشكل فرصة مهمة لجمع الدول وتوحيد رسائلها بشأن سبل حماية…",
+          "publishedAt": "2026-12-07T17:28:34.000Z"
         },
         {
-          "title": "البنتاغون يلغي مصطلح “نيران صديقة” ويستبدلها بـ”استهداف خاطئ”",
-          "link": "https://www.hala.jo/2026/12/%d8%a7%d9%84%d8%a8%d9%86%d8%aa%d8%a7%d8%ba%d9%88%d9%86-%d9%8a%d9%84%d8%ba%d9%8a-%d9%85%d8%b5%d8%b7%d9%84%d8%ad-%d9%86%d9%8a%d8%b1%d8%a7%d9%86-%d8%b5%d8%af%d9%8a%d9%82%d8%a9-%d9%88%d9%8a%d8%b3/",
-          "summary": "هلا أخبار- أعلن مسؤول في وزارة الحرب الأميركية أن “البنتاغون” لن يستخدم بعد الآن مصطلح “نيران صديقة”، واصفاً هذا المصطلح بأنه “غير دقيق”. وكتب شون بارنيل، المتحدث باسم الوزارة على منصة “إكس”: “من الآن فصاعداً، ستستخدم…",
-          "publishedAt": "2026-12-07T05:45:56.000Z",
-          "titleEn": "The Pentagon eliminates the term \"friendly fire\" and replaces it with the wrong target.",
-          "summaryEn": "Could you tell me? A US War Department official has announced that the Pentagon will no longer use the term \"friendly fire\", describing it as \"inexact\". Sean Barnell, the ministry's spokesman, wrote on the X platform: \"From now on, you're going to use..."
+          "title": "الملك يلتقي رئيس بنغلادش ورئيسي وزراء أرمينيا وجورجيا على هامش مؤتمر صون الإنسانية في الحرب",
+          "link": "https://www.hala.jo/2026/12/%d8%a7%d9%84%d9%85%d9%84%d9%83-%d9%8a%d9%84%d8%aa%d9%82%d9%8a-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a8%d9%86%d8%ba%d9%84%d8%a7%d8%af%d8%b4-%d9%88%d8%b1%d8%a6%d9%8a%d8%b3%d9%8a-%d9%88%d8%b2%d8%b1%d8%a7%d8%a1/",
+          "summary": "هلا أخبار – عقد جلالة الملك عبدﷲ الثاني في البحر الميت، اليوم الاثنين، لقاءات مع كل من رئيس جمهورية بنغلادش ميرزا فخر الإسلام المغير، ورئيس الوزراء الأرميني نيكول باشينيان، ورئيس وزراء جورجيا إيراكلي كوباخيدزه. وتناولت…",
+          "publishedAt": "2026-12-07T17:03:54.000Z"
         }
       ]
     }

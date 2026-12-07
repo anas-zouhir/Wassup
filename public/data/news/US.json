@@ -8,14 +8,35 @@
         "homepage": "https://www.nytimes.com",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-07T07:09:41.769Z",
+      "fetchedAt": "2026-12-07T18:58:38.244Z",
       "items": [
+        {
+          "title": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
+          "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+          "summary": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.",
+          "image": "https://static01.nyt.com/images/2026/12/04/multimedia/2026-11-17-se-asia-data-center-index/2026-11-17-se-asia-data-center-index-mediumSquareAt3X-v9.png",
+          "publishedAt": "2026-12-07T18:07:03.000Z"
+        },
+        {
+          "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+          "link": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+          "summary": "Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.",
+          "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-huang-tax-01-qzmk/07biz-huang-tax-01-qzmk-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-07T15:18:30.000Z"
+        },
+        {
+          "title": "Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers",
+          "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
+          "summary": "The president has overstated the United States’ lead on artificial intelligence globally and enthusiasm for data centers at home.",
+          "image": "https://static01.nyt.com/images/2026/12/04/multimedia/dc-factcheck-pczk/dc-factcheck-pczk-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-07T18:17:04.000Z"
+        },
         {
           "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
           "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
           "summary": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
           "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-tiktok-mgjz/07dc-tiktok-mgjz-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-07T01:18:47.000Z"
+          "publishedAt": "2026-12-07T08:24:52.000Z"
         },
         {
           "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
@@ -25,59 +46,36 @@
           "publishedAt": "2026-12-07T02:05:50.000Z"
         },
         {
-          "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
-          "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
-          "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
-          "image": "https://static01.nyt.com/images/2026/12/01/multimedia/06int-eisenkot-ledeall/06int-eisenkot-ledeall-mediumSquareAt3X-v2.jpg",
-          "publishedAt": "2026-12-06T23:34:57.000Z"
+          "title": "Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care",
+          "link": "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html",
+          "summary": "Gov. Kathy Hochul proposed raising taxes on companies that make over $10 million and some New Yorkers earning over $2 million. The proposal must be approved by lawmakers.",
+          "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07met-hochul-tax-top-01-tlbk/07met-hochul-tax-top-01-tlbk-mediumSquareAt3X-v2.jpg",
+          "publishedAt": "2026-12-07T18:47:26.000Z"
         },
         {
-          "title": "Here are 5 things to know about Gadi Eisenkot.",
-          "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
-          "image": "https://static01.nyt.com/images/2026/12/01/multimedia/00israel-blog-who-is-eisenkot-cpmv/00israel-blog-who-is-eisenkot-cpmv-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-06T19:55:10.000Z"
+          "title": "‘The Odyssey’ Leads Golden Globe Nominations",
+          "link": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html",
+          "summary": "Christopher Nolan’s adaptation of Homer’s monumental poem received nine nods. “La Bola Negra” and “The Invite” received seven nominations each.",
+          "publishedAt": "2026-12-07T15:06:46.000Z"
         },
         {
-          "title": "Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
-          "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
-          "summary": "Representative Alexandria Ocasio-Cortez could pursue an open Senate seat she would be an early favorite to win, or a more challenging and risky bid for the White House.",
-          "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06pol-aoc-seat-top-02-fglh/06pol-aoc-seat-top-02-fglh-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-06T20:31:20.000Z"
+          "title": "Golden Globes Snubs and Surprises: ‘Dune: Part Three,’ ‘You Can See Everything’ and More",
+          "link": "https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html",
+          "summary": "Timothée Chalamet, his cast mates and his director, Denis Villeneuve were overlooked. The surprises included a strong showing by Olivia Wilde.",
+          "publishedAt": "2026-12-07T18:40:15.000Z"
         },
         {
-          "title": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
-          "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
-          "summary": "Politicians offered praise, while the open Senate seat will be a big target for both parties, as will his Democratic leadership position.",
-          "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06xp-schumer-wtk-lfjw/06xp-schumer-wtk-lfjw-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-06T22:42:13.000Z"
+          "title": "Golden Globes 2027 Nominations: Full List of Nominees",
+          "link": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html",
+          "summary": "The movies and TV series competing for the 84th Golden Globes. The ceremony will air on Jan. 10.",
+          "publishedAt": "2026-12-07T17:45:43.000Z"
         },
         {
-          "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
-          "link": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
-          "summary": "Senator Chuck Schumer’s announcement of his retirement prompted praise on his leadership, but progressives had been critiquing his support for Israel and stance on health care policy.",
-          "image": "https://static01.nyt.com/images/2026/01/05/multimedia/05politics-schumer-dem-criticism-03-pblk/05politics-schumer-dem-criticism-03-pblk-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-06T19:58:06.000Z"
-        },
-        {
-          "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
-          "link": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
-          "summary": "A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.",
-          "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-trump-assess-vltw/06dc-trump-assess-vltw-mediumSquareAt3X-v2.jpg",
-          "publishedAt": "2026-12-06T19:53:48.000Z"
-        },
-        {
-          "title": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China",
-          "link": "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html",
-          "summary": "With criticism rising, Senator Thom Tillis of North Carolina said on Sunday that Howard Lutnick, the commerce secretary, “needs to go.”",
-          "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-lutnick-01-tbmc/06dc-lutnick-01-tbmc-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-06T16:41:43.000Z"
-        },
-        {
-          "title": "The Americans Who Believe They’ll Find a Better Life in Russia",
-          "link": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
-          "summary": "Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda.",
-          "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07russia-americans-01-vtzl/07russia-americans-01-vtzl-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-07T05:01:16.000Z"
+          "title": "The 65 Most Stylish People of 2026",
+          "link": "https://www.nytimes.com/2026/12/07/style/most-stylish-people-2026.html",
+          "summary": "These actors, musicians, athletes and, yes, even astronauts told a story about how people got dressed this year.",
+          "image": "https://static01.nyt.com/images/2026/12/07/fashion/07MOSTSTYLISH-combo/07MOSTSTYLISH-combo-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-07T18:49:44.000Z"
         }
       ]
     },
@@ -88,67 +86,67 @@
         "homepage": "https://www.npr.org",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-07T07:09:41.856Z",
+      "fetchedAt": "2026-12-07T18:58:38.310Z",
       "items": [
         {
-          "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
-          "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
-          "publishedAt": "2026-12-06T20:46:57.000Z"
+          "title": "Tesla and SpaceX call off a merger — at least for now",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+          "summary": "A merger between the two companies would have consolidated Elon Musk's power over both.",
+          "publishedAt": "2026-12-07T15:38:23.000Z"
         },
         {
-          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-          "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
-          "publishedAt": "2026-12-06T17:13:38.000Z"
+          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+          "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+          "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
+          "publishedAt": "2026-12-07T15:38:13.000Z"
         },
         {
-          "title": "Israeli strike kills Hamas military chief in Gaza",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-          "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
-          "publishedAt": "2026-12-06T14:55:35.000Z"
+          "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+          "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+          "summary": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
+          "publishedAt": "2026-12-07T13:51:42.000Z"
         },
         {
-          "title": "California could be the first state to require standards for powerful AI models",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-          "summary": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people.",
-          "publishedAt": "2026-12-06T12:38:44.000Z"
+          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+          "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+          "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+          "publishedAt": "2026-12-07T12:09:08.000Z"
         },
         {
-          "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-          "summary": "Schumer said in a Sunday speech that it was time to \"pass the baton\" to the next generation.",
-          "publishedAt": "2026-12-06T12:25:35.000Z"
+          "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
+          "summary": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.",
+          "publishedAt": "2026-12-07T10:01:00.000Z"
         },
         {
-          "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
-          "summary": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature.",
-          "publishedAt": "2026-12-06T12:00:00.000Z"
+          "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+          "summary": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
+          "publishedAt": "2026-12-07T10:00:00.000Z"
         },
         {
-          "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
-          "summary": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
-          "publishedAt": "2026-12-06T10:00:00.000Z"
+          "title": "Holidays have you feeling bloated? Read this before reaching for supplements",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research",
+          "summary": "Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise better gut health and digestion.",
+          "publishedAt": "2026-12-07T10:00:00.000Z"
         },
         {
-          "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-          "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.",
-          "publishedAt": "2026-12-06T10:00:00.000Z"
+          "title": "Former employees reveal the playbook aggressive skincare stores use to target shoppers",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
+          "summary": "From exploiting customers' insecurities to targeting older shoppers, the tactics are designed to maximize sales. Workers can earn thousands of dollars a week.",
+          "publishedAt": "2026-12-07T10:00:00.000Z"
         },
         {
-          "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-          "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
-          "publishedAt": "2026-12-06T09:20:25.000Z"
+          "title": "Morning news brief",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6063436/morning-news-brief",
+          "summary": "Gadi Eisenkot is set to become Israel's next prime minister, potential for a government shutdown looms as lawmakers negotiate, Nvidia CEO to face House Intelligence Committee.",
+          "publishedAt": "2026-12-07T09:45:54.000Z"
         },
         {
-          "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
-          "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
-          "publishedAt": "2026-12-06T08:53:14.000Z"
+          "title": "Death penalty trial for gunman in Buffalo supermarket mass shooting begins",
+          "link": "https://www.npr.org/2026/12/07/nx-s1-6067280/death-penalty-trial-for-gunman-in-buffalo-supermarket-mass-shooting-begins",
+          "summary": "The death penalty trial of Payton Gendron, who killed 10 Black people in a Buffalo supermarket, begins Monday. He is already serving life in prison after pleading guilty to state charges.",
+          "publishedAt": "2026-12-07T09:44:28.000Z"
         }
       ]
     },
@@ -159,67 +157,67 @@
         "homepage": "https://www.washingtonpost.com",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-07T07:09:49.938Z",
+      "fetchedAt": "2026-12-07T18:58:48.682Z",
       "items": [
         {
-          "title": "Trump’s commerce secretary draws growing scrutiny amid Nvidia probe",
-          "link": "https://www.washingtonpost.com/nation/2026/12/06/howard-lutnick-draws-growing-scrutiny-nvidia-probe/",
-          "summary": "Lawmakers have said they want to press Howard Lutnick over how Nvidia’s AI computer chips were diverted to China in violation of U.S. export controls.",
-          "publishedAt": "2026-12-07T00:38:02.000Z"
+          "title": "Experimental GLP-1 drug is more powerful than Zepbound, Eli Lilly says",
+          "link": "https://www.washingtonpost.com/health/2026/12/07/experimental-glp-1-drug-is-more-powerful-than-zepbound-eli-lilly-says/",
+          "summary": "People on retatrutide lost about 15 more pounds on average than those who used Zepbound after 80 weeks, according to trial results released by the company.",
+          "publishedAt": "2026-12-07T17:21:04.000Z"
         },
         {
-          "title": "Why Democratic mayors see promise in city-owned grocery stores",
-          "link": "https://www.washingtonpost.com/nation/2026/12/06/new-frontier-democratic-mayors-grocery-business/",
-          "summary": "Atlanta’s experiment with publicly owned stores is drawing interest from other cities, including New York.",
-          "publishedAt": "2026-12-06T11:00:01.000Z"
+          "title": "Tesla and SpaceX end merger talks after failing to agree on valuation terms",
+          "link": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/",
+          "summary": "Both companies have been valued at more than $1 trillion.",
+          "publishedAt": "2026-12-07T15:26:34.000Z"
         },
         {
-          "title": "She loved the shimmer of fish in water, and other lives we’ve lost",
-          "link": "https://www.washingtonpost.com/obituaries/2026/12/06/she-loved-shimmer-fish-water-other-lives-weve-lost/",
-          "summary": "A dad who sang “Hey Jude” to his girls. A teacher who saw a special gift in every child. Intimate obituaries, in 150 words or less.",
-          "publishedAt": "2026-12-06T11:00:01.000Z"
+          "title": "Air pollution from data centers’ power use linked to premature deaths",
+          "link": "https://www.washingtonpost.com/health/2026/12/07/air-pollution-data-centers-power-use-linked-premature-deaths/",
+          "summary": "An MIT study's findings add to the growing evidence that the country’s data center buildout could put people's health at risk.",
+          "publishedAt": "2026-12-07T12:24:42.000Z"
         },
         {
-          "title": "When a 911 call comes in, they rush out. Seconds count, with lives on the line.",
-          "link": "https://www.washingtonpost.com/investigations/interactive/2026/12/06/ride-along-with-ambulance-826-an-emt-paramedic-respond-emergency-calls/",
-          "summary": "A day in the life of an EMT, a job that is surprisingly thankless.",
-          "publishedAt": "2026-12-06T10:00:00.000Z"
+          "title": "I was addicted to alcohol. Here are 12 tips that can help you quit.",
+          "link": "https://www.washingtonpost.com/health/2026/12/07/i-was-addicted-alcohol-here-are-12-tips-that-can-help-you-quit/",
+          "summary": "Before overindulging and regretting it during the holidays, here are some known — and less known — ways to stop drinking.",
+          "publishedAt": "2026-12-07T12:23:58.000Z"
         },
         {
-          "title": "She works two jobs. To get Medicaid, she struggled for months to prove it.",
-          "link": "https://www.washingtonpost.com/health/2026/12/06/she-works-two-jobs-get-medicaid-she-struggled-months-prove-it/",
-          "summary": "Many are anxious about finding work and navigating the application process as states roll out new work requirements from the president’s One Big Beautiful Bill.",
-          "publishedAt": "2026-12-06T10:00:00.000Z"
+          "title": "Why cycling seems to help people with Parkinson’s disease",
+          "link": "https://www.washingtonpost.com/health/2026/12/07/why-cycling-seems-help-people-with-parkinsons-disease/",
+          "summary": "The body of evidence pointing to cycling as an effective treatment for the disease has grown.",
+          "publishedAt": "2026-12-07T12:11:39.000Z"
         },
         {
-          "title": "Four witnesses raise questions about government account of ICE shooting",
-          "link": "https://www.washingtonpost.com/immigration/2026/12/05/ice-officer-san-antonio-fired-immigrant-fleeing-foot-witnesses-say/",
-          "summary": "Four witnesses to the San Antonio incident told The Post they saw the ICE officer shoot at the man from a distance. ICE said it happened during an “altercation.”",
-          "publishedAt": "2026-12-06T01:21:21.000Z"
+          "title": "Meet the unlikely 18th-century radical who helped Quakers give up slaves",
+          "link": "https://www.washingtonpost.com/religion/2026/12/07/meet-unlikely-18th-century-radical-who-helped-quakers-give-up-slaves/",
+          "summary": "Benjamin Lay and his wife, Sarah, encountered the cruelty of slavery in Barbados, then discovered many fellow Quakers in Philadelphia also owned slaves.",
+          "publishedAt": "2026-12-07T11:00:00.000Z"
         },
         {
-          "title": "Army executes Fort Hood shooter Nidal Hasan by firing squad",
-          "link": "https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/",
-          "summary": "The former Army psychiatrist carried out a 2009 massacre that left 13 people dead and more than 30 injured. It was the military’s first execution since 1961.",
-          "publishedAt": "2026-12-05T23:56:21.000Z"
+          "title": "She went viral for ‘Marry Lisa’ billboards. A year later, she’s in love.",
+          "link": "https://www.washingtonpost.com/nation/2026/12/07/she-went-viral-marry-lisa-billboards-year-later-shes-love/",
+          "summary": "A Bay Area woman’s quest to find a partner elicited marriage proposals and threats from self-described “incels.” It was a rocky ride that ultimately worked.",
+          "publishedAt": "2026-12-07T10:30:00.000Z"
         },
         {
-          "title": "Fort Hood shooting survivors describe finding closure, justice after execution",
-          "link": "https://www.washingtonpost.com/nation/2026/12/05/fort-hood-shooting-survivors-describe-finding-closure-justice-after-execution/",
-          "summary": "Fifty-five victims and family members attended the execution of Nidal Malik Hasan, according to the Army.",
-          "publishedAt": "2026-12-05T23:04:57.000Z"
+          "title": "Their ship was sunk at Pearl Harbor. They lived 16 days underwater, calling for help.",
+          "link": "https://www.washingtonpost.com/nation/2026/12/07/sailors-uss-west-virginia-survived-pearl-harbor-rescue-was-impossible/",
+          "summary": "Louis “Buddy” Costin, 21, Clifford Olds, 20, and Ronald Endicott, 18, found refuge in a watertight chamber. They nearly made it to Christmas.",
+          "publishedAt": "2026-12-07T10:00:00.000Z"
         },
         {
-          "title": "The Post is at Fort Hood, where the Army briefed media on the planned execution",
-          "link": "https://www.washingtonpost.com/nation/2026/12/05/post-is-fort-hood-where-army-briefed-media-planned-execution/",
-          "summary": "The execution was still scheduled for 1 p.m. Central time and would be witnessed by survivors and victims’ relatives, officials said.",
-          "publishedAt": "2026-12-05T18:30:00.000Z"
+          "title": "Supreme Court case could let states tighten voter proof-of-citizenship laws",
+          "link": "https://www.washingtonpost.com/politics/2026/12/07/supreme-court-case-could-let-states-tighten-voter-proof-of-citizenship-laws/",
+          "summary": "The justices are considering Arizona laws requiring proof of citizenship to register and allowing officials to remove voters from the rolls close to Election Day.",
+          "publishedAt": "2026-12-07T10:00:00.000Z"
         },
         {
-          "title": "Florida’s annual bear hunt begins amid fierce opposition from environmentalists",
-          "link": "https://www.washingtonpost.com/nation/2026/12/05/floridas-annual-bear-hunt-begins-amid-fierce-opposition-environmentalists/",
-          "summary": "The state has issued more hunting permits this year to boost the number of bears killed.",
-          "publishedAt": "2026-12-05T17:30:00.000Z"
+          "title": "Campuses report more students are struggling to pay for food, housing, gas",
+          "link": "https://www.washingtonpost.com/education/2026/12/07/rising-cost-living-is-pushing-more-college-students-campus-aid-programs/",
+          "summary": "College and university leaders say the use of food pantries, emergency grants, and housing and transportation assistance has climbed this semester.",
+          "publishedAt": "2026-12-07T10:00:00.000Z"
         }
       ]
     }

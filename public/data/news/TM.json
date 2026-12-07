@@ -1,0 +1,34 @@
+{
+  "country": "TM",
+  "outlets": [
+    {
+      "outlet": {
+        "id": "tdh",
+        "name": "TDH (Turkmen State News Agency)",
+        "homepage": "https://tdh.gov.tm/en",
+        "lang": "en"
+      },
+      "fetchedAt": "2026-12-07T18:58:37.389Z",
+      "items": [
+        {
+          "title": "The President of Turkmenistan congratulated the President of the Kyrgyz Republic",
+          "link": "https://tdh.gov.tm/post/50625/president-turkmenistan-congratulated-president-kyrgyz-republic-07-12-2026-170228",
+          "summary": "null",
+          "publishedAt": "2026-12-06T23:50:00.000Z"
+        },
+        {
+          "title": "The President of Turkmenistan congratulated the President of the Republic of Finland",
+          "link": "https://tdh.gov.tm/post/50626/president-turkmenistan-congratulated-president-republic-finland-07-12-2026-170338",
+          "summary": "null",
+          "publishedAt": "2026-12-06T23:45:00.000Z"
+        },
+        {
+          "title": "Decree of the President of Turkmenistan On BAYRAMOV B.A.",
+          "link": "https://tdh.gov.tm/post/50622/decree-president-turkmenistan-bayramov-b-07-12-2026-114134",
+          "summary": "null",
+          "publishedAt": "2026-12-04T23:50:00.000Z"
+        }
+      ]
+    }
+  ]
+}

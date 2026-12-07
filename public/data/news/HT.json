@@ -8,7 +8,7 @@
         "homepage": "https://lenouvelliste.com",
         "lang": "fr-HT"
       },
-      "fetchedAt": "2026-12-07T07:08:43.691Z",
+      "fetchedAt": "2026-12-07T18:57:51.778Z",
       "items": [
         {
           "title": "The PNH Goes All Out to Open the Southern Exit of Port-au-Prince",
@@ -46,13 +46,6 @@
           "titleEn": "When Max Chauvet Discusses the Genesis of Haiti's Largest Craft Fair"
         },
         {
-          "title": "Djunie Saïdena Alexis and her beadwork for the first time at Artisanat en fête",
-          "link": "https://lenouvelliste.com/en/article/274611/djunie-saidena-alexis-and-her-beadwork-for-the-first-time-at-artisanat-en-fete",
-          "image": "https://media.lenouvelliste.com/articles/2026-12-04/2418cb3d-6be6-497a-b21d-a34e58c9cbe8.jpg",
-          "publishedAt": "2026-12-05T03:23:53.000Z",
-          "titleEn": "Djunie Saïdena Alexis and her beadwork for the first time at Crafts party"
-        },
-        {
           "title": "All you need to know about the 20th edition of Artisanat en fête",
           "link": "https://lenouvelliste.com/en/article/274594/all-you-need-to-know-about-the-20th-edition-of-artisanat-en-fete",
           "image": "https://media.lenouvelliste.com/articles/2026-11-10/96ed0db3-c41a-45a0-99c2-d4f5cdf4e8eb.jpg",
@@ -79,6 +72,12 @@
           "image": "https://media.lenouvelliste.com/articles/2026-12-04/a95f5b49-e270-4fd3-995b-2daa4c8ecf5f.jpg",
           "publishedAt": "2026-12-05T03:28:38.000Z",
           "titleEn": "Walsonn Sanon submits his candidacy for the presidency at the BED West 1"
+        },
+        {
+          "title": "Hans Joseph officially submits his candidacy for the presidency",
+          "link": "https://lenouvelliste.com/en/article/274603/hans-joseph-officially-submits-his-candidacy-for-the-presidency",
+          "image": "https://media.lenouvelliste.com/articles/2026-11-19/eeacfcbe-16b9-47ca-ace3-291b8c692078.jpg",
+          "publishedAt": "2026-12-05T03:42:15.000Z"
         }
       ]
     },
@@ -89,8 +88,57 @@
         "homepage": "https://www.haitilibre.com",
         "lang": "fr-HT"
       },
-      "fetchedAt": "2026-12-07T07:08:44.323Z",
+      "fetchedAt": "2026-12-07T18:57:52.101Z",
       "items": [
+        {
+          "title": "Haïti - Actualité : Zapping",
+          "link": "https://www.haitilibre.com/article-49065-haiti-actualite-zapping.html",
+          "summary": "Violente Explosion dans une station de vente de gaz propane - 4 anciens militaires américains appuient les contrôles à la frontière - USA : 53 haïtiens expulsés - Réhabilitation de l'École Nationale de Trou-Milieu -…",
+          "image": "https://www.haitilibre.com/images-a/p-49065.jpg",
+          "publishedAt": "2026-12-07T14:46:59.000Z"
+        },
+        {
+          "title": "iciHaïti - Cap-Haïtien : Première livraison de bancs et de chaises au Lycée National Philippe Guerrier",
+          "link": "https://www.icihaiti.com/article-49064-icihaiti-cap-haitien-premiere-livraison-de-bancs-et-de-chaises-au-lycee-national-philippe-guerrier.html",
+          "summary": "Samedi 5 décembre 2026, le Fonds National de l'Éducation (FNE) a procédé, à une première livraison de bancs et de chaises au Lycée National Philippe Guerrier, situé au Cap-Haïtien",
+          "image": "https://www.haitilibre.com/images-a/p-49064.jpg",
+          "publishedAt": "2026-12-07T13:58:05.000Z"
+        },
+        {
+          "title": "Haïti - Politique : Vision du développement entrepreneurial en Haïti",
+          "link": "https://www.haitilibre.com/article-49063-haiti-politique-vision-du-developpement-entrepreneurial-en-haiti.html",
+          "summary": "Sandra Paulemon, la Ministre de la Planification est intervenue par visioconférence, à l'occasion de la 12? édition du Forum annuel de entrepreneuriat de CEDEL Haïti où elle a présenté sa vision du développement…",
+          "image": "https://www.haitilibre.com/images-a/p-49063.jpg",
+          "publishedAt": "2026-12-07T13:38:01.000Z"
+        },
+        {
+          "title": "iciHaïti - Artisanat en Fête : L'ONART encourage les jeunes à développer leurs talents et compétences",
+          "link": "https://www.icihaiti.com/article-49061-icihaiti-artisanat-en-fete-l-onart-encourage-les-jeunes-a-developper-leurs-talents-et-competences.html",
+          "summary": "Dans le cadre de la 20ème édition 20e de la Foire « Artisanat en Fête » le Ministère des Affaires Sociales a participé à cet événement consacré à la valorisation du savoir-faire et de la créativité des artisans…",
+          "image": "https://www.haitilibre.com/images-a/p-49061.jpg",
+          "publishedAt": "2026-12-07T13:29:15.000Z"
+        },
+        {
+          "title": "Haïti - Économie : Financement du développement local par les bons municipaux",
+          "link": "https://www.haitilibre.com/article-49060-haiti-economie-financement-du-developpement-local-par-les-bons-municipaux.html",
+          "summary": "Vendredi 4 décembre l'ingénieur Almathe Pierre-Louis, Ministre des Travaux Publics a pris part à la 5ème édition du Sommet Régional de la Finance, organisée à l'American University of the Caribbean, aux Cayes, à…",
+          "image": "https://www.haitilibre.com/images-a/p-49060.jpg",
+          "publishedAt": "2026-12-07T13:19:10.000Z"
+        },
+        {
+          "title": "iciHaïti - Série d'ouverture D1 (2026-2027) : Résultats 6ème journée et programmation 7ème journée",
+          "link": "https://www.icihaiti.com/article-49059-icihaiti-serie-d-ouverture-d1-2026-2027-resultats-6eme-journee-et-programmation-7eme-journee.html",
+          "summary": "Résultats de la 6ème journée de la série d'ouverture de la Ligue Haïtienne de Football (LHF) D1 «Paryaj Lakay» et programmation de la 7ème journée...",
+          "image": "https://www.haitilibre.com/images-a/p-49059.jpg",
+          "publishedAt": "2026-12-07T13:03:22.000Z"
+        },
+        {
+          "title": "Haïti - Insertion professionnelle : Signature d'un accord entre l'UEH et «JobPaw»",
+          "link": "https://www.haitilibre.com/article-49058-haiti-insertion-professionnelle-signature-d-un-accord-entre-l-ueh-et-jobpaw.html",
+          "summary": "L'Université d'État d'Haïti (UEH) et JobPaw ont signé un accord de partenariat visant à accompagner les étudiants et diplômés de l'UEH vers une meilleure insertion professionnelle",
+          "image": "https://www.haitilibre.com/images-a/p-49058.jpg",
+          "publishedAt": "2026-12-07T12:51:34.000Z"
+        },
         {
           "title": "Zapping Haïti du 6 décembre 2026",
           "link": "https://www.haitilibre.com/article-49057-zapping-haiti-du-6-decembre-2026.html",
@@ -117,69 +165,6 @@
           "publishedAt": "2026-12-06T13:50:50.000Z",
           "titleEn": "Haiti - Energy: Last line for the Caracol solar photovoltaic power plant",
           "summaryEn": "In Caracol, in the North-Eastern Department, the construction of the solar photovoltaic power plant enters the final phase"
-        },
-        {
-          "title": "iciHaïti - Barrages intercontinentaux : Les 4 adversaires possibles pour Haïti",
-          "link": "https://www.icihaiti.com/article-49054-icihaiti-barrages-intercontinentaux-les-4-adversaires-possibles-pour-haiti.html",
-          "summary": "Après avoir validé leur billet pour les barrages intercontinentaux de la Coupe du Monde Féminine de la FIFA 2027 les Grenadières rejoignent le cercle restreint des 6 nations en lice pour l'ultime étape qualificative en…",
-          "image": "https://www.haitilibre.com/images-a/p-49054.jpg",
-          "publishedAt": "2026-12-06T13:31:58.000Z",
-          "titleEn": "Intercontinental dams: The four possible opponents for Haiti",
-          "summaryEn": "After validating their ticket for the 2027 FIFA Women's World Cup intercontinental qualifiers, the Grenadiers join the limited circle of six nations competing for the final qualifying stage in..."
-        },
-        {
-          "title": "Haïti - FLASH : Un Haïtiano-américain du Sud de la Floride condamné pour trafic d'armes à feu vers Haïti",
-          "link": "https://www.haitilibre.com/article-49053-haiti-flash-un-haitiano-americain-du-sud-de-la-floride-condamne-pour-trafic-d-armes-a-feu-vers-haiti.html",
-          "summary": "L'ancien policier haïtien Jean Robert Casimir, 53 ans, citoyen américain naturalisé, résidant à Lauderhill a été condamné vendredi 4 décembre 2026, à 4 ans de prison pour association de malfaiteurs, trafic illicite et…",
-          "image": "https://www.haitilibre.com/images-a/p-49053.jpg",
-          "publishedAt": "2026-12-06T13:18:41.000Z",
-          "titleEn": "Haiti - FLASH: A Haitian-American from South Florida convicted of trafficking firearms to Haiti",
-          "summaryEn": "Former Haitian police officer Jean Robert Casimir, 53, naturalized U.S. citizen, residing in Lauderhill was sentenced Friday, December 4, 2026, to four years in prison for felony association, illegal trafficking and..."
-        },
-        {
-          "title": "iciHaïti - Revendication violente : Attaque et vandalisme contre le rectorat de l'UEH",
-          "link": "https://www.icihaiti.com/article-49052-icihaiti-revendication-violente-attaque-et-vandalisme-contre-le-rectorat-de-l-ueh.html",
-          "summary": "Jeudi 3 décembre 2026, le Rectorat de l'Université d'État d'Haïti (RUEH) a subi, une nouvelle attaque perpétrée par des individus encagoulés prétendant être des étudiants de l'UEH",
-          "image": "https://www.haitilibre.com/images-a/p-49052.jpg",
-          "publishedAt": "2026-12-06T12:52:19.000Z",
-          "titleEn": "hereHaiti - Violent claim: Attack and vandalism against the rectorate of the UH",
-          "summaryEn": "On Thursday 3 December 2026, the Rectorate of the State University of Haiti (RUEH) suffered another attack by locked-in individuals claiming to be students of the UEH."
-        },
-        {
-          "title": "Haïti - FLASH : Formation d'une Unité spéciale au sein des Forces Armées d'Haïti",
-          "link": "https://www.haitilibre.com/article-49051-haiti-flash-formation-d-une-unite-speciale-au-sein-des-forces-armees-d-haiti.html",
-          "summary": "Vendredi 4 décembre 2026, Mario Andrésol, le Ministre de la Défense a annoncé, la clôture de la première phase du programme de formation d'une unité spéciale au sein des Forces Armées d'Haïti (FAd'H)",
-          "image": "https://www.haitilibre.com/images-a/p-49051.jpg",
-          "publishedAt": "2026-12-06T12:46:35.000Z",
-          "titleEn": "Haiti - FLASH: Training of a Special Unit in the Armed Forces of Haiti",
-          "summaryEn": "On Friday 4 December 2026, Defense Minister Mario Andrésol announced the closure of the first phase of the special unit training program within the Armed Forces of Haiti (FAd'H)."
-        },
-        {
-          "title": "Haïti - Actualité : Zapping...",
-          "link": "https://www.haitilibre.com/article-49050-haiti-actualite-zapping.html",
-          "summary": "La FRG en action (vidéo) - Cap-Haïtien : Trafiquant d'armes arrêté - Victoire du Tempête FC sur le FICA - Foot féminin : Championnat de détection pour les U-17 - Prix littéraire Henri Deschamps - USA : Procès Assasinat…",
-          "image": "https://www.haitilibre.com/images-a/p-49050.jpg",
-          "publishedAt": "2026-12-05T15:00:51.000Z",
-          "titleEn": "Haiti - News: Zapping...",
-          "summaryEn": "The FRG in action (video) - Cap-Haïtien: Arms smuggler arrested - Victory of the FC Storm over FICA - Women's football: U-17 Detection Championship - Literary prize Henri Deschamps - USA: Assassination trial..."
-        },
-        {
-          "title": "iciHaïti - Économie : Le Gouverneur de la BRH, salue le capital humain du système bancaire Haïtien",
-          "link": "https://www.icihaiti.com/article-49049-icihaiti-economie-le-gouverneur-de-la-brh-salue-le-capital-humain-du-systeme-bancaire-haitien.html",
-          "summary": "Vendredi 4 décembre 2026, dans le cadre de la célébration de la Journée internationale des banques, Ronald Gabriel, Gouverneur de la Banque de la République d'Haïti salue l'engagement",
-          "image": "https://www.haitilibre.com/images-a/p-49049.jpg",
-          "publishedAt": "2026-12-05T14:35:52.000Z",
-          "titleEn": "hereHaiti - Economy: The Governor of the BRH welcomes the human capital of the Haitian banking system",
-          "summaryEn": "On Friday 4 December 2026, as part of the celebration of International Banking Day, Ronald Gabriel, Governor of the Bank of the Republic of Haiti welcomed the commitment."
-        },
-        {
-          "title": "Haïti - Formation, emploi et inclusion : Haïti expose ses orientations stratégiques",
-          "link": "https://www.haitilibre.com/article-49048-haiti-formation-emploi-et-inclusion-haiti-expose-ses-orientations-strategiques.html",
-          "summary": "Jeudi 3 décembre, lors de sa participation à l'atelier intersectoriel RIAL de l'OEA au Panama, Nelson, Ministre des Affaires sociales a présenté, les orientations stratégiques et les principales interventions en matière…",
-          "image": "https://www.haitilibre.com/images-a/p-49048.jpg",
-          "publishedAt": "2026-12-05T14:29:42.000Z",
-          "titleEn": "Haiti - Training, employment and inclusion: Haiti presents its strategic orientations",
-          "summaryEn": "On Thursday 3 December, during his participation in the OAS's intersectoral RIAL workshop in Panama, Nelson, Minister for Social Affairs, presented the strategic guidelines and key interventions in the field of..."
         }
       ]
     },
@@ -190,8 +175,26 @@
         "homepage": "https://www.juno7.ht",
         "lang": "fr-HT"
       },
-      "fetchedAt": "2026-12-07T07:08:43.958Z",
+      "fetchedAt": "2026-12-07T18:57:52.290Z",
       "items": [
+        {
+          "title": "Haïti – Taux de référence BRH : lundi 7 Décembre 2026",
+          "link": "https://www.juno7.ht/haiti-taux-de-reference-brh-lundi-7-decembre-2026/",
+          "summary": "La Banque de la République d’Haïti (BRH) calcule le taux de référence du jour à 130,95 gourdes pour un dollar américain (USD). La BRH établit ce taux à partir des transactions et opérations d’achat de devises…",
+          "publishedAt": "2026-12-07T14:39:49.000Z"
+        },
+        {
+          "title": "Carrefour : fuir est devenu un risque, rester une épreuve",
+          "link": "https://www.juno7.ht/couloir-humanitaire-a-carrefour-habitants/",
+          "summary": "Des habitants accusent les groupes armés de les empêcher de quitter la commune et de les utiliser comme boucliers humains. Entre menaces, violences et difficultés d’approvisionnement, ils réclament l’ouverture d’un…",
+          "publishedAt": "2026-12-07T14:19:31.000Z"
+        },
+        {
+          "title": "Haïti–Qatar : Raina Forbin sollicite l’appui de Doha pour la réinsertion sociale des enfants associés aux groupes armés",
+          "link": "https://www.juno7.ht/raina-forbin-qatar-reinsertion-enfants-groupes-armes/",
+          "summary": "En marge du Doha Forum 2026, la ministre haïtienne des Affaires étrangères a échangé avec la ministre qatarienne du Développement social et de la Famille. Les discussions ont porté sur la protection sociale, l’éducation…",
+          "publishedAt": "2026-12-07T13:33:28.000Z"
+        },
         {
           "title": "« Le dialogue et la foi ont un même chemin : celui de la paix », affirme Wilner Joseph lors de sa tournée dans le Grand Sud",
           "link": "https://www.juno7.ht/wilner-joseph-tournee-litteraire-grand-sud/",
@@ -223,38 +226,6 @@
           "publishedAt": "2026-12-04T20:48:41.000Z",
           "titleEn": "HANGOVER arrives in Montreal with Baky at the top of the billboard for an evening dedicated to Haitian music",
           "summaryEn": "After more than fifteen years of production in Haiti, HANGOVER is preparing its first show in Canada. Baky will present his 286th Tour at the Montreal Olympic Park on December 12, 2026, before a platinum closing ceremony with..."
-        },
-        {
-          "title": "Des jeunes de Jérémie lancent JEREMM, une plateforme numérique pour retrouver plus vite ses médicaments",
-          "link": "https://www.juno7.ht/jeremm-recherche-medicaments-jeremie/",
-          "summary": "LPrésentée à la presse comme la première plateforme de santé communautaire de la Grand’Anse, JEREMM vise à épargner aux patients la tournée de pharmacie en pharmacie. Un groupe de jeunes de Jérémie a présenté mercredi 2…",
-          "publishedAt": "2026-12-04T18:02:36.000Z",
-          "titleEn": "Jeremiah's youths are launching JEREMM, a digital platform for faster drug retrieval",
-          "summaryEn": "Presented to the press as the first Community health platform of the Grand Anse, JEREMM aims to spare patients the journey from pharmacy to pharmacy. A group of Jeremiah's young people presented Wednesday 2..."
-        },
-        {
-          "title": "Carrefour : la PNH intensifie les patrouilles et appelle la population à éviter les zones d’affrontements",
-          "link": "https://www.juno7.ht/pnh-patrouilles-a-carrefour-prudence/",
-          "summary": "La Police nationale d’Haïti annonce un renforcement de sa présence sur les principaux axes routiers de la commune, dans le cadre des opérations antigang menées avec la Task Force. Elle invite les habitants à la prudence…",
-          "publishedAt": "2026-12-04T17:40:12.000Z",
-          "titleEn": "Carrefour: National Police intensifies patrols and calls on the population to avoid areas of conflict",
-          "summaryEn": "The National Police of Haiti announces a strengthening of its presence on the main roads in the municipality, as part of the anti-gang operations carried out with the Task Force. She urges residents to be careful..."
-        },
-        {
-          "title": "Après sa visite à Pont-Sondé, Alix Didier Fils-Aimé poursuit les consultations avec le haut commandement de la PNH",
-          "link": "https://www.juno7.ht/alix-didier-fils-aime-pnh-pont-sonde/",
-          "summary": "Le Premier ministre Alix Didier Fils-Aimé s’est rendu jeudi 3 décembre 2026 à la Direction générale de la Police nationale d’Haïti. Il avait auparavant présidé une réunion stratégique à Pont-Sondé, dans l’Artibonite, sur…",
-          "publishedAt": "2026-12-04T14:45:06.000Z",
-          "titleEn": "Following his visit to Pont-Sondé, Alix Didier Fils-Aimé continues the consultations with the PNH High Command",
-          "summaryEn": "Prime Minister Alix Didier Fils-Aimé visited the Directorate-General of the National Police of Haiti on Thursday 3 December 2026. He had previously chaired a strategic meeting in Pont-Sonde, in the town of Artibonite, on..."
-        },
-        {
-          "title": "Haïti – Taux de référence BRH : vendredi 4 Décembre 2026",
-          "link": "https://www.juno7.ht/haiti-taux-de-reference-brh-vendredi-4-decembre-2026/",
-          "summary": "La Banque de la République d’Haïti (BRH) calcule le taux de référence du jour à 130,91 gourdes pour un dollar américain (USD). La BRH établit ce taux à partir des transactions et opérations d’achat de devises…",
-          "publishedAt": "2026-12-04T12:52:26.000Z",
-          "titleEn": "Haiti  ⁇  BRH reference rate: Friday 4 December 2026",
-          "summaryEn": "The Bank of the Republic of Haiti (BRH) calculates the reference rate for the day at 130.91 guards per US dollar (USD). The HRC establishes this rate on the basis of foreign exchange transactions and purchases."
         }
       ]
     }
