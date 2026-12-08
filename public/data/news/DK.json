@@ -8,72 +8,62 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-08T06:55:52.469Z",
+      "fetchedAt": "2026-12-08T18:50:37.512Z",
       "items": [
+        {
+          "title": "Eksamen for 120 jurastuderende stoppet efter fejl",
+          "link": "https://www.dr.dk/nyheder/seneste/eksamen-120-jurastuderende-stoppet-efter-fejl",
+          "publishedAt": "2026-12-08T17:30:06.000Z"
+        },
+        {
+          "title": "Grødris tilbagekaldes - risiko for biller på afveje",
+          "link": "https://www.dr.dk/nyheder/seneste/groedris-tilbagekaldes-risiko-biller-paa-afveje",
+          "publishedAt": "2026-12-08T16:12:28.000Z"
+        },
+        {
+          "title": "Domprovst valgt som midlertidig løsning på manglende biskop",
+          "link": "https://www.dr.dk/nyheder/seneste/domprovst-valgt-som-midlertidig-loesning-paa-manglende-biskop",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/dyoc1zqw/20250407-123116-l.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-08T15:34:53.000Z"
+        },
+        {
+          "title": "14 anholdt i Frankrig i sag om pædofilt streamingnetværk",
+          "link": "https://www.dr.dk/nyheder/seneste/14-anholdt-i-frankrig-i-sag-om-paedofilt-streamingnetvaerk",
+          "publishedAt": "2026-12-08T15:05:57.000Z"
+        },
+        {
+          "title": "Etiopisk løber er blevet fundet død i sit hjem",
+          "link": "https://www.dr.dk/sporten/seneste-sport/etiopisk-loeber-er-blevet-fundet-doed-i-sit-hjem",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/xxfkdue4/20261208-130104-6_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-08T12:45:00.000Z"
+        },
+        {
+          "title": "Xi Jinping vil mere samarbejde med EU",
+          "link": "https://www.dr.dk/nyheder/seneste/xi-jinping-vil-mere-samarbejde-med-eu",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/p5yjtrpy/20261208-111459-3_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-08T11:30:44.000Z"
+        },
+        {
+          "title": "Børsens hjemmeside lagt ned i cyberangreb",
+          "link": "https://www.dr.dk/nyheder/seneste/boersens-hjemmeside-lagt-ned-i-cyberangreb",
+          "publishedAt": "2026-12-08T10:54:47.000Z"
+        },
+        {
+          "title": "New York Times sagsøger Elon Musks chatbot",
+          "link": "https://www.dr.dk/nyheder/seneste/new-york-times-sagsoeger-elon-musks-chatbot",
+          "publishedAt": "2026-12-08T09:04:05.000Z"
+        },
+        {
+          "title": "Britisk medie har Danmark som verdens ottende bedste hold før VM",
+          "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13000199#liveblog-embed",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/nuenqwqy/20251028-211338-5_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-08T06:57:46.000Z"
+        },
         {
           "title": "Storbritanniens forbud mod sociale medier for unge træder i kraft i maj",
           "link": "https://www.dr.dk/nyheder/seneste/storbritanniens-forbud-mod-sociale-medier-unge-traeder-i-kraft-i-maj",
           "publishedAt": "2026-12-07T23:40:57.000Z",
           "titleEn": "Britain's ban on social media for young people comes into force in May"
-        },
-        {
-          "title": "Nigeria erklæret fri for ebola",
-          "link": "https://www.dr.dk/nyheder/seneste/nigeria-erklaeret-fri-ebola",
-          "publishedAt": "2026-12-07T19:56:33.000Z",
-          "titleEn": "Nigeria declared Ebola free"
-        },
-        {
-          "title": "Svensk minister var hjemme med sine børn, da mand forsøgte at bryde ind",
-          "link": "https://www.dr.dk/nyheder/seneste/svensk-minister-var-hjemme-med-sine-boern-da-mand-forsoegte-bryde-ind",
-          "publishedAt": "2026-12-07T17:35:12.000Z",
-          "titleEn": "Swedish minister was home with his children when the man tried to break in."
-        },
-        {
-          "title": "Smurte afføring på færgens gulv og vægge",
-          "link": "https://www.dr.dk/nyheder/seneste/smurte-affoering-paa-faergens-gulv-og-vaegge",
-          "summary": "Politiet efterlyser vidner til hærværk begået på færgen mellem Fanø og Esbjerg, natten til søndag.",
-          "publishedAt": "2026-12-07T16:45:00.000Z",
-          "titleEn": "Fatty stool on the floor and walls of the vessel",
-          "summaryEn": "The police are seeking witnesses to a massacre committed on the ferry between Fanø and Esbjerg, the night before Sunday."
-        },
-        {
-          "title": "Kolding får grønt lys til to nye uddannelser til ingeniør",
-          "link": "https://www.dr.dk/nyheder/seneste/kolding-faar-groent-lys-til-nye-uddannelser-til-ingenioer",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/ytxhoicy/ingenioer.jpeg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-07T15:23:23.000Z",
-          "titleEn": "Cooling gets the green light for two new engineering degrees"
-        },
-        {
-          "title": "Tre anholdt i Sverige mistænkt for terrorfinansiering",
-          "link": "https://www.dr.dk/nyheder/seneste/tre-anholdt-i-sverige-mistaenkt-terrorfinansiering",
-          "publishedAt": "2026-12-07T15:13:59.000Z",
-          "titleEn": "Three arrested in Sweden on suspicion of terrorist financing"
-        },
-        {
-          "title": "Mand trængte i weekenden ind i den svenske udenrigsministers hjem",
-          "link": "https://www.dr.dk/nyheder/seneste/mand-traengte-i-weekenden-ind-i-den-svenske-udenrigsministers-hjem",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/x2geceyz/20261204-123912-l_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-07T10:32:46.000Z",
-          "titleEn": "A man broke into the home of the Swedish foreign minister over the weekend"
-        },
-        {
-          "title": "Musiker Kevin Godley er død",
-          "link": "https://www.dr.dk/nyheder/seneste/musiker-kevin-godley-er-doed",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/bzgnjay4/10cckevin-godley.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-07T08:32:52.000Z",
-          "titleEn": "Musician Kevin Godley is dead."
-        },
-        {
-          "title": "Ikea uddeler julebonus efter godt regnskabsår",
-          "link": "https://www.dr.dk/nyheder/seneste/ikea-uddeler-julebonus-efter-godt-regnskabsaar",
-          "publishedAt": "2026-12-07T06:56:28.000Z",
-          "titleEn": "Ikea is issuing a Christmas bonus after a good financial year"
-        },
-        {
-          "title": "USA dræber to personer i angreb mod formodet narkobåd",
-          "link": "https://www.dr.dk/nyheder/seneste/usa-draeber-personer-i-angreb-mod-formodet-narkobaad",
-          "publishedAt": "2026-12-07T04:43:26.000Z",
-          "titleEn": "The United States kills two people in an attack on a suspected drug ship"
         }
       ]
     },
@@ -84,97 +74,75 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-08T06:55:53.857Z",
+      "fetchedAt": "2026-12-08T18:50:37.346Z",
       "items": [
         {
-          "title": "Salget af bøger stiger betydeligt",
-          "link": "https://politiken.dk/kultur/boger/art11089803/Salget-af-b%C3%B8ger-stiger-betydeligt",
-          "summary": "Sidste år blev der solgt ni millioner fysiske bøger. Det er 330.000 flere end året før. Udlån stiger også.",
-          "image": "https://politiken.dk/incoming/img11089807.bpoju4/ORIGINALS/original_960/Pr%C3%A6st%C3%B8%20Boghandel",
-          "publishedAt": "2026-12-08T06:08:44.000Z",
-          "titleEn": "Book sales are rising sharply",
-          "summaryEn": "Last year, nine million physical books were sold. That's 330,000 more than the year before. Loans are rising, too."
+          "title": "Ibyen tipper: Skolen er berygtet for at holde gode fester, denne gang kan du være med",
+          "link": "https://politiken.dk/ibyen/guider/art11089070/Ibyen-tipper-Skolen-er-berygtet-for-at-holde-gode-fester-denne-gang-kan-du-v%C3%A6re-med",
+          "summary": "Ibyen giver dig anbefalinger til ugen i København.",
+          "image": "https://politiken.dk/incoming/img11088684.b9bkk3/ORIGINALS/original_960/20250621_GENERATION_PhotosMaltheIvarsson_0513%201",
+          "publishedAt": "2026-12-08T18:25:53.000Z"
         },
         {
-          "title": "Peter Hummelgaard frygter ikke klichéen om politisk selvmord",
-          "link": "https://politiken.dk/danmark/politik/art11086126/Peter-Hummelgaard-frygter-ikke-klich%C3%A9en-om-politisk-selvmord",
-          "summary": "Modsat sin forgænger udelukker finansminister Peter Hummelgaard (S) ikke, at Socialdemokratiet i fremtiden vil beskatte gevinster på boligsalg.",
-          "image": "https://politiken.dk/incoming/img11089811.35ojvb/ORIGINALS/original_960/Justitsministeren%20holder%20m%C3%B8de%20med%20organisationer%20om%20partnerdrab",
-          "publishedAt": "2026-12-08T06:06:57.000Z",
-          "titleEn": "Peter Hummelgaard is not afraid of the cliché of political suicide",
-          "summaryEn": "Unlike its predecessor, the Minister of Finance, Peter Hummelgaard (S), does not exclude the possibility that in the future the Social Democrats will tax profits from home sales."
+          "title": "»Tak for denne gang«: Jørn Hjorting siger farvel i 'Det sidste ord'",
+          "link": "https://politiken.dk/kultur/art11091318/%C2%BBTak-for-denne-gang%C2%AB-J%C3%B8rn-Hjorting-siger-farvel-i-Det-sidste-ord",
+          "summary": "Jørn Hjorting fortæller i ’Det sidste ord’, at sorg er årsagen til, at han altid har jagtet smilet.",
+          "image": "https://politiken.dk/incoming/img11091323.219gp0/ORIGINALS/original_960/Dansktoppen%2050%20%C3%A5r%20interview%20med%20J%C3%B8rn%20Hjorting",
+          "publishedAt": "2026-12-08T18:23:57.000Z"
         },
         {
-          "title": "Nedrevet køreledning bremser tog mod Aarhus",
-          "link": "https://politiken.dk/rejser/art11089787/Nedrevet-k%C3%B8reledning-bremser-tog-mod-Aarhus",
-          "summary": "Forsinkelser i morgentogtrafikken ventes tirsdag at vare indtil klokken 11.30, oplyser DSB.",
-          "image": "https://politiken.dk/incoming/img11089801.wm7bnc/ORIGINALS/original_960/file6un2jtcenv7rzadhfv",
-          "publishedAt": "2026-12-08T05:57:15.000Z",
-          "titleEn": "Brakes on the train to Aarhus",
-          "summaryEn": "Delays in morning train traffic are expected to last until 11:30 a.m. on Tuesday, DSB said."
+          "title": "Sådan bliver den tidligere aktivist og bartender en mere spiselig kandidat for de demokratiske midtervælgere",
+          "link": "https://politiken.dk/internationalt/int_usa/art11090908/S%C3%A5dan-bliver-den-tidligere-aktivist-og-bartender-en-mere-spiselig-kandidat-for-de-demokratiske-midterv%C3%A6lgere",
+          "summary": "Alexandria Ocasio-Cortez er ikke i spil til det amerikanske præsidentvalg i 2028. Hun går efter en plads i Senatet, spiller det lange spil og efterlader demokraternes venstrefløj med et problem, skriver USA-korrespondent…",
+          "image": "https://politiken.dk/incoming/img11091206.os5tpj/ORIGINALS/original_960/FILES-US-POLITICS-OCASIO-CORTEZ",
+          "publishedAt": "2026-12-08T18:02:23.000Z"
         },
         {
-          "title": "Elon Musk bakker op om forslag fra Inger Støjberg",
-          "link": "https://politiken.dk/internationalt/art11089792/Elon-Musk-bakker-op-om-forslag-fra-Inger-St%C3%B8jberg",
-          "summary": "Verdens rigeste mand bakker op om forslag fra Støjberg om at forlade europæisk menneskerettighedskonvention.",
-          "image": "https://politiken.dk/incoming/img11089794.6txcux/ORIGINALS/original_960/SPACEX-SHARES",
-          "publishedAt": "2026-12-08T05:37:19.000Z",
-          "titleEn": "Elon Musk supports suggestions from Inger Støjberg",
-          "summaryEn": "The richest man in the world supports Støjberg's proposal to leave the European Convention on Human Rights."
+          "title": "Idolet sagde, at hans tegninger var forfærdelige: Batman- og Sin City-skaber er død",
+          "link": "https://politiken.dk/kultur/art11091309/Idolet-sagde-at-hans-tegninger-var-forf%C3%A6rdelige-Batman-og-Sin-City-skaber-er-d%C3%B8d",
+          "summary": "Frank Miller, som døde af åreforkalkning, efterlader sig værker som Batman: The Dark Knight Returns’.",
+          "image": "https://politiken.dk/incoming/img11091316.5naji8/ORIGINALS/original_960/US-ART-ENTERTAINMENT-MUSEUM-OPENING%20NIGHT-LUCAS",
+          "publishedAt": "2026-12-08T18:00:48.000Z"
         },
         {
-          "title": "Han sang den, som om han lige havde fået den forbandede guitar",
-          "link": "https://politiken.dk/kultur/musik/koncertanmeldelser/art10958937/Han-sang-den-som-om-han-lige-havde-f%C3%A5et-den-forbandede-guitar",
-          "summary": "Bryan Adams har altid været befriende afklaret med at være en letvægter uden så meget at sige. Men mandag aften i Royal Arena skulle det være slut.",
-          "image": "https://politiken.dk/incoming/img11089784.y4uil8/ORIGINALS/original_960/Bryan%20Adams%20koncert%20i%20Aarhus",
-          "publishedAt": "2026-12-08T05:32:37.000Z",
-          "titleEn": "He sang it like he just got the damn guitar.",
-          "summaryEn": "Bryan Adams has always been liberatingly clear about being a lightweight without much to say. But Monday night at the Royal Arena, it was supposed to be over."
+          "title": "Det er både en sørgebog over de døde og en kærlighedserklæring til livet",
+          "link": "https://politiken.dk/kultur/boger/boganmeldelser/faglitteratur_boger/art11079790/Det-er-b%C3%A5de-en-s%C3%B8rgebog-over-de-d%C3%B8de-og-en-k%C3%A6rlighedserkl%C3%A6ring-til-livet",
+          "summary": "Jødeforfølgelser og død indtræder side om side med barndommens lege og det første kys i György Konráds personlige essay om at have overlevet Anden Verdenskrig.",
+          "image": "https://politiken.dk/incoming/img11081045.w11u9u/ORIGINALS/original_960/Gy%C3%B6rgy%20Konrad%201991",
+          "publishedAt": "2026-12-08T17:43:35.000Z"
         },
         {
-          "title": "Alexandra Ocasio-Cortez har aldrig stået stærkere",
-          "link": "https://politiken.dk/internationalt/art11089331/Alexandra-Ocasio-Cortez-har-aldrig-st%C3%A5et-st%C3%A6rkere",
-          "summary": "Alexandra Ocasio-Cortez er venstrefløjens dynamiske dronning og har aldrig stået stærkere i amerikansk politik. Nu skal hun finde ud af, hvad hun gerne vil være.",
-          "image": "https://politiken.dk/incoming/img11089790.g2gx7e/ORIGINALS/original_960/US-POLITICS-DIGITAL%20PRICACY-AI-LEGISLATION",
-          "publishedAt": "2026-12-08T05:23:23.000Z",
-          "titleEn": "Alexandra Ocasio-Cortez has never been stronger.",
-          "summaryEn": "Alexandra Ocasio-Cortez is the dynamic queen of the left and has never been stronger in American politics. Now she has to figure out what she wants to be."
+          "title": "Moderaterne går solo: »Det er som om, at det er en politisk hemmelighed, ingen tør sige højt«",
+          "link": "https://politiken.dk/danmark/politik/art11086125/Moderaterne-g%C3%A5r-solo-%C2%BBDet-er-som-om-at-det-er-en-politisk-hemmelighed-ingen-t%C3%B8r-sige-h%C3%B8jt%C2%AB",
+          "summary": "I et udspil, der ikke er afstemt med de øvrige regeringspartier, foreslår Moderaterne helt at udfase brugen af pesticider i landbruget indenfor ti år. SF-minister udelukker ikke at gå endnu længere.",
+          "image": "https://politiken.dk/incoming/img11090482.eb12sb/ORIGINALS/original_960/file88q68mkzdmwg8tn9ryq",
+          "publishedAt": "2026-12-08T17:24:02.000Z"
         },
         {
-          "title": "Trump truer med at stoppe støtten til Ukraine",
-          "link": "https://politiken.dk/internationalt/art11089764/Trump-truer-med-at-stoppe-st%C3%B8tten-til-Ukraine",
-          "summary": "Kongressen i USA skal senest fredag finde finansiering til det føderale budget for at undgå en nedlukning.",
-          "image": "https://politiken.dk/incoming/img11089782.dcofjs/ORIGINALS/original_960/USA-TRUMP",
-          "publishedAt": "2026-12-08T05:13:56.000Z",
-          "titleEn": "Trump threatens to stop supporting Ukraine",
-          "summaryEn": "The U.S. Congress must find funding for the federal budget by Friday to avoid a shutdown."
+          "title": "120 studerende sendt hjem under eksamen efter bommert",
+          "link": "https://politiken.dk/danmark/uddannelse/art11091294/120-studerende-sendt-hjem-under-eksamen-efter-bommert",
+          "summary": "Jurastuderende på Aalborg Universitet fik ved en fejl adgang til rettevejledningen under en eksamensprøve.",
+          "publishedAt": "2026-12-08T17:21:31.000Z"
         },
         {
-          "title": "Tre partier samler sig for at holde AfD fra toppost i tysk delstat",
-          "link": "https://politiken.dk/internationalt/art11089772/Tre-partier-samler-sig-for-at-holde-AfD-fra-toppost-i-tysk-delstat",
-          "summary": "CDU, SPD og Die Grünen vil forhindre AfD’s Ulrich Siegmund i at blive ministerpræsident i Sachsen-Anhalt.",
-          "image": "https://politiken.dk/incoming/img11089780.c7teuj/ORIGINALS/original_960/GERMANY-POLITICS-SAXONY-ANHALT",
-          "publishedAt": "2026-12-08T05:13:23.000Z",
-          "titleEn": "Three parties are gathering to keep the AfD from the top of the German state.",
-          "summaryEn": "The CDU, the SPD and Die Grünen are trying to prevent Ulrich Siegmund from becoming Prime Minister of Saxony-Anhalt."
+          "title": "Grødris kan indeholde biller",
+          "link": "https://politiken.dk/danmark/forbrug/art11091248/Gr%C3%B8dris-kan-indeholde-biller",
+          "summary": "Pama Grødris, der er købt i Rema 1000, Netto eller Meny, kan indholder biller, siger selskab.",
+          "publishedAt": "2026-12-08T16:31:31.000Z"
         },
         {
-          "title": "Brandstifter skal årtier bag tremmer for naturbrand i Californien",
-          "link": "https://politiken.dk/internationalt/art11089773/Brandstifter-skal-%C3%A5rtier-bag-tremmer-for-naturbrand-i-Californien",
-          "summary": "44-årig mand, der er dømt for at starte naturbrand, kan komme i betragtning til prøveløsladelse om 34 år.",
-          "image": "https://politiken.dk/incoming/img11089779.qpj07j/ORIGINALS/original_960/US-FIRE",
-          "publishedAt": "2026-12-08T05:10:26.000Z",
-          "titleEn": "Firefighters have been behind California wildfires for decades.",
-          "summaryEn": "A 44-year-old man convicted of starting a wildfire could be eligible for parole in 34 years."
+          "title": "Det er historisk, men inden man påkalder sig dommedag, så hold øje med magtens paradoks",
+          "link": "https://politiken.dk/internationalt/art11089887/Det-er-historisk-men-inden-man-p%C3%A5kalder-sig-dommedag-s%C3%A5-hold-%C3%B8je-med-magtens-paradoks",
+          "summary": "Med tirsdagens valg af AfD-lederen Ulrich Siegmund til ministerpræsident i delstaten Sachsen-Anhalt er det højreradikale parti gået fra en status som protestparti til magtparti. Det er historisk.",
+          "image": "https://politiken.dk/incoming/img11090548.xufe2d/ORIGINALS/original_960/GERMANY-POLITICS-SAXONY-ANHALT-PROTESTS",
+          "publishedAt": "2026-12-08T15:36:40.000Z"
         },
         {
-          "title": "Ukrainske fordrevne i Danmark kommer hurtigt i arbejde",
-          "link": "https://politiken.dk/danmark/art11089777/Ukrainske-fordrevne-i-Danmark-kommer-hurtigt-i-arbejde",
-          "summary": "Ukrainere kommer hurtigt i job i Danmark, men usikkerhed om fremtiden får mange til at ønske permanent ophold.",
-          "image": "https://politiken.dk/incoming/img11089778.2xko0s/ORIGINALS/original_960/Zelenskyj%20holder%20tale",
-          "publishedAt": "2026-12-08T05:07:22.000Z",
-          "titleEn": "Ukrainian exiles in Denmark are coming to work quickly",
-          "summaryEn": "Ukrainians are quickly getting jobs in Denmark, but uncertainty about the future makes many want permanent residence."
+          "title": "FN vedtager dansk resolution mod kyniske angreb, der tvinger redningsarbejdere til at tælle minutterne",
+          "link": "https://politiken.dk/internationalt/art11089317/FN-vedtager-dansk-resolution-mod-kyniske-angreb-der-tvinger-redningsarbejdere-til-at-t%C3%A6lle-minutterne",
+          "summary": "Sikkerhedsrådet har vedtaget en dansk resolution, der i væbnede konflikter blandt andet skal beskytte ansatte i sundhedsvæsenet. Men det juridiske alene betyder ikke noget uden det politiske, mener ekspert.",
+          "image": "https://politiken.dk/incoming/img11089972.x4octa/ORIGINALS/original_960/TOPSHOT-UKRAINE-RUSSIA-CONFLICT-WAR",
+          "publishedAt": "2026-12-08T15:20:18.000Z"
         }
       ]
     },
@@ -185,96 +153,74 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-08T06:55:52.623Z",
+      "fetchedAt": "2026-12-08T18:50:37.557Z",
       "items": [
         {
-          "title": "Dressurlandshold kæmper med håndboldherrer om pris",
-          "link": "https://www.berlingske.dk/sport/dressurlandshold-kaemper-med-haandboldherrer-om-pris?referrer=RSS",
-          "summary": "De tre finalister til Årets Hold 2026 er fundet. Blandt holdene er sidste års vindere, håndboldherrerne samt banelandsholdet og dressurlandsholdet.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169143297.webp?t[strip]=true&t[quality]=70&accessToken=f74a1ca78164334d055928eaffb0d0aef513a079774e1c78da78494f6c922502",
-          "publishedAt": "2026-12-08T06:38:45.000Z",
-          "titleEn": "Dressurland team fighting handball champions for prize money",
-          "summaryEn": "The three finalists for Team of the Year 2026 have been found. Among the teams are last year's winners, the handball champions, the track and field team and the dressage team."
+          "title": "Hun flygtede fra sine syriske forældre: »Man bliver født til at blive slået af sine forældre. Så bliver man slået af sin mand. Og så slår man sine egne børn. Det stopper her«",
+          "link": "https://www.berlingske.dk/litteratur/hun-flygtede-fra-sine-syriske-foraeldre-man-bliver-foedt-til-at-blive-slaaet-af-sine-foraeldre-saa-bliver-man-slaaet-af-sin-mand-og-saa-slaar-man-sine-egne-boern-det-stopper-her?referrer=RSS",
+          "summary": "En helt almindelig syrisk familie flygter til Danmark under krigen i 2015. De ved, hvad de flygter fra, men de aner ikke, hvad de flygter til. »Søstre på flugt« er en bog om et frontalsammenstød mellem syriske normer og…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169197627.webp?t[strip]=true&t[quality]=70&accessToken=87ef3feca4aad59efd1feb1d51537509815e09b1d789f2e7cdeaf7556a82df16",
+          "publishedAt": "2026-12-08T18:45:37.000Z"
         },
         {
-          "title": "Oprørte forældre kræver »enorme summer«. Men ifølge analyse kan vuggestuer effektivisere for milliarder",
-          "link": "https://www.berlingske.dk/samfund/oproerte-foraeldre-kraever-enorme-summer-men-ifoelge-analyse-kan-vuggestuer-effektivisere-for-milliarder?referrer=RSS",
-          "summary": "Tirsdag går det såkaldte »børneoprør« til Christiansborg for at demonstrere for flere ressourcer til vuggestuer. Men vuggestuerne mangler ikke penge, siger en række aktører. En ny undersøgelse fra CEPOS viser desuden, at…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169125827.webp?t[strip]=true&t[quality]=70&accessToken=3d84ef1b08282c53e35f334a95758fef0e75f7ed884016d89147f1beba1ccbee",
-          "publishedAt": "2026-12-08T06:27:24.000Z",
-          "titleEn": "Disorderly parents require enormous sums. But according to analysis, nursery can be more efficient for billions of people.",
-          "summaryEn": "On Tuesday, the so-called 'children's rebellion' will march to Christiansborg to demonstrate for more resources for nursery homes. But the nurseries are not short of money, some actors say. A new study by CEPOS also shows that..."
+          "title": "V-profil fik næsten kaffen galt i halsen, da hun så finansministerens boligmelding: »Jeg er sindssygt bekymret«",
+          "link": "https://www.berlingske.dk/politik/v-profil-fik-naesten-kaffen-galt-i-halsen-da-hun-saa-finansministerens-boligmelding-jeg-er-sindssygt-bekymret?referrer=RSS",
+          "summary": "I modsætning til sin forgænger åbner finansminister Peter Hummelgaard (S) for en mulig fremtidig beskatning af gevinster på boligsalg. Det får nu flere partier i blå blok til at frygte på boligejernes vegne og advare om…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169195461.webp?t[strip]=true&t[quality]=70&accessToken=448d5b1595ddeb624c7dbb7ffff343b5e6f0668c1383dad7c19547a66f0cb6f9",
+          "publishedAt": "2026-12-08T18:44:40.000Z"
         },
         {
-          "title": "Bogsalg stiger til ni millioner fysiske bøger trods skærmkonkurrence",
-          "link": "https://www.berlingske.dk/danmark/bogsalg-stiger-til-ni-millioner-fysiske-boeger-trods-skaermkonkurrence?referrer=RSS",
-          "summary": "Sidste år blev der solgt ni millioner fysiske bøger. Det er 330.000 flere end året før. Udlån stiger også.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169142742.webp?t[strip]=true&t[quality]=70&accessToken=8d89ecc27ab025c1618eb77c38bfbdece58beea21da8eb71c4f0d8a3bdc2767b",
-          "publishedAt": "2026-12-08T06:19:43.000Z",
-          "titleEn": "Book sales rise to nine million physical books despite screen competition",
-          "summaryEn": "Last year, nine million physical books were sold. That's 330,000 more than the year before. Loans are rising, too."
+          "title": "400 års historie står på spil – her er manden, som skal redde den danske børs",
+          "link": "https://www.berlingske.dk/kommentar/400-aars-historie-staar-paa-spil--her-er-manden-som-skal-redde-den-danske-boers?referrer=RSS",
+          "summary": "Den danske fondsbørs, hvor der sidste år blev handlet for knap 6.000 milliarder kroner, har fået ny chef. Han står over for gigantiske udfordringer, hvis Københavns 400 år lange historie som børscentrum skal fortsætte.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169172583.webp?t[strip]=true&t[quality]=70&accessToken=9acd29c94c8f040c25087efcdd7280729b9b9cced7a3e3820b6d630136a7ff6f",
+          "publishedAt": "2026-12-08T18:18:47.000Z"
         },
         {
-          "title": "Business-overblik: Danske giganter kæmper for at beskytte deres navne i Rusland",
-          "link": "https://www.berlingske.dk/business/business-overblik-danske-giganter-kaemper-for-at-beskytte-deres-navne-i-rusland?referrer=RSS",
-          "summary": "Vi læser erhvervsnyhederne og tjekker aktiekurserne fra morgenstunden. Her er hele dit Business-overblik.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169142521.webp?t[strip]=true&t[quality]=70&accessToken=90f867df7c5f8c34aa14ad782b9a9b043da87e55344037b1228649ec84df57c5",
-          "publishedAt": "2026-12-08T06:16:17.000Z",
-          "titleEn": "Business: Danish giants fighting to protect their names in Russia",
-          "summaryEn": "We're reading the business news and checking stock prices from dawn. Here's your entire business overview."
+          "title": "USA anklager chef med forbindelse til Megaspeed for smugling af Nvidia-chips",
+          "link": "https://www.berlingske.dk/internationalt/usa-anklager-chef-med-forbindelse-til-megaspeed-for-smugling-af-nvidia-chips?referrer=RSS",
+          "summary": "USA's justitsministerium hævder, at Megaspeed har faciliteret omdirigering af AI-chips fra Nvidia til Kina.",
+          "publishedAt": "2026-12-08T18:18:47.000Z"
         },
         {
-          "title": "Føtex forsøger sig med Uber-udbringning af varer",
-          "link": "https://www.berlingske.dk/business/foetex-forsoeger-sig-med-uber-udbringning-af-varer?referrer=RSS",
-          "summary": "Senere på måneden bliver det muligt at handle varer i Føtex hjemmefra og få dem bragt ud med bud.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169142409.webp?t[strip]=true&t[quality]=70&accessToken=b584280fa89f408833749c387396be4b2cbb3c73bbb631605c613b7c2f6adea2",
-          "publishedAt": "2026-12-08T06:02:48.000Z",
-          "titleEn": "Fetex is trying to get Uber to deliver goods",
-          "summaryEn": "Later this month, it will be possible to trade goods in Fóteks from home and get them out on a bidding basis."
+          "title": "Jørn Hjorting smed sit rigtige fornavn væk",
+          "link": "https://www.berlingske.dk/danmark/joern-hjorting-smed-sit-rigtige-fornavn-vaek?referrer=RSS",
+          "summary": "Jørn Hjorting fortæller i \"Det sidste ord\", at sorg er årsagen til, at han altid har jagtet smilet.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169248925.webp?t[strip]=true&t[quality]=70&accessToken=9e57e0afbbae6b0b9c8f02d44f189567ebde09936c3bdd3a1ba7091872c6570c",
+          "publishedAt": "2026-12-08T18:03:47.000Z"
         },
         {
-          "title": "Er du rigtig klog: Hvad ved du om græsk mytologi?",
-          "link": "https://www.berlingske.dk/business/er-du-rigtig-klog-hvad-ved-du-om-graesk-mytologi?referrer=RSS",
-          "summary": "Berlingskes journalister udfordrer dagligt med 10 nye spørgsmål inden for spændende emner.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168720808.webp?t[strip]=true&t[quality]=70&accessToken=860614072c8ea6da45a839718eeccace84a83730480cb0250d60b45334103113",
-          "publishedAt": "2026-12-08T06:02:46.000Z",
-          "titleEn": "Are you really smart? What do you know about Greek mythology?",
-          "summaryEn": "Berlin's journalists challenge each day with 10 new questions on exciting topics."
+          "title": "Moderaterne vil på ti år stoppe al brug af pesticider i landbruget",
+          "link": "https://www.berlingske.dk/politik/moderaterne-vil-paa-ti-aar-stoppe-al-brug-af-pesticider-i-landbruget?referrer=RSS",
+          "summary": "Et sprøjteforbud i visse områder er ikke nok, mener regeringsparti, der vil udfase pesticider helt på ti år.",
+          "publishedAt": "2026-12-08T17:59:43.000Z"
         },
         {
-          "title": "Østergaard rundede 500 mål: Glemmer min plads i historien",
-          "link": "https://www.berlingske.dk/sport/oestergaard-rundede-500-maal-glemmer-min-plads-i-historien?referrer=RSS",
-          "summary": "Trine Østergaard var ikke klar over, at hun havde scoret 500 mål for Danmark, men hun er stolt af sin bedrift.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169142201.webp?t[strip]=true&t[quality]=70&accessToken=f33caec167c4efeb4c62730cfd0e576920ee32aac0766ced68f34f8f5a2563ac",
-          "publishedAt": "2026-12-08T05:47:44.000Z",
-          "titleEn": "East Germany rounded 500 goals: Forgetting my place in history",
-          "summaryEn": "Trine Østergaard was unaware that she had scored 500 goals for Denmark, but she is proud of her achievement."
+          "title": "Medie: Nvidia-chips bliver smuglet til Kina via Danmark",
+          "link": "https://www.berlingske.dk/business/medie-nvidia-chips-bliver-smuglet-til-kina-via-danmark?referrer=RSS",
+          "summary": "Nvidia-chips smugles til Kina via lande som Storbritannien, Frankrig, Tyskland og Danmark, skriver medie.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169248593.webp?t[strip]=true&t[quality]=70&accessToken=426dedddf4045f100af41481d613d29a249fa58efaa0d33dce43bf6f1fba8528",
+          "publishedAt": "2026-12-08T17:47:47.000Z"
         },
         {
-          "title": "Krig i Europa – følg udviklingen her",
-          "link": "https://www.berlingske.dk/internationalt/krig-i-europa--foelg-udviklingen-her-80?referrer=RSS",
-          "summary": "Krigen i Ukraine og hybridkrigen i Europa fortsætter. Få seneste nyt her.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169142142.webp?t[strip]=true&t[quality]=70&accessToken=07ec8d2437fd3a7b9e9e786e999e9e31c381d73254018ef4fc4967e0cfbb215c",
-          "publishedAt": "2026-12-08T05:36:52.000Z",
-          "titleEn": "War in Europe  ⁇  follow developments here",
-          "summaryEn": "The war in Ukraine and the hybrid war in Europe continue. Get the latest news here."
+          "title": "Batman- og Sin City-skaber er død i en alder af 69 år",
+          "link": "https://www.berlingske.dk/internationalt/batman-og-sin-city-skaber-er-doed-i-en-alder-af-69-aar?referrer=RSS",
+          "summary": "Frank Miller, som døde af åreforkalkning, efterlader sig værker som Batman: The Dark Knight Returns\".",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169247316.webp?t[strip]=true&t[quality]=70&accessToken=00ef4ee55d442c35b4d5f846875cb1782ec09b95b6cf86c9c465e5a6ce00e37e",
+          "publishedAt": "2026-12-08T17:40:43.000Z"
         },
         {
-          "title": "Elon Musk bakker op om forslag fra Inger Støjberg",
-          "link": "https://www.berlingske.dk/politik/elon-musk-bakker-op-om-forslag-fra-inger-stoejberg?referrer=RSS",
-          "summary": "Verdens rigeste mand bakker op om forslag fra Støjberg om at forlade europæisk menneskerettighedskonvention.",
-          "publishedAt": "2026-12-08T05:34:46.000Z",
-          "titleEn": "Elon Musk supports suggestions from Inger Støjberg",
-          "summaryEn": "The richest man in the world supports Støjberg's proposal to leave the European Convention on Human Rights."
+          "title": "Sigurd Barrett er enig med DR-klage: Vil have fjernet gammelt afsnit af sit eget program",
+          "link": "https://www.berlingske.dk/skaerm/sigurd-barrett-er-enig-med-dr-klage-vil-have-fjernet-gammelt-afsnit-af-sit-eget-program?referrer=RSS",
+          "summary": "Efter DR har afvist at fjerne et gammelt afsnit af »Sigurds Bjørnetime«, hvor ordet »neger« indgår, blander Sigurd Barrett sig selv i debatten.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169245337.webp?t[strip]=true&t[quality]=70&accessToken=39f0800c1e55f09b8ccc33067ba582daf1a89bedd325e67bb3ee9ba6900da55b",
+          "publishedAt": "2026-12-08T17:15:57.000Z"
         },
         {
-          "title": "Dagens overblik: Forsvaret dropper stort udbud – under beslutningen lurer intern konflikt",
-          "link": "https://www.berlingske.dk/dagens-overblik/dagens-overblik-forsvaret-dropper-stort-udbud--under-beslutningen-lurer-intern-konflikt?referrer=RSS",
-          "summary": "Her er alt, du skal vide, for at komme i gang med dagen.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169139944.webp?t[strip]=true&t[quality]=70&accessToken=e61a25bd2e26e692efa57a954dcc40fcb6f243a273c5937f8e9a59b24dbe9060",
-          "publishedAt": "2026-12-08T05:32:44.000Z",
-          "titleEn": "Today's overview: The defence drops large supply during the decision tricks internal conflict",
-          "summaryEn": "Here's everything you need to know to start the day."
+          "title": "Britisk politi efterforsker Pelicot-lignende overgrebsnetværk - flere anholdt",
+          "link": "https://www.berlingske.dk/internationalt/britisk-politi-efterforsker-pelicot-lignende-overgrebsnetvaerk-flere-anholdt?referrer=RSS",
+          "summary": "Britisk kriminalagentur har afdækket hundredvis af online-netværk, hvor mænd deler Pelicot-lignende overgreb.",
+          "publishedAt": "2026-12-08T17:12:53.000Z"
         }
       ]
     }
