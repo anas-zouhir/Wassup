@@ -8,7 +8,7 @@
         "homepage": "https://www.fanabc.com",
         "lang": "am"
       },
-      "fetchedAt": "2026-12-09T07:26:36.970Z",
+      "fetchedAt": "2026-12-09T18:52:16.247Z",
       "items": [
         {
           "title": "ጠቅላይ ሚኒስትር ዐቢይ (ዶ/ር) ከሞዛምቢክ ፕሬዚዳንት ዳንኤል ቻፖ ጋር ተወያዩ",
@@ -104,12 +104,47 @@
     },
     {
       "outlet": {
+        "id": "reporter-et",
+        "name": "The Reporter",
+        "homepage": "https://www.thereporterethiopia.com",
+        "lang": "en-ET"
+      },
+      "fetchedAt": "2026-12-09T18:52:09.825Z",
+      "items": [
+        {
+          "title": "Ethiopia Logs USD21m in Trapped Airline Funds: IATA Reports",
+          "link": "https://www.thereporterethiopia.com/53937/",
+          "summary": "Africa, Middle East hold 99.7% of USD716m total trapped airline funds worldwide Airlines operating in Ethiopia had USD21 million in revenue trapped in the country at the end of October 2026—a sharp 61.1 percent drop from…",
+          "publishedAt": "2026-12-09T13:32:16.000Z"
+        },
+        {
+          "title": "IGAD Ministers Endorse Regional Telecoms, Cybersecurity, and AI Frameworks",
+          "link": "https://www.thereporterethiopia.com/53933/",
+          "summary": "The Intergovernmental Authority on Development (IGAD) has approved four regional policy and regulatory instruments aimed at coordinating telecommunications, attracting private investment in digital infrastructure, and…",
+          "publishedAt": "2026-12-09T08:12:34.000Z"
+        },
+        {
+          "title": "Slovakia Reopens Addis Ababa Embassy After Four-Year Closure",
+          "link": "https://www.thereporterethiopia.com/53927/",
+          "summary": "Slovakia has officially reopened its embassy in Addis Ababa following a four-year hiatus, restoring its diplomatic footprint in Ethiopia as Bratislava moves to expand trade ties and rally African support for its upcoming…",
+          "publishedAt": "2026-12-08T11:09:45.000Z"
+        },
+        {
+          "title": "Ethiopia, IFC Craft Pharma Pitches for 2027 Investment Forum",
+          "link": "https://www.thereporterethiopia.com/53919/",
+          "summary": "The International Finance Corporation (IFC) and the Ethiopian Investment Commission (EIC) are preparing a targeted investment pitch for Ethiopia’s pharmaceutical sector ahead of the next Invest in Ethiopia High-Level…",
+          "publishedAt": "2026-12-07T15:25:35.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "ethiopiaobserver-et",
         "name": "Ethiopia Observer",
         "homepage": "https://www.ethiopiaobserver.com",
         "lang": "en-ET"
       },
-      "fetchedAt": "2026-12-09T07:26:31.524Z",
+      "fetchedAt": "2026-12-09T18:52:09.941Z",
       "items": [
         {
           "title": "Fuel queues return to Addis amid fears of price increases",

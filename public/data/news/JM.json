@@ -8,19 +8,25 @@
         "homepage": "https://jamaica-gleaner.com",
         "lang": "en-JM"
       },
-      "fetchedAt": "2026-12-09T07:26:44.561Z",
+      "fetchedAt": "2026-12-09T18:52:22.438Z",
       "items": [
         {
-          "title": "OVERCHARGED",
-          "link": "http://jamaica-gleaner.com/article/news/20261209/overcharged",
+          "title": "OVERCHARGED - Taxpayers billed at twice Meditech’s cost for neurosurgical drill, IC finds, amid several procurement breaches",
+          "link": "http://jamaica-gleaner.com/article/news/20261209/overcharged-taxpayers-billed-twice-meditechs-cost-neurosurgical-drill-ic",
           "summary": "The Integrity Commission (IC) has recommended that the South East Regional Health Authority (SERHA) withhold the $15 million still owed on a $31-million neurosurgical drill contract awarded to Medical Technologies,…",
           "publishedAt": "2026-12-09T06:09:40.000Z"
         },
         {
           "title": "Greene faces possible sanction over flawed drill deal",
           "link": "http://jamaica-gleaner.com/article/news/20261209/greene-faces-possible-sanction-over-flawed-drill-deal",
-          "summary": "The Integrity Commission (IC) has recommended that former South East Regional Health Authority (SERHA) head Errol Greene he held accountable for failing to ensure that the procurement of a neurosurgical drill complied…",
+          "summary": "The Integrity Commission (IC) has recommended that former South East Regional Health Authority (SERHA) head Errol Greene be held accountable for failing to ensure that the procurement of a neurosurgical drill complied…",
           "publishedAt": "2026-12-09T06:09:39.000Z"
+        },
+        {
+          "title": "‘Wi chat yuh language’ - New York schools recognise Jamaican Patois in bilingual programme",
+          "link": "http://jamaica-gleaner.com/article/news/20261209/wi-chat-yuh-language-new-york-schools-recognise-jamaican-patois-bilingual",
+          "summary": "NEW YORK: Jamaican Patois has been recognised as an eligible home language under New York State’s Seal of Biliteracy programme, opening the way for Jamaican students in the state’s school system to earn an official…",
+          "publishedAt": "2026-12-09T06:09:33.000Z"
         },
         {
           "title": "Warmington accuses health ministry of failing dying woman; CMO rejects claim",
@@ -29,21 +35,9 @@
           "publishedAt": "2026-12-09T06:09:32.000Z"
         },
         {
-          "title": "‘Wi chat yuh language’",
-          "link": "http://jamaica-gleaner.com/article/news/20261209/wi-chat-yuh-language",
-          "summary": "NEW YORK: Jamaican Patois has been recognised as an eligible home language under New York State’s Seal of Biliteracy programme, opening the way for Jamaican students in the state’s school system to earn an official…",
-          "publishedAt": "2026-12-09T06:09:33.000Z"
-        },
-        {
           "title": "‘Major development’ stalls trial of six cops in triple murder case",
           "link": "http://jamaica-gleaner.com/article/news/20261209/major-development-stalls-trial-six-cops-triple-murder-case",
           "summary": "What the defence described as a “major development” on Tuesday stalled the murder trial of six policemen charged in connection with the 2013 fatal shooting of three men on Acadia Drive, St Andrew. The issue was raised…",
-          "publishedAt": "2026-12-09T06:09:33.000Z"
-        },
-        {
-          "title": "Man accused of raping niece held after a decade",
-          "link": "http://jamaica-gleaner.com/article/news/20261209/man-accused-raping-niece-held-after-decade",
-          "summary": "The police have arrested a man who had been on the run for more than 12 years after allegedly raping his niece. The accused, whose name is being withheld by The Gleaner to protect the identity of the victim, was nabbed…",
           "publishedAt": "2026-12-09T06:09:33.000Z"
         },
         {
@@ -51,6 +45,12 @@
           "link": "http://jamaica-gleaner.com/article/news/20261209/govt-eyes-new-sangster-intl-terminal-2030",
           "summary": "WESTERN BUREAU: Transport Minister Daryl Vaz says discussions are ongoing for the construction of a new terminal at the Sangster International Airport by 2030 even as billions of dollars are being poured into expanding…",
           "publishedAt": "2026-12-09T06:09:30.000Z"
+        },
+        {
+          "title": "Man accused of raping niece held after a decade",
+          "link": "http://jamaica-gleaner.com/article/news/20261209/man-accused-raping-niece-held-after-decade",
+          "summary": "The police have arrested a man who had been on the run for more than 12 years after allegedly raping his niece. The accused, whose name is being withheld by The Gleaner to protect the identity of the victim, was nabbed…",
+          "publishedAt": "2026-12-09T06:09:33.000Z"
         },
         {
           "title": "BUS PAIN - Grounded units fuel rise in absenteeism, lateness as students struggle, say school administrators",
@@ -79,14 +79,45 @@
         "homepage": "https://www.jamaicaobserver.com",
         "lang": "en-JM"
       },
-      "fetchedAt": "2026-12-09T07:26:44.853Z",
+      "fetchedAt": "2026-12-09T18:52:22.801Z",
       "items": [
+        {
+          "title": "Holness announces $25m Stay Alive Reward Fund to help prevent murders and other crimes",
+          "link": "https://www.jamaicaobserver.com/2026/12/09/holness-announces-25m-stay-alive-reward-fund-help-prevent-murders-crimes/",
+          "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/image_1-166-1024x686.jpg",
+          "publishedAt": "2026-12-09T16:13:48.000Z"
+        },
+        {
+          "title": "Costly drill",
+          "link": "https://www.jamaicaobserver.com/2026/12/09/costly-drill/",
+          "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/image_1-164-1024x683.jpg",
+          "publishedAt": "2026-12-09T05:20:00.000Z"
+        },
+        {
+          "title": "Courtroom mystery",
+          "link": "https://www.jamaicaobserver.com/2026/12/09/courtroom-mystery/",
+          "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/f085df6cbe65ba43c23123d2085070b8-1024x793.jpg",
+          "publishedAt": "2026-12-09T05:18:00.000Z"
+        },
+        {
+          "title": "Aidonia, Skeng, Tommy Lee among acts for Eastern Extravaganza",
+          "link": "https://www.jamaicaobserver.com/2026/12/09/aidonia-skeng-tommy-lee-among-acts-eastern-extravaganza/",
+          "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/78854e62283103e50cd16e4020fc57cb-1024x730.jpg",
+          "publishedAt": "2026-12-09T05:16:00.000Z"
+        },
         {
           "title": "DIGITAL DOLLARS ON BOJ’S RADAR",
           "link": "https://www.jamaicaobserver.com/2026/12/09/digital-dollars-bojs-radar/",
           "summary": "BOJ weighs stablecoin rules before wider adoption",
           "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/7a516e7e94c70084465624f1d4ff4127-1024x574.jpg",
           "publishedAt": "2026-12-09T05:14:00.000Z"
+        },
+        {
+          "title": "JAMAICA’S GAIN",
+          "link": "https://www.jamaicaobserver.com/2026/12/09/jamaicas-gain/",
+          "summary": "Van Zanten sisters fully committed to Reggae Girlz after USA rejection",
+          "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/3b7049aac9e390804fc5d66e333a03dd-1024x819.jpg",
+          "publishedAt": "2026-12-09T05:12:00.000Z"
         },
         {
           "title": "Elite board backs $353-million takeover offer",
@@ -101,46 +132,16 @@
           "publishedAt": "2026-12-09T01:38:46.000Z"
         },
         {
-          "title": "IC wants Greene held accountable in $31 million drill purchase",
-          "link": "https://www.jamaicaobserver.com/2026/12/08/ic-wants-greene-held-accountable-31-million-drill-purchase/",
-          "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/10/Official-Photo-of-Mr.-Errol-Greene-pic-1-300x300-1.jpeg",
-          "publishedAt": "2026-12-08T23:21:34.000Z"
+          "title": "Vaz condemns lynching remarks, says free speech has limits",
+          "link": "https://www.jamaicaobserver.com/2026/12/09/vaz-condemns-lynching-remarks-says-free-speech-limits/",
+          "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/a35d9828564eea68a321aad19ad5fa01-1024x736.jpg",
+          "publishedAt": "2026-12-09T18:25:54.000Z"
         },
         {
-          "title": "Jamaican comedy series ‘Me & Mi Kru’ makes debut on Kevin Hart’s LOL Network",
-          "link": "https://www.jamaicaobserver.com/2026/12/08/jamaican-comedy-series-mi-kru-makes-debut-kevin-harts-lol-network/",
-          "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/KRU04-1024x768.png",
-          "publishedAt": "2026-12-08T17:08:11.000Z"
-        },
-        {
-          "title": "Jamaican cricket legend Courtney Walsh appointed Zimbabwe head coach",
-          "link": "https://www.jamaicaobserver.com/2026/12/08/jamaican-cricket-legend-courtney-walsh-appointed-zimbabwe-head-coach/",
-          "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2022/12/9a6487e45bfe8305d653335bca5273d4.jpg",
-          "publishedAt": "2026-12-08T12:49:11.000Z"
-        },
-        {
-          "title": "‘An insult to ask for more!’",
-          "link": "https://www.jamaicaobserver.com/2026/12/08/an-insult-to-ask-for-more/",
-          "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/22347b173b42e49ca223730a36557152-1024x577.jpg",
-          "publishedAt": "2026-12-08T05:20:00.000Z"
-        },
-        {
-          "title": "Mayor vows to clean up filthy Half-Way-Tree",
-          "link": "https://www.jamaicaobserver.com/2026/12/08/mayor-vows-clean-filthy-half-way-tree/",
-          "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/image_2-77-1024x576.jpg",
-          "publishedAt": "2026-12-08T05:18:00.000Z"
-        },
-        {
-          "title": "Saint Lucia civil servants to receive increased Christmas bonus",
-          "link": "https://www.jamaicaobserver.com/2026/12/08/saint-lucia-civil-servants-receive-increased-christmas-bonus/",
-          "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/01M9AH9CRTXVEQQYTZF5X30KHA___media_library_original_1070_602-1024x576.jpg",
-          "publishedAt": "2026-12-09T03:07:31.000Z"
-        },
-        {
-          "title": "Francis, Cunningham named Field Athletes of the Week",
-          "link": "https://www.jamaicaobserver.com/2026/12/08/francis-cunningham-named-field-athletes-week/",
-          "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/Carlysias-Copy-47.png",
-          "publishedAt": "2026-12-09T02:38:12.000Z"
+          "title": "Catherine Hall to Westgreen roadway taking shape",
+          "link": "https://www.jamaicaobserver.com/2026/12/09/catherine-hall-westgreen-roadway-taking-shape/",
+          "image": "https://www.jamaicaobserver.com/jamaicaobserver/news/wp-content/uploads/sites/4/2026/12/WhatsApp-Image-2026-12-09-at-12.18.33-PM-1024x768.jpeg",
+          "publishedAt": "2026-12-09T18:09:14.000Z"
         }
       ]
     },
@@ -151,67 +152,67 @@
         "homepage": "https://nationwideradiojm.com",
         "lang": "en-JM"
       },
-      "fetchedAt": "2026-12-09T07:26:44.763Z",
+      "fetchedAt": "2026-12-09T18:52:22.838Z",
       "items": [
         {
-          "title": "IC: SERHA didn’t get value for money from Bustamante Hospital neuro-drill",
-          "link": "https://nationwideradiojm.com/ic-serha-didnt-get-value-for-money-from-bustamante-hospital-neuro-drill/",
-          "summary": "The Integrity Commission says the South East Regional Health Authority, SERHA, did not get value for money when it bought a neurosurgical drill for the Bustamante Hospital for Children. Its investigation found a string…",
-          "publishedAt": "2026-12-09T02:01:20.000Z"
+          "title": "PM announces $25m Stay Alive Reward Fund",
+          "link": "https://nationwideradiojm.com/pm-announces-25m-stay-alive-reward-fund/",
+          "summary": "Prime Minister Dr Andrew Holness has announced a $25 million fund to help fight crime in the waning days of the year. It’s part of a national campaign dubbed ‘Staying Alive to see 2027’. Prime Minister Holness was…",
+          "publishedAt": "2026-12-09T16:03:32.000Z"
         },
         {
-          "title": "Health ministry says Public Procurement Commission apologised to Tufton for public dispute",
-          "link": "https://nationwideradiojm.com/health-ministry-says-public-procurement-commission-apologised-to-tufton-for-public-dispute/",
-          "summary": "The health ministry says the Public Procurement Commission has admitted it was wrong in its public dispute with Health Minister Dr. Christopher Tufton over the long-delayed expansion of Bellevue Hospital, and has…",
-          "publishedAt": "2026-12-09T01:53:16.000Z"
+          "title": "Vlogger Andre Stephens remains in custody over Vaz ‘lynching’ comment",
+          "link": "https://nationwideradiojm.com/vlogger-andre-stephens-remains-in-custody-over-vaz-lynching-comment/",
+          "summary": "Controversial vlogger and host of Pawdna Draw TV, Andre Stephens, remains in custody at Kingston Central Police Station Wednesday morning, following his arrest Tuesday evening. It’s understood Stephens is being held for…",
+          "publishedAt": "2026-12-09T14:49:54.000Z"
         },
         {
-          "title": "Most tourism workers displaced by Melissa have returned to work – Bartlett",
-          "link": "https://nationwideradiojm.com/most-tourism-workers-displaced-by-melissa-have-returned-to-work-bartlett/",
-          "summary": "Tourism Minister Edmund Bartlett says nearly all tourism workers who lost their jobs after Hurricane Melissa are back at work. He gave the update on Tuesday in the House of Representatives, ahead of the winter tourist…",
-          "publishedAt": "2026-12-09T01:48:48.000Z"
+          "title": "Delinquent motorists to benefit from reprieve under new law",
+          "link": "https://nationwideradiojm.com/delinquent-motorists-to-benefit-from-reprieve-under-new-law/",
+          "summary": "Motorists are to get a chance to settle outstanding traffic tickets and demerit point matters under the Road Traffic Reprieve and Nullification of Prescribed Notices Act, passed in the House of Representatives on…",
+          "publishedAt": "2026-12-09T14:49:51.000Z"
         },
         {
-          "title": "Scotia CEO Audrey Tugwell Henry to become JTB chair",
-          "link": "https://nationwideradiojm.com/scotia-ceo-audrey-tugwell-henry-to-become-jtb-chair/",
-          "summary": "Scotia Group Jamaica president and chief executive, Audrey Tugwell Henry, will become the first woman to chair the Jamaica Tourist Board. Tourism Minister Edmund Bartlett made the announcement on Tuesday. Tugwell Henry…",
-          "publishedAt": "2026-12-09T01:45:14.000Z"
+          "title": "Committee recommends unseating MPs who miss six straight sittings",
+          "link": "https://nationwideradiojm.com/committee-recommends-unseating-mps-who-miss-six-straight-sittings/",
+          "summary": "Members of Parliament who miss six straight sittings of the House without the Speaker’s permission could lose their seats, under changes being recommended by a parliamentary committee. The House Standing Orders Committee…",
+          "publishedAt": "2026-12-09T14:49:47.000Z"
         },
         {
-          "title": "Health ministry says majority of contracts since 2025 awarded to single supplier",
-          "link": "https://nationwideradiojm.com/health-ministry-says-majority-of-contracts-since-2025-awarded-to-single-supplier/",
-          "summary": "The health ministry says more than half of the contracts it has awarded since the start of last year went to a single supplier, without competitive bidding. Permanent Secretary Dunstan Bryan gave the figure Tuesday as…",
-          "publishedAt": "2026-12-09T01:39:38.000Z"
+          "title": "Families left homeless by Melissa to start receiving modular homes from NHT next week",
+          "link": "https://nationwideradiojm.com/families-left-homeless-by-melissa-to-start-receiving-modular-homes-from-nht-next-week/",
+          "summary": "The first set of families left homeless by Hurricane Melissa are to receive modular housing units from the National Housing Trust, NHT, next week. The NHT says 27 units will be handed over at a ceremony in Shrewsbury,…",
+          "publishedAt": "2026-12-09T14:49:45.000Z"
         },
         {
-          "title": "Gov’t agencies still enforcing outdated single-source contract protocols",
-          "link": "https://nationwideradiojm.com/govt-agencies-still-enforcing-outdated-single-source-contract-protocols/",
-          "summary": "Member of Parliament for South West St. Catherine, Everald Warmington, says some government agencies are still enforcing the old, lower limits for single-source contracts, more than a year after the law was changed.…",
-          "publishedAt": "2026-12-09T01:33:13.000Z"
+          "title": "Series of new hotels to open in 2027 – Bartlett",
+          "link": "https://nationwideradiojm.com/series-of-new-hotels-to-open-in-2027-bartlett/",
+          "summary": "Minister of Tourism, Edmund Bartlett, says a string of new hotel projects will get underway next year, with several other properties set to open their doors. They include the 451-room UNICO hotel in Montego Bay, set to…",
+          "publishedAt": "2026-12-09T14:49:42.000Z"
         },
         {
-          "title": "Murders decline in 15 of 19 police divisions",
-          "link": "https://nationwideradiojm.com/murders-decline-in-15-of-19-police-divisions/",
-          "summary": "Fifteen of the country’s 19 police divisions are recording fewer murders this year. That’s according to the latest crime data from the Jamaica Constabulary Force, JCF. The JCF says 471 murders were recorded between…",
-          "publishedAt": "2026-12-09T01:28:19.000Z"
+          "title": "Facey Commodity recalls three production lots of Malt-O-Meal Berry Colossal Crunch cereal",
+          "link": "https://nationwideradiojm.com/facey-commodity-recalls-three-production-lots-of-malt-o-meal-berry-colossal-crunch-cereal/",
+          "summary": "Facey Commodity Company Limited has announced a voluntary recall of three production lots of Malt-O-Meal Berry Colossal Crunch cereal distributed in Jamaica. The recall, issued on Tuesday, follows concerns the cereal…",
+          "publishedAt": "2026-12-09T14:49:40.000Z"
         },
         {
-          "title": "Cuba demands US prevent more unauthorised flights into its airspace",
-          "link": "https://nationwideradiojm.com/cuba-demands-us-prevent-more-unauthorised-flights-into-its-airspace/",
-          "summary": "Cuba has demanded that the United States enforce its aviation regulations and prevent further unauthorised flights into Cuban airspace. This after a pilot flew a small plane over Havana last week and dropped leaflets…",
-          "publishedAt": "2026-12-09T01:26:46.000Z"
+          "title": "St James business leaders say crime is no longer the main concern",
+          "link": "https://nationwideradiojm.com/st-james-business-leaders-say-crime-is-no-longer-the-main-concern/",
+          "summary": "Crime is no longer the main challenge for residents and businesses in Montego Bay, St. James, as preparations for the Christmas season move into high gear. That’s according to president of the Montego Bay Chamber of…",
+          "publishedAt": "2026-12-09T14:49:35.000Z"
         },
         {
-          "title": "US says Chinese CEO working with Megaspeed diverted Nvidia AI chips to China",
-          "link": "https://nationwideradiojm.com/us-says-chinese-ceo-working-with-megaspeed-diverted-nvidia-ai-chips-to-china/",
-          "summary": "A Chinese electronics executive conspired with other businessmen to divert computer servers containing Nvidia’s high-powered artificial intelligence chips to China. The executive worked on behalf of Megaspeed, the firm…",
-          "publishedAt": "2026-12-09T01:25:23.000Z"
+          "title": "KSAMC concerned JPS has not restored street lights",
+          "link": "https://nationwideradiojm.com/ksamc-concerned-jps-has-not-restored-street-lights/",
+          "summary": "Mayor of Kingston, Andrew Swaby, is raising concern about delays by the Jamaica Public Service, JPS, to restore streetlights across the municipality. He spoke at a sitting of the Kingston and St. Andrew Municipal…",
+          "publishedAt": "2026-12-09T14:49:33.000Z"
         },
         {
-          "title": "Humble Lion, Treasure Beach outline financial woes",
-          "link": "https://nationwideradiojm.com/humble-lion-treasure-beach-outline-financial-woes/",
-          "summary": "The clubs occupying the bottom two spots in the Jamaica Premier League have laid bare, their financial woes and the knock-on effects it’s having on their disastrous campaigns so far in the nation’s top flight. Humble…",
-          "publishedAt": "2026-12-09T01:24:21.000Z"
+          "title": "Man charged with simple larceny over electrical cable theft",
+          "link": "https://nationwideradiojm.com/man-charged-with-simple-larceny-over-electrical-cable-theft/",
+          "summary": "A 43-year-old man has been charged with simple larceny in connection with the alleged theft of electrical cables valued at about $1.5 million from a property on Grenada Crescent in Kingston 6. He is Jason Samuel,…",
+          "publishedAt": "2026-12-09T14:49:31.000Z"
         }
       ]
     }
