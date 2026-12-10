@@ -8,7 +8,7 @@
         "homepage": "https://lenouvelliste.com",
         "lang": "fr-HT"
       },
-      "fetchedAt": "2026-12-10T07:30:07.168Z",
+      "fetchedAt": "2026-12-10T19:06:40.689Z",
       "items": [
         {
           "title": "Carrefour: far from the eyes, close to the heart",
@@ -35,7 +35,7 @@
           "title": "Carrefour or the Difficulty of Doing Good Without Causing Too Much Harm",
           "link": "https://lenouvelliste.com/en/article/274773/carrefour-or-the-difficulty-of-doing-good-without-causing-too-much-harm",
           "image": "https://media.lenouvelliste.com/articles/2025-01-15/PostRedacteurenchef2_3125.jpg",
-          "publishedAt": "2026-12-10T04:31:22.000Z",
+          "publishedAt": "2026-12-09T10:47:04.000Z",
           "titleEn": "Carrefour or the Difficulty of Doing Good Without Causing Too Much Harm"
         },
         {
@@ -89,8 +89,65 @@
         "homepage": "https://www.haitilibre.com",
         "lang": "fr-HT"
       },
-      "fetchedAt": "2026-12-10T07:30:07.466Z",
+      "fetchedAt": "2026-12-10T19:06:41.345Z",
       "items": [
+        {
+          "title": "Haïti - Loisirs : Le Saviez-vous ? #84",
+          "link": "https://www.haitilibre.com/article-49088-haiti-loisirs-le-saviez-vous-84.html",
+          "summary": "Quiz.HaitiLibre, vous propose 2 fois par semaine une chronique intitulée « Le Saviez-vous ? » Aujourd'hui nous vous demandons, qu'est-ce qu'un « jardin créole » en Haïti ?",
+          "image": "https://www.haitilibre.com/images-a/p-49088.jpg",
+          "publishedAt": "2026-12-10T15:03:29.000Z"
+        },
+        {
+          "title": "Haïti - Actualité : Zapping",
+          "link": "https://www.haitilibre.com/article-49087-haiti-actualite-zapping.html",
+          "summary": "Carrefour : les combats se poursuivent -Tribunal criminel pour les auteurs du massacre à Wharf Jérémie - Formation sur l'usage de la force dans les opérations maritimes - Patrouille à pied sur le Bdv. du 15 octobre - 148…",
+          "image": "https://www.haitilibre.com/images-a/p-49087.jpg",
+          "publishedAt": "2026-12-10T14:47:14.000Z",
+          "titleEn": "Haiti - News: Zapping"
+        },
+        {
+          "title": "iciHaïti - Nippes : Remise officielle du nouveau complexe de la Direction Départementale de la PNH",
+          "link": "https://www.icihaiti.com/article-49086-icihaiti-nippes-remise-officielle-du-nouveau-complexe-de-la-direction-departementale-de-la-pnh.html",
+          "summary": "Mercredi 9 décembre à Miragoâne, le Gouvernement du Japon et le Programme des Nations Unies pour le développement ont procédé, à la remise officielle à la PNH du nouveau complexe de la Direction Départementale de la PNH…",
+          "image": "https://www.haitilibre.com/images-a/p-49086.jpg",
+          "publishedAt": "2026-12-10T13:58:28.000Z"
+        },
+        {
+          "title": "Haïti - Économie : Le Ministre du Commerce veut renforcer l'intégration des entreprises dans le secteur formel",
+          "link": "https://www.haitilibre.com/article-49085-haiti-economie-le-ministre-du-commerce-veut-renforcer-l-integration-des-entreprises-dans-le-secteur-formel.html",
+          "summary": "Mercredi 9 décembre 2026, dans le cadre de la caravane de formalisation et de revitalisation des entreprises, James Monazard le Ministre du Commerce et de l'Industrie a évoqué les enjeux liés à la formalisation des…",
+          "image": "https://www.haitilibre.com/images-a/p-49085.jpg",
+          "publishedAt": "2026-12-10T13:47:47.000Z"
+        },
+        {
+          "title": "iciHaïti - Armée : Réunion de Mario Andrésol avec le Haut État-Major des FAd'H",
+          "link": "https://www.icihaiti.com/article-49084-icihaiti-armee-reunion-de-mario-andresol-avec-le-haut-etat-major-des-fad-h.html",
+          "summary": "Mercredi 9 décembre 2026, Mario Andrésol le Ministre de la Défense a présidé une réunion de travail avec les membres du Haut État-Major des Forces Armées d'Haïti (FAd'H), consacrée à l'examen de plusieurs dossiers…",
+          "image": "https://www.haitilibre.com/images-a/p-49084.jpg",
+          "publishedAt": "2026-12-10T13:29:17.000Z"
+        },
+        {
+          "title": "Haïti - FLASH élections : Quelques heures avant la fin du délai de dépôt des candidatures",
+          "link": "https://www.haitilibre.com/article-49083-haiti-flash-elections-quelques-heures-avant-la-fin-du-delai-de-depot-des-candidatures.html",
+          "summary": "Le CEP rappelle aux candidats(es) aux postes de Président, de Sénateur et de Député, bien que la période de saisie des candidatures en ligne soit clôturée, le dépôt des pièces physiques restent possibles jusqu'au 10…",
+          "image": "https://www.haitilibre.com/images-a/p-49083.jpg",
+          "publishedAt": "2026-12-10T13:19:33.000Z"
+        },
+        {
+          "title": "iciHaïti - Saint-Marc : Arrestation de «Bèf» Chef d'un groupe terroriste",
+          "link": "https://www.icihaiti.com/article-49082-icihaiti-saint-marc-arrestation-de-bef-chef-d-un-groupe-terroriste.html",
+          "summary": "La police du département de l'Artibonite a arrêté le chef d'un groupe terroriste Dieunel Edouard alias « Bèf », dans la commune de Saint-Marc, plus précisément dans la localité de Kadye",
+          "image": "https://www.haitilibre.com/images-a/p-49082.jpg",
+          "publishedAt": "2026-12-10T13:08:42.000Z"
+        },
+        {
+          "title": "Haïti - Sécurité : Le dernier contingent sri-lankais en route pour Haïti",
+          "link": "https://www.haitilibre.com/article-49081-haiti-securite-le-dernier-contingent-sri-lankais-en-route-pour-haiti.html",
+          "summary": "Mercredi 9 décembre 2026, un dernier contingent de 244 membres s'est envolé à destination d'Haïti, achevant ainsi le déploiement de l'ensemble du contingent armé promis par le Sri Lanka, soit 1,132 hommes dont 900…",
+          "image": "https://www.haitilibre.com/images-a/p-49081.jpg",
+          "publishedAt": "2026-12-10T12:59:10.000Z"
+        },
         {
           "title": "Haïti - Loisirs : Le Saviez-vous ? #83",
           "link": "https://www.haitilibre.com/article-49080-haiti-loisirs-le-saviez-vous-83.html",
@@ -108,78 +165,6 @@
           "publishedAt": "2026-12-09T15:29:27.000Z",
           "titleEn": "Haiti - News: Zapping",
           "summaryEn": "3 days general strike of clerks - US Ambassador to the OAS, supports El Salvador's action - Foot: Special National Competition of D2 - Vaudou Paris: Expo  ⁇ Haiti, Land of Gods and Arts ⁇  (video) - Cleaning..."
-        },
-        {
-          "title": "iciHaïti - Petite-Rivière-de-l'Artibonite : Un engagement de la BRI qui dépasse les opérations de sécurité",
-          "link": "https://www.icihaiti.com/article-49078-icihaiti-petite-riviere-de-l-artibonite-un-engagement-de-la-bri-qui-depasse-les-operations-de-securite.html",
-          "summary": "Dans un contexte d'insécurité qui a bouleversé la commune de Petite-Rivière, (Dépt. Artibonite), depuis le 19 octobre 2026 après l'attaque du groupe de gangs de Savien, la Brigade de Recherche et d'Intervention (BRI) a…",
-          "image": "https://www.haitilibre.com/images-a/p-49078.jpg",
-          "publishedAt": "2026-12-09T14:28:40.000Z",
-          "titleEn": "HereHaiti - Little Riviera-de-l'Artibonite: A commitment by the BRI that goes beyond security operations",
-          "summaryEn": "In the context of the uncertainty that shook the town of Petite-Rivière, Deut. Artibonite), since 19 October 2026 after the Union gang attack, the Research and Intervention Brigade (BRI) has..."
-        },
-        {
-          "title": "Haïti - Canada : Accord de partenariat entre l'UEH et l'Université Laval au Québec",
-          "link": "https://www.haitilibre.com/article-49077-haiti-canada-accord-de-partenariat-entre-l-ueh-et-l-universite-laval-au-quebec.html",
-          "summary": "Dieuseul Prédélus Recteur de l'Université d'État d'Haïti et François Gélineau Vice-recteur aux affaires internationales et au développement durable de l'Université Laval au Québec, ont signé, un accord-cadre de…",
-          "image": "https://www.haitilibre.com/images-a/p-49077.jpg",
-          "publishedAt": "2026-12-09T14:18:59.000Z",
-          "titleEn": "Haiti - Canada: Partnership Agreement between the UH and Laval University in Quebec",
-          "summaryEn": "Dieuseul Prédélus Rector of the State University of Haiti and François Gélineau Vice-Rector for International Affairs and Sustainable Development at Laval University in Quebec, signed a framework agreement to..."
-        },
-        {
-          "title": "iciHaïti - Sécurité : Trinité-et-Tobago refuse le débarquement de 42 haïtiens d'un vol charter",
-          "link": "https://www.icihaiti.com/article-49076-icihaiti-securite-trinite-et-tobago-refuse-le-debarquement-de-42-haitiens-d-un-vol-charter.html",
-          "summary": "Mardi 8 décembre 2026,Trinité-et-Tobago a mis en place, une surveillance renforcée de ses frontières suite à l'arrivée inhabituelle la veille d'un avion charter transportant 42 ressortissants haïtiens",
-          "image": "https://www.haitilibre.com/images-a/p-49076.jpg",
-          "publishedAt": "2026-12-09T14:01:46.000Z",
-          "titleEn": "HereHaiti - Security: Trinidad and Tobago refuses to land 42 Haitians on a charter flight",
-          "summaryEn": "On Tuesday, 8 December 2026, Trinidad and Tobago launched enhanced border surveillance following the unusual arrival the day before of a charter plane carrying 42 Haitian nationals."
-        },
-        {
-          "title": "Haïti - Environnement : Remise officielle des chèques aux 30 lauréats du Programme PAIEC (liste des projets)",
-          "link": "https://www.haitilibre.com/article-49075-haiti-environnement-remise-officielle-des-cheques-aux-30-laureats-du-programme-paiec-liste-des-projets.html",
-          "summary": "Mardi 8 décembre 2026, le Ministère de l'Environnement a procédé, à la cérémonie de remise officielle des chèques aux 30 lauréats, de la première cohorte du Programme d'appui aux initiatives environnementales citoyennes…",
-          "image": "https://www.haitilibre.com/images-a/p-49075.jpg",
-          "publishedAt": "2026-12-09T13:52:40.000Z",
-          "titleEn": "Haiti - Environment: Official presentation of cheques to the 30 winners of the PAIEC Programme (list of projects)",
-          "summaryEn": "On Tuesday, 8 December 2026, the Ministry of the Environment held the first cohort of the Citizen Environmental Initiatives Support Programme at the official award ceremony for the 30 winners."
-        },
-        {
-          "title": "iciHaïti - Vertières : Explosion de gaz propane, réponse d'urgence, mobilisation générale",
-          "link": "https://www.icihaiti.com/article-49074-icihaiti-vertieresexplosion-de-gaz-propane-reponse-d-urgence-mobilisation-generale.html",
-          "summary": "Suite à l'explosion survenue dimanche 6 décembre dans une station de vente de gaz propane à Vertières, au Cap-Haïtien l'OPS/OMS participe à la réponse d'urgence en coordination avec le Ministère de la Santé publique",
-          "image": "https://www.haitilibre.com/images-a/p-49074.jpg",
-          "publishedAt": "2026-12-09T13:24:06.000Z",
-          "titleEn": "HereHaiti - Vertières: Explosion of propane gas, emergency response, general mobilization",
-          "summaryEn": "Following the explosion at a propane gas plant in Vertières, Haiti on Sunday 6 December, WHO/WHO is participating in the emergency response in coordination with the Ministry of Public Health"
-        },
-        {
-          "title": "Haïti - Agriculture : Haïti et le Japon signent un projet pour accompagner la transformation agricole au pays",
-          "link": "https://www.haitilibre.com/article-49073-haiti-agriculture-haiti-et-le-japon-signent-un-projet-pour-accompagner-la-transformation-agricole-au-pays.html",
-          "summary": "Le Ministère de l'Agriculture, des Ressources naturelles et du Développement rural (MARNDR) et l'Agence japonaise de coopération internationale (JICA) ont signé un projet consacré au renforcement des capacités...",
-          "image": "https://www.haitilibre.com/images-a/p-49073.jpg",
-          "publishedAt": "2026-12-09T13:12:08.000Z",
-          "titleEn": "Haiti - Agriculture: Haiti and Japan sign a project to support agricultural transformation in the country",
-          "summaryEn": "The Ministry of Agriculture, Natural Resources and Rural Development (MARNDR) and the Japanese International Cooperation Agency (JICA) have signed a project to build capacity..."
-        },
-        {
-          "title": "Haïti - Actualité : Zapping",
-          "link": "https://www.haitilibre.com/article-49072-haiti-actualite-zapping.html",
-          "summary": "Aide aux populations dans les zones de combats - Au moins 150 terroristes tués - Grande opération à Martissant - FLASH : 3 matchs prévus le 9 décembre reportés (officiel) - Brittany Raphino soulier d'Or - Doha :…",
-          "image": "https://www.haitilibre.com/images-a/p-49072.jpg",
-          "publishedAt": "2026-12-08T15:19:35.000Z",
-          "titleEn": "Haiti - News: Zapping",
-          "summaryEn": "Aid to the population in the fighting areas - At least 150 terrorists killed - Large operation in Martissant - FLASH: 3 matches scheduled for 9 December postponed (official) - Brittany Raphino Golden Shoe - Doha:..."
-        },
-        {
-          "title": "iciHaïti - Coupe du Monde Brésil 2027 : Nos Grenadières tête de série pour les barrages intercontinentaux",
-          "link": "https://www.icihaiti.com/article-49071-icihaiti-coupe-du-monde-bresil-2027-nos-grenadieres-tete-de-serie-pour-les-barrages-intercontinentaux.html",
-          "summary": "Lors de la mise à jour officielle du classement mondial féminin FIFA, l'équipe nationale féminine senior avance de la 48e à la 45e place du tableau mondial avec 1,503 points, un gain net de 20 points...",
-          "image": "https://www.haitilibre.com/images-a/p-49071.jpg",
-          "publishedAt": "2026-12-08T14:26:28.000Z",
-          "titleEn": "HereHaiti - World Cup Brazil 2027: Our Grenadiers are the series leader for intercontinental dams",
-          "summaryEn": "At the official FIFA Women's World Ranking update, the senior women's national team advances from 48th to 45th place in the world rankings with 1,503 points, a net gain of 20 points..."
         }
       ]
     },
@@ -190,8 +175,38 @@
         "homepage": "https://www.juno7.ht",
         "lang": "fr-HT"
       },
-      "fetchedAt": "2026-12-10T07:30:07.622Z",
+      "fetchedAt": "2026-12-10T19:06:41.203Z",
       "items": [
+        {
+          "title": "Carrefour : Bukele accuse les gangs d’utiliser des civils comme boucliers humains et annonce de nouvelles techniques",
+          "link": "https://www.juno7.ht/bukele-carrefour-boucliers-humains-techniques/",
+          "summary": "Alors que les opérations sécuritaires se poursuivent dans cette commune de l’Ouest, les habitants font face à une crise humanitaire. Des familles fuient les affrontements, tandis que d’autres disent subir les menaces des…",
+          "publishedAt": "2026-12-10T18:01:37.000Z"
+        },
+        {
+          "title": "Haïti face aux gangs : Marco Rubio insiste sur la nécessité de conserver les territoires reconquis",
+          "link": "https://www.juno7.ht/marco-rubio-haiti-territoires-reconquis-gangs/",
+          "summary": "Le secrétaire d’État américain estime que les opérations contre les gangs enregistrent des progrès. Il appelle toutefois à sécuriser durablement les zones reprises et salue la contribution du Canada à l’effort…",
+          "publishedAt": "2026-12-10T16:05:21.000Z"
+        },
+        {
+          "title": "Haïti – Taux de référence BRH : jeudi 10 Décembre 2026",
+          "link": "https://www.juno7.ht/haiti-taux-de-reference-brh-jeudi-10-decembre-2026/",
+          "summary": "La Banque de la République d’Haïti (BRH) calcule le taux de référence du jour à 130,86 gourdes pour un dollar américain (USD). La BRH établit ce taux à partir des transactions et opérations d’achat de devises…",
+          "publishedAt": "2026-12-10T13:31:28.000Z"
+        },
+        {
+          "title": "Lutherson Léon annonce la sortie de son deuxième livre, « Made By God », le 16 décembre sur Amazon",
+          "link": "https://www.juno7.ht/lutherson-leon-made-by-god-livre/",
+          "summary": "Après « Que ma coupe déborde », paru en 2024, le journaliste sportif et auteur haïtien propose un ouvrage consacré à la foi au quotidien. Il invite les lecteurs à réfléchir à la place de Dieu dans les expériences…",
+          "publishedAt": "2026-12-10T13:27:07.000Z"
+        },
+        {
+          "title": "Raina Forbin ouvre l’exposition « Haïti : Terre des dieux et des arts » à l’UNESCO",
+          "link": "https://www.juno7.ht/haiti-terre-dieux-arts-exposition-unesco/",
+          "summary": "La ministre haïtienne des Affaires étrangères a inauguré, le 9 décembre 2026 à Paris, une exposition consacrée à la création artistique haïtienne. Elle a également évoqué les démarches visant à faire reconnaître…",
+          "publishedAt": "2026-12-10T12:56:40.000Z"
+        },
         {
           "title": "Le gouvernement annonce de 10 000 à 15 000 kits alimentaires pour les déplacés de Carrefour",
           "link": "https://www.juno7.ht/deplaces-carrefour-kits-alimentaires/",
@@ -231,46 +246,6 @@
           "publishedAt": "2026-12-08T17:30:51.000Z",
           "titleEn": "Haiti  ⁇  BRH reference rate: Tuesday 8 December 2026",
           "summaryEn": "The Bank of the Republic of Haiti (BRH) calculates the reference rate for the day at 130.85 guards per US dollar (USD). The HRC establishes this rate on the basis of transactions and currency purchases."
-        },
-        {
-          "title": "Haïti : l’ambassadeur américain auprès de l’OEA salue les opérations salvadoriennes",
-          "link": "https://www.juno7.ht/leandro-rizzuto-operations-salvadoriennes-haiti/",
-          "summary": "Dans un entretien diffusé par NTN24 le 7 décembre, Leandro Rizzuto a exprimé son soutien à l’action du Salvador contre les gangs en Haïti. Le diplomate estime que les opérations produisent des résultats. L’ambassadeur…",
-          "publishedAt": "2026-12-08T16:16:50.000Z",
-          "titleEn": "Haiti: US Ambassador to the OAS welcomes the Salvadoran operations",
-          "summaryEn": "In an interview broadcast by NTN24 on 7 December, Leandro Rizzuto expressed his support for El Salvador's action against gangs in Haiti. The diplomat believes the operations are producing results. The Ambassador..."
-        },
-        {
-          "title": "Bukele partage une vidéo de bateaux : leur destination reste inconnue",
-          "link": "https://www.juno7.ht/video-nayib-bukele-bateaux-destination/",
-          "summary": "Une vidéo publiée par Nayib Bukele sur son compte X montre plusieurs bateaux naviguant en mer. Le président salvadorien n’a accompagné cette séquence de 23 secondes d’aucune explication sur leur destination ou leur…",
-          "publishedAt": "2026-12-08T15:55:52.000Z",
-          "titleEn": "Bukele shares video of boats: their destination remains unknown",
-          "summaryEn": "A video posted by Nayib Bukele on his X account shows several ships sailing in the sea. The Salvadoran president did not accompany this 23-second sequence of no explanation of their destination or..."
-        },
-        {
-          "title": "Carrefour : le gouvernement annonce des mesures d’assistance aux populations touchées par l’insécurité",
-          "link": "https://www.juno7.ht/assistance-a-carrefour-gouvernement-aide/",
-          "summary": "Le Premier ministre Alix Didier Fils-Aimé a présidé, lundi 7 décembre, une réunion de coordination à la Primature pour organiser l’aide aux habitants. Les discussions ont notamment porté sur l’eau potable et…",
-          "publishedAt": "2026-12-07T23:05:27.000Z",
-          "titleEn": "Carrefour: the government announces measures to assist people affected by insecurity",
-          "summaryEn": "Prime Minister Alix Didier Fils-Aimé chaired a coordination meeting at the Primature on Monday 7 December to organise aid to the inhabitants. Discussions focused on drinking water and..."
-        },
-        {
-          "title": "La BRH participe au 12e Forum de l’Entrepreneurship consacré à l’intelligence artificielle",
-          "link": "https://www.juno7.ht/brh-forum-entrepreneurship-intelligence-artificielle/",
-          "summary": "La Banque de la République d’Haïti a participé, du 2 au 4 décembre 2026, au forum organisé par CEDEL-HAÏTI dans le Sud. Les échanges portaient sur l’adoption de l’intelligence artificielle par les entrepreneurs et le…",
-          "publishedAt": "2026-12-07T20:12:02.000Z",
-          "titleEn": "BRH is participating in the 12th Entrepreneurship Forum on Artificial Intelligence",
-          "summaryEn": "The Bank of the Republic of Haiti participated, from 2 to 4 December 2026, in the forum organised by CEDEL-HAÏTI in the South. The exchanges focused on the adoption of artificial intelligence by entrepreneurs and the..."
-        },
-        {
-          "title": "Haïti – Taux de référence BRH : lundi 7 Décembre 2026",
-          "link": "https://www.juno7.ht/haiti-taux-de-reference-brh-lundi-7-decembre-2026/",
-          "summary": "La Banque de la République d’Haïti (BRH) calcule le taux de référence du jour à 130,95 gourdes pour un dollar américain (USD). La BRH établit ce taux à partir des transactions et opérations d’achat de devises…",
-          "publishedAt": "2026-12-07T14:39:49.000Z",
-          "titleEn": "Haiti  ⁇  BRH reference rate: Monday 7 December 2026",
-          "summaryEn": "The Bank of the Republic of Haiti (BRH) calculates the reference rate for the day at 130.95 Gurdas for one US dollar (USD). The HRC establishes this rate on the basis of transactions and currency purchases."
         }
       ]
     }
