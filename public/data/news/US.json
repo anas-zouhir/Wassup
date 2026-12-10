@@ -8,76 +8,77 @@
         "homepage": "https://www.nytimes.com",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-09T18:53:07.774Z",
+      "fetchedAt": "2026-12-10T07:30:53.375Z",
       "items": [
         {
-          "title": "Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+          "title": "Before Iran War, Top Commander Pushed for More Planning in Secret Message",
+          "link": "https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html",
+          "summary": "The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote.",
+          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-iran-planning-top-mtjb/09dc-iran-planning-top-mtjb-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-09T23:04:01.000Z"
+        },
+        {
+          "title": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
+          "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+          "summary": "Iran’s medical system was once considered one of the best in the Middle East. But now war with the United States and Israel, sanctions and blockades have left it reeling.",
+          "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-iran-medical-01-gqjv/10int-iran-medical-01-gqjv-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-10T05:01:10.000Z"
+        },
+        {
+          "title": "FBI Director Kash Patel Stops in Russia for a Mystery Visit",
+          "link": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html",
+          "summary": "The trip’s purpose remains unclear, but it was the first such trip by the director of the F.B.I. since Robert S. Mueller III visited in 2013.",
+          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-fbi-qmwg/dc-fbi-qmwg-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-09T23:21:40.000Z"
+        },
+        {
+          "title": "Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools",
+          "link": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html",
+          "summary": "The move is a blow to the nation’s largest legal organization and another example of the Trump administration’s efforts to reshape higher education.",
+          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-law-schools-hwpg/09dc-law-schools-hwpg-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-10T01:44:51.000Z"
+        },
+        {
+          "title": "Columns Begin to Go Up at President Trump’s White House Ballroom",
+          "link": "https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html",
+          "summary": "The site has largely been a pit of mud and rebar. But in recent months, a soaring concrete skeleton has emerged, with columns as one of the latest additions.",
+          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/BALLROOM-01-lbpq/BALLROOM-01-lbpq-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-09T23:20:11.000Z"
+        },
+        {
+          "title": "Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant",
+          "link": "https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html",
+          "summary": "Matthew Zandi, who would enforce workplace discrimination laws, declined to say it is illegal to fire workers for becoming pregnant — even though that is explicitly stated in a 1978 law.",
+          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-pregnant-workers-btlv/09dc-pregnant-workers-btlv-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-10T01:46:20.000Z"
+        },
+        {
+          "title": "House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive",
+          "link": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
+          "summary": "The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.",
+          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-cong-2-mzhw/09dc-cong-2-mzhw-mediumSquareAt3X-v2.jpg",
+          "publishedAt": "2026-12-10T00:23:22.000Z"
+        },
+        {
+          "title": "Trump Orders Review of Pardon Industry He Helped Create",
+          "link": "https://www.nytimes.com/2026/12/09/us/politics/trump-pardons-clemency.html",
+          "summary": "The president tasked his White House lawyers with determining whether clemency seekers paid for assistance.",
+          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-pardons-bvpq/dc-pardons-bvpq-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-09T23:08:16.000Z"
+        },
+        {
+          "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
+          "link": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
+          "summary": "The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts.",
+          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-08-fed-rate-change-index/2026-12-08-fed-rate-change-index-mediumSquareAt3X-v4.png",
+          "publishedAt": "2026-12-10T00:44:30.000Z"
+        },
+        {
+          "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
           "link": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
           "summary": "Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.",
           "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-housing-twpj/09dc-fed-housing-twpj-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-09T18:39:05.000Z"
-        },
-        {
-          "title": "He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case.",
-          "link": "https://www.nytimes.com/2026/12/09/us/ohio-prayer-gathering-supreme-court.html",
-          "summary": "Plans for an Orthodox Jewish prayer service, or minyan, at a suburban Ohio home led to a local dispute that has landed at the Supreme Court.",
-          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09nat-ohio-minyan-jwgz/09nat-ohio-minyan-jwgz-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-09T10:00:43.000Z"
-        },
-        {
-          "title": "How The New York Times Covers Supreme Court Arguments",
-          "link": "https://www.nytimes.com/2026/12/02/insider/how-reporters-cover-supreme-court-arguments.html",
-          "summary": "A limited number of journalists are allowed in the courtroom, where cameras and cellphones are banned. Here’s how they capture the arguments, the justices and the key moments for readers.",
-          "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00backstory-scotus-vqlb/00backstory-scotues-vqlb-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-09T11:51:44.000Z"
-        },
-        {
-          "title": "House Passes a Bill to Avert a Shutdown, but a Deal Is Elusive",
-          "link": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
-          "summary": "The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.",
-          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-cong-2-mzhw/09dc-cong-2-mzhw-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-09T18:43:01.000Z"
-        },
-        {
-          "title": "As Democrats Look to 2028, the Center Left Seems to Dominate Their Field",
-          "link": "https://www.nytimes.com/2026/12/09/us/politics/democrats-moderates-2028-presidential-race.html",
-          "summary": "Representative Alexandria Ocasio-Cortez’s decision not to run for president means that the party’s most prominent likely candidates all practice a more moderate brand of politics.",
-          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09pol-dem-moderates-01-bqcg/09pol-dem-moderates-01-bqcg-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-09T15:46:52.000Z"
-        },
-        {
-          "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
-          "link": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
-          "summary": "Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.",
-          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-encryption-wmgp/dc-encryption-wmgp-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-09T18:30:50.000Z"
-        },
-        {
-          "title": "Best Theater of 2026",
-          "link": "https://www.nytimes.com/2026/12/09/theater/best-theater-of-2026.html",
-          "summary": "Our chief theater critic on this year’s 10 best plays and musicals, on and Off Broadway.",
-          "image": "https://static01.nyt.com/images/2026/12/13/arts/13cul-best-theater-promo/13cul-best-theater-promo-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-09T10:00:46.000Z"
-        },
-        {
-          "title": "These Documents Are Missing From the Epstein Files",
-          "link": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
-          "summary": "A Times analysis identified many absent files, including F.B.I. interviews with Jeffrey Epstein’s associates, a tip about President Trump and video footage of his interviews with Steve Bannon.",
-          "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09inv-epstein-illo/09inv-epstein-illo-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-09T17:52:25.000Z"
-        },
-        {
-          "title": "The Big Questions About Jeffrey Epstein: What The Times Has Learned",
-          "link": "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html",
-          "summary": "Here is what we know about the sexual predator whose secrets spurred an international reckoning over money, power and complicity. Check back for updates.",
-          "publishedAt": "2026-12-09T18:39:04.000Z"
-        },
-        {
-          "title": "The 1876 Brooklyn Theater Fire Is One of NYC’s Deadliest. Hardly Anyone Knows of It.",
-          "link": "https://www.nytimes.com/2026/12/09/nyregion/brooklyn-theater-fire-1876.html",
-          "summary": "A fire at a packed theater killed nearly 300 people, 103 of them never identified. An amateur historian asks, Why does nobody know about this?",
-          "image": "https://static01.nyt.com/images/2026/12/13/nyregion/13met-brooklyn-theater-tragedy-lwph/02met-brooklyn-theater-tragedy-lwph-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-09T17:50:08.000Z"
+          "publishedAt": "2026-12-09T20:37:20.000Z"
         }
       ]
     },
@@ -88,12 +89,36 @@
         "homepage": "https://www.npr.org",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-09T18:53:07.982Z",
+      "fetchedAt": "2026-12-10T07:30:53.555Z",
       "items": [
+        {
+          "title": "Napoleon's sword outlived his empire. Now it could fetch millions",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
+          "summary": "The gold-decorated saber accompanied the feared French general into the Battle of Marengo. The buyer will get a piece of the legend, with one condition: it cannot permanently leave the country.",
+          "publishedAt": "2026-12-10T07:13:14.000Z"
+        },
+        {
+          "title": "House passes bill that would ban lawmakers from buying stocks",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
+          "summary": "The bill would bar lawmakers from stock purchases, but also apply to the president, vice president and members of the Supreme Court.",
+          "publishedAt": "2026-12-10T02:07:07.000Z"
+        },
+        {
+          "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+          "summary": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
+          "publishedAt": "2026-12-09T23:47:39.000Z"
+        },
+        {
+          "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+          "summary": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point in an effort to bring rising prices under control — despite President Trump's call for lower rates.",
+          "publishedAt": "2026-12-09T19:05:41.000Z"
+        },
         {
           "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
           "link": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
-          "summary": "Congress is once again staring down a shutdown deadline, with Republican leaders in both chambers forging ahead with different plans to fund the government.",
+          "summary": "With a shutdown deadline fast approaching, the House on Wednesday passed a narrowly-tailored stopgap plan to keep the government open, while the Senate struggled to make progress on a broader bill.",
           "publishedAt": "2026-12-09T18:20:36.000Z"
         },
         {
@@ -125,30 +150,6 @@
           "link": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
           "summary": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary",
           "publishedAt": "2026-12-09T10:00:00.000Z"
-        },
-        {
-          "title": "The best games of 2026, picked by NPR's staff",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
-          "summary": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release.",
-          "publishedAt": "2026-12-09T10:00:00.000Z"
-        },
-        {
-          "title": "As drug prices spiral higher, patients face sobering choices",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices",
-          "summary": "A pancreatic cancer pill that extends patients' lives costs nearly half a million dollars a year. And that's just the latest example. Where do these eye-popping prices leave patients?",
-          "publishedAt": "2026-12-09T10:00:00.000Z"
-        },
-        {
-          "title": "Thousands 'sleep out' in solidarity with homeless this year",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year",
-          "summary": "This year marks the 15th in which people sleep outside to raise money and awareness for efforts to reduce homelessness. But this year has also brought a rise in efforts to criminalize homelessness.",
-          "publishedAt": "2026-12-09T10:00:00.000Z"
-        },
-        {
-          "title": "Legal and media coalition pushes courts for access to denaturalization records",
-          "link": "https://www.npr.org/2026/12/09/g-s1-158162/access-denaturalization-records-doj",
-          "summary": "The coalition wrote to federal chief judges this week, arguing that having to visit far-flung courthouses is a costly burden for reporters and lawyers seeking to arrange pro bono help.",
-          "publishedAt": "2026-12-09T10:00:00.000Z"
         }
       ]
     },
@@ -159,67 +160,67 @@
         "homepage": "https://www.washingtonpost.com",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-09T18:53:15.996Z",
+      "fetchedAt": "2026-12-10T07:31:02.569Z",
       "items": [
+        {
+          "title": "Education Dept. strips American Bar Association’s ability to oversee law schools",
+          "link": "https://www.washingtonpost.com/education/2026/12/09/education-dept-strips-american-bar-associations-ability-oversee-law-schools/",
+          "summary": "The Trump administration accused the ABA of taking too long to repeal diversity, equity and inclusion policies. Independent law schools will have 18 months to find another accreditor or students could lose eligibility…",
+          "publishedAt": "2026-12-10T02:55:33.000Z"
+        },
+        {
+          "title": "Unemployment sites in more than a dozen states hit by major cyberattacks",
+          "link": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
+          "summary": "At least seven states have had to take systems offline, threatening workers’ ability to file for unemployment insurance.",
+          "publishedAt": "2026-12-10T01:46:34.000Z"
+        },
+        {
+          "title": "Shutdown looms as Senate plan stalls, even as House passes funding package",
+          "link": "https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/",
+          "summary": "The Republican-led chamber voted 344-74 to pass a continuing resolution that will fund most of the government through March 19.",
+          "publishedAt": "2026-12-10T01:30:38.000Z"
+        },
         {
           "title": "Supreme Court grills Trump administration on ‘third country’ deportations",
           "link": "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/",
           "summary": "In their first time hearing oral arguments on the issue since the program began, justices pushed the administration on assurances that deportees won’t face torture or persecution.",
-          "publishedAt": "2026-12-09T18:33:19.000Z"
+          "publishedAt": "2026-12-10T00:02:59.000Z"
+        },
+        {
+          "title": "AI-powered cyber attacks threaten the financial system, Fed chief says",
+          "link": "https://www.washingtonpost.com/business/2026/12/09/fed-chair-warsh-worries-ai-cyberattacks-could-disrupt-financial-system/",
+          "summary": "Federal Reserve Chair Kevin Warsh warned Wednesday that bad actors are using advanced AI to try to disrupt the U.S. financial system. He said that bankers have been raising concerns about cyber threats, and that the Fed…",
+          "publishedAt": "2026-12-09T23:40:52.000Z"
+        },
+        {
+          "title": "Ohio mother fatally shoots 2 girls after fight involving her daughter, police say",
+          "link": "https://www.washingtonpost.com/nation/2026/12/09/ohio-mother-fatally-shoots-2-girls-after-fight-involving-her-daughter-police-say/",
+          "summary": "The shooting occurred as a nearby elementary school was about to close for the day.",
+          "publishedAt": "2026-12-09T21:37:47.000Z"
         },
         {
           "title": "Supreme Court rules man can sue website for disclosing video-watching history",
           "link": "https://www.washingtonpost.com/politics/2026/12/09/salazar-can-sue-website-revealing-video-watching-history-supreme-court-rules/",
           "summary": "The Supreme Court unanimously sided with the man who had sued a website, alleging that it violated a privacy law.",
-          "publishedAt": "2026-12-09T17:48:37.000Z"
+          "publishedAt": "2026-12-09T21:33:51.000Z"
         },
         {
-          "title": "Teen driver fleeing ICE in Florida causes fatal crash",
-          "link": "https://www.washingtonpost.com/nation/2026/12/09/teen-driver-fleeing-ice-florida-causes-fatal-crash/",
-          "summary": "Florida Highway Patrol officials say ICE agents weren’t chasing the car at the time of the fatal crash.",
-          "publishedAt": "2026-12-09T17:14:00.000Z"
+          "title": "Fed raises rates again, defying Trump’s demand for a cut",
+          "link": "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/",
+          "summary": "The Federal Reserve raised interest rates for the second time in three months, pushing up borrowing costs on credit cards, car loans and business loans as it tries to cool inflation.",
+          "publishedAt": "2026-12-09T20:02:07.000Z"
+        },
+        {
+          "title": "What a Fed rate hike means for your mortgage, car loan and credit cards",
+          "link": "https://www.washingtonpost.com/business/2026/12/09/what-fed-rate-hike-means-your-mortgage-car-loan-credit-cards/",
+          "summary": "The Federal Reserve raised rates for the second time this year. Here’s what that means for you.",
+          "publishedAt": "2026-12-09T20:00:00.000Z"
         },
         {
           "title": "Babies traveling in U.S. may need early measles shots, doctors say",
           "link": "https://www.washingtonpost.com/health/2026/12/09/babies-traveling-us-may-need-early-measles-shots-doctors-say/",
-          "summary": "The American Academy of Pediatrics is making its most significant revision to measles vaccination guidance in nearly three decades as outbreaks spread across the country.",
-          "publishedAt": "2026-12-09T16:00:00.000Z"
-        },
-        {
-          "title": "Gallup poll: Majority of Americans oppose license plate camera networks",
-          "link": "https://www.washingtonpost.com/nation/2026/12/09/gallup-poll-majority-americans-oppose-license-plate-camera-networks/",
-          "summary": "The poll found that 55 percent of respondents oppose the use of license plate cameras, while 44 percent support their use.",
-          "publishedAt": "2026-12-09T12:30:00.000Z"
-        },
-        {
-          "title": "Inside Trump’s DOJ, judges describe threats, orders to lie, pressure to deport",
-          "link": "https://www.washingtonpost.com/nation/2026/12/09/inside-trumps-doj-judges-describe-threats-orders-lie-pressure-deport/",
-          "summary": "The government insists its immigration judges have complete independence to rule. These judges say interference became the norm after the president returned to office.",
-          "publishedAt": "2026-12-09T11:30:00.000Z"
-        },
-        {
-          "title": "Civil rights watchdog votes to stop tracking data on race and sex",
-          "link": "https://www.washingtonpost.com/nation/2026/12/08/civil-rights-watchdog-stop-tracking-data-race-sex/",
-          "summary": "The decision marked the latest step by the Trump administration to upend civil rights enforcement.",
-          "publishedAt": "2026-12-08T23:00:00.000Z"
-        },
-        {
-          "title": "Mystery artists place Trump-Epstein statue in New York’s Times Square",
-          "link": "https://www.washingtonpost.com/nation/2026/12/08/mystery-artists-place-trump-epstein-statue-new-yorks-times-square/",
-          "summary": "The spray-painted bronze figures, which first appeared on the National Mall in Washington in late 2025, are now ensconced in a 16-foot-high plastic snow globe.",
-          "publishedAt": "2026-12-08T22:00:00.000Z"
-        },
-        {
-          "title": "Supreme Court grapples with Arizona voting laws that have 2028 implications",
-          "link": "https://www.washingtonpost.com/politics/2026/12/08/supreme-court-grapples-with-arizona-voting-laws-that-have-2028-implications/",
-          "summary": "Justices show little sign of how they may rule on laws that can require citizenship proof at registration and allow the purging of suspected noncitizen names weeks before an election.",
-          "publishedAt": "2026-12-08T21:44:14.000Z"
-        },
-        {
-          "title": "Frank Miller, creator of Batman ‘Dark Knight Returns’ comics, dies at 69",
-          "link": "https://www.washingtonpost.com/obituaries/2026/12/08/frank-miller-dies-comics-creator-known-dark-knight-returns-daredevil/",
-          "summary": "Miller helped redefine the modern superhero with “Batman: The Dark Knight Returns” before creating celebrated original works such as “Sin City” and “300.”",
-          "publishedAt": "2026-12-08T21:00:19.000Z"
+          "summary": "Measles outbreaks and growing vaccine hesitancy are prompting the American Academy of Pediatrics to reconsider long-standing vaccine advice.",
+          "publishedAt": "2026-12-09T19:13:45.000Z"
         }
       ]
     }

@@ -8,97 +8,76 @@
         "homepage": "https://corbeaunews-centrafrique.org",
         "lang": "fr-CF"
       },
-      "fetchedAt": "2026-12-09T18:51:57.066Z",
+      "fetchedAt": "2026-12-10T07:29:48.318Z",
       "items": [
         {
-          "title": "« Ça va permettre à la population de bien vivre, de bien dormir » : Malé Ombô promet la sécurité avec des FACA qu’il décrit lui-même sans équipements",
-          "link": "https://corbeaunews-centrafrique.org/loi-militaire-centrafrique-faca-equipements/",
-          "summary": "Écouter l'articleTélécharger Le président de la commission défense promet aux Centrafricains des nuits paisibles grâce à la loi militaire. Dans le même discours, il reconnaît que les FACA manquent d’équipements adéquats.…",
+          "title": "Haut-Mbomou : après les maisons incendiées et l’hôpital détruit à Banangui par les mercenaires russes, une autre équipe de Wagner décapite deux chasseurs à Bandaché",
+          "link": "https://corbeaunews-centrafrique.org/haut-mbomou-apres-les-maisons-incendiees-et-lhopital-detruit-a-banangui-par-les-mercenaires-russes-une-autre-equipe-de-wagner-decapite-deux-chasseurs-a-bandache/",
+          "summary": "Les exactions des mercenaires russes du groupe Wagner se multiplient dans la préfecture du Haut-Mbomou. Après une opération marquée par l’incendie de centaines d’habitations et la destruction de l’hôpital de Banangui,…",
+          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/10/les-mercenaires-russes-du-groupe-wagner-en-operation-dans-l-ouham-pende-non-loin-de-bocaranga.webp",
+          "publishedAt": "2026-12-10T07:05:00.000Z"
+        },
+        {
+          "title": "Prix du carburant : Nicolas Talingano compare la Centrafrique au Tchad et au Gabon et interpelle Faustin-Archange Touadéra",
+          "link": "https://corbeaunews-centrafrique.org/prix-carburant-centrafrique-talingano-touadera/",
+          "summary": "Le pasteur Nicolas Talingano s’est attaqué au prix du carburant en Centrafrique en le comparant à celui pratiqué au Tchad et au Gabon, deux pays producteurs de pétrole. Dans sa déclaration, il raconte avoir constaté les…",
+          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2024/10/Dans-une-rue-de-Mbaiki-chef-lieu-de-la-prefecture-de-la-Lobaye.jpg",
+          "publishedAt": "2026-12-10T07:00:00.000Z"
+        },
+        {
+          "title": "Pour Docteur MBOE Dédé-Vianney, le Conseil des ministres est au cœur de la dérive administrative en RCA",
+          "link": "https://corbeaunews-centrafrique.org/pour-docteur-mboe-dede-vianney-le-conseil-des-ministres-est-au-coeur-de-la-derive-administrative-en-rca/",
+          "summary": "L’adoption d’actes administratifs pour entériner des résultats d’examens d’État ne saurait être réduite à la simple erreur d’un département ministériel, mais engage la crédibilité de l’ensemble de l’appareil…",
+          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/Faustin-Archange-TOUADERA-et-Aurelien-Simplice-Zingas-un-des-leaders-de-lopposition-democratique-constructive-recus-au-Palais-de-la-Renaissance.webp",
+          "publishedAt": "2026-12-10T06:00:00.000Z"
+        },
+        {
+          "title": "Bangui : deux soldats FACA braqueurs interpellés par l’OCRB au quartier 92 logements",
+          "link": "https://corbeaunews-centrafrique.org/bangui-deux-soldats-faca-braqueurs-interpelles-par-locrb-au-quartier-92-logements/",
+          "summary": "Deux éléments des Forces armées centrafricaines (FACA), braqueurs, ont été interpellés dans la nuit d'hier par des éléments de l'Office central de répression du banditisme (OCRB) au quartier 92 logements, dans le 6e…",
+          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/vehicule-de-patrouille-de-lOCRB-antigang-devant-lecole-nationale-de-police-avec-des-policiers-debout-a-cote-le-5-aout-2019-par-micka-du-cnc.webp",
+          "publishedAt": "2026-12-10T05:06:00.000Z"
+        },
+        {
+          "title": "Marie-Reine Hassen appelle les Centrafricains à une mobilisation citoyenne pour sauver la RCA",
+          "link": "https://corbeaunews-centrafrique.org/marie-reine-hassen-mobilisation-rca/",
+          "summary": "Dans un communiqué de presse publié le 6 décembre 2026 à Paris, l’ancienne ministre Marie-Reine Hassen dénonce l’affaiblissement de l’État centrafricain sous la présidence de Faustin-Archange Touadéra. L’ancienne…",
+          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/11/capture-d-ecran-de-la-video-conference-de-l-ancienne-ministre-marie-reine-hassen-a-paris.webp",
+          "publishedAt": "2026-12-10T05:03:00.000Z"
+        },
+        {
+          "title": "Pampali se questionne sur le serment de Touadéra au stade 20 000 places devant le peuple : geste symbolique fort ou rupture de façade ?",
+          "link": "https://corbeaunews-centrafrique.org/pampali-se-questionne-sur-le-serment-de-touadera-au-stade-20-000-places-devant-le-peuple-geste-symbolique-fort-ou-rupture-de-facade/",
+          "summary": "Le 30 mars dernier, Faustin-Archange Touadéra n’a pas prêté serment devant le Conseil constitutionnel comme le veut l’usage. Il a choisi le peuple. La place, la foule, le ciel de Bangui comme témoins de son engagement…",
+          "publishedAt": "2026-12-10T05:00:00.000Z"
+        },
+        {
+          "title": "Sur l’axe Baboua et Nguia-Bouar, un parcours cauchemardesque pour les motocyclistes",
+          "link": "https://corbeaunews-centrafrique.org/sur-laxe-baboua-et-nguia-bouar-un-parcours-cauchemardesque-pour-les-motocyclistes/",
+          "summary": "Dans la Nana-Mambéré, l’itinéraire reliant Baboua à Nguia-Bouar s’est transformé en chemin de croix pour les usagers. Dès la sortie de Baboua pour aller par exemple à Nguia-Bouar, la route annonce déjà les difficultés à…",
+          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/une-moto-qui-s-arrete-a-la-barriere-sur-l-axe-baboua-nguia-bouar-photo-cnc.webp",
+          "publishedAt": "2026-12-10T04:00:00.000Z"
+        },
+        {
+          "title": "Kassango : un camion de 12 roues fait 7 morts et 5 blessés sur la falaise de Boali",
+          "link": "https://corbeaunews-centrafrique.org/kassango-un-camion-de-12-roues-fait-7-morts-et-5-blesses-sur-la-falaise-de-boali/",
+          "summary": "Un grave accident de la circulation s’est produit mercredi matin sur la falaise de Kassango, à environ 3 km de Boali, dans la région des Plateaux. Un camion de 12 roues, transportant des matériaux de construction, des…",
+          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2022/06/un-camion-accidente-a-kassango-boali.jpg",
+          "publishedAt": "2026-12-10T03:50:00.000Z"
+        },
+        {
+          "title": "Le Réseau des défenseurs des droits de l’homme en Centrafrique accuse certains éléments des forces de défense et de sécurité de violations des droits humains",
+          "link": "https://corbeaunews-centrafrique.org/violations-droits-humains-forces-centrafrique/",
+          "summary": "Le Réseau des défenseurs des droits de l’homme en Centrafrique (REDAC) met en cause certains éléments des forces de défense et de sécurité dans des violations des droits humains rapportées à travers le pays.Cette…",
           "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/patrouille-des-soldats-FACA-appuyes-par-les-mercenaires-de-Wagner-et-les-gendarmes-au-marche-du-PK5-dans-le-troisieme-arrondissement-de-Bangui.webp",
-          "publishedAt": "2026-12-09T12:00:00.000Z",
-          "titleEn": "⁇  It will allow the population to live well, to sleep well  ⁇ : Male Ombô promises security with FACAs he describes himself without equipment",
-          "summaryEn": "The President of the Defence Commission promises Central Africans peaceful nights through military law. In the same speech, he acknowledged that the FACA lacked adequate equipment...."
+          "publishedAt": "2026-12-10T03:00:00.000Z"
         },
         {
-          "title": "L’ancien premier ministre Martin Ziguélé, économiste, et Président du MLPC, prévient d’un risque d’effondrement de la richesse nationale",
-          "link": "https://corbeaunews-centrafrique.org/lancien-premier-ministre-martin-ziguele-economiste-et-president-du-mlpc-previent-dun-risque-deffondrement-de-la-richesse-nationale/",
-          "summary": "Écouter l'articleTélécharger Martin Ziguélé prévient d’un risque d’effondrement de la richesse nationale de 7,5% d’ici 2050 si rien n’est fait, rappelant que l’économie est une responsabilité qui concerne chaque citoyen…",
-          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/11/martin-ziguele-prenant-la-parole-a-l-issue-de-la-marche-de-l-opposition-reunie-au-sein-du-brdc-ce-vendredi-13-novembre-2026-photo-cnc.webp",
-          "publishedAt": "2026-12-09T11:00:00.000Z",
-          "titleEn": "Former Prime Minister Martin Ziguélé, economist and President of the MLPC, warns of the risk of a collapse in national wealth",
-          "summaryEn": "Martin Ziguélé warns that national wealth could collapse by 7.5% by 2050 if nothing is done, recalling that the economy is a responsibility that concerns every citizen..."
-        },
-        {
-          "title": "Sous l’emprise du dictateur Faustin-Archange Touadera, la Centrafrique passe de la pauvreté à la misère",
-          "link": "https://corbeaunews-centrafrique.org/vie-chere-misere-centrafrique/",
-          "summary": "Écouter l'articleTélécharger Au marché Combattant de Bangui, les feuilles de courge se vendaient 50 ou 100 francs. Elles coûtent aujourd’hui 250 francs. Christian Toiboy, secrétaire national du parti Les Réfondateurs, a…",
-          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2023/02/Les-Banguissois-qui-se-cherchent-pour-survivre-sur-la-dechetterie-de-la-MINUSCA-au-pk17-rouge-de-Boali.jpg",
-          "publishedAt": "2026-12-09T10:00:00.000Z",
-          "titleEn": "Under the dictator Faustin-Archange Touadera, Central Africa is changing from poverty to misery",
-          "summaryEn": "At the Battle Market in Bangui, cucumber leaves sold for 50 or 100 francs. They now cost 250 francs. Christian Toiboy, national secretary of the Re-Founders party, has..."
-        },
-        {
-          "title": "Wagner en Centrafrique : Marie-Reine Hassen distingue la sécurité du régime de celle de la population",
-          "link": "https://corbeaunews-centrafrique.org/wagner-centrafrique-marie-reine-hassen/",
-          "summary": "Écouter l'articleTélécharger Lors de sa conférence du 20 novembre à Paris, l’ancienne ministre centrafricaine des Affaires étrangères Marie-Reine Hassen a établi une distinction entre la protection du pouvoir en place et…",
-          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2023/07/Wagner-depart-premier.jpg",
-          "publishedAt": "2026-12-09T09:00:00.000Z",
-          "titleEn": "Wagner in Central Africa: Marie-Reine Hassen distinguishes the security of the regime from that of the population",
-          "summaryEn": "At her conference in Paris on 20 November, former Central African Minister of Foreign Affairs Marie-Reine Hassen made a distinction between the protection of existing power and..."
-        },
-        {
-          "title": "Interview exclusive : Moussa Germais, spécialiste du crime organisé, démonte le système mafieux de Sani Yalo",
-          "link": "https://corbeaunews-centrafrique.org/interview-exclusive-moussa-germais-specialiste-du-crime-organise-demonte-le-systeme-mafieux-de-sani-yalo/",
-          "summary": "Écouter l'articleTélécharger Un an et demi après les dernières révélations, les faits imputés à Sani Yalo restent au cœur de l’actualité politique, bancaire et judiciaire centrafricaine. Détournements, trafic…",
-          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/sani-yalo-du-barc-Centrafricain-corbeaunews-IMG_29janv2018183601-2.webp",
-          "publishedAt": "2026-12-09T08:00:00.000Z",
-          "titleEn": "Exclusive interview: Moussa Germais, specialist in organized crime, dismantles the mafia system of Sani Yalo",
-          "summaryEn": "A year and a half after the latest revelations, the facts accused of Sani Yalo remain at the heart of Central African political, banking and judicial news. He's got a lot of traffic, kidnapping."
-        },
-        {
-          "title": "Bilan de dix ans d’incompétence : Faustin-Archange Touadéra avoue la misère de son peuple et l’insécurité après avoir laissé les Russes piller le pays",
-          "link": "https://corbeaunews-centrafrique.org/bilan-touadera-misere-centrafrique/",
-          "summary": "Écouter l'articleTélécharger Dans son discours du 30 novembre 2026, Faustin-Archange Touadéra revient sur le bilan de 10 années de son régime et a fini par admettre ce que des millions de Centrafricains subissent au…",
-          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/06/photo-de-famille-avec-l-empereur-president-touadera-avec-les-ministres-du-gouvernement-moloua-3-au-sortir-du-premier-conseil-des-ministres-juin-2026.webp",
-          "publishedAt": "2026-12-09T07:00:00.000Z",
-          "titleEn": "Ten years of incompetence: Faustin-Archange Touadéra confesses his people's misery and insecurity after letting the Russians plunder the country",
-          "summaryEn": "In his speech of 30 November 2026, Faustin-Archange Touadéra reviewed the record of 10 years of his regime and ended up admitting what millions of Central Africans are suffering in the..."
-        },
-        {
-          "title": "Paoua : la préfète de la Lim-Pendé, Pierrette Bengueré, en tension ouverte avec le Forum des droits de l’homme de Lim-Pendé",
-          "link": "https://corbeaunews-centrafrique.org/pierrette-benguere-paoua-droits-homme/",
-          "summary": "Écouter l'articleTélécharger À Paoua, la préfète de la Lim-Pendé, Pierrette Bengueré, a annulé à la dernière minute un atelier sur les droits de l’homme. Ce refus attise la colère de la société civile. Dans la ville de…",
-          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/12/pierrette-benguere-prefete-de-lim-pende.webp",
-          "publishedAt": "2026-12-09T06:03:00.000Z",
-          "titleEn": "Paoua: Lim-Pendé prefect, Pierrette Bengueré, in open tension with the Lim-Pende Human Rights Forum",
-          "summaryEn": "The prefect of Lim-Pende, Pierrette Bengueré, cancelled a human rights workshop at the last minute. This refusal is infuriating to civil society. In the city of..."
-        },
-        {
-          "title": "Centrafrique : comment la justice de la septième république fabrique son propre code de procédure pénale en arrêtant d’abord et fabrique l’infraction ensuite",
-          "link": "https://corbeaunews-centrafrique.org/societe-civile-arrestations-arbitraires-bangui/",
-          "summary": "Écouter l'articleTélécharger Depuis le 15 octobre, cinq leaders de la société civile centrafricaine sont détenus à la prison du camp Bangui. Pour Joseph Bindoumi, le pouvoir arrête d’abord et cherche ensuite l’infraction…",
-          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2025/10/le-magistrat-et-ancien-procureur-de-la-republique-benoit-narcisse-foukpio.jpg",
-          "publishedAt": "2026-12-09T06:00:00.000Z",
-          "titleEn": "Central Africa: how the justice of the Seventh Republic makes its own criminal code by first arresting and then making the offence",
-          "summaryEn": "Since 15 October, five leaders of Central African civil society have been detained in the Bangui prison camp. For Joseph Bindoumi, the power stops first and then seeks the offence..."
-        },
-        {
-          "title": "À Zémio et Djema, une panique générale s’empare des populations à l’arrivée d’un cortège de la mort des mercenaires russes du groupe Wagner",
-          "link": "https://corbeaunews-centrafrique.org/panique-zemio-djema-wagner/",
-          "summary": "Écouter l'articleTélécharger Une panique générale s’empare des populations civiles sur l’axe Zémio-Djema, dans le Haut-Mbomou, après le déplacement d’une importante patrouille de mercenaires russes du groupe Wagner…",
-          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/01/les-mercenaires-russes-et-les-soldats-faca-en-patrouille-a-zemio.webp",
-          "publishedAt": "2026-12-09T05:04:00.000Z",
-          "titleEn": "In Zémio and Djema, a general panic seized the population upon the arrival of a march of the deaths of the Russian mercenaries of the Wagner Group",
-          "summaryEn": "A general panic has seized civilian populations on the Zemio-Djema axis in Upper Mbomou after a large patrol of Russian mercenaries from the Wagner Group were displaced."
-        },
-        {
-          "title": "Centrafrique : Fidèle Gouandjika réclame des explications sur la hausse des prix du carburant",
-          "link": "https://corbeaunews-centrafrique.org/fidele-gouandjika-hausse-prix-carburant/",
-          "summary": "Écouter l'articleTélécharger Le ministre conseiller à la présidence Fidèle Gouandjika reproche au gouvernement Moloua 3 de ne pas expliquer suffisamment aux consommateurs les raisons de la hausse des prix du carburant.…",
-          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/Fidele-Ngouandjika-ministre-conseiller-de-son-neveu-president-Touadera-Faustin-saluant-Wagner.webp",
-          "publishedAt": "2026-12-09T05:00:00.000Z",
-          "titleEn": "Central Africa: Fidèle Gouandjika calls for explanations on rising fuel prices",
-          "summaryEn": "Minister Adviser to the Presidency Fidèle Gouandjika blames the Moloua 3 government for not explaining enough to consumers the reasons for rising fuel prices...."
+          "title": "Georges Hyacinthe Ouaboua : « le secteur minier centrafricain est déjà à 19 % du PIB », tandis que Martin Ziguélé et la banque mondiale parlent de milliards volatilisés dans la mafia minière",
+          "link": "https://corbeaunews-centrafrique.org/georges-hyacinthe-ouaboua-le-secteur-minier-centrafricain-est-deja-a-19-du-pib-tandis-que-martin-ziguele-et-la-banque-mondiale-parlent-de-milliards-volatilises-dans-la-mafia-miniere/",
+          "summary": "« Rien que le secteur minier, nous faisons le PIB. On est déjà à 19 % », déclare monsieur Georges Hyacinthe Ouaboua, le représentant du ministère des mines au débat Patara sur la radio Ndékè-luka nous vante un prétendu…",
+          "image": "https://pub-60c91a8283464ff6bb67f86d052ab093.r2.dev/2026/08/ruffin-benam-beltoungou.webp",
+          "publishedAt": "2026-12-10T02:00:00.000Z"
         }
       ]
     },
@@ -109,7 +88,7 @@
         "homepage": "https://oubanguimedias.com",
         "lang": "fr-CF"
       },
-      "fetchedAt": "2026-12-09T18:51:57.500Z",
+      "fetchedAt": "2026-12-10T07:29:48.423Z",
       "items": [
         {
           "title": "Centrafrique : 24 agents forestiers et douaniers formés à l’utilisation de l’application Xylorix",
@@ -200,7 +179,7 @@
         "homepage": "https://www.radiondekeluka.org",
         "lang": "fr-CF"
       },
-      "fetchedAt": "2026-12-09T18:51:58.255Z",
+      "fetchedAt": "2026-12-10T07:29:49.885Z",
       "items": [
         {
           "title": "Dossier du jour : appel au dialogue, l’opposition exige transparence et sincérité",
