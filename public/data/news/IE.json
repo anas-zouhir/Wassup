@@ -8,21 +8,70 @@
         "homepage": "https://www.rte.ie/news/",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-12T09:07:40.162Z",
+      "fetchedAt": "2026-12-12T21:15:10.255Z",
       "items": [
         {
-          "title": "Post-mortems to take place on bodies of father and son",
+          "title": "CUH boss Jennifer Kearney accepts health minister apology",
+          "link": "https://www.rte.ie/news/ireland/2026/1212/1602716-cuh-hse-apology/",
+          "summary": "The Chief Executive of Cork University Hospital Jennifer Kearney has accepted an apology from the Minister for Health Jennifer Carroll MacNeill over an encounter the pair had in September.",
+          "image": "https://www.rte.ie/images/0025723d-800.jpg",
+          "publishedAt": "2026-12-12T19:18:37.000Z"
+        },
+        {
+          "title": "11 dead, over 1,700 injured in Serbia factory explosion",
+          "link": "https://www.rte.ie/news/2026/1212/1602670-serbia-explosion/",
+          "summary": "At least 11 people have been killed and over 1,700 injured following a huge blast overnight at an explosives factory in Serbia.",
+          "image": "https://www.rte.ie/images/00258101-800.jpg",
+          "publishedAt": "2026-12-12T08:06:46.000Z"
+        },
+        {
+          "title": "Gardaí probe Sligo deaths as father and son named locally",
           "link": "https://www.rte.ie/news/ireland/2026/1212/1602669-sligo-father-son/",
-          "summary": "Post-mortem examinations are expected to be conducted on the bodies of a father and son who were found dead in Co Sligo yesterday.",
+          "summary": "The father and son who were found dead in a house in rural Co Sligo have been named locally as Paul Dower Sr, aged in his 70s and Paul Dower Jr, aged in his 40s.",
           "image": "https://www.rte.ie/images/00257fc0-800.jpg",
           "publishedAt": "2026-12-12T07:24:46.000Z"
         },
         {
-          "title": "Explosion at Serbian defence facility leaves 700 injured",
-          "link": "https://www.rte.ie/news/2026/1212/1602670-serbia-explosion/",
-          "summary": "An explosion at a defence industry facility ⁠in Serbia injured 700 people and killed others, ⁠the head of the ⁠department for emergency situations of the ⁠interior ministry ⁠has said.",
-          "image": "https://www.rte.ie/images/002580e0-800.jpg",
-          "publishedAt": "2026-12-12T08:06:46.000Z"
+          "title": "Hospitals urged to prepare for peak in flu admissions",
+          "link": "https://www.rte.ie/news/health/2026/1212/1602690-flu-ireland/",
+          "summary": "Hospitals have been advised to prepare for a potential peak in flu admissions of up to 1,000 per week in early January.",
+          "image": "https://www.rte.ie/images/0021a1de-800.jpg",
+          "publishedAt": "2026-12-12T13:08:41.000Z"
+        },
+        {
+          "title": "Trump invited to Ukraine to 'see what they really think'",
+          "link": "https://www.rte.ie/news/2026/1212/1602680-trump-invited-to-ukraine-to-see-what-they-really-think/",
+          "summary": "Ukraine's President Volodymyr Zelensky has said that he has again invited US President Donald Trump to Ukraine.",
+          "image": "https://www.rte.ie/images/00250ce8-800.jpg",
+          "publishedAt": "2026-12-12T10:20:59.000Z"
+        },
+        {
+          "title": "O'Donnell sells home in Ireland and moves back to US",
+          "link": "https://www.rte.ie/entertainment/2026/1212/1602685-odonnell-sells-home-in-ireland-and-moves-back-to-us/",
+          "summary": "The American actress, who moved to Ireland after Donald Trump began his second presidential term, said the US feels \"very different\" to how it did before she emigrated.",
+          "image": "https://www.rte.ie/images/0025103b-800.jpg",
+          "publishedAt": "2026-12-12T12:48:30.000Z"
+        },
+        {
+          "title": "Baby delivered in Gaza after Israeli strike kills mother",
+          "link": "https://www.rte.ie/news/middle-east/2026/1212/1602696-gaza-mother-infant/",
+          "summary": "A baby was delivered by emergency caesarean at a Gaza hospital overnight after the child's mother was killed following an ⁠Israeli air strike, according to a doctor at the hospital.",
+          "image": "https://www.rte.ie/images/00258133-800.jpg",
+          "publishedAt": "2026-12-12T14:28:14.000Z"
+        },
+        {
+          "title": "Champions Cup: Leinster 31-34 Sale recap",
+          "link": "https://www.rte.ie/sport/rugby/2026/1212/1602705-champions-cup-leinster-v-sale-updates/",
+          "summary": "Leinster made their long awaited return to the Laya Arena, but it wasn't a happy one as they were beaten by Sale Sharks in the thrilling encounter. Here's how it happened.",
+          "image": "https://www.rte.ie/images/00258173-800.jpg",
+          "publishedAt": "2026-12-12T17:06:58.000Z"
+        },
+        {
+          "title": "TDs not 'decision makers' when contacting HSE - minister",
+          "link": "https://www.rte.ie/news/2026/1212/1602699-hse-representations-patients/",
+          "summary": "Politicians seeking updates on patient care is different to 'being a decision maker' within the health service, a junior minister has said.",
+          "image": "https://www.rte.ie/images/00258141-800.jpg",
+          "publishedAt": "2026-12-12T15:40:03.000Z"
         },
         {
           "title": "How AI is helping to power Irish economic growth",
@@ -30,55 +79,6 @@
           "summary": "The growth of AI - and the data centres that come with it - have been a significant driver of Irish economic growth in recent times, but there is no guarantee that will continue, writes David Murphy.",
           "image": "https://www.rte.ie/images/002470bf-800.jpg",
           "publishedAt": "2026-12-12T07:00:00.000Z"
-        },
-        {
-          "title": "President's Jordan trip highlights human impact of war",
-          "link": "https://www.rte.ie/news/ireland/2026/1212/1602636-president-jordan-visit/",
-          "summary": "President Catherine Connolly made an official visit to Jordan this week, prompting discussion on upheaval, displacement and support for international law.",
-          "image": "https://www.rte.ie/images/002577b9-800.jpg",
-          "publishedAt": "2026-12-12T07:00:00.000Z"
-        },
-        {
-          "title": "Joshua outpoints Fury in disappointing grudge match",
-          "link": "https://www.rte.ie/sport/boxing/2026/1211/1602579-anthony-joshua-defeats-tyson-fury-via-majority-decision/",
-          "summary": "Anthony Joshua clinched a majority points victory over Tyson Fury to claim generational bragging rights over his British rival but their Principality Stadium showdown was a disappointing misfire.",
-          "image": "https://www.rte.ie/images/002580da-800.jpg",
-          "publishedAt": "2026-12-11T10:48:08.000Z"
-        },
-        {
-          "title": "Zelensky backs proposed ceasefires over holidays",
-          "link": "https://www.rte.ie/news/ukraine/2026/1211/1602551-russia-ukraine/",
-          "summary": "Ukrainian President Volodymyr Zelensky says he supports proposed ceasefires with Russia over the holiday period following a phone call with US President Donald Trump.",
-          "image": "https://www.rte.ie/images/002422f9-800.jpg",
-          "publishedAt": "2026-12-11T08:10:54.000Z"
-        },
-        {
-          "title": "Bryant told to 'urgently review' Stormont Brake decision",
-          "link": "https://www.rte.ie/news/politics/2026/1212/1602664-stormont-brake/",
-          "summary": "Unionists leaders have urged Northern Ireland Secretary Chris Bryant to \"urgently review\" his decision against the pulling of the Stormont brake last month.",
-          "image": "https://www.rte.ie/images/002580d9-800.jpg",
-          "publishedAt": "2026-12-12T00:23:47.000Z"
-        },
-        {
-          "title": "Data breach impacts 500k customers - Ryanair",
-          "link": "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/",
-          "summary": "⁠A data ⁠breach at a third-party payment service ‌provider ⁠has affected ‌the personal data ⁠of ‌about 500,000 Ryanair customers, the airline has said.",
-          "image": "https://www.rte.ie/images/00258099-800.jpg",
-          "publishedAt": "2026-12-11T18:34:56.000Z"
-        },
-        {
-          "title": "US Congress passes funding bill to avert shutdown",
-          "link": "https://www.rte.ie/news/us/2026/1212/1602667-congress-bill/",
-          "summary": "The US Congress has passed legislation to avert a holiday-season government shutdown, clearing the final legislative hurdle just hours before a midnight deadline following days of acrimonious negotiations.",
-          "image": "https://www.rte.ie/images/002580df-800.jpg",
-          "publishedAt": "2026-12-12T05:15:06.000Z"
-        },
-        {
-          "title": "Gunman with swastika among two dead in US mosque shooting",
-          "link": "https://www.rte.ie/news/2026/1211/1602659-milwaukee-shooting-islamic-center/",
-          "summary": "A heavily armed gunman with a swastika on his ballistic armor has opened ⁠fire outside a Milwaukee Islamic center, killing one person and wounding another before he was himself shot dead by an armed bystander, police…",
-          "image": "https://www.rte.ie/images/002580c2-800.jpg",
-          "publishedAt": "2026-12-11T21:42:13.000Z"
         }
       ]
     },
@@ -89,8 +89,50 @@
         "homepage": "https://www.irishtimes.com",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-12T09:07:40.591Z",
+      "fetchedAt": "2026-12-12T21:15:10.472Z",
       "items": [
+        {
+          "title": "Man charged with criminal damage to church over alleged break-in and fires",
+          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/12/man-charged-with-criminal-damage-to-church-over-alleged-break-in-and-fires/",
+          "summary": "Estimated €100,000 worth of damage to pews, sacristy and altar in Co Cork church, garda tells court",
+          "image": "https://www.irishtimes.com/resizer/v2/2FTO33N5CZHJNIGMSWSBBHXJLI.png?auth=88e1a8719cdf09f44eb6bc749762145bc11d7fbe2592687bf7da1de89aa37809&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-12T18:12:35.000Z"
+        },
+        {
+          "title": "Michael Bishop became Irish citizen shortly before death aged 48, funeral hears",
+          "link": "https://www.irishtimes.com/ireland/2026/12/12/michael-bishop-became-irish-citizen-shortly-before-death-aged-48-funeral-hears/",
+          "summary": "Irish-American younger brother of comedian Des Bishop was a teacher and sports coach in New York",
+          "image": "https://www.irishtimes.com/resizer/v2/G7E3RXVHSBA4BLZTV53LQPJIMQ.jpg?auth=ffe9a0af7a4beb2670cb43f88319f4395ea14137e4b5f69963fa512e9c84591a&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-12T17:46:13.000Z"
+        },
+        {
+          "title": "‘I’m back’: Rosie O’Donnell sold her Dublin home ‘very quickly’ as she returns to US",
+          "link": "https://www.irishtimes.com/ireland/2026/12/12/rosie-odonnell-returns-to-us-less-than-two-years-after-trump-related-exile/",
+          "summary": "US broadcaster sells Dublin house and moves back to New York after Democrat midterm wave",
+          "image": "https://www.irishtimes.com/resizer/v2/QGJRLILBNKO67Q3RFQZ5EDGVYY.jpg?auth=0dfc4cdd51633b943aef2bab4e0b33af50e2bdb312dfd298312d265a258497f9&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-12T13:41:29.000Z"
+        },
+        {
+          "title": "Man allegedly harassing hospital manager with persistent ‘sinister’ messages, court told",
+          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/12/man-allegedly-harassing-hospital-manager-with-persistent-sinister-messages-court-told/",
+          "summary": "Yann Blake has been temporarily banned from contacting the woman by the High Court",
+          "image": "https://www.irishtimes.com/resizer/v2/AI5U75SGYNH53MYHHWTAFWYGVE.JPG?auth=139035c91fb3c47e8d9de22963422a20569b699c767dc8926289d1f586d681a2&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-12T10:30:00.000Z"
+        },
+        {
+          "title": "Brothers who attacked homeowner with claw hammer and crowbar during burglary jailed",
+          "link": "https://www.irishtimes.com/crime-law/2026/12/12/brothers-who-attacked-homeowner-with-claw-hammer-and-crowbar-during-burglary-jailed/",
+          "summary": "Victim in his late 30s said he believed he was going to die after men forced their way into his home",
+          "image": "https://www.irishtimes.com/resizer/v2/Q7OXSKPLFBF6XHVI4QHIHGZXPA.jpg?auth=87231e02d0b9e74b16604668657882ada7a14f5879a02b93535d67aefdac30e2&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-12T10:00:44.000Z"
+        },
+        {
+          "title": "Doctor who had sexual relationship with ex-patient (18) guilty of professional misconduct",
+          "link": "https://www.irishtimes.com/ireland/2026/12/12/doctor-who-had-sexual-relationship-with-ex-patient-18-guilty-of-professional-misconduct/",
+          "summary": "Cían Hughes, who appeared remotely before fitness-to-practise committee, admitted to six factual allegations against him",
+          "image": "https://www.irishtimes.com/resizer/v2/MWHBLI4ADJOJTK7W7G5UEQFMSQ.jpg?auth=640e14351a41a28c9fb3d116538842007e9932e7526139ebdf1a55ac458e84b1&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-12T10:00:00.000Z"
+        },
         {
           "title": "Irish citizen faces prison in Taiwan accused of ritualised abuse in Buddhist monastery",
           "link": "https://www.irishtimes.com/crime-law/courts/2026/12/12/irish-citizen-faces-prison-in-taiwan-accused-of-ritualised-abuse-in-buddhist-monastery/",
@@ -118,48 +160,6 @@
           "summary": "Young women more likely to be impacted, according to new research",
           "image": "https://www.irishtimes.com/resizer/v2/QC3KYSOW4FDXNIHA5DQSVQ5WYI.jpg?auth=79715e9e49ae36b109a5b32739d0bfb8a0b5e3c3ecfa891f825baa178bd34fd3&smart=true&width=630&height=350",
           "publishedAt": "2026-12-11T20:06:36.000Z"
-        },
-        {
-          "title": "Brother of comedian Des Bishop remembered as teacher, footballer and ‘great fellah’",
-          "link": "https://www.irishtimes.com/ireland/2026/12/11/brother-of-comedian-des-bishop-remembered-as-teacher-footballer-and-great-fellah/",
-          "summary": "Fond tributes paid across Irish-American community to Michael Bishop, who died after being struck by a train",
-          "image": "https://www.irishtimes.com/resizer/v2/G7E3RXVHSBA4BLZTV53LQPJIMQ.jpg?auth=ffe9a0af7a4beb2670cb43f88319f4395ea14137e4b5f69963fa512e9c84591a&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-11T19:09:21.000Z"
-        },
-        {
-          "title": "Man jailed after deepfaking pictures of friend’s young daughter for dark web",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/11/man-jailed-for-deepfaking-pictures-of-young-girl-for-dark-web/",
-          "summary": "Majority of 162 images and 125 video files found on devices were in most serious category of child sexual abuse material, court told",
-          "image": "https://www.irishtimes.com/resizer/v2/L3QEDDCWERF3DEY7VGRIJ2PFIY.jpg?auth=4b2c72acf6f425c8704dc7a18348d10bc830b9364942d30f079653ddb0e2610a&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-11T18:22:46.000Z"
-        },
-        {
-          "title": "‘A brutal, misogynist attack’: No reduced sentence for Natalie McNally murderer",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/11/a-brutal-misogynist-attack-no-reduced-sentence-for-natalie-mcnally-murderer/",
-          "summary": "Stephen McCullagh appealed against one of the heaviest sentences of its kind in Northern Ireland",
-          "image": "https://www.irishtimes.com/resizer/v2/B5CDPTMAGFBTLLYPIDIRTAKY6Y.JPG?auth=dda775b04ad12f76fcef0b5c099c665c037a84e5d54908893286362371efc265&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-11T18:15:40.000Z"
-        },
-        {
-          "title": "Former TD and six children vacate rental property after rent arrears reach €28,000",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/11/former-td-and-six-children-vacate-rental-property-after-rent-arrears-reach-28000/",
-          "summary": "The court heard Violet-Anne Wynne vacated the property at Main Street, Clarecastle, on December 4th",
-          "image": "https://www.irishtimes.com/resizer/v2/WZ47HGZG7FFC4PWK6YWVRF4WUA.jpg?auth=282e324fcb36413699a4303b34efa1bcfdf69d53ddb5fd49462ca3df19838b2d&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-11T16:56:41.000Z"
-        },
-        {
-          "title": "Consultant Andrew Heffernan leaves estate worth €39 million",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/11/consultant-andrew-heffernan-leaves-estate-worth-39-million/",
-          "summary": "Endocrinologist married to former Dunnes Stores chief Margaret Heffernan also had bloodstock interests",
-          "image": "https://www.irishtimes.com/resizer/v2/EKZLEAW3Q727Z6TXXAXBY447FI.jpg?auth=60f6b010d7510936ee8a5428309dfa0894019272dcc5a1e1b252472aeb47a4cd&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-11T16:33:12.000Z"
-        },
-        {
-          "title": "Clare farmer alleges his brother unduly influenced their mother when making her will",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/11/man-who-bit-off-part-of-brothers-ear-accused-of-influencing-mothers-will-court-hears/",
-          "summary": "Daniel O’Halloran lost the top part of his left ear when assaulted by his older brother in a farmyard row",
-          "image": "https://www.irishtimes.com/resizer/v2/LQNNEHY5EVE4TJT2OSQDVFHCEA.PNG?auth=501c40befdb60fe4199152e92c5db150d0e8ee782ee877939b169028bbb5171b&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-11T16:29:23.000Z"
         }
       ]
     },
@@ -170,70 +170,67 @@
         "homepage": "https://www.independent.ie",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-12T09:07:44.304Z",
+      "fetchedAt": "2026-12-12T21:15:10.857Z",
       "items": [
         {
-          "title": "‘They’re booing you’ — Anthony Joshua beats Tyson Fury in farcical Cardiff borefest",
-          "link": "https://www.independent.ie/sport/other-sports/boxing/theyre-booing-you-anthony-joshua-beats-tyson-fury-in-farcical-cardiff-borefest/a/166043645.html",
-          "image": "https://prod-img.independent.ie/public/incoming/wspgoq-hua-fury-353.jpg/alternates/BASE_SIXTEEN_NINE/HUA-FURY%20353.jpg",
-          "publishedAt": "2026-12-12T08:19:00.000Z"
+          "title": "Manchester City and Chelsea share six goals in madcap Premier League clash",
+          "link": "https://www.independent.ie/sport/soccer/manchester-city-and-chelsea-share-six-goals-in-madcap-premier-league-clash/a/166058166.html",
+          "image": "https://prod-img.independent.ie/public/sport/soccer/vl2gxa-48e7d3af-31b1-485d-8ade-43124533dbe6-mhie-indo-online-urn-newsml-pressassociation-io-0a5354f0-b7e4-4865-8226-9c65e3f13409-featureimage.jpg/alternates/BASE_SIXTEEN_NINE/48e7d3af-31b1-485d-8ade-43124533dbe6_mhie-indo-online_urn_newsml_pressassociation_io_0a5354f0-b7e4-4865-8226-9c65e3f13409-featureimage.jpg",
+          "publishedAt": "2026-12-12T20:08:21.000Z"
         },
         {
-          "title": "Kerry residents ‘baffled’ as company says solar farm plans to be reduced by 127 acres",
-          "link": "https://www.independent.ie/county/kerry/kerry-residents-baffled-as-company-says-solar-farm-plans-to-be-reduced-by-127-acres/a/166005757.html",
-          "summary": "Locals say they weren’t notified, though the company claims it distributed leaflets",
-          "image": "https://prod-img.independent.ie/public/incoming/z2302h-locals-queuing-in-duagh-to-submit-objections-to-a-solar-farm-in-their-area.jpg/alternates/BASE_SIXTEEN_NINE/Locals%20queuing%20in%20Duagh%20to%20submit%20objections%20to%20a%20solar%20farm%20in%20their%20area.jpg",
-          "publishedAt": "2026-12-12T07:00:00.000Z"
+          "title": "‘Apologies to everybody that turned out’ – Leo Cullen rues poor Leinster performance as Sale stun the RDS",
+          "link": "https://www.independent.ie/sport/rugby/apologies-to-everybody-that-turned-out-leo-cullen-rues-poor-leinster-performance-as-sale-stun-the-rds/a/166058293.html",
+          "image": "https://prod-img.independent.ie/public/incoming/ahbb3b-leinster-v-sale-sharks-investec-champions-cup-round-2/alternates/BASE_SIXTEEN_NINE/Leinster%20v%20Sale%20Sharks%20-%20Investec%20Champions%20Cup%20Round%202",
+          "publishedAt": "2026-12-12T20:08:00.000Z"
         },
         {
-          "title": "See pictures as Kerry school’s memory tree lights up for loved ones",
-          "link": "https://www.independent.ie/county/kerry/see-pictures-as-kerry-schools-memory-tree-lights-up-for-loved-ones/a/165914812.html",
-          "image": "https://prod-img.independent.ie/public/incoming/nreq1j-ks-memory-tree003.jpg/alternates/BASE_SIXTEEN_NINE/ks%20Memory%20tree003.jpg",
-          "publishedAt": "2026-12-12T07:00:00.000Z"
+          "title": "Nightmare before Christmas as Sale stun Leinster for first Champions Cup defeat at the RDS in 11 years",
+          "link": "https://www.independent.ie/sport/rugby/nightmare-before-christmas-as-sale-stun-leinster-for-first-champions-cup-defeat-at-the-rds-in-11-years/a/165806261.html",
+          "image": "https://prod-img.independent.ie/public/incoming/vbsmye-leinster-v-sale-sharks-investec-champions-cup-round-2/alternates/BASE_SIXTEEN_NINE/Leinster%20v%20Sale%20Sharks%20-%20Investec%20Champions%20Cup%20Round%202",
+          "publishedAt": "2026-12-12T19:45:00.000Z"
         },
         {
-          "title": "Sligo man (27) pushed girlfriend out of his car into ditch before driving off and performing ‘donuts’",
-          "link": "https://www.independent.ie/county/sligo/sligo-man-27-pushed-girlfriend-out-of-his-car-into-ditch-before-driving-off-and-performing-donuts/a/165833950.html",
-          "image": "https://prod-img.independent.ie/public/incoming/l4h703--img-1796905952368.jpg/alternates/BASE_SIXTEEN_NINE/_IMG_1796905952368.jpg",
-          "publishedAt": "2026-12-12T07:00:00.000Z"
+          "title": "Kilmacud Crokes make history with All-Ireland SFC club glory",
+          "link": "https://www.independent.ie/sport/gaa/ladies-football/kilmacud-crokes-make-history-with-all-ireland-sfc-club-glory/a/166057128.html",
+          "image": "https://prod-img.independent.ie/public/incoming/rlmu0w-sports3647017.jpg/alternates/BASE_SIXTEEN_NINE/Sports3647017.jpg",
+          "publishedAt": "2026-12-12T19:41:14.000Z"
         },
         {
-          "title": "High court bail for Kerry resident found with eight guns and ammunition in his home",
-          "link": "https://www.independent.ie/county/kerry/high-court-bail-for-kerry-resident-found-with-eight-guns-and-ammunition-in-his-home/a/165128295.html",
-          "image": "https://prod-img.independent.ie/public/incoming/oxyfgd-ks-firearms-charges-img-4779.jpg/alternates/BASE_SIXTEEN_NINE/ks%20firearms%20charges%20IMG_4779.jpg",
-          "publishedAt": "2026-12-12T07:00:00.000Z"
+          "title": "Watch highlights as Wexford CBS overcome FCJ Bunclody to land South Leinster hurling crown",
+          "link": "https://www.independent.ie/county/wexford/watch-highlights-as-wexford-cbs-overcome-fcj-bunclody-to-land-south-leinster-hurling-crown/a/166057029.html",
+          "image": "https://prod-img.independent.ie/public/incoming/p7zyc9-564.jpeg/alternates/BASE_SIXTEEN_NINE/564.jpeg",
+          "publishedAt": "2026-12-12T19:30:00.000Z"
         },
         {
-          "title": "Three long-serving employees of Wexford supermarket are celebrated",
-          "link": "https://www.independent.ie/county/wexford/three-long-serving-employees-of-wexford-supermarket-are-celebrated/a/165958275.html",
-          "image": "https://prod-img.independent.ie/public/incoming/1pv3sn-9352542131535917-n.jpg/alternates/BASE_SIXTEEN_NINE/9352542131535917_n.jpg",
-          "publishedAt": "2026-12-12T06:40:00.000Z"
+          "title": "Teenage sensation Eva Forbes (16) guides Ballinderry to junior camogie title against Templeglantine",
+          "link": "https://www.independent.ie/sport/gaa/camogie/teenage-sensation-eva-forbes-16-guides-ballinderry-to-junior-camogie-title-against-templeglantine/a/166056416.html",
+          "image": "https://prod-img.independent.ie/public/incoming/diccei-vstempleglantine032.jpg/alternates/BASE_SIXTEEN_NINE/vsTempleglantine032.jpg",
+          "publishedAt": "2026-12-12T18:43:00.000Z"
         },
         {
-          "title": "Christmas shopping done differently at Eclectic Avenue’s Wexford winter fair",
-          "link": "https://www.independent.ie/county/wexford/christmas-shopping-done-differently-at-eclectic-avenues-wexford-winter-fair/a/165746624.html",
-          "image": "https://prod-img.independent.ie/public/incoming/o97760-file88p622h6mianuepsrvn/alternates/BASE_SIXTEEN_NINE/file88p622h6mianuepsrvn",
-          "publishedAt": "2026-12-12T06:40:00.000Z"
+          "title": "Laura Dempsey leads the way as Boardsmill storm to IFC crown in victory over Tuam Cortoon",
+          "link": "https://www.independent.ie/sport/gaa/ladies-football/laura-dempsey-leads-the-way-as-boardsmill-storm-to-ifc-crown-in-victory-over-tuam-cortoon/a/166056108.html",
+          "image": "https://prod-img.independent.ie/public/incoming/31ufr7-sports3646779.jpg/alternates/BASE_SIXTEEN_NINE/Sports3646779.jpg",
+          "publishedAt": "2026-12-12T18:29:00.000Z"
         },
         {
-          "title": "Wexford Credit Union celebrates World of Colour theme at packed local arts centre prize giving",
-          "link": "https://www.independent.ie/county/wexford/wexford-credit-union-celebrates-world-of-colour-theme-at-packed-local-arts-centre-prize-giving/a/165704539.html",
-          "image": "https://prod-img.independent.ie/public/incoming/bc2lhm-mg-20261130-wa0004.jpg/alternates/BASE_SIXTEEN_NINE/MG-20261130-WA0004.jpg",
-          "publishedAt": "2026-12-12T06:40:00.000Z"
+          "title": "‘I’m enjoying the journey we’re on’ — Keith Andrews’ Brentford break into Premier League top four after victory at Fulham",
+          "link": "https://www.independent.ie/sport/soccer/im-enjoying-the-journey-were-on-keith-andrews-brentford-break-into-premier-league-top-four-after-victory-at-fulham/a/166054115.html",
+          "image": "https://prod-img.independent.ie/public/incoming/jsoteb-0133f591-9ebf-.jpg/alternates/BASE_SIXTEEN_NINE/0133f591-9ebf-.jpg",
+          "publishedAt": "2026-12-12T18:01:00.000Z"
         },
         {
-          "title": "Wicklow writer shines spotlight on renowned Wexford political figure in debut book",
-          "link": "https://www.independent.ie/county/wexford/wicklow-writer-shines-spotlight-on-renowned-wexford-political-figure-in-debut-book/a/164177606.html",
-          "summary": "Descendant of the political figure was in attendance",
-          "image": "https://prod-img.independent.ie/public/incoming/o3rjew-cathaoirleach-of-wexford-county-council-lisa-mcdonald-pictured-with-brian-fennell-at-his-book-launch-in-gorey-library./alternates/BASE_SIXTEEN_NINE/Cathaoirleach%20of%20Wexford%20County%20Council%20Lisa%20McDonald%20pictured%20with%20Brian%20Fennell%20at%20his%20book%20launch%20in%20Gorey%20Library.",
-          "publishedAt": "2026-12-12T06:40:00.000Z"
+          "title": "CUH boss accepts Health Minister’s apology as HSE ramps up probe into data leak",
+          "link": "https://www.independent.ie/irish-news/politics/cuh-boss-accepts-health-ministers-apology-as-hse-ramps-up-probe-into-data-leak/a/166054191.html",
+          "image": "https://prod-img.independent.ie/public/irish-news/apdzfl-cork-university-hospital/alternates/BASE_SIXTEEN_NINE/Cork%20University%20Hospital",
+          "publishedAt": "2026-12-12T17:38:27.000Z"
         },
         {
-          "title": "‘It’s something to be embraced, our players are the lucky ones. They have something to go after’ - Ballymacelligott boss on All-Ireland ladies final",
-          "link": "https://www.independent.ie/county/kerry/its-something-to-be-embraced-our-players-are-the-lucky-ones.-they-have-something-to-go-after-ballymacelligott-boss-on-all-ireland-ladies-final/a/165696563.html",
-          "summary": "Kieran Savage and the Ballymacelligott ladies football team are hoping to emulate their men’s team achievement at the start of 2026 by winning an All-Ireland Junior Championship title",
-          "image": "https://prod-img.independent.ie/public/incoming/vfj9z8-ballymacelligott-captain/alternates/BASE_SIXTEEN_NINE/Ballymacelligott%20captain",
-          "publishedAt": "2026-12-12T06:30:00.000Z"
+          "title": "Jack Moylan’s dream season continues as brace powers Cardiff City to victory over Southampton",
+          "link": "https://www.independent.ie/sport/soccer/international-soccer/jack-moylans-dream-season-continues-as-brace-powers-cardiff-city-to-victory-over-southampton/a/166054446.html",
+          "image": "https://prod-img.independent.ie/public/incoming/hanku-868b50e7-7d4c-.jpg/alternates/BASE_SIXTEEN_NINE/868b50e7-7d4c-.jpg",
+          "publishedAt": "2026-12-12T17:30:00.000Z"
         }
       ]
     }
