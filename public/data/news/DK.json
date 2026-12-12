@@ -8,70 +8,60 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-11T07:25:00.003Z",
+      "fetchedAt": "2026-12-12T09:07:27.060Z",
       "items": [
+        {
+          "title": "USA godkender Novo-rivals vægttabspille",
+          "link": "https://www.dr.dk/nyheder/seneste/usa-godkender-novo-rivals-vaegttabspille",
+          "publishedAt": "2026-12-12T05:35:26.000Z"
+        },
+        {
+          "title": "Verdens ældste person er død",
+          "link": "https://www.dr.dk/nyheder/seneste/verdens-aeldste-nulevende-person-er-doed",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/3e4pywo1/20250822-135845-l_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-11T20:15:09.000Z"
+        },
+        {
+          "title": "Plaster på såret på vej til pendlere ramt af togbusser",
+          "link": "https://www.dr.dk/nyheder/seneste/plaster-paa-saaret-paa-vej-til-pendlere-ramt-af-togbusser",
+          "publishedAt": "2026-12-11T17:52:48.000Z"
+        },
+        {
+          "title": "Politikreds sætter jagten ind på pirattaxaer",
+          "link": "https://www.dr.dk/nyheder/seneste/politikreds-saetter-jagten-ind-paa-pirattaxaer",
+          "publishedAt": "2026-12-11T14:20:36.000Z"
+        },
+        {
+          "title": "Fire dræbt i eksplosion i Ukraines hovedstad Kyiv",
+          "link": "https://www.dr.dk/nyheder/seneste/fire-draebt-i-eksplosion-i-ukraines-hovedstad-kyiv",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/rtcnf0ov/20261211-121213-l_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-11T14:01:54.000Z"
+        },
+        {
+          "title": "Midtjysk lærer er fængslet for voldtægt af elev",
+          "link": "https://www.dr.dk/nyheder/seneste/midtjysk-laerer-er-faengslet-voldtaegt-af-elev",
+          "publishedAt": "2026-12-11T13:57:26.000Z"
+        },
+        {
+          "title": "Iran fortsætter med at lukke dele af samfundet ned",
+          "link": "https://www.dr.dk/nyheder/seneste/iran-fortsaetter-med-lukke-dele-af-samfundet-ned",
+          "publishedAt": "2026-12-11T13:35:02.000Z"
+        },
+        {
+          "title": "Kohberg tilbagekalder rugbrød",
+          "link": "https://www.dr.dk/nyheder/seneste/kohberg-tilbagekalder-rugbroed",
+          "publishedAt": "2026-12-11T12:05:59.000Z"
+        },
+        {
+          "title": "27-årig varetægtsfængslet i sag om trusler mod politi",
+          "link": "https://www.dr.dk/nyheder/seneste/27-aarig-anholdt-i-sag-om-trusler-mod-politi",
+          "publishedAt": "2026-12-11T11:39:25.000Z"
+        },
         {
           "title": "Skolebus kørte i grøften",
           "link": "https://www.dr.dk/nyheder/seneste/skolebus-koerte-i-groeften",
           "publishedAt": "2026-12-11T07:21:45.000Z",
           "titleEn": "A school bus drove into the ditch."
-        },
-        {
-          "title": "20 mænd sigtet for besiddelse af seksuelt materiale med mindreårige",
-          "link": "https://www.dr.dk/nyheder/seneste/20-maend-sigtet-besiddelse-af-seksuelt-materiale-med-mindreaarige",
-          "publishedAt": "2026-12-11T07:13:56.000Z",
-          "titleEn": "20 men charged with possession of child pornography"
-        },
-        {
-          "title": "Isglatte veje flere steder i morgentrafikken",
-          "link": "https://www.dr.dk/nyheder/seneste/isglatte-veje-flere-steder-i-morgentrafikken",
-          "publishedAt": "2026-12-11T06:03:03.000Z",
-          "titleEn": "Smooth roads in several areas of morning traffic"
-        },
-        {
-          "title": "GTA kåret som årets bedste computerspil - lige foran en dansk udfordrer",
-          "link": "https://www.dr.dk/nyheder/seneste/gta-kaaret-som-aarets-bedste-computerspil-lige-foran-en-dansk-udfordrer",
-          "publishedAt": "2026-12-11T05:16:40.000Z",
-          "titleEn": "GTA voted best computer game of the year - right in front of a Danish challenger"
-        },
-        {
-          "title": "Risiko for droner fik Finland til at begrænse fly- og skibstrafikken",
-          "link": "https://www.dr.dk/nyheder/seneste/finland-indfoerer-midlertidige-restriktioner-fly-og-skibstrafik",
-          "publishedAt": "2026-12-11T02:12:34.000Z",
-          "titleEn": "Risk of drones led Finland to restrict air and ship traffic"
-        },
-        {
-          "title": "'American Pie'-musikeren Don McLean er død",
-          "link": "https://www.dr.dk/nyheder/seneste/american-pie-musikeren-don-mclean-er-doed",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/4gdab0yw/20261210-231347-l.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-10T22:25:22.000Z",
-          "titleEn": "American Pie musician Don McLean is dead."
-        },
-        {
-          "title": "Berlingskes ejer køber sig ind i grønlandsk medie",
-          "link": "https://www.dr.dk/nyheder/seneste/berlingskes-ejer-koeber-sig-ind-i-groenlandsk-medie",
-          "publishedAt": "2026-12-10T20:43:19.000Z",
-          "titleEn": "Berlingskes owner buying into Greenlandic media"
-        },
-        {
-          "title": "Von der Leyen planlægger at stoppe i 2029 - vil bruge mere tid med børnene",
-          "link": "https://www.dr.dk/nyheder/seneste/von-der-leyen-planlaegger-stoppe-i-2029-vil-bruge-mere-tid-med-boernene",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/jk3d0are/20261209-092051-4.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-10T19:31:51.000Z",
-          "titleEn": "Von der Leyen plans to stop by 2029 - will spend more time with the children"
-        },
-        {
-          "title": "Magasin kårer Anthropic-direktør som årets person",
-          "link": "https://www.dr.dk/nyheder/seneste/magasin-kaarer-anthropic-direktoer-som-aarets-person",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/rtdfctpn/amodei00_00_00_00still001_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-10T14:12:44.000Z",
-          "titleEn": "Anthropic Magazine named the Director of the Year."
-        },
-        {
-          "title": "Mand får syv års fængsel for drabsforsøg mod ekskone",
-          "link": "https://www.dr.dk/nyheder/seneste/mand-faar-syv-aars-faengsel-drabsforsoeg-mod-ekskone",
-          "publishedAt": "2026-12-10T13:59:13.000Z",
-          "titleEn": "Man gets seven years for attempted murder of ex-wife"
         }
       ]
     },
@@ -82,96 +72,76 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-11T07:25:00.445Z",
+      "fetchedAt": "2026-12-12T09:07:27.612Z",
       "items": [
         {
-          "title": "Politikere er ikke færdig med 'Alle elsker Rasmus'",
-          "link": "https://politiken.dk/kultur/medier/art11094927/Politikere-er-ikke-f%C3%A6rdig-med-Alle-elsker-Rasmus",
-          "summary": "To partier vil have ny undersøgelse af TV 2. SF vil bruge forhandlinger til at stramme TV 2’s etiske rammer.",
-          "image": "https://politiken.dk/incoming/img11094939.p69u3b/ORIGINALS/original_960/Regeringen%20holder%20pressem%C3%B8de%20om%20scenekunstreform",
-          "publishedAt": "2026-12-11T07:09:23.000Z",
-          "titleEn": "Politicians aren't done with \"Everybody Loves Rasmus\"",
-          "summaryEn": "Two parties want a new investigation into TV 2. SF will use negotiations to tighten the ethical framework of TV2."
+          "title": "Drama med hundredvis af sårede i Serbien: Sprængstoffabrik ramt af kæmpe eksplosion - frygt for at det kan blive endnu værre",
+          "link": "https://politiken.dk/internationalt/art11096431/Drama-med-hundredvis-af-s%C3%A5rede-i-Serbien-Spr%C3%A6ngstoffabrik-ramt-af-k%C3%A6mpe-eksplosion-frygt-for-at-det-kan-blive-endnu-v%C3%A6rre",
+          "summary": "700 personer meldes tilskadekomne efter en eksplosion nær den serbiske hovedstad, Beograd, ifølge AFP.",
+          "image": "https://politiken.dk/internationalt/img11096450.yhya70/ORIGINALS/original_960/Video%20Serbien",
+          "publishedAt": "2026-12-12T07:21:13.000Z"
         },
         {
-          "title": "AfD fik iskold velkomst i Tysklands fineste kreds",
-          "link": "https://politiken.dk/internationalt/art11094606/AfD-fik-iskold-velkomst-i-Tysklands-fineste-kreds",
-          "summary": "Der blev taget både folkeskole-metoder og politiske forslag i brug mod Ulrich Siegmund, da AfD’s første ministerpræsident nogensinde torsdag mødte sine kollegaer i Berlin.",
-          "image": "https://politiken.dk/incoming/img11094740.jfezeq/ORIGINALS/original_960/Conference%20of%20the%20Heads%20of%20Government%20of%20the%20Federal%20States%20at%20the%20Bundesrat%20in%20Berlin",
-          "publishedAt": "2026-12-11T06:26:43.000Z",
-          "titleEn": "AfD received an icy welcome in Germany's finest circle.",
-          "summaryEn": "Both public school methods and political proposals were taken against Ulrich Siegmund when the first ever Prime Minister of the AfD met his colleagues in Berlin on Thursday."
+          "title": "»I dag ville jeg hellere have holdt fast i at filme det, jeg stod for«",
+          "link": "https://politiken.dk/kultur/medier/art11094166/%C2%BBI-dag-ville-jeg-hellere-have-holdt-fast-i-at-filme-det-jeg-stod-for%C2%AB",
+          "summary": "De sagde ja til at lade sig følge af et kamera fra DR3. Men det havde store konsekvenser for de unge medvirkende, fortæller de i dag.",
+          "image": "https://politiken.dk/incoming/img11096023.kv5clv/ORIGINALS/original_960/Enquette",
+          "publishedAt": "2026-12-12T07:00:16.000Z"
         },
         {
-          "title": "Ny analyse viser, hvem der vælger at køre billigt afdragsfrit",
-          "link": "https://politiken.dk/danmark/art11090679/Ny-analyse-viser-hvem-der-v%C3%A6lger-at-k%C3%B8re-billigt-afdragsfrit",
-          "summary": "Selv om økonomien er solid og robust, skruer en særlig gruppe boligejere i stor stil ned for afdragene på deres lån. Vi spørger Finans Danmarks underdirektør, om det er forsvarligt.",
-          "image": "https://politiken.dk/incoming/img11091849.43m71f/ORIGINALS/original_960/WEB%20Pensionistformuer",
-          "publishedAt": "2026-12-11T06:23:43.000Z",
-          "titleEn": "New analysis shows who chooses to drive cheaply with no deductions",
-          "summaryEn": "Although the economy is robust and robust, a particular group of homeowners are greatly reducing their loan installments. We're going to ask the Deputy Director of Finance Denmark if it's fair."
+          "title": "»Efterfølgende har jeg tænkt, at de tre måneder, vi filmede til DR, føltes som at være med i en pornoproduktion«",
+          "link": "https://politiken.dk/kultur/medier/art11083159/%C2%BBEfterf%C3%B8lgende-har-jeg-t%C3%A6nkt-at-de-tre-m%C3%A5neder-vi-filmede-til-DR-f%C3%B8ltes-som-at-v%C3%A6re-med-i-en-pornoproduktion%C2%AB",
+          "summary": "To unge kvinder, der medvirkede i DR-dokumentaren ’Våde veninder’, fortæller nu, hvordan tv-holdet overskred deres grænser undervejs og fik dem til at føle, at de var med i en pornoproduktion. »Sådan er virkeligheden«,…",
+          "image": "https://politiken.dk/incoming/img11095804.ej4oqu/ORIGINALS/original_960/Udvidet-top",
+          "publishedAt": "2026-12-12T07:00:09.000Z"
         },
         {
-          "title": "Lena Dunham skal trække sit publikum med ind i bogverdenen: »Hun sagde, at hun havde ventet hele sit liv på at få det her job«",
-          "link": "https://politiken.dk/kultur/boger/art11092012/Lena-Dunham-skal-tr%C3%A6kke-sit-publikum-med-ind-i-bogverdenen-%C2%BBHun-sagde-at-hun-havde-ventet-hele-sit-liv-p%C3%A5-at-f%C3%A5-det-her-job%C2%AB",
-          "summary": "Bookerprisen har sammensat den jury, der skal vælge næste års vinder af den store bogpris. Og igen er en popberømthed inviteret med.",
-          "image": "https://politiken.dk/incoming/img11092020.cgppj2/ORIGINALS/original_960/US-ENTERTAINMENT-FASHION-CELEBRITY-MUSEUM-METGALA",
-          "publishedAt": "2026-12-11T06:00:38.000Z",
-          "titleEn": "Lena Dunham is drawing her audience into the world of books.",
-          "summaryEn": "The Booker Prize has created a jury to select next year's winner of the Grand Book Prize. And again, a pop star is invited."
+          "title": "Her er fem forhold i din privatøkonomi, der er værd at tjekke inden nytår",
+          "link": "https://politiken.dk/danmark/art11091011/Her-er-fem-forhold-i-din-privat%C3%B8konomi-der-er-v%C3%A6rd-at-tjekke-inden-nyt%C3%A5r",
+          "summary": "Der kan være store penge at tjene eller spare på at se privatøkonomien igennem inden årsskiftet. Vidste du for eksempel, at en børneopsparing giver skattefrie afkast?",
+          "image": "https://politiken.dk/incoming/img11092444.3yv9l/ORIGINALS/original_960/WEB%20%C3%98konomitjek",
+          "publishedAt": "2026-12-12T05:55:07.000Z"
         },
         {
-          "title": "Togbusser på strategiske steder skal holde hånden under juletrafikken",
-          "link": "https://politiken.dk/danmark/art11094893/Togbusser-p%C3%A5-strategiske-steder-skal-holde-h%C3%A5nden-under-juletrafikken",
-          "summary": "Regeringen afsætter 20 millioner kroner til et nødberedskab af busser, hvis togtrafikken går ned i julen.",
-          "image": "https://politiken.dk/incoming/img11094911.zfw64c/ORIGINALS/original_960/Myldretid%20i%20togbusser-til%20nettet%20og%20Indland",
-          "publishedAt": "2026-12-11T05:44:42.000Z",
-          "titleEn": "Train buses in strategic locations must keep their hands together during Christmas traffic",
-          "summaryEn": "The government is allocating 20 million kroner to emergency buses if train traffic goes down at Christmas."
+          "title": "Som fluen på væggen bed jeg mærke i det, de ikke talte om, da Hummelgaard var i Rudkøbing",
+          "link": "https://politiken.dk/danmark/politik/art11090630/Som-fluen-p%C3%A5-v%C3%A6ggen-bed-jeg-m%C3%A6rke-i-det-de-ikke-talte-om-da-Hummelgaard-var-i-Rudk%C3%B8bing",
+          "summary": "Peter Hummelgaard er klar til give provinsen det tilbage, som har ændret København fra fallent til metropol. Det kan tænde et farligt håb i provinsen.",
+          "image": "https://politiken.dk/incoming/img11096295.bpuxog/ORIGINALS/original_960/Peter%20Hummelgaard",
+          "publishedAt": "2026-12-12T05:54:45.000Z"
         },
         {
-          "title": "DMI varsler op til syv centimeter sne, hvor der falder mest",
-          "link": "https://politiken.dk/danmark/art11094894/DMI-varsler-op-til-syv-centimeter-sne-hvor-der-falder-mest",
-          "summary": "Der kan søndag falde op til syv centimeter sne, lyder DMI’s prognose. Fredag og lørdag byder på sol og frost.",
-          "image": "https://politiken.dk/incoming/img11094896.t6te7p/ORIGINALS/original_960/Snevejr",
-          "publishedAt": "2026-12-11T05:40:18.000Z",
-          "titleEn": "DMI warns of up to seven centimeters of snow falling the most",
-          "summaryEn": "The DMI predicts that up to seven centimeters of snow will fall on Sunday. Friday and Saturday offer sun and frost."
+          "title": "Åh, hvilket forelsket klimaks, der får den mobilløse sal til at synge lunger og hjerter ud af halsen",
+          "link": "https://politiken.dk/kultur/musik/koncertanmeldelser/art10958938/%C3%85h-hvilket-forelsket-klimaks-der-f%C3%A5r-den-mobill%C3%B8se-sal-til-at-synge-lunger-og-hjerter-ud-af-halsen",
+          "summary": "I Royal Arena blev vi kidnappet fra den teknologi, der plejer at konkurrere med alle de begivenheder, vi deltager i. Det blev en sjældent smuk koncert, hvor der var plads til både euforien og sorgen.",
+          "image": "https://politiken.dk/incoming/img11092187.ksz4cx/ORIGINALS/original_960/Boygenius%20i%20K",
+          "publishedAt": "2026-12-12T05:31:00.000Z"
         },
         {
-          "title": "Analyse: Trods Trumps pæne ord om Eisenkot gemmer der sig en ny virkelighed",
-          "link": "https://politiken.dk/internationalt/art11094216/Analyse-Trods-Trumps-p%C3%A6ne-ord-om-Eisenkot-gemmer-der-sig-en-ny-virkelighed",
-          "summary": "Gadi Eisenkot er Israels nye leder. En hans vigtigste opgaver bliver at forbedre forholdet til landets bedste ven USA",
-          "image": "https://politiken.dk/incoming/img11094684.74g8z1/ORIGINALS/original_960/ISRAEL-POLITICS",
-          "publishedAt": "2026-12-11T05:23:13.000Z",
-          "titleEn": "Analysis: Despite Trump's nice words about Eisenkot, there is a new reality",
-          "summaryEn": "Gadi Eisenkot is the new leader of Israel. One of his most important tasks will be to improve relations with our country's best friend, the United States."
+          "title": "Senatet vedtager lov om finansiering af USA's statsapparat",
+          "link": "https://politiken.dk/internationalt/int_usa/art11096408/Senatet-vedtager-lov-om-finansiering-af-USAs-statsapparat",
+          "summary": "USA lader til at undgå en nedlukning af statsapparatet efter senatsafstemning. Underskrift fra Trump mangler.",
+          "publishedAt": "2026-12-12T05:20:09.000Z"
         },
         {
-          "title": "Jensen Huang dumpede også sin tredje eksamen",
-          "link": "https://politiken.dk/internationalt/art11094877/Jensen-Huang-dumpede-ogs%C3%A5-sin-tredje-eksamen",
-          "summary": "Nvidias direktør vidnede sent torsdag foran efterretningsudvalg. Det var rystede politikere, der kom ud og fortalte om høringen.",
-          "image": "https://politiken.dk/incoming/img11094881.5wuexo/ORIGINALS/original_960/US-JENSEN-HUANG-TESTIFIES-BEFORE-HOUSE-INTELLIGENCE-CMTE-IN-CLOS",
-          "publishedAt": "2026-12-11T05:14:07.000Z",
-          "titleEn": "Jensen Huang also dropped her third exam.",
-          "summaryEn": "Nvidia's director testified late Thursday before an intelligence committee. It was shaken politicians who came out and told us about the hearing."
+          "title": "Novo-rival får godkendt vægttabspille til behandling af diabetes",
+          "link": "https://politiken.dk/danmark/sundhed/art11096413/Novo-rival-f%C3%A5r-godkendt-v%C3%A6gttabspille-til-behandling-af-diabetes",
+          "summary": "Amerikanske Eli Lilly har fredag fået godkendt sin vægttabspille Foundayo til behandling af diabetes.",
+          "image": "https://politiken.dk/incoming/img11096415.70gt4o/ORIGINALS/original_960/ELI%20LILLY-FDA-DIABETES",
+          "publishedAt": "2026-12-12T05:19:42.000Z"
         },
         {
-          "title": "Medie: Kendte og kongeliges pasoplysninger lækket",
-          "link": "https://politiken.dk/internationalt/art11094805/Medie-Kendte-og-kongeliges-pasoplysninger-l%C3%A6kket",
-          "summary": "Ifølge det amerikanske medie Wired florerer der pasoplysninger om blandt andre statsledere og forretningsfolk.",
-          "publishedAt": "2026-12-10T22:16:25.000Z",
-          "titleEn": "Media: Celebrity and royal passports leaked",
-          "summaryEn": "According to the U.S. news outlet Wired, passport information flourishes among other heads of state and businessmen."
+          "title": "Gotye sagsøger Doechii for brug af sample",
+          "link": "https://politiken.dk/kultur/musik/art11096389/Gotye-sags%C3%B8ger-Doechii-for-brug-af-sample",
+          "summary": "Mand bag ’Somebody That I Used to Know’ hævder ikke at have fået en eneste dollar for sangers brug af sample.",
+          "image": "https://politiken.dk/incoming/img11096390.qzfrtg/ORIGINALS/original_960/US-MUSIC-GRAMMY%20AWARDS-TROPHY",
+          "publishedAt": "2026-12-11T22:27:17.000Z"
         },
         {
-          "title": "FCN udnyttede alle muligheder og vandt sikkert i Split",
-          "link": "https://politiken.dk/sport/fodbold/art11094823/FCN-udnyttede-alle-muligheder-og-vandt-sikkert-i-Split",
-          "summary": "Både FC Nordsjælland, AGF og FC København er sikre på at gå videre i Conference League.",
-          "image": "https://politiken.dk/incoming/img11094815.g0xfcu/ORIGINALS/original_960/UEFA%20Conference%20League-Hajduk%20Split%20vs%20Nordsjaelland",
-          "publishedAt": "2026-12-10T22:10:13.000Z",
-          "titleEn": "FCN seized every opportunity and secured victory in Split.",
-          "summaryEn": "Both FC North Zealand, AGF and FC Copenhagen are sure to progress to the Conference League."
+          "title": "Dansk fodbold kan sætte rekord efter sjælden jubelaften",
+          "link": "https://politiken.dk/sport/art11096151/Dansk-fodbold-kan-s%C3%A6tte-rekord-efter-sj%C3%A6lden-jubelaften",
+          "summary": "Tre danske klubber er sikret avancement i Conference League, og FC Midtjylland har en god chance for at sikre, at fire danske klubber for første gang skal spille efter nytår.",
+          "image": "https://politiken.dk/incoming/img11096161.h6z339/ORIGINALS/original_960/Conference%20League%20AGF-FC%20Twente",
+          "publishedAt": "2026-12-11T21:12:17.000Z"
         }
       ]
     },
@@ -182,96 +152,77 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-11T07:25:00.079Z",
+      "fetchedAt": "2026-12-12T09:07:27.884Z",
       "items": [
         {
-          "title": "Presset mod ytringsfriheden kommer fra den politiske midte",
-          "link": "https://www.berlingske.dk/kommentatorer/presset-mod-ytringsfriheden-kommer-fra-den-politiske-midte?referrer=RSS",
-          "summary": "Den kommende medieombudsmand er sammen med koranloven og andre nye begrænsninger af danskernes ytringsfrihed tilsammen de mest voldsomme indgreb i denne siden den tyske besættelse af landet. Det er påfaldende nok den…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169378739.webp?t[strip]=true&t[quality]=70&accessToken=31cdede3b9a62c66a4052e0f9ab67c55e66a98862b98746fa7616f78fd944aaa",
-          "publishedAt": "2026-12-11T07:19:59.000Z",
-          "titleEn": "Pressure against freedom of expression comes from the political centre",
-          "summaryEn": "The incoming media Ombudsman, together with the Koran Act and other new restrictions on Danish freedom of expression, are the most violent interventions since the German occupation of the country. It's striking enough that..."
+          "title": "Skal den muslimske verden diktere den danske stats tilgang til undervisning i Muhammed-krisen?",
+          "link": "https://www.berlingske.dk/kommentatorer/skal-den-muslimske-verden-diktere-den-danske-stats-tilgang-til-undervisning-i-muhammed-krisen?referrer=RSS",
+          "summary": "Undervisning i Muhammed-krisen er igen kommet på Folketingets dagsorden. Ifølge Eva Gregersen handler debatten ligesom koranloven om noget eksistentielt: Hvor meget er vi villige til at ofre for at forsvare vores…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169288802.webp?t[strip]=true&t[quality]=70&accessToken=3a0c70c8a59bdbe61a3c0705c07523c10cf9824dcf80a833281e5f04f0d8457d",
+          "publishedAt": "2026-12-12T08:48:41.000Z"
         },
         {
-          "title": "Russiske angreb har dræbt seks i Ukraine og ramt bro i Kyiv",
-          "link": "https://www.berlingske.dk/internationalt/russiske-angreb-har-draebt-seks-i-ukraine-og-ramt-bro-i-kyiv?referrer=RSS",
-          "summary": "Rusland har angrebet nær Kyiv og i byen Dnipro og regionen Sumy. Seks personer har mistet livet.",
-          "publishedAt": "2026-12-11T07:15:43.000Z",
-          "titleEn": "Russian attacks have killed six in Ukraine and hit a bridge in Kyiv",
-          "summaryEn": "Russia has attacked near Kyiv and in the city of Dnipro and the Sumy region. Six people have lost their lives."
+          "title": "Mindst 700 meldes såret efter kraftig eksplosion i Serbien",
+          "link": "https://www.berlingske.dk/internationalt/mindst-700-meldes-saaret-efter-kraftig-eksplosion-i-serbien?referrer=RSS",
+          "summary": "700 personer er sårede i en eksplosion i serbiske Baric. Der er et ukendt antal døde iblandt, skriver Reuters.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169578420.webp?t[strip]=true&t[quality]=70&accessToken=b1353cb8005c0d6ac23e8eaca6d8cff9f046b29ac8c38cfbd64c98803aa72e7e",
+          "publishedAt": "2026-12-12T08:44:49.000Z"
         },
         {
-          "title": "AGF-avancement giver appetit på mere europæisk fodbold",
-          "link": "https://www.berlingske.dk/sport/agf-avancement-giver-appetit-paa-mere-europaeisk-fodbold?referrer=RSS",
-          "summary": "AGF besejrede FC Twente, da Frederik Emmery scorede på et drømmehug, og er dermed videre i Conference League.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169465046.webp?t[strip]=true&t[quality]=70&accessToken=ca1bcf03b3ed65fc4f46f2e91548917e2c91f629a8d3c2492a4fe1f472340f81",
-          "publishedAt": "2026-12-11T07:08:43.000Z",
-          "titleEn": "AGF advancement gives an appetite for more European football",
-          "summaryEn": "AGF defeated FC Twente when Frederik Emmery scored on a dream goal, thus advancing to the Conference League."
+          "title": "Én særlig aften ændrede alt for 14-årige Trine Dyrholm – 40 år senere vender hun nu tilbage til der, hvor det hele startede",
+          "link": "https://www.berlingske.dk/kultur/en-saerlig-aften-aendrede-alt-for-14-aarige-trine-dyrholm--40-aar-senere-vender-hun-nu-tilbage-til-der-hvor-det-hele-startede?referrer=RSS",
+          "summary": "Hun blev nationaleje, da hun dansede i måneskin. Nu vender Trine Dyrholm til musikken med en turné. For selvom hun egentlig har en modvilje mod at beskæftige sig med noget, hun har prøvet før, har noget alligevel fået…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169377885.webp?t[strip]=true&t[quality]=70&accessToken=dc1d9f88004f5441dfa810cb7bef9a5bdd9c9844defeb69c5d9bd40c8ce029a0",
+          "publishedAt": "2026-12-12T08:44:35.000Z"
         },
         {
-          "title": "SF tager TV 2-sag ind i medieforhandlinger: Vil have strammere rammer",
-          "link": "https://www.berlingske.dk/politik/sf-tager-tv-2-sag-ind-i-medieforhandlinger-vil-have-strammere-rammer?referrer=RSS",
-          "summary": "To partier vil have ny undersøgelse af TV 2. SF vil bruge forhandlinger til at stramme TV 2's etiske rammer.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169464594.webp?t[strip]=true&t[quality]=70&accessToken=7df73633bed97f3fa00ce476f0a1861ddf8fbf7eac1515c5b5da8b6ecefa823d",
-          "publishedAt": "2026-12-11T06:59:47.000Z",
-          "titleEn": "SF is taking TV2 into media negotiations: wants tighter frameworks",
-          "summaryEn": "Two parties want a new investigation into TV 2. SF will use negotiations to tighten TV 2's ethical framework."
+          "title": "Brian Mikkelsen og Claus Jensen kan ikke rejse to millioner kroner. Hvor er det sølle",
+          "link": "https://www.berlingske.dk/kommentar/brian-mikkelsen-og-claus-jensen-kan-ikke-rejse-to-millioner-kroner-hvor-er-det-soelle?referrer=RSS",
+          "summary": "Dansk Metals formand, Claus Jensen, kunne have sparet skatteyderne for regningen til at støtte en forening, de færreste har hørt om. Hans 105.000 medlemmer skulle blot have givet 20 kroner hver.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169548632.webp?t[strip]=true&t[quality]=70&accessToken=58f5ebdc083f1e3fd26f1897cd11e28717f44706eb0a178fbadcaf51062cc440",
+          "publishedAt": "2026-12-12T08:29:25.000Z"
         },
         {
-          "title": "Kraftig brand ødelægger store dele af multiarena i Trondheim",
-          "link": "https://www.berlingske.dk/internationalt/kraftig-brand-oedelaegger-store-dele-af-multiarena-i-trondheim?referrer=RSS",
-          "summary": "Fredag morgen er en brand i en multiarena i Trondheim fortsat ikke under kontrol. Brandårsagen er ukendt.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169462713.webp?t[strip]=true&t[quality]=70&accessToken=c172fc83d4a493e774e62f32eb653a49860994aa85e9def13cc3ccad36bdb7e7",
-          "publishedAt": "2026-12-11T06:56:45.000Z",
-          "titleEn": "Heavy fire destroys large parts of the multi-arena in Trondheim",
-          "summaryEn": "On Friday morning, a fire at a multi-purpose arena in Trondheim remains out of control. The cause of the fire is unknown."
+          "title": "EU godkender to indiske værfter til skibsophugning",
+          "link": "https://www.berlingske.dk/business/eu-godkender-to-indiske-vaerfter-til-skibsophugning?referrer=RSS",
+          "summary": "De to værfter ligger i Alang, hvor skibsophugning tidligere har været kritiseret for farlige arbejdsforhold.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169578428.webp?t[strip]=true&t[quality]=70&accessToken=43a73797902022365e41df76c856247dc93503eb180858e9842067a077211f07",
+          "publishedAt": "2026-12-12T08:11:47.000Z"
         },
         {
-          "title": "Aviser: Wallbridge-sag sår tvivl om TV 2's troværdighed",
-          "link": "https://www.berlingske.dk/danmark/aviser-wallbridge-sag-saar-tvivl-om-tv-2s-trovaerdighed?referrer=RSS",
-          "summary": "Der er brug for at gøre op med en \"syg kultur\" på TV 2, skriver lederskribent efter større mediesag.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169463659.webp?t[strip]=true&t[quality]=70&accessToken=2da4ae84fb188d1c314eebc2d02d2a3e8c878f01076ef5b4d2581dad75161ff8",
-          "publishedAt": "2026-12-11T06:28:46.000Z",
-          "titleEn": "Newspapers: Wallbridge case raises doubts about the credibility of TV 2",
-          "summaryEn": "We need to end a \"sick culture\" on TV 2, writes the head writer after a major media scandal."
+          "title": "Fury erkender: Jeg tabte til en bedre bokser",
+          "link": "https://www.berlingske.dk/sport/fury-erkender-jeg-tabte-til-en-bedre-bokser?referrer=RSS",
+          "summary": "Anthony Joshua fik neutraliseret Tyson Furys rækkevidde og vandt fortjent, lyder det fra taberen.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169578372.webp?t[strip]=true&t[quality]=70&accessToken=8b964499105d832a1e6225f2e53c878ed85375461507f139099cb19b40df90c7",
+          "publishedAt": "2026-12-12T07:42:43.000Z"
         },
         {
-          "title": "Business-overblik: Kåre Schultz gør comeback i Novo",
-          "link": "https://www.berlingske.dk/business/business-overblik-kaare-schultz-goer-comeback-i-novo?referrer=RSS",
-          "summary": "Vi læser erhvervsnyhederne og tjekker aktiekurserne fra morgenstunden. Her er hele dit Business-overblik.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169463398.webp?t[strip]=true&t[quality]=70&accessToken=73778805e4d71b5ba9156834aafab2fdb4a3ca8b19050558eed1ddf5c3aa0585",
-          "publishedAt": "2026-12-11T06:17:23.000Z",
-          "titleEn": "Business overview: Kåre Schultz is making a comeback in Novo",
-          "summaryEn": "We're reading the business news and checking stock prices from dawn. Here's your entire business overview."
+          "title": "Deres børn er »godt billedmateriale« – nu trækker myndighed en skarp grænse for danske influencere",
+          "link": "https://www.berlingske.dk/samfund/deres-boern-er-godt-billedmateriale--nu-traekker-myndighed-en-skarp-graense-for-danske-influencere?referrer=RSS",
+          "summary": "Influencere kan krænke deres egne børns rettigheder, når de deler billeder af dem på de sociale medier. Nu vil Datatilsynet sætte en stopper for et voksende samfundsproblem.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169482195.webp?t[strip]=true&t[quality]=70&accessToken=6b168a2b5c9f1482099dd9da950c40e015cba06292098188dc22db4062617b96",
+          "publishedAt": "2026-12-12T07:29:58.000Z"
         },
         {
-          "title": "Sådan har du aldrig set kosmos før: Nyt rumteleskop åbenbarer svimlende verdener",
-          "link": "https://www.berlingske.dk/videnskab/saadan-har-du-aldrig-set-kosmos-foer-nyt-rumteleskop-aabenbarer-svimlende-verdener?referrer=RSS",
-          "summary": "NASA har fået et nyt og imponerende øje i rummet. Nyligt frigivne billeder fra Nancy Grace Roman rumteleskopet åbenbarer fjerne verdener af svimlende skønhed.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169311819.webp?t[strip]=true&t[quality]=70&accessToken=41cd034cb11fc3c5f61244e1dc32fe9483ea625de4e3dca6571ee523aa5a4d25",
-          "publishedAt": "2026-12-11T06:10:14.000Z",
-          "titleEn": "You've never seen the cosmos like this before: New space telescope reveals dazzling worlds",
-          "summaryEn": "NASA's got a new and impressive eye on space. Recently released images from the Nancy Grace Roman Space Telescope reveal distant worlds of dazzling beauty."
+          "title": "Beograd ramt af stor eksplosion",
+          "link": "https://www.berlingske.dk/internationalt/beograd-ramt-af-stor-eksplosion?referrer=RSS",
+          "summary": "En stor eksplosion har ramt et område nær den serbiske hovedstad, Beograd, hvor der blandt andet ligger en sprængstoffabrik i området. Følg med her.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169578201.webp?t[strip]=true&t[quality]=70&accessToken=013777629ca14ded3cf95323d09b93b60d9de63966cc7b5543bc8bc0254ee3fa",
+          "publishedAt": "2026-12-12T07:22:20.000Z"
         },
         {
-          "title": "75 busser holder klar som nødberedskab for togtrafikken i julen",
-          "link": "https://www.berlingske.dk/politik/75-busser-holder-klar-som-noedberedskab-for-togtrafikken-i-julen?referrer=RSS",
-          "summary": "Regeringen afsætter 20 millioner kroner til et nødberedskab af busser, hvis togtrafikken går ned i julen.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169463387.webp?t[strip]=true&t[quality]=70&accessToken=f49ff2892bfff4b173a636abd9103d0c287215a50e853bb395c217d9a65816da",
-          "publishedAt": "2026-12-11T06:09:48.000Z",
-          "titleEn": "75 buses stand by for emergency train traffic at Christmas",
-          "summaryEn": "The government is allocating 20 million kroner to emergency buses if train traffic goes down at Christmas."
+          "title": "Seneste nyt om USA og amerikansk politik – følg med her",
+          "link": "https://www.berlingske.dk/internationalt/seneste-nyt-om-usa-og-amerikansk-politik--foelg-med-her-32?referrer=RSS",
+          "summary": "Her får du seneste nyt om amerikansk politik og præsident Donald Trump.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169578192.webp?t[strip]=true&t[quality]=70&accessToken=8567e895bbc2eb7a9575a0c0964790907da07c0aa665742a507e070bcd2b1ec7",
+          "publishedAt": "2026-12-12T07:10:01.000Z"
         },
         {
-          "title": "Danmark får sat navne på VM-modstandere: Svært at få en nem gruppe",
-          "link": "https://www.berlingske.dk/sport/danmark-faar-sat-navne-paa-vm-modstandere-svaert-at-faa-en-nem-gruppe?referrer=RSS",
-          "summary": "Jakob Michelsen håber på en nem gruppe, men voksende jævnbyrdighed i kvindefodbold gør det svært.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169463274.webp?t[strip]=true&t[quality]=70&accessToken=3ff454aac6350fb8a74511d0c2fe24899742e99e3aedbcda3374ebf5d5162cc7",
-          "publishedAt": "2026-12-11T06:00:43.000Z",
-          "titleEn": "Denmark to be named as World Cup opponents: difficult to find an easy group",
-          "summaryEn": "Jakob Michelsen hopes for an easy group, but the growing level playing field in women's football makes it difficult."
+          "title": "Krig i Europa – følg udviklingen her",
+          "link": "https://www.berlingske.dk/internationalt/krig-i-europa--foelg-udviklingen-her-84?referrer=RSS",
+          "summary": "Der er indgået en midlertidig våbenhvile mellem Rusland og Ukraine over nytår og den russisk- ortodokse jul. Ruslands præsident, Vladimir Putin, er rklar til at møde de europæiske repræsentanter, der på vegne af Europa…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169578081.webp?t[strip]=true&t[quality]=70&accessToken=c32308286da851f355f6c2b3ecc0bf82ade8749a298ab5557c3eb265cfc6fd2e",
+          "publishedAt": "2026-12-12T07:06:07.000Z"
         }
       ]
     }

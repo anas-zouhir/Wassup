@@ -3,201 +3,82 @@
   "outlets": [
     {
       "outlet": {
-        "id": "sana",
-        "name": "SANA (سانا)",
-        "homepage": "https://sana.sy",
-        "lang": "ar"
-      },
-      "fetchedAt": "2026-12-09T18:53:02.543Z",
-      "items": [
-        {
-          "title": "“حارس المسرح” عرض في جامعة الفرات بالرقة يواكب التحرير بالفن",
-          "link": "https://sana.sy/governorates/alrakkah/2660503/",
-          "summary": "على خشبة المسرح، حيث تتقاطع الأحلام مع الخيبات، وتظل الفكرة أكثر خلوداً من الشهرة، احتضن مدرج الشهيد علي البابنسي في جامعة الفرات– فرع الرقة، عرض “حارس المسرح”، وذلك ضمن احتفالات الجامعة بعيد التحرير، في عملٍ يستحضر وجع…",
-          "image": "https://cdn.sananews.sy/2026/12/IMG_2047-scaled.jpg",
-          "publishedAt": "2026-12-09T18:49:42.000Z",
-          "titleEn": "A performance at the University of the Euphrates in Raqqa accompanies the art of liberation.",
-          "summaryEn": "On the stage, where dreams intersect with disappointments, and the idea remains more immortal than fame, Martyr Ali Babinsa's cadet at the University of the Euphrates, the branch of Raqqa, embraced the performance of the 'Guardian of the Theatre', as part of the university's Eid al-Fitr celebrations, in a work that evokes pain..."
-        },
-        {
-          "title": "تحالف دعم الشرعية: تدمير منصة صواريخ باليستية لميليشيا الحوثي في صعدة",
-          "link": "https://sana.sy/international/2660504/",
-          "summary": "أعلن تحالف دعم الشرعية في اليمن، مساء اليوم الأربعاء، تدمير منصة لإطلاق الصواريخ الباليستية في محافظة صعدة شمال اليمن.",
-          "image": "https://cdn.sananews.sy/2026/12/photo_2026-11-08_09-08-01-860x484-1.jpg",
-          "publishedAt": "2026-12-09T18:47:23.000Z",
-          "titleEn": "Coalition for Legitimate Support: Destruction of the Houthi militia ballistic missile platform in Saada",
-          "summaryEn": "The Coalition for Legitimacy in Yemen, on Wednesday evening, announced the destruction of a ballistic missile launching platform in the northern Yemeni province of Saada."
-        },
-        {
-          "title": "تعليق الدوام في مدارس حمص غداً الخميس جراء الأحوال الجوية السائدة",
-          "link": "https://sana.sy/governorates/homs/2660494/",
-          "summary": "أعلنت مديرية التربية والتعليم في محافظة حمص تعليق الدوام في المدارس العامة والخاصة التابعة لها غداً الخميس، نظراً للظروف الجوية السائدة.",
-          "image": "https://cdn.sananews.sy/2026/12/تربية-حمص.png",
-          "publishedAt": "2026-12-09T18:45:07.000Z",
-          "titleEn": "Suspension of school days in Homs tomorrow Thursday due to inclement weather.",
-          "summaryEn": "Homs Governorate Education and Training Directorate announced the suspension of all public and private schools on Thursday, due to prevailing weather conditions."
-        },
-        {
-          "title": "مقتل 8 أشخاص وإصابة 78 آخرين جراء هجوم صاروخي ومسيّر على تاغانروغ الروسية",
-          "link": "https://sana.sy/international/2660496/",
-          "summary": "أعلن حاكم مقاطعة روستوف الروسية يوري سليوسار مقتل 8 أشخاص وإصابة 78 آخرين جراء هجوم صاروخي وبطائرات مسيّرة استهدف مدينة تاغانروغ بعد ظهر اليوم الأربعاء.",
-          "image": "https://cdn.sananews.sy/2026/12/VRQFVMKVPZJ47J7XMWGLFGF4NI.avif",
-          "publishedAt": "2026-12-09T18:39:30.000Z",
-          "titleEn": "Eight people killed and 78 wounded in a rocket attack on the Russian Tagalog.",
-          "summaryEn": "The governor of Russia's Rostov Province, Yuri Slyusar, announced the deaths of eight people and the injury of 78 others in a rocket and drone attack targeting the city of Taganrog on Wednesday afternoon."
-        },
-        {
-          "title": "الحصري لـ سانا: مطار القامشلي جاهز بنسبة تتجاوز 95% والافتتاح الرسمي خلال أسبوعين",
-          "link": "https://sana.sy/governorates/alhassakeh/2660451/",
-          "summary": "أكد رئيس الهيئة العامة للطيران المدني والنقل الجوي عمر الحصري أن مطار القامشلي الدولي أصبح جاهزاً بنسبة تتجاوز 95% مشيراً إلى أن الافتتاح الرسمي للمطار سيكون خلال أسبوعين بعد استكمال بعض الترتيبات والتجهيزات الفنية…",
-          "image": "https://cdn.sananews.sy/2026/12/photo_2026-12-09_21-09-36-Copy.jpg",
-          "publishedAt": "2026-12-09T18:38:52.000Z",
-          "titleEn": "Exclusive to Sana 'a: Qamishli Airport is over 95% ready for official opening in two weeks .",
-          "summaryEn": "The head of the General Authority of Civil Aviation and Air Transport, Omar al-Khasri, confirmed that the Qamishli International Airport is over 95% ready, noting that the official opening of the airport will be within two weeks after the completion of some arrangements and technical equipment."
-        },
-        {
-          "title": "مجمع صناعي بالقنيطرة بـ 14 مليون دولار لتعزيز الصناعات الغذائية وتوفير 1500 فرصة عمل",
-          "link": "https://sana.sy/economy/syrian-economy/2660485/",
-          "summary": "تشهد محافظة القنيطرة حراكاً تنموياً واقتصادياً متسارعاً تُرجم بإطلاق حزمة من المشاريع الاستثمارية الحيوية بقيمة إجمالية تبلغ 14 مليون دولار، وذلك بالتزامن مع الاحتفالات بعيد التحرير، في خطوة تهدف إلى استثمار الموارد…",
-          "image": "https://cdn.sananews.sy/2026/12/photo_2026-12-08_19-51-12-3.jpg",
-          "publishedAt": "2026-12-09T18:33:01.000Z",
-          "titleEn": "A 14 million dollar industrial complex in Knysna to boost the food industry and create 1,500 jobs.",
-          "summaryEn": "The province of Qinitra is witnessing a rapid development and economic movement that translates into the launch of a package of vital investment projects worth a total of $14 million, in conjunction with the celebrations of Eid al-Fitr, in a move aimed at investing resources..."
-        },
-        {
-          "title": "مواجهتان قويتان في نصف نهائي مونديال الناشئين غداً ‏",
-          "link": "https://sana.sy/sport/2660330/",
-          "summary": "تتجه الأنظار غداً الخميس إلى مواجهتي الدور نصف النهائي من بطولة ‏كأس العالم لكرة القدم تحت 17 عاماً، المقامة في قطر، حيث تتنافس أربعة ‏منتخبات على بلوغ المباراة النهائية وحلم التتويج باللقب.‏",
-          "image": "https://cdn.sananews.sy/2026/12/FIFA-U-17-World-Cup-trophy.webp",
-          "publishedAt": "2026-12-09T18:29:23.000Z",
-          "titleEn": "Two strong contests in the semi-finals of the World Junior tomorrow.",
-          "summaryEn": "Tomorrow, Thursday, I face the semi-finals of the FIFA U-17 World Cup, held in Qatar, where four teams compete to reach the final and dream of winning the title."
-        },
-        {
-          "title": "وفد الهيئة العامة للطيران المدني والنقل الجوي يتفقد جاهزية مطار القامشلي قبيل إعادة افتتاحه",
-          "link": "https://sana.sy/video/2660482/",
-          "image": "https://cdn.sananews.sy/2026/12/photo_2026-12-09_20-47-50.jpg",
-          "publishedAt": "2026-12-09T18:21:42.000Z",
-          "titleEn": "The General Aviation and Air Transport Authority is checking the readiness of Kashmir airport before it reopens."
-        },
-        {
-          "title": "وزارة التجارة الأمريكية تخفف ضوابط وقيود التصدير المفروضة على سوريا",
-          "link": "https://sana.sy/video/2660470/",
-          "summary": "وزارة التجارة الأمريكية تخفف ضوابط وقيود التصدير المفروضة على سوريا.. قيود أقل وانفتاح أوسع على التكنولوجيا العالمية.",
-          "image": "https://cdn.sananews.sy/2026/12/عرضي.png",
-          "publishedAt": "2026-12-09T18:10:47.000Z",
-          "titleEn": "The U.S. Department of Commerce is easing export restrictions on Syria .",
-          "summaryEn": "The U.S. Department of Commerce is relaxing export restrictions on Syria. Less restrictions and greater openness to global technology."
-        },
-        {
-          "title": "الصين تدعو إلى تكاتف الجهود لتطوير الذكاء الاصطناعي بعيداً عن الاحتكار التكنولوجي",
-          "link": "https://sana.sy/economy/2660455/",
-          "summary": "دعت الصين إلى تكاتف الجهود الدولية لضمان تطوير الذكاء الاصطناعي بصورة منفتحة تخدم التقدم والرفاهية المشتركة للبشرية، محذرة من السعي إلى تحقيق التفوق المطلق واحتكار التكنولوجيا على حساب المنافسة العادلة وتكافؤ الفرص.",
-          "image": "https://cdn.sananews.sy/2026/12/photo_2026-12-09_21-00-37.jpg",
-          "publishedAt": "2026-12-09T18:08:16.000Z",
-          "titleEn": "China is calling for a united effort to develop artificial intelligence away from a technological monopoly.",
-          "summaryEn": "China called for international efforts to unite to ensure the open development of artificial intelligence that serves the common progress and welfare of humanity, warning against seeking absolute superiority and technology monopoly at the expense of fair competition and equal opportunity."
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "syria-tv",
         "name": "Syria TV (تلفزيون سوريا)",
         "homepage": "https://www.syria.tv",
         "lang": "ar"
       },
-      "fetchedAt": "2026-12-10T19:07:33.184Z",
+      "fetchedAt": "2026-12-12T09:08:27.589Z",
       "items": [
         {
-          "title": "غادي آيزنكوت.. جنرال \"عقيدة الضاحية\" يخلف نتنياهو",
-          "link": "https://www.syria.tv/%D8%BA%D8%A7%D8%AF%D9%8A-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AC%D9%86%D8%B1%D8%A7%D9%84-%D8%B9%D9%82%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%B6%D8%A7%D8%AD%D9%8A%D8%A9-%D9%8A%D8%AE%D9%84%D9%81-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88",
-          "summary": "يقف غادي آيزنكوت أمام فرصة نقل رصيده العسكري إلى رئاسة حكومة الاحتلال الإسرائيلي، مستنداً إلى تحالف يجمع اليمين والوسط واليسار الصهيوني والحريديم.",
-          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/thumbnail-wide-1920x1080_12.png?itok=SnhxLbIx",
-          "publishedAt": "2026-12-10T19:02:19.000Z",
-          "titleEn": "I'm going to go with you. The General of the Suburban Doctrine succeeds Netanyahu.",
-          "summaryEn": "Gadi Eisenkot is facing the opportunity to transfer his military balance to the Israeli occupation government headquarters, based on a coalition that combines right, center and left Zionists and Haredim."
+          "title": "سعر الليرة السورية مقابل الدولار في سوريا يوم السبت 12-12-2026",
+          "link": "https://www.syria.tv/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D9%84%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-12-12-2026",
+          "summary": "انخفض سعر صرف الليرة السورية مقابل الدولار الأميركي في تداولات اليوم السبت (12-12-2026)، في حين استقرت أسعار الذهب في سوريا، بحسب موقع الليرة اليوم.",
+          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/07_%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6_%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA_%D8%A3%D8%A8%D9%8A%D8%B6_Wide.png?itok=n4o7s17Y",
+          "publishedAt": "2026-12-12T08:53:24.000Z"
         },
         {
-          "title": "عامان على \"سهم باشان\".. من تدمير القدرات العسكرية إلى التوسع في الجنوب السوري",
-          "link": "https://www.syria.tv/%D8%B9%D8%A7%D9%85%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%B3%D9%87%D9%85-%D8%A8%D8%A7%D8%B4%D8%A7%D9%86-%D9%85%D9%86-%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D9%88%D8%B3%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A",
-          "summary": "عبر عدوان مكثف ومفاجئ، شن جيش الاحتلال بالمقاتلات الحربية والمسيرات مئات الضربات على قواعد ومواقع عسكرية. فكم بلغت الأضرار والانتهاكات بعد عامين من \"سهم باشان\"؟",
-          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/thumbnail-wide-1920x1080%20%283%29_1.png?itok=silYoZB-",
-          "publishedAt": "2026-12-10T18:27:44.000Z",
-          "titleEn": "Two years on the Pashan Stock. From destroying military capabilities to expanding in southern Syria,",
-          "summaryEn": "Through intense and sudden aggression, the occupying army launched hundreds of strikes on military bases and sites with fighter jets and marches. How much damage and violations were there two years after the Bashan Stock?"
+          "title": "حين يتحوّل أثاث المنزل إلى مصدر دخل.. كيف يدير السوريون اقتصادهم عبر فيسبوك؟",
+          "link": "https://www.syria.tv/%D8%AD%D9%8A%D9%86-%D9%8A%D8%AA%D8%AD%D9%88%D9%91%D9%84-%D8%A3%D8%AB%D8%A7%D8%AB-%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84-%D8%A5%D9%84%D9%89-%D9%85%D8%B5%D8%AF%D8%B1-%D8%AF%D8%AE%D9%84-%D9%83%D9%8A%D9%81-%D9%8A%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D9%88%D9%86-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%87%D9%85-%D8%B9%D8%A8%D8%B1-%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83%D8%9F",
+          "summary": "تحوّلت مجموعات البيع والشراء على منصة فيسبوك، لدى شريحة من السوريين، من مساحة للتخلص من الأغراض القديمة أو البحث عن أثاث بأسعار أقل، إلى سوق موازية تساعدهم على",
+          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/thumbnail-wide-1920x1080%20%284%29_2.png?itok=36VfRMry",
+          "publishedAt": "2026-12-12T03:42:57.000Z"
         },
         {
-          "title": "شد الشعر في ديربي سلة الشابات في حلب.. ما عقوبة كل لاعبة؟ | فيديو",
-          "link": "https://www.syria.tv/%D8%B4%D8%AF-%D8%A7%D9%84%D8%B4%D8%B9%D8%B1-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%B3%D9%84%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D9%8A-%D8%AD%D9%84%D8%A8-%D9%85%D8%A7-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D9%83%D9%84-%D9%84%D8%A7%D8%B9%D8%A8%D8%A9%D8%9F-%D9%81%D9%8A%D8%AF%D9%8A%D9%88",
-          "summary": "أوقف اتحاد كرة السلة لاعبة أهلي حلب ديانا فنصة مباراتين على الأقل، وغرّمها ولاعبة الحرية زينة البكور عقب حادثة شدّ الشعر في ديربي حلب للشابات.",
-          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/a6376349-0b94-4515-afb2-9dbf968a034e.png?itok=sXCuH80X",
-          "publishedAt": "2026-12-10T17:31:51.000Z",
-          "titleEn": "He pulled hair in the women's basketball derby in Aleppo. What's the penalty for every player? What 's that ?",
-          "summaryEn": "The Basketball Association suspended Aleppo's native Diana for at least two games, fined her and the freedom player Adina al-Bakur after a hair-tightening accident at the Aleppo Women's Derby."
+          "title": "الهُويّة الوطنية السورية.. من احتكار السلطة إلى احتكار تعريف الوطن 1963 - 1970",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D9%87%D9%8F%D9%88%D9%8A%D9%91%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D8%AD%D8%AA%D9%83%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D8%AD%D8%AA%D9%83%D8%A7%D8%B1-%D8%AA%D8%B9%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%88%D8%B7%D9%86-1963-1970",
+          "summary": "كان انقلاب الثامن من آذار/مارس 1963 حلقة جديدة في سلسلة الانقلابات العسكرية التي عرفتها سوريا منذ عام 1949، وقد مثّل بداية تحوّلٍ نوعيٍ في طبيعة الدولة السورية.",
+          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/26-950-450-1.jpg?itok=rm3J8Cuu",
+          "publishedAt": "2026-12-12T03:36:54.000Z"
         },
         {
-          "title": "\"التعليم العالي\" تعيد دراسة أوضاع طلبة النقل والتحويل المماثل لغير المقبولين",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D8%B7%D9%84%D8%A8%D8%A9-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%85%D8%A7%D8%AB%D9%84-%D9%84%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%88%D9%84%D9%8A%D9%86",
-          "summary": "أعلن وزير التعليم العالي والبحث العلمي، مروان الحلبي، عن متابعة كل ما يثار حول الطلبة القادمين من الجامعات غير السورية",
-          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/b0a189c0-4470-4aae-ba0a-433db51e61f9.jpg?itok=Q_Kz2jU9",
-          "publishedAt": "2026-12-10T17:22:39.000Z",
-          "titleEn": "Higher education is re-examining the status of transfer students and similar transfers of unacceptable students.",
-          "summaryEn": "The Minister of Higher Education and Scientific Research, Marwan Al-Halabi, announced that he was following up on all the excitement about students coming from non-Syrian universities."
+          "title": "في اتصال مع الشيباني.. بن فرحان يدين توغلات الاحتلال ويؤكد دعم أمن سوريا",
+          "link": "https://www.syria.tv/%D9%81%D9%8A-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D8%B4%D9%8A%D8%A8%D8%A7%D9%86%D9%8A-%D8%A8%D9%86-%D9%81%D8%B1%D8%AD%D8%A7%D9%86-%D9%8A%D8%AF%D9%8A%D9%86-%D8%AA%D9%88%D8%BA%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%88%D9%8A%D8%A4%D9%83%D8%AF-%D8%AF%D8%B9%D9%85-%D8%A3%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+          "summary": "أدان وزير الخارجية السعودي فيصل بن فرحان، خلال اتصال هاتفي مع نظيره السوري أسعد الشيباني، توغلات الاحتلال الإسرائيلي في الأراضي السورية.",
+          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/%D8%AF%D9%88%D8%B1%D9%8A%D8%A9%20%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9%20%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9%20%D8%AA%D8%AA%D9%88%D8%BA%D9%84%20%D9%81%D9%8A%20%D8%B1%D9%8A%D9%81%20%D8%AF%D8%B1%D8%B9%D8%A7%20%D8%AC%D9%86%D9%88%D8%A8%D9%8A%20%D8%B3%D9%88%D8%B1%D9%8A%D8%A7%20-%2011%20%D9%83%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%A3%D9%88%D9%84%202026%20%28%D8%A7%D9%84%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9%29.jpg?itok=Hzd43TTm",
+          "publishedAt": "2026-12-12T03:34:22.000Z"
         },
         {
-          "title": "فيلم \"نازا\" يدفع مشرعين أميركيين للمطالبة بوقف تسليح إسرائيل ومحاسبتها",
-          "link": "https://www.syria.tv/%D9%81%D9%8A%D9%84%D9%85-%D9%86%D8%A7%D8%B2%D8%A7-%D9%8A%D8%AF%D9%81%D8%B9-%D9%85%D8%B4%D8%B1%D8%B9%D9%8A%D9%86-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D9%8A%D9%86-%D9%84%D9%84%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D8%A8%D9%88%D9%82%D9%81-%D8%AA%D8%B3%D9%84%D9%8A%D8%AD-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%AA%D9%87%D8%A7",
-          "summary": "دعا أربعة مشرعين ديمقراطيين تقدميين في الكونغرس الأميركي إلى وقف الدعم العسكري الأميركي لإسرائيل، واستخدام نفوذ واشنطن المتعلق بصفقات الأسلحة والمساعدات لفرض ..",
-          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/626ce090-de12-47ef-b30d-15f10fbd6d4e_16x9_1200x676.jpg?itok=oVxQz21C",
-          "publishedAt": "2026-12-10T17:19:23.000Z",
-          "titleEn": "The movie NASA is pushing American lawmakers to demand that Israel stop arming and hold it accountable.",
-          "summaryEn": "Four progressive Democratic lawmakers in the U.S. Congress have called for an end to U.S military support for Israel, and for Washington's influence over arms deals and aid to impose sanctions."
+          "title": "سوري يتوج بطلا للعالم في الشطرنج السريع تحت 13 عاما",
+          "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A-%D9%8A%D8%AA%D9%88%D8%AC-%D8%A8%D8%B7%D9%84%D8%A7-%D9%84%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%B7%D8%B1%D9%86%D8%AC-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D8%AA%D8%AD%D8%AA-13-%D8%B9%D8%A7%D9%85%D8%A7",
+          "summary": "تُوّج لاعب المنتخب السوري للشطرنج مازن فندي بلقب بطولة العالم للشطرنج السريع للفئة العمرية تحت 13 عاماً.",
+          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/9999.jpg?itok=S4qKofaH",
+          "publishedAt": "2026-12-12T03:20:36.000Z"
         },
         {
-          "title": "لبنان يعين محققاً عدلياً في قضية متفجرات ضهر البيدر",
-          "link": "https://www.syria.tv/%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%8A%D8%B9%D9%8A%D9%86-%D9%85%D8%AD%D9%82%D9%82%D8%A7%D9%8B-%D8%B9%D8%AF%D9%84%D9%8A%D8%A7%D9%8B-%D9%81%D9%8A-%D9%82%D8%B6%D9%8A%D8%A9-%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA-%D8%B6%D9%87%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%AF%D8%B1",
-          "summary": "لبنان يعين محققاً عدلياً في قضية متفجرات ضهر البيدر وسط احتجاجات حزب الله وتأجيل جلسة الحكومة",
-          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/HZLU7wNW4AAh7aS.jpeg?itok=r1zOiUns",
-          "publishedAt": "2026-12-10T17:09:40.000Z",
-          "titleEn": "Lebanon is appointing a forensic investigator in the case of the Bider's Head explosives.",
-          "summaryEn": "Lebanon appoints a judicial investigator in the case of the Bidar bombings amid Hezbollah protests and the postponement of the cabinet meeting ."
+          "title": "مشروع قانون العدالة الانتقالية في مجلس الشعب.. متى يصدر؟",
+          "link": "https://www.syria.tv/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8-%D9%85%D8%AA%D9%89-%D9%8A%D8%B5%D8%AF%D8%B1%D8%9F",
+          "summary": "انتظر السوريون طويلًا وضع اللمسات الأخيرة على مشروع قانون للعدالة الانتقالية في سوريا، لما له من أهمية وضرورة لإنجاح العملية الانتقالية، والدخول في مراحل التعاف",
+          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/reuters_6a54b318-1783935768.jpg?itok=Mugyfm5i",
+          "publishedAt": "2026-12-12T03:06:32.000Z"
         },
         {
-          "title": "رئيس هيئة الأركان العامة السوري يبحث مع نظيره التركي العلاقات الثنائية",
-          "link": "https://www.syria.tv/%D8%B1%D8%A6%D9%8A%D8%B3-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%85%D8%B9-%D9%86%D8%B8%D9%8A%D8%B1%D9%87-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9",
-          "summary": "أجرى رئيس هيئة الأركان العامة في سوريا، اللواء علي النعسان، اتصالا هاتفيا مع نظيره التركي سلجوق بيرقدار أوغلو، بحثا خلاله القضايا ذات الاهتمام المشترك",
-          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/944107915_1171938841861656_1388103360813935430_n.jpg?itok=77fj1YmK",
-          "publishedAt": "2026-12-10T17:04:37.000Z",
-          "titleEn": "The head of the Syrian General Staff is discussing bilateral relations with his Turkish counterpart.",
-          "summaryEn": "The head of the Syrian General Staff, General Ali Nassan, made a telephone call with his Turkish counterpart, Sergey Berkardoglu, to discuss issues of mutual interest."
+          "title": "أمام مجلس الأمن.. علبي يستعرض تحولات سوريا ويدعو إلى وقف انتهاكات الاحتلال",
+          "link": "https://www.syria.tv/%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%B9%D9%84%D8%A8%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D9%88%D9%82%D9%81-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84",
+          "summary": "أكد مندوب سوريا الدائم لدى الأمم المتحدة، إبراهيم علبي، أن سوريا انتقلت خلال العامين الماضيين من كونها جزءاً من المشكلة إلى جزء من الحل.",
+          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/thumbnail-wide-1920x1080%20%2834%29.png?itok=3yNP6y4W",
+          "publishedAt": "2026-12-11T23:07:55.000Z"
         },
         {
-          "title": "الاحتلال الإسرائيلي يطلق صاروخا اعتراضيا جنوبي سوريا ويقصف أطراف بلدة بيت جن",
-          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%B7%D9%84%D9%82-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D8%A7-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6%D9%8A%D8%A7-%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%8A%D9%82%D8%B5%D9%81-%D8%A3%D8%B7%D8%B1%D8%A7%D9%81-%D8%A8%D9%84%D8%AF%D8%A9-%D8%A8%D9%8A%D8%AA-%D8%AC%D9%86",
-          "summary": "شهدت مناطق جنوبي سوريا، مساء الخميس، تحركات عسكرية للاحتلال الإسرائيلي، تزامناً مع مزاعم إسرائيلية حول رصد هدف جوي مشبوه وإطلاق صاروخ اعتراضي باتجاهه، وفق ...",
-          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/explosion-1-768x576_0.jpg?itok=B8dH8agG",
-          "publishedAt": "2026-12-10T16:56:45.000Z",
-          "titleEn": "The Israeli occupation is firing an interceptor missile into southern Syria and bombing the outskirts of the town of Beth Jen.",
-          "summaryEn": "The southern regions of Syria on Thursday evening saw military action by the Israeli occupation, coinciding with Israeli claims of detecting a suspicious air target and launching a protest missile in its direction, according to..."
+          "title": "سوريا في مجلس الأمن.. إشادة بالتقدم السياسي ومطالب بدعم الإعمار وإنهاء الاحتلال",
+          "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%81%D9%8A-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A5%D8%B4%D8%A7%D8%AF%D8%A9-%D8%A8%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A-%D9%88%D9%85%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%A5%D8%B9%D9%85%D8%A7%D8%B1-%D9%88%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84",
+          "summary": "أشاد مسؤولون أمميون ومندوبو دول في مجلس الأمن الدولي بالتقدم الذي أحرزته سوريا خلال العامين الماضيين.",
+          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/thumbnail-wide-1920x1080%20%2833%29.png?itok=a3GVS4Ei",
+          "publishedAt": "2026-12-11T22:40:34.000Z"
         },
         {
-          "title": "تخفيف القيود الأميركية.. تحول نوعي للطيران المدني السوري",
-          "link": "https://www.syria.tv/%D8%AA%D8%AE%D9%81%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D8%AD%D9%88%D9%84-%D9%86%D9%88%D8%B9%D9%8A-%D9%84%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A",
-          "summary": "رئيس هيئة الطيران المدني عمر الحصري: إدراج سوريا بالمجموعة «ب» وتخفيف قيود التصدير الأميركية يمثل تحولاً نوعياً يدعم تحديث الأسطول والمطارات",
-          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/thumbnail-wide-1920x1080_14.png?itok=L3xCLoNZ",
-          "publishedAt": "2026-12-10T16:50:52.000Z",
-          "titleEn": "The easing of U.S. restrictions... A kind of conversion to Syrian civil aviation .",
-          "summaryEn": "Civil Aviation Authority Chairman Omar al-Khasri: Syria's inclusion in the BBG and easing US export restrictions represents a qualitative shift supporting fleet and airport modernization"
+          "title": "الأمن يكشف ملابسات جريمة قتل في سرغايا بريف دمشق ويوقف 3 أشقاء",
+          "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D9%84%D8%A7%D8%A8%D8%B3%D8%A7%D8%AA-%D8%AC%D8%B1%D9%8A%D9%85%D8%A9-%D9%82%D8%AA%D9%84-%D9%81%D9%8A-%D8%B3%D8%B1%D8%BA%D8%A7%D9%8A%D8%A7-%D8%A8%D8%B1%D9%8A%D9%81-%D8%AF%D9%85%D8%B4%D9%82-%D9%88%D9%8A%D9%88%D9%82%D9%81-3-%D8%A3%D8%B4%D9%82%D8%A7%D8%A1",
+          "summary": "كشف الأمن الداخلي في ريف دمشق ملابسات جريمة قتل شاب وإصابة شقيقه، إثر تعرّضهما لإطلاق نار في الشارع العام ببلدة سرغايا.",
+          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/thumbnail-wide-1920x1080%20%2832%29.png?itok=-Dtednto",
+          "publishedAt": "2026-12-11T21:57:24.000Z"
         },
         {
-          "title": "سوريا تنضم إلى الدول المشاركة في تنظيم المنتدى العالمي للاجئين 2027",
-          "link": "https://www.syria.tv/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AA%D9%86%D8%B6%D9%85-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D9%8A-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%84%D9%84%D8%A7%D8%AC%D8%A6%D9%8A%D9%86-2027",
-          "summary": "سوريا تشارك في تنظيم منتدى اللاجئين 2027 وسط تأكيد أممي على عودة ملايين من السوريين",
-          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202026-12-10%20171646.png?itok=UxQjJiuY",
-          "publishedAt": "2026-12-10T16:47:47.000Z",
-          "titleEn": "Syria joins the countries participating in the World Refugee Forum 2027",
-          "summaryEn": "Syria is taking part in the 2027 Refugee Forum amid UN confirmation of the return of millions of Syrians"
+          "title": "احتجاجات مناصري \"حزب الله\" تتسع خارج معاقله التقليدية وقطع طرق رئيسية في بيروت",
+          "link": "https://www.syria.tv/%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%8A-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%AA%D8%B3%D8%B9-%D8%AE%D8%A7%D8%B1%D8%AC-%D9%85%D8%B9%D8%A7%D9%82%D9%84%D9%87-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D9%8A%D8%AF%D9%8A%D8%A9-%D9%88%D9%82%D8%B7%D8%B9-%D8%B7%D8%B1%D9%82-%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
+          "summary": "صعّد مناصرو حزب الله تحركاتهم الاحتجاجية في العاصمة اللبنانية بيروت، مساء الجمعة، بقطع عدد من الطرق والجسور الرئيسية، تزامناً مع استمرار الاعتصامات والتجمعات في",
+          "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/83dd4540-d4ab-4194-88a1-d832cb1034ff_16x9_1200x676.jpg?itok=zrBC5wNU",
+          "publishedAt": "2026-12-11T21:34:27.000Z"
         }
       ]
     },
@@ -208,8 +89,29 @@
         "homepage": "https://english.enabbaladi.net",
         "lang": "en"
       },
-      "fetchedAt": "2026-12-11T07:25:48.827Z",
+      "fetchedAt": "2026-12-12T09:08:28.766Z",
       "items": [
+        {
+          "title": "Syrian Journalist Zeina Shahla Wins 2026 Human Rights Prize",
+          "link": "https://english.enabbaladi.net/archives/2026/12/syrian-journalist-zeina-shahla-wins-2026-human-rights-prize/",
+          "summary": "The French and German foreign ministries announced on December 10, Human Rights Day, that Syrian journalist Zeina Shahla had won […] The post Syrian Journalist Zeina Shahla Wins 2026 Human Rights Prize appeared first on…",
+          "image": "https://cdn.enabbaladi.net/english/wp-content/uploads/2026/12/Zaina-Shahla.jpg",
+          "publishedAt": "2026-12-11T19:11:26.000Z"
+        },
+        {
+          "title": "Damascus Condemns Israeli Raids, Calls for Detainees’ Release",
+          "link": "https://english.enabbaladi.net/archives/2026/12/damascus-condemns-israeli-raids-calls-for-detainees-release/",
+          "summary": "On Friday, December 11, Syria’s Ministry of Foreign Affairs and Expatriates condemned recent Israeli incursions in the Daraa countryside (southern […] The post Damascus Condemns Israeli Raids, Calls for Detainees’…",
+          "image": "https://cdn.enabbaladi.net/english/wp-content/uploads/2026/12/Israil-in-syria-2-1.jpg",
+          "publishedAt": "2026-12-11T17:40:21.000Z"
+        },
+        {
+          "title": "Israel Frees Three Brothers Hours After Arrest in Daraa",
+          "link": "https://english.enabbaladi.net/archives/2026/12/israel-frees-three-brothers-hours-after-arrest-in-daraa/",
+          "summary": "Israeli forces entered the town of Abidin in the western Daraa countryside (southern Syria) before dawn on Friday, December 11, […] The post Israel Frees Three Brothers Hours After Arrest in Daraa appeared first on Enab…",
+          "image": "https://cdn.enabbaladi.net/english/wp-content/uploads/2026/12/Israil-in-syria-2.jpg",
+          "publishedAt": "2026-12-11T13:00:09.000Z"
+        },
         {
           "title": "Damascus Reconstruction Forum Calls for Citywide Planning",
           "link": "https://english.enabbaladi.net/archives/2026/12/damascus-reconstruction-forum-calls-for-citywide-planning/",
@@ -258,27 +160,6 @@
           "summary": "The Syrian Arab Army unveiled its new visual identity and motto in Damascus on Tuesday, December 8, as Syria marked […] The post “Pledge, Strength, Steadfastness” as Syrian Army Unveils New Identity appeared first on…",
           "image": "https://cdn.enabbaladi.net/english/wp-content/uploads/2026/12/syrian-army.jpg",
           "publishedAt": "2026-12-09T14:12:52.000Z"
-        },
-        {
-          "title": "Israel Weighs Shift From Army to PM on Syria’s Druze",
-          "link": "https://english.enabbaladi.net/archives/2026/12/israel-weighs-shift-from-army-to-pm-on-syrias-druze/",
-          "summary": "Israel plans to expand aid to Syria’s Druze community and transfer responsibility for its dealings with the community from the […] The post Israel Weighs Shift From Army to PM on Syria’s Druze appeared first on Enab…",
-          "image": "https://cdn.enabbaladi.net/english/wp-content/uploads/2026/12/swidaa-23.jpg",
-          "publishedAt": "2026-12-09T09:55:01.000Z"
-        },
-        {
-          "title": "US Eases Export Controls on Syria",
-          "link": "https://english.enabbaladi.net/archives/2026/12/us-eases-export-controls-on-syria/",
-          "summary": "The US Department of Commerce issued a final rule changing Syria’s classification under US export controls by moving it from […] The post US Eases Export Controls on Syria appeared first on Enab Baladi.",
-          "image": "https://cdn.enabbaladi.net/english/wp-content/uploads/2026/12/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D8%B9-%D9%88-%D8%AF%D9%88%D9%86%D8%A7%D9%84%D8%AF-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-9-%D8%AA%D9%85%D9%88%D8%B2-2026-%D8%B3%D8%A7%D9%86%D8%A7.jpg",
-          "publishedAt": "2026-12-09T00:26:50.000Z"
-        },
-        {
-          "title": "Darayya’s First Returnee Recalls Coming Home in 2018",
-          "link": "https://english.enabbaladi.net/archives/2026/12/darayyas-first-returnee-recalls-coming-home-in-2018/",
-          "summary": "Hamed Ziadeh, an engineer now aged 70, became the first resident to resettle in Darayya (Damascus countryside, southwestern Syria) when […] The post Darayya’s First Returnee Recalls Coming Home in 2018 appeared first on…",
-          "image": "https://cdn.enabbaladi.net/english/wp-content/uploads/2026/12/%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D9%81%D8%A7%D8%B1%D8%BA-.jpg",
-          "publishedAt": "2026-12-08T22:31:30.000Z"
         }
       ]
     }
