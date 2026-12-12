@@ -14,28 +14,33 @@
           "title": "Mistænkelig genstand i Hundested var en ufarlig kuffert",
           "link": "https://www.dr.dk/nyheder/seneste/rykket-ud-til-mistaenkelig-genstand-i-hundested",
           "image": "https://asset.dr.dk/drdk/umbraco-images/eoedwujh/20261212-190640-l.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-12T18:31:13.000Z"
+          "publishedAt": "2026-12-12T18:31:13.000Z",
+          "titleEn": "Suspicious object in Hundested was a dangerous suitcase."
         },
         {
           "title": "Belgiens premierminister og regering går af",
           "link": "https://www.dr.dk/nyheder/seneste/belgiens-premierminister-og-regering-gaar-af",
-          "publishedAt": "2026-12-12T14:53:47.000Z"
+          "publishedAt": "2026-12-12T14:53:47.000Z",
+          "titleEn": "The Belgian Prime Minister and Government resign"
         },
         {
           "title": "16 oliespærrer lagt ud efter dieseludslip i å",
           "link": "https://www.dr.dk/nyheder/seneste/16-oliespaerrer-lagt-ud-efter-dieseludslip-i-aa",
-          "publishedAt": "2026-12-12T14:04:49.000Z"
+          "publishedAt": "2026-12-12T14:04:49.000Z",
+          "titleEn": "16 oil barriers imposed after diesel leakage"
         },
         {
           "title": "Sne er faldet flere steder i Danmark",
           "link": "https://www.dr.dk/nyheder/seneste/sne-er-faldet-flere-steder-i-danmark",
-          "publishedAt": "2026-12-12T11:11:34.000Z"
+          "publishedAt": "2026-12-12T11:11:34.000Z",
+          "titleEn": "Snow has fallen in several places in Denmark"
         },
         {
           "title": "Norsk stregspiller rejser hjem før møde med Danmark",
           "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13026622#liveblog-embed",
           "image": "https://asset.dr.dk/drdk/umbraco-images/emfn5ykg/20261024-150901-l_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-12T10:26:26.000Z"
+          "publishedAt": "2026-12-12T10:26:26.000Z",
+          "titleEn": "Norwegian striker leaves home before meeting Denmark"
         },
         {
           "title": "USA godkender Novo-rivals vægttabspille",
@@ -85,70 +90,90 @@
           "link": "https://politiken.dk/danmark/art11096799/DMI-Sne-rammer-landet-ved-midnatstid",
           "summary": "De første fnug falder i sydvest i nat, men nedbøren går i stå i løbet af søndagen, lyder meldingen fra DMI.",
           "image": "https://politiken.dk/incoming/img11096802.npsh67/ORIGINALS/original_960/Sne%20p%C3%A5%20Vestsj%C3%A6lland%20l%C3%B8rdag%20morgen",
-          "publishedAt": "2026-12-12T21:03:02.000Z"
+          "publishedAt": "2026-12-12T21:03:02.000Z",
+          "titleEn": "DMI: Snow hits the country at midnight",
+          "summaryEn": "The first rainfall falls in the southwest this evening, but the rainfall will stop on Sunday, according to the DMI."
         },
         {
           "title": "Reistads Norge bliver for stor en mundfuld for Danmark",
           "link": "https://politiken.dk/sport/haandbold/art11096792/Reistads-Norge-bliver-for-stor-en-mundfuld-for-Danmark",
           "summary": "Danmark fik aldrig has på Henny Reistad, der scorede 13 gange i Norges 34-28-sejr over Danmark ved EM.",
           "image": "https://politiken.dk/incoming/img11096793.q8g00q/ORIGINALS/original_960/EM%20kvindeh%C3%A5ndbold%20Danmark-Norge",
-          "publishedAt": "2026-12-12T20:43:16.000Z"
+          "publishedAt": "2026-12-12T20:43:16.000Z",
+          "titleEn": "Reistads Norway is getting too big a mouthful for Denmark",
+          "summaryEn": "Denmark never had a chance to beat Henny Reistad, who scored 13 times in Norway's 34-28 victory over Denmark at the European Championship."
         },
         {
           "title": "Klassisk musik er enestående til at træne hjernen i en tid, hvor alting flimrer",
           "link": "https://politiken.dk/kultur/art11055100/Klassisk-musik-er-enest%C3%A5ende-til-at-tr%C3%A6ne-hjernen-i-en-tid-hvor-alting-flimrer",
           "summary": "Da musikredaktør Thomas Michelsen var ung, havde han svært ved at sidde stille til koncerter. I dag betragter han det at lytte som meditation, der træner hans hjerne, skriver han i denne klumme.",
           "image": "https://politiken.dk/incoming/img11083342.89f79n/ORIGINALS/original_960/musik_vid",
-          "publishedAt": "2026-12-12T20:36:31.000Z"
+          "publishedAt": "2026-12-12T20:36:31.000Z",
+          "titleEn": "Classical music is unique for training the brain at a time when everything flashes",
+          "summaryEn": "When music editor Thomas Michelsen was young, he had difficulty sitting still at concerts. Today, he considers listening to mindfulness a meditation that trains his brain, he writes in this box."
         },
         {
           "title": "Tandpleje og transport var bare begyndelsen: Nu udpeger Pelle Dragsted sine næste mål",
           "link": "https://politiken.dk/danmark/politik/art11083320/Tandpleje-og-transport-var-bare-begyndelsen-Nu-udpeger-Pelle-Dragsted-sine-n%C3%A6ste-m%C3%A5l",
           "summary": "Han er blevet kaldt »socialiststjerne«, efter at arbejdet med at skærpe Enhedslistens strategi for nylig kulminerede. Nu løfter Pelle Dragsted sløret for den strategi, sine egne erkendelser, og hvordan to ideer på side…",
           "image": "https://politiken.dk/incoming/img11092574.1sg1xv/ORIGINALS/original_960/Pelle%20Dragsted%20iw%20om%20Socialdemokratiets%20arrogance%20i%20Kbh%20og%20hvilke%20konsekvenser%20den%20skal%20have%20landspolitisk",
-          "publishedAt": "2026-12-12T20:17:52.000Z"
+          "publishedAt": "2026-12-12T20:17:52.000Z",
+          "titleEn": "Dental care and transportation were just the beginning: now Pelle Dragsted is setting out her next goals",
+          "summaryEn": "He has been called the 'Socialist Star' after his recent culmination of work to sharpen the strategy of the Unity League. Now, Pelle Dragsted is uncovering that strategy, her own insights, and how two ideas side by side..."
         },
         {
           "title": "Københavns nye boligpatrulje vil jagte ulovlige Airbnb-værter og skyggehoteller og klippe nøglebokse ned",
           "link": "https://politiken.dk/danmark/art11096666/K%C3%B8benhavns-nye-boligpatrulje-vil-jagte-ulovlige-Airbnb-v%C3%A6rter-og-skyggehoteller-og-klippe-n%C3%B8glebokse-ned",
           "summary": "Københavns Kommune vil sikre, at folk ikke udlejer deres hjem ulovligt. En boligpatrulje vil fjerne ulovlige nøglebokse, tage imod anmeldelser og tjekke for snyd med bopælspligt med CPR-registreret.",
           "image": "https://politiken.dk/incoming/img11096758.eyrftp/ORIGINALS/original_960/Demonstration%20i%20Studiestr%C3%A6de",
-          "publishedAt": "2026-12-12T20:08:17.000Z"
+          "publishedAt": "2026-12-12T20:08:17.000Z",
+          "titleEn": "Copenhagen's new housing patrol will hunt down illegal Airbnb hosts and shadow hotels and cut down keyboxes",
+          "summaryEn": "Copenhagen Municipality will ensure that people do not lease their homes illegally. A housing patrol will remove illegal key boxes, receive reports and check for residency fraud with a CPR registered."
         },
         {
           "title": "Politi bruger vandkanon under protester mod Meloni",
           "link": "https://politiken.dk/internationalt/art11096779/Politi-bruger-vandkanon-under-protester-mod-Meloni",
           "summary": "Ifølge arrangører har cirka 100.000 været på gaden i Rom med sammenstød i udkanten af demonstrationer.",
           "image": "https://politiken.dk/incoming/img11096785.5wpr1a/ORIGINALS/original_960/ITALY-PROTEST",
-          "publishedAt": "2026-12-12T19:59:58.000Z"
+          "publishedAt": "2026-12-12T19:59:58.000Z",
+          "titleEn": "Police use water cannon during protests against Meloni",
+          "summaryEn": "According to organizers, about 100,000 people have been on the streets of Rome in clashes on the outskirts of demonstrations."
         },
         {
           "title": "TV 2 er i tvivl om premieredato på ny sæson af Forræder efter Wallbridge-sag",
           "link": "https://politiken.dk/kultur/medier/art11096775/TV-2-er-i-tvivl-om-premieredato-p%C3%A5-ny-s%C3%A6son-af-Forr%C3%A6der-efter-Wallbridge-sag",
           "summary": "»Vi har også været med til at ødelægge meget for Martin Johannes Larsen«, siger konstitueret indholdsdirektør.",
           "image": "https://politiken.dk/incoming/img11096782.k38wi9/ORIGINALS/original_960/TV%202%20holder%20pressedag%20p%C3%A5%20Vild%20med%20Dans",
-          "publishedAt": "2026-12-12T19:50:53.000Z"
+          "publishedAt": "2026-12-12T19:50:53.000Z",
+          "titleEn": "TV 2 is questioning the premiere date of a new season of Betrayers following the Wallbridge case.",
+          "summaryEn": "⁇ We have also helped to destroy a lot for Martin Johannes Larsen ⁇ , says the constituent content director."
         },
         {
           "title": "Mage til klokkeklart løftebrud skal man lede længe efter",
           "link": "https://politiken.dk/debat/ledere/art11093069/Mage-til-klokkeklart-l%C3%B8ftebrud-skal-man-lede-l%C3%A6nge-efter",
           "summary": "Mette Frederiksen må forklare sig i boligsag.",
           "image": "https://politiken.dk/incoming/img11094224.dqldnc/ORIGINALS/original_960/EU-SUMMIT",
-          "publishedAt": "2026-12-12T19:30:54.000Z"
+          "publishedAt": "2026-12-12T19:30:54.000Z",
+          "titleEn": "♪ For a clock-clear breach of promise ♪ ♪ You'll have to look for a long time ♪",
+          "summaryEn": "Mette Frederiksen has to explain herself in the housing case."
         },
         {
           "title": "Mussolini-navn på ryggen har udløst ny debat om fascismens plads i Italien",
           "link": "https://politiken.dk/sport/fodbold/art11093279/Mussolini-navn-p%C3%A5-ryggen-har-udl%C3%B8st-ny-debat-om-fascismens-plads-i-Italien",
           "summary": "En fascistisk hyldest efter et mål af Mussolinis oldebarn har kastet en skygge over søndagens lokalopgør i Rom. Sagen viser, hvor ubesværet fascismens symboler stadig bevæger sig mellem tribune og politik.",
           "image": "https://politiken.dk/incoming/img11093306.z538j5/ORIGINALS/original_960/Serie%20A-Lazio%20v%20Atalanta",
-          "publishedAt": "2026-12-12T19:18:06.000Z"
+          "publishedAt": "2026-12-12T19:18:06.000Z",
+          "titleEn": "Mussolini's name on the back has sparked a new debate about the place of fascism in Italy",
+          "summaryEn": "A fascist tribute to a goal by Mussolini's great-grandson has cast a shadow over Sunday's local riots in Rome. The case shows how easily the symbols of fascism still move between the stage and politics."
         },
         {
           "title": "Danmark bliver overmatchet til sidst og taber til Norge",
           "link": "https://politiken.dk/sport/haandbold/art11096291/Danmark-bliver-overmatchet-til-sidst-og-taber-til-Norge",
           "summary": "Danmark møder lørdag aften Norge i mellemrunden til EM i håndbold. Følg med direkte her.",
           "image": "https://politiken.dk/incoming/img11096791.h6vb4d/ORIGINALS/original_960/EM%20kvindeh%C3%A5ndbold%20Danmark-Norge",
-          "publishedAt": "2026-12-12T18:52:54.000Z"
+          "publishedAt": "2026-12-12T18:52:54.000Z",
+          "titleEn": "Denmark will eventually be overmatched and lose to Norway",
+          "summaryEn": "Denmark will meet Norway on Saturday night in the mid-round of the European Handball Championship. Follow me right here."
         }
       ]
     },
@@ -166,69 +191,88 @@
           "link": "https://www.berlingske.dk/sport/danske-ishockeytalenter-goer-rent-bord-og-rykker-op-i-a-gruppen?referrer=RSS",
           "summary": "Efter en 6-3-sejr over Kasakhstan er det Danmark igen blandt verdens ti bedste U20-nationer i ishockey.",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169589827.webp?t[strip]=true&t[quality]=70&accessToken=a8b6e7a8395b45d725aa7395c21f8274d73ed73db095722fb6d2f806ff92bbfb",
-          "publishedAt": "2026-12-12T21:00:49.000Z"
+          "publishedAt": "2026-12-12T21:00:49.000Z",
+          "titleEn": "Danish hockey talent cleans tables and moves up to Group A",
+          "summaryEn": "After a 6-3 victory over Kazakhstan, Denmark is once again among the world's top 10 U20 nations in ice hockey."
         },
         {
           "title": "Det er på høje tid med handling: Lad os få lægerne tilbage til akuttelefonerne",
           "link": "https://www.berlingske.dk/laesere/det-er-paa-hoeje-tid-med-handling-lad-os-faa-laegerne-tilbage-til-akuttelefonerne?referrer=RSS",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169244159.webp?t[strip]=true&t[quality]=70&accessToken=8d504f701a63bc68e4f6d4d80ebdd79148c236e5c7edd05d4f85a543b5b304bd",
-          "publishedAt": "2026-12-12T20:58:12.000Z"
+          "publishedAt": "2026-12-12T20:58:12.000Z",
+          "titleEn": "It's time for action: Let's get the doctors back to the emergency phones"
         },
         {
           "title": "DMI: Sne rammer landet ved midnatstid",
           "link": "https://www.berlingske.dk/danmark/dmi-sne-rammer-landet-ved-midnatstid?referrer=RSS",
           "summary": "De første fnug falder i sydvest i nat, men nedbøren går i stå i løbet af søndagen, lyder meldingen fra DMI.",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169589821.webp?t[strip]=true&t[quality]=70&accessToken=3adeccc2bd0bd82424b5e53c1c6296a61a0d5618a6519d5a6e7fa16e08536fe0",
-          "publishedAt": "2026-12-12T20:57:49.000Z"
+          "publishedAt": "2026-12-12T20:57:49.000Z",
+          "titleEn": "DMI: Snow hits the country at midnight",
+          "summaryEn": "The first rainfall falls in the southwest this evening, but the rainfall will stop on Sunday, according to the DMI."
         },
         {
           "title": "Reistads Norge bliver for stor en mundfuld for Danmark",
           "link": "https://www.berlingske.dk/sport/reistads-norge-bliver-for-stor-en-mundfuld-for-danmark?referrer=RSS",
           "summary": "Danmark fik aldrig has på Henny Reistad, der scorede 13 gange i Norges 34-28-sejr over Danmark ved EM.",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169589426.webp?t[strip]=true&t[quality]=70&accessToken=b8b00b353f237645795077c98bc03791f02a1a53f605cc6b40a71e446f3cd3a8",
-          "publishedAt": "2026-12-12T20:37:46.000Z"
+          "publishedAt": "2026-12-12T20:37:46.000Z",
+          "titleEn": "Reistads Norway is getting too big a mouthful for Denmark",
+          "summaryEn": "Denmark never had a chance to beat Henny Reistad, who scored 13 times in Norway's 34-28 victory over Denmark at the European Championship."
         },
         {
           "title": "Politi bruger vandkanon under store protester mod Meloni i Rom",
           "link": "https://www.berlingske.dk/internationalt/politi-bruger-vandkanon-under-store-protester-mod-meloni-i-rom?referrer=RSS",
           "summary": "Ifølge arrangører har cirka 100.000 været på gaden i Rom med sammenstød i udkanten af demonstrationer.",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169588910.webp?t[strip]=true&t[quality]=70&accessToken=fab30c9de68609c89ea5b586892358b1048ac0970fdacbe68a6801e7730e181f",
-          "publishedAt": "2026-12-12T20:17:46.000Z"
+          "publishedAt": "2026-12-12T20:17:46.000Z",
+          "titleEn": "Police use water cannon during major protests against Meloni in Rome",
+          "summaryEn": "According to organizers, about 100,000 people have been on the streets of Rome in clashes on the outskirts of demonstrations."
         },
         {
           "title": "Holger Drews har en vild historie. Det handler om ét ben og et hemmeligt lagerrum i Nordvest",
           "link": "https://www.berlingske.dk/design/holger-drews-har-en-vild-historie-det-handler-om-et-ben-og-et-hemmeligt-lagerrum-i-nordvest?referrer=RSS",
           "summary": "82-årige Holger Drews var venner med topdesigner Poul Kjærholm og designede et hav af møbler gennem sit liv. Men hele hans livsværk samler støv på et lager. »Jeg har aldrig villet sælge mine møbler,« siger han. Holger…",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169390992.webp?t[strip]=true&t[quality]=70&accessToken=a2af1ec03072af13403a2974d73776bbb6e92c9f92c6e3d566d63b589e509fb5",
-          "publishedAt": "2026-12-12T20:08:07.000Z"
+          "publishedAt": "2026-12-12T20:08:07.000Z",
+          "titleEn": "Holger Drews has a wild history. It's about one leg and a secret warehouse in the Northwest.",
+          "summaryEn": "82-year-old Holger Drews was friends with top designer Poul Kjærholm and designed a sea of furniture throughout his life. But his entire life's work is gathering dust in a warehouse. \"I've never wanted to sell my furniture\", he says. Holger, what are you doing?"
         },
         {
           "title": "Mette Frederiksen, tag opgøret med den kollektivistiske kontrol og dens magtcentre",
           "link": "https://www.berlingske.dk/synspunkter/mette-frederiksen-tag-opgoeret-med-den-kollektivistiske-kontrol-og-dens-magtcentre?referrer=RSS",
           "summary": "Åbent brev til Mette Frederiksen: Du bliver kritiseret for at tale imod »en befolkningsudskiftning«, og kritikerne har ret i, at folk og kultur kan være flydende størrelser i den enkeltes levede liv. Men dem, som vi…",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169393609.webp?t[strip]=true&t[quality]=70&accessToken=17246805e54184c5a28f65f72c5b3a26dcf7a9c9bd9180c26c7469e11d5f4602",
-          "publishedAt": "2026-12-12T19:56:37.000Z"
+          "publishedAt": "2026-12-12T19:56:37.000Z",
+          "titleEn": "Meet Frederiksen, face the collectivist control and its centre of power",
+          "summaryEn": "Open letter to Mette Frederiksen: You are being criticized for speaking out against population change, and the critics are right that people and culture can be fluid dimensions in the lives of individuals. But those of us..."
         },
         {
           "title": "TV 2 er i tvivl om aprilpremiere på ny sæson af Forræder",
           "link": "https://www.berlingske.dk/danmark/tv-2-er-i-tvivl-om-aprilpremiere-paa-ny-saeson-af-forraeder?referrer=RSS",
           "summary": "- Vi har også været med til at ødelægge meget for Martin Johannes Larsen, siger konstitueret indholdsdirektør.",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169588472.webp?t[strip]=true&t[quality]=70&accessToken=83bdc99e217f415b616023f74183b0bc869d07e455a37bff141a5b4348df2cf2",
-          "publishedAt": "2026-12-12T19:54:44.000Z"
+          "publishedAt": "2026-12-12T19:54:44.000Z",
+          "titleEn": "TV 2 is questioning the April premiere of another season of Betrayers.",
+          "summaryEn": "\"We've also helped to destroy a lot for Martin Johannes Larsen\", says the constitutional content director."
         },
         {
           "title": "Manchester City og Chelsea deler i hæsblæsende regnvejrsslag",
           "link": "https://www.berlingske.dk/sport/manchester-city-og-chelsea-deler-i-haesblaesende-regnvejrsslag?referrer=RSS",
           "summary": "Chelsea fortsatte fremgangen under Xabi Alonso og sikrede sig et point på udebane mod Manchester City.",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169588913.webp?t[strip]=true&t[quality]=70&accessToken=2f04fbb5132714934acd99eac7102eaa9cef0248c1dcfc8be9fe31c97823a6bd",
-          "publishedAt": "2026-12-12T19:47:54.000Z"
+          "publishedAt": "2026-12-12T19:47:54.000Z",
+          "titleEn": "Manchester City and Chelsea share a heavy rainstorm",
+          "summaryEn": "Chelsea continued their progress under Xabi Alonso and secured a point on the opening day against Manchester City."
         },
         {
           "title": "Forsvarets bomberyddere rykkede ud til efterladt kuffert i Hundested",
           "link": "https://www.berlingske.dk/indland/forsvarets-bomberyddere-rykkede-ud-til-efterladt-kuffert-i-hundested?referrer=RSS",
           "summary": "En efterladt taske i Hundested viste sig at være ufarlig efter undersøgelse af Forsvarets bomberyddere.",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169587805.webp?t[strip]=true&t[quality]=70&accessToken=ebcd8b1b78992178fdb89934e2586a6c3d1b9c91b1ddad1a6f3d9a8461acf44b",
-          "publishedAt": "2026-12-12T19:37:47.000Z"
+          "publishedAt": "2026-12-12T19:37:47.000Z",
+          "titleEn": "Defence bombers went out to the abandoned suitcase in Hundested",
+          "summaryEn": "An abandoned bag in Hundested turned out to be harmless after an investigation by the Defense Bombers."
         }
       ]
     }
