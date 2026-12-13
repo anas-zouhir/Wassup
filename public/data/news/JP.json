@@ -8,63 +8,51 @@
         "homepage": "https://news.web.nhk/newsweb",
         "lang": "ja"
       },
-      "fetchedAt": "2026-12-12T21:15:15.191Z",
+      "fetchedAt": "2026-12-13T07:17:40.734Z",
       "items": [
+        {
+          "title": "足立区女性殺害事件 傷は11か所 知人男性死亡との関連捜査",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90786",
+          "summary": "12日、東京・足立区のアパートの1室で住人の20代の女性が死亡しているのが見つかった事件で、女性には刃物による刺し傷などがあわせて11か所あったことが警視庁への取材で分かりました。女性の知人とみられる…",
+          "publishedAt": "2026-12-13T02:43:49.000Z"
+        },
+        {
+          "title": "全日空 会員向けサービス不正アクセスで停止 情報流出は調査中",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90770",
+          "summary": "全日空は、会社が運営するマイレージサービスのシステムで不正なアクセスが確認され、航空便のオンラインのチェックインなど、会員向けのサービスを停止していると発表しました。これまでのところ運航に大きな影響は…",
+          "publishedAt": "2026-12-13T01:41:00.000Z"
+        },
+        {
+          "title": "アメリカ中間選挙 下院は民主党 1990年以来の大勝で確定",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90845",
+          "summary": "先月行われたアメリカの中間選挙で、連邦議会下院のすべての議席が確定し、野党・民主党が1990年以来となる260議席を獲得しました。今後、トランプ政権への圧力を強める構えです。",
+          "publishedAt": "2026-12-13T07:14:29.000Z"
+        },
+        {
+          "title": "富山 砺波 車に3人はねられ2人意識不明",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90766",
+          "summary": "12日夜、富山県砺波市で道路を横断していた3人が乗用車にはねられ、このうち30代の男性2人が意識不明の重体となっています。",
+          "publishedAt": "2026-12-13T02:05:14.000Z"
+        },
         {
           "title": "セルビア 防衛産業の工場で爆発 11人死亡 1700人以上けが",
           "link": "https://news.web.nhk/newsweb/na/nd-20261213de90735",
           "summary": "ヨーロッパ南東部のセルビアにある防衛産業の工場で起きた大規模な爆発で、これまでに11人が死亡し、1700人以上がけがをしました。",
-          "publishedAt": "2026-12-12T20:42:44.000Z",
+          "publishedAt": "2026-12-12T20:42:00.000Z",
           "titleEn": "In Serbia, an explosion at a defense industrial plant killed 11 people and injured more than 1,700",
           "summaryEn": "So far, 11 people have died and more than 1,700 injured in a massive explosion at a defense industrial plant in Serbia, southeastern Europe."
         },
         {
-          "title": "硫黄島の噴火で溶岩流を確認 気象庁は船舶に警戒呼びかけ",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90689",
-          "summary": "小笠原諸島の硫黄島について、気象庁は、「溶岩流」が確認されるなど、活発な噴火活動が続いているとして、付近を航行する船舶に警戒するよう呼びかけています。",
-          "publishedAt": "2026-12-12T20:35:23.000Z",
-          "titleEn": "We've detected lava flows from the sulfur island eruption.",
-          "summaryEn": "With regard to the sulfur islands of the Limpopo Islands, the Meteorological Agency has called for alert to vessels sailing nearby as active eruption activity continues, such as the detection of lava flows."
+          "title": "“米大統領 ゼレンスキー大統領にロシア訪問促す”英メディア",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90744",
+          "summary": "アメリカのトランプ大統領は、11日のウクライナのゼレンスキー大統領との電話会談で、ロシアのプーチン大統領と直接、交渉するためモスクワを訪れるよう促したとイギリスのメディアが報じました。",
+          "publishedAt": "2026-12-12T22:44:00.000Z"
         },
         {
-          "title": "フィギュアGPファイナル 島田麻央が優勝 日本勢表彰台独占",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90698",
-          "summary": "フィギュアスケートのグランプリファイナルは、女子シングルの後半、フリーが行われ、18歳の島田麻央選手が優勝し、18歳の中井亜美選手が2位、21歳の千葉百音選手が3位に入って、日本選手が初めて表彰台を独…",
-          "publishedAt": "2026-12-12T13:55:00.000Z",
-          "titleEn": "The final of the Figueres Grand Prix was won by Shimada Masashi.",
-          "summaryEn": "The Grand Final of Figure Skating was held in the second half of the women's singles, free, and was won by 18-year-old Ishimada Masao, 18-year- old Nanai Azami, and 21-year-old Kobayashi, who came in third, and was the first Japanese to win the podium."
-        },
-        {
-          "title": "愛媛 佐田岬沖 小型機墜落事故 13日も搭乗3人の捜索続く",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90714",
-          "summary": "大分空港を離陸した小型機が愛媛県の佐田岬の沖合に墜落した事故で、海上保安庁は13日も小型機とみられる機体が見つかった海域を中心に搭乗していた3人の捜索を続けています。",
-          "publishedAt": "2026-12-12T19:47:00.000Z",
-          "titleEn": "Aoichi, a small plane crash off the coast of Soda Prefecture, 13 days of search for three people on board.",
-          "summaryEn": "After a small plane landing at the airport crashed off the coast of Saitama, Aichi Prefecture, the Maritime Security Agency has been searching for three people on board for 13 days, centering on the area where the aircraft was found."
-        },
-        {
-          "title": "ウクライナ エネルギー施設攻撃で「最も命が脅かされる冬に」",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90731",
-          "summary": "ウクライナではロシア軍によるエネルギー関連施設への攻撃がほぼ毎日続き、停電が深刻化していて、国連機関は「子どもたちにとって侵攻開始以降、最も命が脅かされる冬になるおそれがある」と警鐘を鳴らしています。",
-          "publishedAt": "2026-12-12T20:47:51.000Z",
-          "titleEn": "\"The most life-threatening winter in Ukraine\" was the attack on an energy plant.",
-          "summaryEn": "In Ukraine, the Russian military's attacks on energy-related facilities continue almost every day, and the power outages are escalating, and UN agencies have warned that the winter is likely to be the deadliest for children since the invasion began."
-        },
-        {
-          "title": "米中首脳会談 15日に夕食を交えて開催へ ことし4回目",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
-          "summary": "アメリカのホワイトハウスはトランプ大統領と中国の習近平国家主席が今月15日に夕食を交えた会談を行うと明らかにしました。 南部フロリダ州で開かれるG20＝主要20か国の首脳会議にあわせて行われ、両首脳…",
-          "publishedAt": "2026-12-12T20:07:47.000Z",
-          "titleEn": "We'll have dinner on the 15th.",
-          "summaryEn": "The US White House has revealed that President Trump and Chinese President Xi Jinping will have a dinner meeting on May 15. It's the G20 summit in South Florida."
-        },
-        {
-          "title": "高市首相 EU委員長と会談へ“EV優遇措置念頭に協議開始調整”",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
-          "summary": "高市総理大臣は、アメリカで開催されるG20サミットにあわせて、EU＝ヨーロッパ連合のフォンデアライエン委員長と会談する見通しです。EUが検討する域内生産のEV＝電気自動車への優遇措置を念頭に、双方によ…",
-          "publishedAt": "2026-12-12T20:02:27.000Z",
-          "titleEn": "The High Commissioner for the European Union is meeting with the EU Commissioner for EV preferences.",
-          "summaryEn": "The prime minister is expected to meet with EU-EU President Fondaireyen at the G20 summit in the United States. In view of the EU's consideration of regional preference measures for EVs, electric vehicles, the two sides have agreed to..."
+          "title": "自分のことしを表す漢字は？ 展示会 三重 鈴鹿",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261213de90804",
+          "summary": "三重県鈴鹿市で、市民などから募集したことし1年を表す漢字の展示会が開かれました。",
+          "publishedAt": "2026-12-13T05:38:37.000Z"
         }
       ]
     },
@@ -75,8 +63,43 @@
         "homepage": "https://www.asahi.com",
         "lang": "ja"
       },
-      "fetchedAt": "2026-12-12T21:15:15.077Z",
+      "fetchedAt": "2026-12-13T07:17:40.554Z",
       "items": [
+        {
+          "title": "東京ビッグサイトのイベントで男性が刃物で自傷 警視庁が現行犯逮捕",
+          "link": "http://www.asahi.com/articles/ASVDF255GVDFOXIE008M.html?ref=rss",
+          "publishedAt": "2026-12-13T07:00:00.000Z"
+        },
+        {
+          "title": "集合住宅殺人事件、遺体に傷約10カ所 死亡の知人男性との関連捜査",
+          "link": "http://www.asahi.com/articles/ASVDF11HLVDFUTIL002M.html?ref=rss",
+          "publishedAt": "2026-12-13T05:00:00.000Z"
+        },
+        {
+          "title": "甲府市の養豚場で豚熱発生 県内で5年ぶり、選択的殺処分を初適用",
+          "link": "http://www.asahi.com/articles/ASVDF1C8HVDFUZOB002M.html?ref=rss",
+          "publishedAt": "2026-12-13T05:00:00.000Z"
+        },
+        {
+          "title": "本紙「学校トイレの男女格差」調査報道への声が受賞 新聞コンクール",
+          "link": "http://www.asahi.com/articles/ASVDD32KSVDDULLI00FM.html?ref=rss",
+          "publishedAt": "2026-12-13T01:00:00.000Z"
+        },
+        {
+          "title": "20代女性の部屋侵入の疑い 私立中学教員の40代男逮捕 埼玉県警",
+          "link": "http://www.asahi.com/articles/ASVDF0048VDFULZU00DM.html?ref=rss",
+          "publishedAt": "2026-12-13T00:19:56.000Z"
+        },
+        {
+          "title": "障害サービスにも抑制圧力か「社会保障に厳しい時代」関係者は危機感",
+          "link": "http://www.asahi.com/articles/ASVDB1T7VVDBUTFL021M.html?ref=rss",
+          "publishedAt": "2026-12-12T22:30:00.000Z"
+        },
+        {
+          "title": "落雷で休業した大阪の観覧車、運転再開へ 非常用トイレなど常備に",
+          "link": "http://www.asahi.com/articles/ASVDD1T9BVDDOXIE013M.html?ref=rss",
+          "publishedAt": "2026-12-12T22:30:00.000Z"
+        },
         {
           "title": "トイレ行列問題って 男女差・学校・小便器・解決策…記事まとめ読み",
           "link": "http://www.asahi.com/articles/ASVDD3R8BVDDULLI00DM.html?ref=rss",
@@ -94,48 +117,6 @@
           "link": "http://www.asahi.com/articles/ASVDD3692VDDUQIP01HM.html?ref=rss",
           "publishedAt": "2026-12-12T10:05:33.000Z",
           "titleEn": "Your honor, your honor, your honour, your honor to celebrate the rebuilding of Chechnya Castle."
-        },
-        {
-          "title": "集合住宅一室に女性の遺体、複数の刺し傷 警視庁が殺人事件で捜査",
-          "link": "http://www.asahi.com/articles/ASVDD33GVVDDUTIL00RM.html?ref=rss",
-          "publishedAt": "2026-12-12T09:57:58.000Z",
-          "titleEn": "A woman's body, multiple stab wounds, and a murder investigation."
-        },
-        {
-          "title": "パンチの悲報にファンら悲しみ広がる 千葉・市川市動植物園に献花台",
-          "link": "http://www.asahi.com/articles/ASVDD2DYBVDDUDCB01BM.html?ref=rss",
-          "publishedAt": "2026-12-12T08:15:00.000Z",
-          "titleEn": "A flower garden dedicated to the Chiba-shi-kawa City Zoo, where fans are saddened by the tragedy in Panchi."
-        },
-        {
-          "title": "大分発の小型機、墜落と断定 3人の捜索続く 運航会社は以前も事故",
-          "link": "http://www.asahi.com/articles/ASVDD2600VDDTIPE003M.html?ref=rss",
-          "publishedAt": "2026-12-12T08:00:00.000Z",
-          "titleEn": "A small plane crashes, crashes, and three people are being searched."
-        },
-        {
-          "title": "世田谷一家殺人まもなく26年、未解決のまま「1件でも多く情報を」",
-          "link": "http://www.asahi.com/articles/ASVDD218QVDDUTIL00DM.html?ref=rss",
-          "publishedAt": "2026-12-12T07:00:00.000Z",
-          "titleEn": "The Seeda Valley murder, 26 years in the making, remains unsolved."
-        },
-        {
-          "title": "託された赤ちゃんの命「どないすんねん」孤立女性を見守る医師の覚悟",
-          "link": "http://www.asahi.com/articles/ASVDC3HMRVDCUTFL00ZM.html?ref=rss",
-          "publishedAt": "2026-12-12T03:00:00.000Z",
-          "titleEn": "A doctor's willingness to look after an isolated woman."
-        },
-        {
-          "title": "自宅でコカイン共同所持容疑、DJの男を逮捕",
-          "link": "http://www.asahi.com/articles/ASVDD0JKFVDDUTIL001M.html?ref=rss",
-          "publishedAt": "2026-12-12T02:55:00.000Z",
-          "titleEn": "Arrested DJ's man for cocaine possession at his home."
-        },
-        {
-          "title": "横浜市で水道管破裂か、水が10メートル噴き上がる 住民「まさか」",
-          "link": "http://www.asahi.com/articles/ASVDD050YVDDUTNB001M.html?ref=rss",
-          "publishedAt": "2026-12-12T01:06:13.000Z",
-          "titleEn": "When a water pipe breaks in Yokohama, and the water rises 10 meters, the people say, \"No\"."
         }
       ]
     },
@@ -146,77 +127,77 @@
         "homepage": "https://www.japantimes.co.jp",
         "lang": "en"
       },
-      "fetchedAt": "2026-12-12T21:15:15.472Z",
+      "fetchedAt": "2026-12-13T07:17:41.238Z",
       "items": [
         {
-          "title": "It was a small world for Japan’s stages in 2026",
-          "link": "https://www.japantimes.co.jp/culture/2026/12/13/stage/japanese-theater-2026/",
-          "summary": "Japanese theater, dance and opera companies set their sights overseas in 2026, taking productions to new audiences and forging international partnerships.",
-          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578678.jpg",
-          "publishedAt": "2026-12-12T17:18:00.000Z"
+          "title": "Netanyahu vows to fight Israel’s new government. It might be his last stand.",
+          "link": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/netanyahu-israel-new-government/",
+          "summary": "Now 77, Netanyahu is well known for his tenacity and the formidable political skills that have kept him in power for 16 of the past 17 years.",
+          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578966.jpg",
+          "publishedAt": "2026-12-13T05:47:00.000Z"
         },
         {
-          "title": "Blasts at Serbia factory injure hundreds and force evacuations",
-          "link": "https://www.japantimes.co.jp/news/2026/12/12/world/serbia-factory-blast/",
-          "summary": "At least 700 people were injured and some killed in powerful blasts at an explosives factory early on Saturday.",
-          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/thumbs/400x400/578937.jpg",
-          "publishedAt": "2026-12-12T09:13:00.000Z"
+          "title": "40% of Japan governors see need to manage foreign national intake",
+          "link": "https://www.japantimes.co.jp/news/2026/12/13/japan/politics/governors-need-foreigners-quantitative-management/",
+          "summary": "Many governors also called on the central government to support efforts to create an environment conducive to multicultural coexistence and provide financial assistance.",
+          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578959.jpg",
+          "publishedAt": "2026-12-13T03:38:00.000Z"
         },
         {
-          "title": "U.S. ‘encouraged’ by Japan defense spending plan, but says more work ahead",
-          "link": "https://www.japantimes.co.jp/news/2026/12/12/japan/japan-defense-spending-us-reaction/",
-          "summary": "Japan would fall far short of two key demands under the new plan, including spending 3.5% of gross domestic product on core defense by 2031.",
-          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/thumbs/400x400/578936.jpg",
-          "publishedAt": "2026-12-12T09:08:00.000Z"
+          "title": "Booking.com travelers generate 6.5 trillion yen in Japan economic output",
+          "link": "https://www.japantimes.co.jp/business/2026/12/13/companies/booking-travelers-japan-economic-output/",
+          "summary": "The spending supported 454,000 jobs in the tourism, food service and related industries, including suppliers, the report also estimated.",
+          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578955.jpg",
+          "publishedAt": "2026-12-13T03:03:00.000Z"
         },
         {
-          "title": "Anthony Joshua outlasts Tyson Fury as ‘Battle of Britain’ fails to live up to hype",
-          "link": "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/anthony-joshua-beats-tyson-fury/",
-          "summary": "Joshua's dominance looked emphatic, despite the pair grappling and clinching around the ring for most of the 12 rounds.",
-          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/thumbs/400x400/578934.jpg",
-          "publishedAt": "2026-12-12T04:23:00.000Z"
+          "title": "Japan fans mourn death of Punch, the lonely monkey, with flowers",
+          "link": "https://www.japantimes.co.jp/news/2026/12/13/japan/japan-fans-death-punch-monkey/",
+          "summary": "Punch died on Friday aged 1 year and 4 months while being treated for a suspected intestinal infection.",
+          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578953.jpg",
+          "publishedAt": "2026-12-13T03:03:00.000Z"
         },
         {
-          "title": "The loneliness of power in Xi’s China",
-          "link": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/politics/xi-china-fourth-term-purges-analysis/",
-          "summary": "Replacing a team of like-minded loyalists risks disrupting an arrangement that has given Xi unrivaled control.",
-          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/thumbs/400x400/578932.jpg",
-          "publishedAt": "2026-12-12T02:34:00.000Z"
+          "title": "Japan government determined to resolve abduction issue: Spokesperson",
+          "link": "https://www.japantimes.co.jp/news/2026/12/13/japan/kihara-comment-abduction-north-korea/",
+          "summary": "Chief Cabinet Secretary Minoru Kihara said that the government wants to do \"whatever it takes.\"",
+          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578951.jpg",
+          "publishedAt": "2026-12-13T02:56:00.000Z"
         },
         {
-          "title": "U.S. Congress passes funding bill to avert Christmas shutdown",
-          "link": "https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/",
-          "summary": "The Senate approved the House-passed measure to keep most federal agencies funded until March 19.",
-          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/thumbs/400x400/578917.jpg",
-          "publishedAt": "2026-12-12T02:15:00.000Z"
+          "title": "Arizona officials fear MLB lockout will ‘severely damage’ tourism economy",
+          "link": "https://www.japantimes.co.jp/sports/2026/12/13/baseball/mlb/mlb-lockout-arizona-impact/",
+          "summary": "Spring training is scheduled to open on Feb. 19. Fifteen MLB teams train in Arizona and share a total of 10 stadiums located across the Phoenix metropolitan area.",
+          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578952.jpg",
+          "publishedAt": "2026-12-13T02:49:00.000Z"
         },
         {
-          "title": "India’s Modi eyes major trade deals in global trip as U.S. talks drag on",
-          "link": "https://www.japantimes.co.jp/business/2026/12/12/economy/modi-global-trip-trade-deals/",
-          "summary": "The Indian prime minister is seeking to shed his country's protectionist image and build new partnerships in the face of still uncertain U.S. ties.",
-          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/thumbs/400x400/578930.jpg",
-          "publishedAt": "2026-12-12T01:34:00.000Z"
+          "title": "Hokusai’s “Great Wave” sells for 2.7 million euros at Paris auction",
+          "link": "https://www.japantimes.co.jp/news/2026/12/13/japan/hokusai-paris-auction/",
+          "summary": "Hokusai's bold compositions and vivid colors are said to have influenced world-renowned artists such as Vincent van Gogh and Claude Monet.",
+          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578950.jpg",
+          "publishedAt": "2026-12-13T02:44:00.000Z"
         },
         {
-          "title": "‘A kinder place’: Sister of Osaka arson victim calls for dialogue in picture book",
-          "link": "https://www.japantimes.co.jp/news/2026/12/12/japan/society/osaka-arson-victim-sister-picture-book/",
-          "summary": "As the fifth anniversary of the arson attack approaches, Nobuko Nishizawa hopes to spread the importance of dialogue among children.",
-          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/thumbs/400x400/578929.jpg",
-          "publishedAt": "2026-12-12T01:34:00.000Z"
+          "title": "Far-right all-male cabinet shows Germany’s growing polarization",
+          "link": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/far-right-male-cabinet-germany-polarization/",
+          "summary": "The AfD plans to set up a deportation task force, purge the state's civil service of disloyal workers and root out \"left-wing indoctrination\" from the education system.",
+          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578958.jpg",
+          "publishedAt": "2026-12-13T01:54:00.000Z"
         },
         {
-          "title": "Nearly 1,500 migrants sent back by Malaysia arrive in Myanmar",
-          "link": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/migrants-malaysia-myanmar/",
-          "summary": "The move is a reversal for Malaysia, with Prime Minister Anwar Ibrahim spearheading a migrant repatriation push — claiming they are straining society.",
-          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/thumbs/400x400/578927.jpg",
-          "publishedAt": "2026-12-12T01:17:00.000Z"
+          "title": "Brazil’s passion for soccer sets stage for 2027 Women’s World Cup",
+          "link": "https://www.japantimes.co.jp/sports/2026/12/13/soccer/womens-world-cup/womens-world-cup-brazil/",
+          "summary": "Former United States forward Christen Press, a two-time World Cup winner, described Brazil as the \"most football-loving place on Earth.\"",
+          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578943.jpg",
+          "publishedAt": "2026-12-13T01:54:00.000Z"
         },
         {
-          "title": "Australian researchers create font to frustrate AI bots",
-          "link": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/science-health/font-frustrate-ai-bots/",
-          "summary": "Sans AI, the new typeface developed at Melbourne-based RMIT University, is the latest entrant to make written text \"resistant to machines.\"",
-          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/12/thumbs/400x400/578924.jpg",
-          "publishedAt": "2026-12-12T00:28:00.000Z"
+          "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
+          "link": "https://www.japantimes.co.jp/news/2026/12/13/world/politics/tel-aviv-rallies-israeli-government/",
+          "summary": "The demonstrations took place at the end of Gadi Eisenkot's second full day as Israel's new prime minister.",
+          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/13/thumbs/400x400/578957.jpg",
+          "publishedAt": "2026-12-13T01:52:00.000Z"
         }
       ]
     }
