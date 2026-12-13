@@ -8,8 +8,52 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-13T07:17:28.790Z",
+      "fetchedAt": "2026-12-13T20:36:28.580Z",
       "items": [
+        {
+          "title": "Klasseforskel: Midtjylland tæver FCK igen",
+          "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039060#liveblog-embed",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/fbnmadlj/20261213-194619-l_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-13T18:52:44.000Z"
+        },
+        {
+          "title": "20-årig sikrer sig topscorer-titel i Norge efter at være blevet frasorteret i FCK",
+          "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13038782#liveblog-embed",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/xleljvmn/20261213-175801-l.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-13T18:08:59.000Z"
+        },
+        {
+          "title": "Brabrands pokaleventyr slutter med stort nederlag mod AGF",
+          "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13036650#liveblog-embed",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/d3lii11a/20261213-154436-l_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-13T15:58:28.000Z"
+        },
+        {
+          "title": "Efterforsker mulig sabotage mod ny togrute mellem Holland og Tyskland",
+          "link": "https://www.dr.dk/nyheder/seneste/efterforsker-mulig-sabotage-mod-ny-togrute-mellem-holland-og-tyskland",
+          "publishedAt": "2026-12-13T14:38:23.000Z"
+        },
+        {
+          "title": "Zelenskyj: Norge vil tale Ukraines sag til G20-topmøde",
+          "link": "https://www.dr.dk/nyheder/seneste/zelenskyj-norge-vil-tale-ukraines-sag-til-g20-topmoede",
+          "publishedAt": "2026-12-13T14:01:44.000Z"
+        },
+        {
+          "title": "Paven udpeger syv nye kardinaler til februar",
+          "link": "https://www.dr.dk/nyheder/seneste/paven-udpeger-syv-nye-kardinaler-til-februar",
+          "publishedAt": "2026-12-13T12:22:45.000Z"
+        },
+        {
+          "title": "Taxa kørt ind i fitnesscenter i Aarhus",
+          "link": "https://www.dr.dk/nyheder/seneste/taxa-koert-ind-i-fitnesscenter-i-aarhus",
+          "publishedAt": "2026-12-13T09:20:43.000Z"
+        },
+        {
+          "title": "Vestjyder får flere direkte tog til hovedstaden",
+          "link": "https://www.dr.dk/nyheder/seneste/vestjyder-faar-flere-direkte-tog-til-hovedstaden",
+          "summary": "En ny køreplan fordobler antallet af direkte tog mellem Struer og København",
+          "publishedAt": "2026-12-13T09:19:59.000Z"
+        },
         {
           "title": "Republikanerne snupper de sidste to mandater i Repræsentanternes Hus",
           "link": "https://www.dr.dk/nyheder/seneste/republikanerne-snupper-de-sidste-mandater-i-repraesentanternes-hus",
@@ -22,56 +66,6 @@
           "image": "https://asset.dr.dk/drdk/umbraco-images/eoedwujh/20261212-190640-l.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
           "publishedAt": "2026-12-12T18:31:13.000Z",
           "titleEn": "Suspicious object in Hundested was a dangerous suitcase."
-        },
-        {
-          "title": "Belgiens premierminister og regering går af",
-          "link": "https://www.dr.dk/nyheder/seneste/belgiens-premierminister-og-regering-gaar-af",
-          "publishedAt": "2026-12-12T14:53:47.000Z",
-          "titleEn": "The Belgian Prime Minister and Government resign"
-        },
-        {
-          "title": "16 oliespærrer lagt ud efter dieseludslip i å",
-          "link": "https://www.dr.dk/nyheder/seneste/16-oliespaerrer-lagt-ud-efter-dieseludslip-i-aa",
-          "publishedAt": "2026-12-12T14:04:49.000Z",
-          "titleEn": "16 oil barriers imposed after diesel leakage"
-        },
-        {
-          "title": "Sne er faldet flere steder i Danmark",
-          "link": "https://www.dr.dk/nyheder/seneste/sne-er-faldet-flere-steder-i-danmark",
-          "publishedAt": "2026-12-12T11:11:34.000Z",
-          "titleEn": "Snow has fallen in several places in Denmark"
-        },
-        {
-          "title": "Norsk stregspiller rejser hjem før møde med Danmark",
-          "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13026622#liveblog-embed",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/emfn5ykg/20261024-150901-l_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-12T10:26:26.000Z",
-          "titleEn": "Norwegian striker leaves home before meeting Denmark"
-        },
-        {
-          "title": "USA godkender Novo-rivals vægttabspille",
-          "link": "https://www.dr.dk/nyheder/seneste/usa-godkender-novo-rivals-vaegttabspille",
-          "publishedAt": "2026-12-12T05:35:26.000Z",
-          "titleEn": "The U.S. approves Novo-rival's weight loss games"
-        },
-        {
-          "title": "Verdens ældste person er død",
-          "link": "https://www.dr.dk/nyheder/seneste/verdens-aeldste-nulevende-person-er-doed",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/3e4pywo1/20250822-135845-l_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-11T20:15:09.000Z",
-          "titleEn": "The world's oldest person is dead."
-        },
-        {
-          "title": "Plaster på såret på vej til pendlere ramt af togbusser",
-          "link": "https://www.dr.dk/nyheder/seneste/plaster-paa-saaret-paa-vej-til-pendlere-ramt-af-togbusser",
-          "publishedAt": "2026-12-11T17:52:48.000Z",
-          "titleEn": "Plastics on the wound on the way to commuters hit by train buses"
-        },
-        {
-          "title": "Politikreds sætter jagten ind på pirattaxaer",
-          "link": "https://www.dr.dk/nyheder/seneste/politikreds-saetter-jagten-ind-paa-pirattaxaer",
-          "publishedAt": "2026-12-11T14:20:36.000Z",
-          "titleEn": "Political circles are hunting down pirates."
         }
       ]
     },
@@ -82,91 +76,77 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-13T07:17:28.782Z",
+      "fetchedAt": "2026-12-13T20:36:29.112Z",
       "items": [
         {
-          "title": "CPR ramt af tredje massive angreb på fire måneder",
-          "link": "https://politiken.dk/danmark/art11096934/CPR-ramt-af-tredje-massive-angreb-p%C3%A5-fire-m%C3%A5neder",
-          "publishedAt": "2026-12-13T07:11:25.000Z",
-          "titleEn": "CPR hit by third massive attack in four months"
+          "title": "8-årige Shahan taler dansk og går i 2. b: Men han er også én af tusindvis af migrantbørn, der bor i centre i Europa",
+          "link": "https://politiken.dk/danmark/art11094979/Men-han-er-ogs%C3%A5-%C3%A9n-af-tusindvis-af-migrantb%C3%B8rn-der-bor-i-centre-i-Europa",
+          "summary": "Op mod 23.000 migrantbørn tilbageholdes i fængselslignende centre i Europa, viser en undersøgelse udført af det europæiske journalistiske netværk Lost in Europe. I Danmark bor børn på et åbent udrejsecenter, men…",
+          "image": "https://politiken.dk/incoming/img11095189.b2utln/ORIGINALS/original_960/Malihe%20og%20Shahan3",
+          "publishedAt": "2026-12-13T20:30:53.000Z"
         },
         {
-          "title": "For Mai Mercado er den boblende vildskab, hvor hun hang ude i ekstremerne, gledet over i noget andet",
-          "link": "https://politiken.dk/danmark/art10945381/For-Mai-Mercado-er-den-boblende-vildskab-hvor-hun-hang-ude-i-ekstremerne-gledet-over-i-noget-andet",
-          "summary": "En sommeraften i 2025 rettede de konservatives Mai Mercado på sin bluse – og mærkede en knude i sit ene bryst. Derfra mistede hun gradvist kontrollen over det meste: sin krop, sine tanker, børnenes trivsel – ja, livet,…",
-          "publishedAt": "2026-12-13T06:45:08.000Z",
-          "titleEn": "For Mai Mercado, the bubbling wilderness where she hung out in the extremes, slipped into something else.",
-          "summaryEn": "One summer night in 2025, the conservatives were straightening Mai Mercado on their blouse and feeling a knot in one breast. From there, she gradually lost control of most things: her body, her thoughts, the well-being of her children, yes, her life..."
+          "title": "New York Times: Krigsmateriel fra Serbien er endt i Ukraine",
+          "link": "https://politiken.dk/internationalt/art11097229/New-York-Times-Krigsmateriel-fra-Serbien-er-endt-i-Ukraine",
+          "summary": "Mens årsag til eksplosion i Serbien undersøges, skriver avis, at Serbien via mellemmænd har solgt materiel til Ukraine.",
+          "image": "https://politiken.dk/incoming/img11097230.hrz7vj/ORIGINALS/original_960/TOPSHOT-SERBIA-EXPLOSION-FACTORY-WEAPONRY",
+          "publishedAt": "2026-12-13T19:59:46.000Z"
         },
         {
-          "title": "Man forstår, hvis han gerne vil tale om noget andet",
-          "link": "https://politiken.dk/internationalt/art11088513/Man-forst%C3%A5r-hvis-han-gerne-vil-tale-om-noget-andet",
-          "summary": "USA’s præsident vil meget bekvemt fokusere på økonomi, når lederne af nogle af verdens vigtigste økonomier nu samles til G20-møde i Florida. Men krigene i Iran og Ukraine kaster lange skygger.",
-          "image": "https://politiken.dk/incoming/img11096926.t8u6qx/ORIGINALS/original_960/USA-TRUMP",
-          "publishedAt": "2026-12-13T06:00:33.000Z",
-          "titleEn": "You understand if he wants to talk about something else.",
-          "summaryEn": "The President of the United States will very conveniently focus on the economy when the leaders of some of the world's most important economies are meeting for the G20 summit in Florida. But the wars in Iran and Ukraine cast long shadows."
+          "title": "Billeder af dræbte afghanere indgår i undersøgelse af britiske styrker",
+          "link": "https://politiken.dk/internationalt/art11097223/Billeder-af-dr%C3%A6bte-afghanere-indg%C3%A5r-i-unders%C3%B8gelse-af-britiske-styrker",
+          "summary": "Britiske specialstyrker efterforskes for ulovlige drab i Afghanistan. Billeder af døde afghanere undersøges.",
+          "image": "https://politiken.dk/incoming/img11097228.t5723t/ORIGINALS/original_960/FILES-AFGHANISTAN-WAR-CONFLICT-JUSTICE-UN-VICTIMS",
+          "publishedAt": "2026-12-13T19:50:10.000Z"
         },
         {
-          "title": "DMI: »Der er et snevejr, der har trukket håndbremsen over Danmark«",
-          "link": "https://politiken.dk/danmark/art11096916/DMI-%C2%BBDer-er-et-snevejr-der-har-trukket-h%C3%A5ndbremsen-over-Danmark%C2%AB",
-          "summary": "Det kan i løbet af søndag falde en god dyne sne i den sydvestlige del af landet, mens andre områder går fri.",
-          "image": "https://politiken.dk/incoming/img11096920.yq9otn/ORIGINALS/original_960/Sne%20p%C3%A5%20Vestsj%C3%A6lland%20l%C3%B8rdag%20morgen",
-          "publishedAt": "2026-12-13T05:47:24.000Z",
-          "titleEn": "DMI:  ⁇ There is a snowstorm that has pulled the brake over Denmark ⁇",
-          "summaryEn": "During the course of Sunday, there may be a good amount of snow in the southwestern part of the country, while other areas will be free."
+          "title": "Jeg misunder alle, der ikke har læst denne roman",
+          "link": "https://politiken.dk/kultur/art10985109/Jeg-misunder-alle-der-ikke-har-l%C3%A6st-denne-roman",
+          "summary": "Harald Voetmanns ’Alt under månen’ er en overdådig litterær oplevelse, der for en stund giver os et tabt verdensbillede tilbage, skriver Jes Stein Pedersen i denne klumme.",
+          "image": "https://politiken.dk/incoming/img11083326.gjvqvr/ORIGINALS/original_960/B%C3%98GER%20Politikens%20Litteraturpris%201",
+          "publishedAt": "2026-12-13T19:22:46.000Z"
         },
         {
-          "title": "Der er ingen andre som ham i dansk musik",
-          "link": "https://politiken.dk/kultur/musik/koncertanmeldelser/art11079778/Der-er-ingen-andre-som-ham-i-dansk-musik",
-          "summary": "Koncerten på Hotel Cecil lørdag aften var en blæret opvisning i, hvordan en dansk musiker kan gøre hele verden til sin musikalske hjemmebane.",
-          "image": "https://politiken.dk/incoming/img11096833.2aos6p/ORIGINALS/original_960/Ki",
-          "publishedAt": "2026-12-13T05:41:54.000Z",
-          "titleEn": "There's no one like him in Danish music",
-          "summaryEn": "The concert at Hotel Cecil on Saturday night was a blurred demonstration of how a Danish musician can make the whole world his musical home."
+          "title": "Danmarks førende forsker i kreativitet skyder myte om natten ned",
+          "link": "https://politiken.dk/kultur/art11032791/Danmarks-f%C3%B8rende-forsker-i-kreativitet-skyder-myte-om-natten-ned",
+          "summary": "I århundreder har kreative sjæle hævdet, at natten var den bedste tid til at arbejde. Måske findes der en måde, så vi mange medlemmer af de vågnes klub faktisk kan få noget ud af de ellers tilsyneladende spildte timer? I…",
+          "image": "https://politiken.dk/incoming/img11092890.5zzdii/ORIGINALS/original_960/polforside%20animation",
+          "publishedAt": "2026-12-13T19:18:07.000Z"
         },
         {
-          "title": "»Komplet tossedumt«: Politibetjent erkender brud på tavshedspligt efter anekdote om kongen",
-          "link": "https://politiken.dk/danmark/art11096836/%C2%BBKomplet-tossedumt%C2%AB-Politibetjent-erkender-brud-p%C3%A5-tavshedspligt-efter-anekdote-om-kongen",
-          "summary": "Professor fastslår, at royale har krav på samme privatlivsbeskyttelse som alle andre efter Frederik-anekdote.",
-          "image": "https://politiken.dk/incoming/img11096915.tyl2hq/ORIGINALS/original_960/PS%2026%20Folketingets%20%C3%A5bning",
-          "publishedAt": "2026-12-13T05:28:19.000Z",
-          "titleEn": "Full of crap. Police officer admits breach of duty of secrecy after an anecdote about the king.",
-          "summaryEn": "Professor says that the Royal family has the same privacy rights as everyone else, according to the Frederik anecdote."
+          "title": "FCM ydmyger og sender FCK ud i pokalmørket",
+          "link": "https://politiken.dk/sport/fodbold/art11097221/FCM-ydmyger-og-sender-FCK-ud-i-pokalm%C3%B8rket",
+          "summary": "FC København blev udstillet endnu en gang af FC Midtjylland, som samlet vandt med 5-0 over rivalen.",
+          "image": "https://politiken.dk/incoming/img11097222.5087hy/ORIGINALS/original_960/Pokalfodbold%20FC%20Midtjylland-FC%20K%C3%B8benhavn",
+          "publishedAt": "2026-12-13T19:00:22.000Z"
         },
         {
-          "title": "Medie: Republikanere tager de sidste to sæder i Repræsentanternes Hus",
-          "link": "https://politiken.dk/internationalt/int_usa/art11096910/Medie-Republikanere-tager-de-sidste-to-s%C3%A6der-i-Repr%C3%A6sentanternes-Hus",
-          "summary": "To omvalg i Louisiana blev lørdag vundet af Republikanerne, der dog er i stort undertal efter midtvejsvalget.",
-          "image": "https://politiken.dk/incoming/img11096913.pcjpoj/ORIGINALS/original_960/US-NEW-CONGRESSIONAL-MEMBERS-BEGIN-ORIENTATION-ON-CAPITOL-HILL",
-          "publishedAt": "2026-12-13T05:08:04.000Z",
-          "titleEn": "Republicans take the last two seats in the House of Representatives",
-          "summaryEn": "Two re-elections in Louisiana were won by Republicans on Saturday, though they are largely outnumbered after the midterm elections."
+          "title": "Embedsmand: Israels nye premierminister besøger Trump i næste uge",
+          "link": "https://politiken.dk/internationalt/art11097218/Embedsmand-Israels-nye-premierminister-bes%C3%B8ger-Trump-i-n%C3%A6ste-uge",
+          "summary": "En højtstående israelsk embedsmand oplyser, at Israels nye leder, Gadi Eisenkot, besøger Trump i næste uge.",
+          "image": "https://politiken.dk/incoming/img11097220.6h6kx7/ORIGINALS/original_960/ISRAEL-POLITICS",
+          "publishedAt": "2026-12-13T18:58:19.000Z"
         },
         {
-          "title": "Karakterbogen: Målvogterne faldt igennem, da verdens bedste skød Danmark i sænk",
-          "link": "https://politiken.dk/sport/haandbold/art11091737/Karakterbogen-M%C3%A5lvogterne-faldt-igennem-da-verdens-bedste-sk%C3%B8d-Danmark-i-s%C3%A6nk",
-          "image": "https://politiken.dk/incoming/img11096795.ve7v9n/ORIGINALS/original_960/EM%20kvindeh%C3%A5ndbold%20Danmark-Norge",
-          "publishedAt": "2026-12-12T21:19:25.000Z",
-          "titleEn": "The character book: The goalkeepers fell through when the world's best shot Denmark in the bottom"
+          "title": "Rusland bruger kæmpemissilet Satan 2 til at signalere styrke, men forsker peger på en bredere atomtrussel",
+          "link": "https://politiken.dk/internationalt/art11097170/Rusland-bruger-k%C3%A6mpemissilet-Satan-2-til-at-signalere-styrke-men-forsker-peger-p%C3%A5-en-bredere-atomtrussel",
+          "summary": "Putin truer med et nyt Satan 2-missil, der fra Rusland vil kunne ramme Washington med atomsprænghoveder. Dansk ekspert er ikke bekymret for selve missilet - men for tendensen.",
+          "image": "https://politiken.dk/incoming/img11097203.dqnk9a/ORIGINALS/original_960/RUSSIA-POLITICS-AWARDS-DEFENCE",
+          "publishedAt": "2026-12-13T18:45:15.000Z"
         },
         {
-          "title": "DMI: Her er vores bud på, hvor sneen falder",
-          "link": "https://politiken.dk/danmark/art11096799/DMI-Her-er-vores-bud-p%C3%A5-hvor-sneen-falder",
-          "summary": "De første fnug falder i sydvest i nat, men nedbøren går i stå i løbet af søndagen, lyder meldingen fra DMI.",
-          "image": "https://politiken.dk/incoming/img11096802.npsh67/ORIGINALS/original_960/Sne%20p%C3%A5%20Vestsj%C3%A6lland%20l%C3%B8rdag%20morgen",
-          "publishedAt": "2026-12-12T21:03:02.000Z",
-          "summaryEn": "The first rainfall falls in the southwest this evening, but the rainfall will stop on Sunday, according to the DMI.",
-          "titleEn": "DMI: Here's our bid for where the snow falls."
+          "title": "BBC: Kongehus sendte advarsel om Andrew-forbindelses tur til Nordkorea",
+          "link": "https://politiken.dk/internationalt/art11097210/BBC-Kongehus-sendte-advarsel-om-Andrew-forbindelses-tur-til-Nordkorea",
+          "summary": "Forretningsmand, som Andrew havde omtalt som sin ’betroede pengemand’, rejste ifølge BBC i 2011 til Nordkorea.",
+          "image": "https://politiken.dk/incoming/img11097216.jgd2se/ORIGINALS/original_960/FILES-BRITAIN-US-ROYALS-EPSTEIN-COURT-ANDREW",
+          "publishedAt": "2026-12-13T18:30:47.000Z"
         },
         {
-          "title": "Nordmand scorer 13 mål i sejr over Danmark",
-          "link": "https://politiken.dk/sport/haandbold/art11096792/Nordmand-scorer-13-m%C3%A5l-i-sejr-over-Danmark",
-          "summary": "Danmark fik aldrig has på Henny Reistad, der scorede 13 gange i Norges 34-28-sejr over Danmark ved EM.",
-          "image": "https://politiken.dk/incoming/img11096793.q8g00q/ORIGINALS/original_960/EM%20kvindeh%C3%A5ndbold%20Danmark-Norge",
-          "publishedAt": "2026-12-12T20:43:16.000Z",
-          "summaryEn": "Denmark never had a chance to beat Henny Reistad, who scored 13 times in Norway's 34-28 victory over Denmark at the European Championship.",
-          "titleEn": "Nordmann scores 13 goals in victory over Denmark"
+          "title": "Bodø/Glimt generobrer det norske mesterskab",
+          "link": "https://politiken.dk/sport/fodbold/art11097209/Bod%C3%B8Glimt-generobrer-det-norske-mesterskab",
+          "summary": "Bodø/Glimt sikrede sig sit femte mesterskab siden 2020 ved at holde Viking bag sig i sidste spillerunde.",
+          "image": "https://politiken.dk/incoming/img11097213.1j4eym/ORIGINALS/original_960/dFddMSMqEwA",
+          "publishedAt": "2026-12-13T18:24:22.000Z"
         }
       ]
     },
@@ -177,94 +157,76 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-13T07:17:29.003Z",
+      "fetchedAt": "2026-12-13T20:36:29.189Z",
       "items": [
         {
-          "title": "CPR ramt af tredje massive angreb på fire måneder",
-          "link": "https://www.berlingske.dk/danmark/cpr-ramt-af-tredje-massive-angreb-paa-fire-maaneder?referrer=RSS",
-          "publishedAt": "2026-12-13T07:10:44.000Z",
-          "titleEn": "CPR hit by third massive attack in four months"
+          "title": "Et flertal af danskerne vil forbyde tørklædet i folkeskolen. Forskel på generationer overrasker eksperter",
+          "link": "https://www.berlingske.dk/politik/et-flertal-af-danskerne-vil-forbyde-toerklaedet-i-folkeskolen-forskel-paa-generationer-overrasker-eksperter?referrer=RSS",
+          "summary": "Lidt over halvdelen af danskerne vil forbyde det muslimske tørklæde i folkeskolen, viser en ny Verian-måling for Berlingske. Eksperter er ikke overrasket, men bemærker de unges holdning, som de mener kan få stor…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169547497.webp?t[strip]=true&t[quality]=70&accessToken=f29d43d64105c660f51c26f12615beb2cb33eeda3848d61a01095426f04ed197",
+          "publishedAt": "2026-12-13T20:28:07.000Z"
         },
         {
-          "title": "Minister: Massivt angreb på CPR-systemet standset",
-          "link": "https://www.berlingske.dk/politik/minister-massivt-angreb-paa-cpr-systemet-standset?referrer=RSS",
-          "summary": "Et nyt angreb på CPR-systemet blev hurtigt stoppet lørdag aften. Det er lykkedes uvedkommende at få adgang til CPR-oplysninger på cirka 250 personer.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169591194.webp?t[strip]=true&t[quality]=70&accessToken=428793ba649dd8828acccdd495418621d2275c606240b5004926aa0e100b081e",
-          "publishedAt": "2026-12-13T07:05:16.000Z",
-          "titleEn": "Minister: Massive attack on CPR system stopped",
-          "summaryEn": "A new attack on the CPR system was quickly stopped Saturday night. CPR data on approximately 250 persons have been unintentionally accessed."
+          "title": "Tandløse Bayern lider første sæsonnederlag i Bundesligaen",
+          "link": "https://www.berlingske.dk/sport/tandloese-bayern-lider-foerste-saesonnederlag-i-bundesligaen?referrer=RSS",
+          "summary": "Et afbudsramt Bayern München var på hælene i Hoffenheim og fuldendte en sløj uge med første liganederlag.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169634141.webp?t[strip]=true&t[quality]=70&accessToken=fc656a093a5ccc230f587cc035ac687902aa857659dda0c24975bea0675ae744",
+          "publishedAt": "2026-12-13T20:26:46.000Z"
         },
         {
-          "title": "Mindst 20 kinesiske arbejdere sårede efter eksplosioner i Serbien",
-          "link": "https://www.berlingske.dk/internationalt/mindst-20-kinesiske-arbejdere-saarede-efter-eksplosioner-i-serbien?referrer=RSS",
-          "summary": "Lørdag skete en kraftig eksplosion på en sprængstoffabrik i Serbien. Det fulde omfang af døde er ikke kendt.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169591065.webp?t[strip]=true&t[quality]=70&accessToken=823180f08e952efe7e02d82ac7dde6644a7d69cff30a200c9411cbb91fb53c26",
-          "publishedAt": "2026-12-13T06:59:45.000Z",
-          "titleEn": "At least 20 Chinese workers wounded in explosions in Serbia",
-          "summaryEn": "On Saturday, there was a massive explosion at an explosives plant in Serbia. The full extent of the deaths is unknown."
+          "title": "Sanni Tegtmeier er én af næsten 100.000, der får del i de store gulerødder i jobfesten. »Der er noget pres, som forsvinder fra en«",
+          "link": "https://www.berlingske.dk/business/sanni-tegtmeier-er-en-af-naesten-100000-der-faar-del-i-de-store-guleroedder-i-jobfesten-der-er-noget-pres-som-forsvinder-fra-en?referrer=RSS",
+          "summary": "Både akademikere, faglærte og ufaglærte tager en ekstra tørn på arbejdsmarkedet, viser nye tal. Sanni Tegtmeier har en klar model for, hvordan hun har forlænget arbejdslivet.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168691582.webp?t[strip]=true&t[quality]=70&accessToken=5487dd99d21fb27352fc6000dd82ea0d62e7378039367a4828e7787cd1deb269",
+          "publishedAt": "2026-12-13T20:15:05.000Z"
         },
         {
-          "title": "Seneste nyt om dansk politik – følg med her",
-          "link": "https://www.berlingske.dk/politik/seneste-nyt-om-dansk-politik--foelg-med-her-127?referrer=RSS",
-          "summary": "Få de seneste nyheder, reaktioner og analyser om dansk politik her i livebloggen.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169590995.webp?t[strip]=true&t[quality]=70&accessToken=edc02282efd4accaae26fd59c6544d85b8e52a854239e3ac9a8d3ac11e170cb6",
-          "publishedAt": "2026-12-13T06:20:46.000Z",
-          "titleEn": "Latest news on Danish politics  ⁇  follow here",
-          "summaryEn": "Get the latest news, reactions and analyses on Danish politics here in the live blog."
+          "title": "Politi tilkalder hjælp til slukning af brand nær Nykøbing Sjælland",
+          "link": "https://www.berlingske.dk/indland/politi-tilkalder-hjaelp-til-slukning-af-brand-naer-nykoebing-sjaelland?referrer=RSS",
+          "summary": "Nedlagt virksomhed i Egebjerg brænder. Politiet opfordrer borgere til at lukke døre, vinduer og ventilation.",
+          "publishedAt": "2026-12-13T19:50:53.000Z"
         },
         {
-          "title": "Tyler har lagt en sporingsbrik i sin etårige datters flyverdragt. Midt i samtalen stopper han op: »Nu kommer jeg i tvivl«",
-          "link": "https://www.berlingske.dk/indland/tyler-har-lagt-en-sporingsbrik-i-sin-etaarige-datters-flyverdragt-midt-i-samtalen-stopper-han-op-nu-kommer-jeg-i-tvivl?referrer=RSS",
-          "summary": "Seks ud af ti danske børn oplever i dag, at deres forældre sporer dem. Overvågningen handler sjældent om kontrol, men om omsorg og usikkerhed, men alligevel rejser den lille prik på skærmen et stort spørgsmål: Piller vi…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169425851.webp?t[strip]=true&t[quality]=70&accessToken=5a2bc875d93eb4915e8d01c784a2da070c52803cb362583bc951b40d2b387e4e",
-          "publishedAt": "2026-12-13T06:04:39.000Z",
-          "titleEn": "Tyler put a tracking device in his one-year-old daughter's flight deck. In the middle of the conversation, he stops:",
-          "summaryEn": "Today, six out of ten Danish children experience being tracked by their parents. Surveillance is rarely about control, but about care and uncertainty, yet the little dot on the screen raises a big question: Are we..."
+          "title": "New York Times: Krigsmateriel fra Serbien er endt i Ukraine",
+          "link": "https://www.berlingske.dk/internationalt/new-york-times-krigsmateriel-fra-serbien-er-endt-i-ukraine?referrer=RSS",
+          "summary": "Mens årsag til eksplosion undersøges, skriver avis, at Serbien via mellemmænd har solgt materiel til Ukraine.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169636394.webp?t[strip]=true&t[quality]=70&accessToken=fc60558d1bb6a612759a20ba9ccea68f7a4e16ec69e3b86ec9144d1a01075b74",
+          "publishedAt": "2026-12-13T19:50:48.000Z"
         },
         {
-          "title": "Ny måling giver massiv støtte til Mette Frederiksen i omdiskuteret udsagn. Men det er ikke kun godt nyt for hende",
-          "link": "https://www.berlingske.dk/politik/ny-maaling-giver-massiv-stoette-til-mette-frederiksen-i-omdiskuteret-udsagn-men-det-er-ikke-kun-godt-nyt-for-hende?referrer=RSS",
-          "summary": "Det er ikke vælgerne, der bliver vrede, når Mette Frederiksen taler om »befolkningsudskiftning« og »majoritetskultur«. Det slår en ny måling fast, der viser et massivt vælgerflertal bag statsministeren. Men det er ikke…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169521534.webp?t[strip]=true&t[quality]=70&accessToken=119ff415134117e696591e4154f47cc0776a5f6f64c484f0611d70de42b76375",
-          "publishedAt": "2026-12-13T06:02:28.000Z",
-          "titleEn": "A new measure gives massive support to Mette Frederiksen in the disputed statements. But it's not just good news for her.",
-          "summaryEn": "It is not the voters who get angry when Mette Frederiksen talks about population change and majority culture. That's a new measurement that shows a massive majority of voters behind the prime minister. But it's not..."
+          "title": "Regeringen mister vælgere til både højre og venstre: »Hun har startet et bål«",
+          "link": "https://www.berlingske.dk/politik/regeringen-mister-vaelgere-til-baade-hoejre-og-venstre-hun-har-startet-et-baal?referrer=RSS",
+          "summary": "Nyeste måling fra Verian rummer en grum sandhed for Mette Frederiksen – det kan hun ikke ignorere, siger ekspert.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169635331.webp?t[strip]=true&t[quality]=70&accessToken=2003b806b90924aff4941ac3e59316838b5c483c34e253825436973be18466f8",
+          "publishedAt": "2026-12-13T19:46:23.000Z"
         },
         {
-          "title": "Nordmændene så en fortjent sejr: Vores fejl holdt danskerne inde",
-          "link": "https://www.berlingske.dk/sport/nordmaendene-saa-en-fortjent-sejr-vores-fejl-holdt-danskerne-inde?referrer=RSS",
-          "summary": "Det var norske fejl, der holdt Danmark inde i kampen, mener Henny Reistad. Norge endte med at vinde 34-28.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169590965.webp?t[strip]=true&t[quality]=70&accessToken=6ed9c9426b5aa8fee770067eb5358f0e9b31dcab5ec1915a2d6e421f76ca0a01",
-          "publishedAt": "2026-12-13T06:00:44.000Z",
-          "titleEn": "The Normans saw a deserved victory: our mistake kept the Danes in.",
-          "summaryEn": "It was Norwegian mistakes that kept Denmark in the game, says Henny Reistad. Norway ended up winning 34-28."
+          "title": "Israels nye premierminister ventes at besøge Trump denne måned",
+          "link": "https://www.berlingske.dk/internationalt/israels-nye-premierminister-ventes-at-besoege-trump-denne-maaned?referrer=RSS",
+          "summary": "Embedsmænd fra Israel og USA oplyser, at Israels nye leder, Gadi Eisenkot, besøger Trump i denne måned.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169634721.webp?t[strip]=true&t[quality]=70&accessToken=805127296bb39c32cfa3d3c1897a75ee6dd115b41efe7638b5336961c443e7f5",
+          "publishedAt": "2026-12-13T19:39:45.000Z"
         },
         {
-          "title": "Er du rigtig klog: Hvad ved du om danske golfklubber?",
-          "link": "https://www.berlingske.dk/business/er-du-rigtig-klog-hvad-ved-du-om-danske-golfklubber?referrer=RSS",
-          "summary": "Berlingskes journalister udfordrer dagligt med 10 nye spørgsmål inden for spændende emner.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169235272.webp?t[strip]=true&t[quality]=70&accessToken=7202955c6ca31e8fa11e04296ca1c12f4b93c05201f582e72dd3a5ea4addd2f5",
-          "publishedAt": "2026-12-13T06:00:43.000Z",
-          "titleEn": "Are you really smart? What do you know about Danish golf clubs?",
-          "summaryEn": "Berlin's journalists challenge each day with 10 new questions on exciting topics."
+          "title": "Billeder af dræbte afghanere indgår i undersøgelse af britiske styrker",
+          "link": "https://www.berlingske.dk/internationalt/billeder-af-draebte-afghanere-indgaar-i-undersoegelse-af-britiske-styrker?referrer=RSS",
+          "summary": "Britiske specialstyrker efterforskes for ulovlige drab i Afghanistan. Billeder af døde afghanere undersøges.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169635565.webp?t[strip]=true&t[quality]=70&accessToken=f83211797a877bb36a15db0546a736546bc1e951a49ccdcef6b25647d62f6d79",
+          "publishedAt": "2026-12-13T19:16:48.000Z"
         },
         {
-          "title": "Søndag byder på snevejr i store dele af landet",
-          "link": "https://www.berlingske.dk/danmark/soendag-byder-paa-snevejr-i-store-dele-af-landet?referrer=RSS",
-          "summary": "Der kan i løbet af søndag falde en hel del sne i den sydvestlige del af landet, mens andre områder går fri.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169590943.webp?t[strip]=true&t[quality]=70&accessToken=45ecff62dd513b4d1d0fcfa8f3539c2be488e761458936ac24351dc7b8d628f9",
-          "publishedAt": "2026-12-13T05:53:47.000Z",
-          "titleEn": "Sunday's forecast for heavy snow in most parts of the country",
-          "summaryEn": "During the course of Sunday, a lot of snow may fall in the southwestern part of the country, while other areas are free."
+          "title": "71-årig narkoboss kan ikke lade være. Da politiet dukkede op, sprang han i havet",
+          "link": "https://www.berlingske.dk/internationalt/71-aarig-narkoboss-kan-ikke-lade-vaere-da-politiet-dukkede-op-sprang-han-i-havet?referrer=RSS",
+          "summary": "Ret beset er han blot en skrupelløs og åbenbart uforbederlig dødens købmand. Alligevel aftvinger Sito Miñancos vilje til selv at gå forrest og tage de tærsk, der måtte falde af, en sær og modvillig respekt.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169489053.webp?t[strip]=true&t[quality]=70&accessToken=a23b5260aae9e05785097017b0c8f78dbbc5b127d75aa2bf5e76a3c6ffb4cb92",
+          "publishedAt": "2026-12-13T19:08:21.000Z"
         },
         {
-          "title": "Krig i Europa – følg udviklingen her",
-          "link": "https://www.berlingske.dk/internationalt/krig-i-europa--foelg-udviklingen-her-85?referrer=RSS",
-          "summary": "USAs præsident, Donald Trump, siger, at han har indgået en aftale med Ruslands præsident, Vladimir Putin, om våbenhvile i Ukraine omkring nytår. Imens fortsætter krigen.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169590931.webp?t[strip]=true&t[quality]=70&accessToken=14090fc9c6c91ba13590c4af305679e8bac4358fa6c4530dd94087905f391b10",
-          "publishedAt": "2026-12-13T05:38:04.000Z",
-          "titleEn": "War in Europe  ⁇  follow developments here",
-          "summaryEn": "U.S. President Donald Trump says he has reached an agreement with Russian President Vladimir Putin about a ceasefire in Ukraine around New Year's Day. In the meantime, the war continues."
+          "title": "FCM ydmyger og sender FCK ud i pokalmørket",
+          "link": "https://www.berlingske.dk/sport/fcm-ydmyger-og-sender-fck-ud-i-pokalmoerket?referrer=RSS",
+          "summary": "FC København blev udstillet endnu en gang af FC Midtjylland, som samlet vandt med 5-0 over rivalen.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169634945.webp?t[strip]=true&t[quality]=70&accessToken=ab3cb2689d8563bb1fcefe265afe1997cebd8bdc995f7b1115ec1aa59e4aa9a0",
+          "publishedAt": "2026-12-13T18:59:45.000Z"
         }
       ]
     }

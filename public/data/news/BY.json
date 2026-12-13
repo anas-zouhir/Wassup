@@ -8,97 +8,79 @@
         "homepage": "https://news.zerkalo.io",
         "lang": "ru"
       },
-      "fetchedAt": "2026-12-13T07:17:17.811Z",
+      "fetchedAt": "2026-12-13T20:36:16.419Z",
       "items": [
         {
-          "title": "Стрельба в западной части Берлина: один человек погиб, второй получил тяжелые ранения",
-          "link": "https://news.zerkalo.io/europe/142540.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "Все произошло в районе Шарлоттенбург на улице Кантштрассе.",
-          "image": "https://img.zerkalo.io/0c/5/policiya_berlina._foto_policii_berlina.jpeg",
-          "publishedAt": "2026-12-13T07:08:00.000Z",
-          "titleEn": "West Berlin shooting: one person killed, another seriously wounded",
-          "summaryEn": "It happened in the Charlottenburg area on Kantstrasse Street."
+          "title": "Глава ЦИК заявил, что смена власти грозит Беларуси плохими последствиями - например, из-за России",
+          "link": "https://news.zerkalo.io/economics/142568.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "«В этом глобальном мире наша страна - не определяющий геополитический игрок».",
+          "image": "https://img.zerkalo.io/novosti/0f/c/karpenkocik122026.jpg",
+          "publishedAt": "2026-12-13T19:36:00.000Z"
         },
         {
-          "title": "Шатдауна в США не будет: Трамп подписал закон о бюджете, от которого зависит в том числе помощь Украине",
-          "link": "https://news.zerkalo.io/world/142539.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "Ранее американский лидер угрожал вывести войска из стран НАТО и других регионов и прекратить помощь Украине, если демократы допустят шатдаун.",
-          "image": "https://img.zerkalo.io/0f/5/prezident_ssha_donald_tramp_21_oktyabrya_2026_goda._foto_belyy_dom.jpg",
-          "publishedAt": "2026-12-13T06:17:00.000Z",
-          "titleEn": "There will be no shutdown in the United States: Trump signed a budget law, which includes aid to Ukraine",
-          "summaryEn": "Earlier, the American leader threatened to withdraw troops from NATO countries and other regions and stop helping Ukraine if the Democrats allow a shutdown."
+          "title": "Жители 20 домов Бреста получили уведомления, что их дома могут попасть под бульдозер. Просят Лукашенко разобраться",
+          "link": "https://news.zerkalo.io/life/142564.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "«Почему нас должны сносить?»",
+          "image": "https://img.zerkalo.io/08/d/brestchane_zapisali_obrashchenie_k_lukashenko.jpg",
+          "publishedAt": "2026-12-13T19:26:00.000Z"
+        },
+        {
+          "title": "Сербия после взрыва завода в Бариче берет под усиленную охрану объекты военной промышленности и энергетики",
+          "link": "https://news.zerkalo.io/world/142567.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "Взрывы на территории разрушенного завода продолжаются и спасатели пока не рекомендуют эвакуированным местным жителям возвращаться в Барич.",
+          "image": "https://img.zerkalo.io/reuters/02/e/2026-12-12t065520z_2081586311_rc266paqr5bc_rtrmadp_3_serbia-blast.jpg",
+          "publishedAt": "2026-12-13T18:43:00.000Z"
+        },
+        {
+          "title": "Экс-политзаключенный медик Любецкий вышел на свободу после «суток» - рассказал о карцере за шутку",
+          "link": "https://news.zerkalo.io/life/142566.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "«Потащили дядю в карцер в наручниках \"ласточкой\"».",
+          "image": "https://img.zerkalo.io/zaglushki/0e/0/ivs_okrestina_tyurma_01.jpg",
+          "publishedAt": "2026-12-13T17:42:00.000Z"
+        },
+        {
+          "title": "Более 500 мигрантов, включая беларусов, пожаловались Конгрессу США на условия содержания в иммиграционном центре",
+          "link": "https://news.zerkalo.io/world/142565.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "«Мы подвергаемся жестокому и бесчеловечному обращению, получаем плохую медицинскую помощь и находимся под длительным обязательным заключением, которому не видно конца».",
+          "image": "https://img.zerkalo.io/reuters/09/9/2025-08-25t021610z_539456747_rc2xdga99qd8_rtrmadp_3_migration-usa.jpg",
+          "publishedAt": "2026-12-13T17:24:00.000Z"
+        },
+        {
+          "title": "В Витебске обрушилось перекрытие в жилом доме",
+          "link": "https://news.zerkalo.io/accidents/142563.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "Эвакуация жильцов не потребовалась.",
+          "image": "https://img.zerkalo.io/novosti/02/5/seriya1-211vitebskrevolyucionnaya13122026obrushenie.jpg",
+          "publishedAt": "2026-12-13T17:11:00.000Z"
+        },
+        {
+          "title": "«Мы только начали». В Израиле разгорелись протесты сторонников экс-премьера Нетаньяху",
+          "link": "https://news.zerkalo.io/world/142562.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "«Горжусь бесчисленным количеством израильтян, которые пришли сегодня».",
+          "image": "https://img.zerkalo.io/reuters/08/7/2026-12-12t234946z_1541546858_rc2l6pag0dwv_rtrmadp_3_israel-politics-netanyahu-rally.jpg",
+          "publishedAt": "2026-12-13T16:45:00.000Z"
+        },
+        {
+          "title": "Помните кофейню из Пинска, в декоре которой увидели символы язычества и сатанизма? Заведение решило продать украшения",
+          "link": "https://news.zerkalo.io/life/142561.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "«Мы не поддерживаем упоминание отдельных религиозных течений в негативном контексте».",
+          "image": "https://img.zerkalo.io/novosti/0f/c/klad_121226.jpg",
+          "publishedAt": "2026-12-13T16:38:00.000Z"
         },
         {
           "title": "Прочь из советского «рая». В начале 1930-х жители БССР массово бежали в Западную Беларусь от голода и колхозов - как сложилась их судьба",
           "link": "https://news.zerkalo.io/cellar/141411.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
           "summary": "Часть из них писали письма родственникам, призывая последовать их примеру.",
           "image": "https://img.zerkalo.io/novosti/01/a/zapadnaya_belarus_1939.jpg",
-          "publishedAt": "2026-12-13T06:00:00.000Z",
+          "publishedAt": "2026-12-13T16:20:00.000Z",
           "titleEn": "Away from the Soviet sky. In the early 1930s, the people of the BSSR fled to Western Belarus from hunger and from the collective farms.",
           "summaryEn": "Some wrote letters to relatives urging them to follow their example."
         },
         {
-          "title": "Россия ночью атаковала Украину 105 ударными беспилотниками",
-          "link": "https://news.zerkalo.io/world/142538.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "О пострадавших информации пока нет.",
-          "image": "https://img.zerkalo.io/10/a/ivano-frankovskaya_oblast_posle_rossiyskoy_ataki_13_dekabrya_2026_goda._foto_gossluzhba_ukrainy_po_chrezvychaynym_situaciyam.jpg",
-          "publishedAt": "2026-12-13T05:44:00.000Z",
-          "titleEn": "Russia attacked Ukraine with 105 strike drones",
-          "summaryEn": "No reports of any casualties yet."
-        },
-        {
-          "title": "Под Жлобином случайно нашли средневековый клад. Что в нем оказалось",
-          "link": "https://news.zerkalo.io/cellar/142537.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "Весной 2027 года раскопки планируют продолжить.",
-          "image": "https://img.zerkalo.io/novosti/0f/c/klad_121226.jpg",
-          "publishedAt": "2026-12-12T20:33:00.000Z",
-          "summaryEn": "In the spring of 2027, excavations are planned to continue.",
-          "titleEn": "A medieval treasure was found by chance. What's in it?"
-        },
-        {
-          "title": "«Больше половины не хватает». Перевозчики рассказали о масштабах дефицита водителей в Беларуси",
-          "link": "https://news.zerkalo.io/economics/142536.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "После серии тяжелых аварий усилили контроль за соблюдением режима труда и отдыха водителей.",
-          "image": "https://img.zerkalo.io/novosti/06/0/photo_2026-04-25_11-55-34.jpg",
-          "publishedAt": "2026-12-12T20:23:00.000Z",
-          "summaryEn": "Following a series of serious accidents, the controls on driving and rest have been stepped up.",
-          "titleEn": "More than half is missing. Carriers told about the scope of driver shortages in Belarus"
-        },
-        {
-          "title": "В Швеции умер герой одного из крупнейших судебных скандалов страны. Он признался в десятках убийств, которых не совершал",
-          "link": "https://news.zerkalo.io/cellar/142535.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "Мужчина называл себя жертвой психиатрических и психологических концепций.",
-          "image": "https://img.zerkalo.io/08/8/2014-03-19t120000z_1033123302_gm1ea3k0dnn01_rtrmadp_3_sweden-murder-release-20261212-205347-f4fb.jpg",
-          "publishedAt": "2026-12-12T20:00:00.000Z",
-          "titleEn": "In Sweden, the hero of one of the country's biggest court scandals died. He confessed to dozens of murders he didn't commit.",
-          "summaryEn": "The man called himself a victim of psychiatric and psychological concepts."
-        },
-        {
-          "title": "В Беларуси запретили продавать холодильник известной марки. Что с ним не так",
-          "link": "https://news.zerkalo.io/life/142520.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "Во время испытаний специалисты выявили сразу несколько нарушений требований безопасности.",
-          "image": "https://img.zerkalo.io/novosti/05/e/bez_nazvaniya.jpeg",
-          "publishedAt": "2026-12-12T19:39:00.000Z",
-          "titleEn": "In Belarus, the sale of a famous brand of refrigerator is prohibited. What's wrong with him?",
-          "summaryEn": "During the tests, the specialists identified several safety violations."
-        },
-        {
-          "title": "В Бельгии распалось правительство - партии не смогли договориться о бюджете",
-          "link": "https://news.zerkalo.io/europe/142534.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "Планы бельгийского правительства по сокращению расходов вызвали серию массовых протестов и общенациональных забастовок, в которых участвовали десятки тысяч человек.",
-          "image": "https://img.zerkalo.io/01/2/2026-12-12t144003z_715225597_rc205jalmfou_rtrmadp_3_belgium-government-20261212-203626-091f.jpg",
-          "publishedAt": "2026-12-12T19:38:00.000Z",
-          "titleEn": "In Belgium the government collapsed - parties could not agree on a budget",
-          "summaryEn": "The Belgian government's plans to cut spending prompted a series of mass protests and nationwide strikes involving tens of thousands of people."
-        },
-        {
-          "title": "«Почему вы нашего ополченца так затюкали?» Блогер Паук позвонил герою публикаций госСМИ - разговор закончился семейной перепалкой",
-          "link": "https://news.zerkalo.io/life/142533.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
-          "summary": "«Никто на Украину не нападал. Вы в своем разуме или нет?»",
-          "image": "https://img.zerkalo.io/04/0/pauk_zvonok_v_pogrankomitet.jpg",
-          "publishedAt": "2026-12-12T19:18:00.000Z",
-          "titleEn": "⁇ Why did you get our militia so upset? ⁇  Blogger Spider called the hero of the state media publications - the conversation ended in a family feud",
-          "summaryEn": "No one attacked Ukraine. Are you sane or not?"
+          "title": "«Если у меня нет пакета, я не пойду в магазин». Как минчанка живет на 1000 рублей",
+          "link": "https://news.zerkalo.io/life/142560.html?utm_campaign=news-feed&utm_medium=rss&utm_source=rss-news",
+          "summary": "Татьяна живет в Минске, воспитывает двоих детей и работает в детском саду - учит детей плаванию. В хороший месяц, по ее словам, она зарабатывает около 1200 рублей, в плохой - около 700.",
+          "image": "https://img.zerkalo.io/novosti/0e/6/71d48093a34ff9e0cd8ca0d337935811.jpg",
+          "publishedAt": "2026-12-13T15:36:00.000Z"
         }
       ]
     },
@@ -109,8 +91,22 @@
         "homepage": "https://www.onliner.by",
         "lang": "ru"
       },
-      "fetchedAt": "2026-12-13T07:17:18.040Z",
+      "fetchedAt": "2026-12-13T20:36:16.713Z",
       "items": [
+        {
+          "title": "Уехал на рыбалку и не вернулся. В Городокском районе утонул мужчина",
+          "link": "https://people.onliner.by/2026/12/13/uexal-na-rybalku-i-ne-vernulsya-v-gorodokskom-rajone-utonul-muzhchina",
+          "summary": "На озере Черное вблизи деревни Сурмино Городокского района погиб рыбак. Мужчина отправился на водоем еще утром 11 декабря, но домой так и не вернулся. Читать далее…",
+          "image": "https://content.onliner.by/news/thumbnail/7ca7a34446e64f8cd51c435e85b87b97.jpg",
+          "publishedAt": "2026-12-13T16:40:44.000Z"
+        },
+        {
+          "title": "В Гродно женщина обнаружила во дворе кота с капканом на лапе",
+          "link": "https://people.onliner.by/2026/12/13/v-grodno-kot-popal-lapoj-v-kapkan-na-pomoshh-priexali-spasateli",
+          "summary": "Вчера в гродненском микрорайоне Зарица помощь сотрудников МЧС понадобилась коту. Животное с капканом на лапе обнаружила во дворе своего дома местная жительница, пишет NewGrodno.by. Читать далее…",
+          "image": "https://content.onliner.by/news/thumbnail/fd9db11f97622ad9f613f4e38a4dc52d.jpg",
+          "publishedAt": "2026-12-13T09:15:46.000Z"
+        },
         {
           "title": "«Не могли поверить». Два года девочка провела в полной тишине, но об этом никто не знал",
           "link": "https://people.onliner.by/2026/12/13/trizhdy-proveryali-slux-i-vse-bylo-xorosho-roditeli-neozhidanno-uznali-o-gluxote-dochki",
@@ -182,24 +178,6 @@
           "publishedAt": "2026-12-11T12:17:27.000Z",
           "titleEn": "The foreigner staged a knife fight in a Minsk hostel and went home. He was detained at the airport.",
           "summaryEn": "In Minsk, a 37-year-old foreigner is accused of deliberately causing serious bodily harm. A man during a conflict in a hostel in the capital struck his friend with a kitchen knife. He's in custody right now."
-        },
-        {
-          "title": "Умерла знаменитая обезьянка Панч, которая дружила с плюшевым орангутаном",
-          "link": "https://people.onliner.by/2026/12/11/umerla-obezyanka-panch",
-          "summary": "В Японии умерла обезьянка Панч, ставшая популярной во всем мире после того, как в интернете разошлись видео, на которых она не расставалась с плюшевой игрушкой орангутана. О смерти животного 11 декабря сообщил зоопарк…",
-          "image": "https://content.onliner.by/news/thumbnail/89c3baea5a691a0b118f479588312418.jpg",
-          "publishedAt": "2026-12-11T09:42:21.000Z",
-          "titleEn": "The famous Punch monkey who was friends with the plum orangutan died.",
-          "summaryEn": "In Japan, the Punch monkey died, which became popular worldwide after videos circulated on the Internet showing it not parting with the plush toy orangutan. The death of the animal on December 11 was reported by the zoo..."
-        },
-        {
-          "title": "«Чтобы не распылять внимание врача». В Минске результаты флюорографии будет анализировать ИИ",
-          "link": "https://people.onliner.by/2026/12/11/rezultaty-flyuorografii",
-          "summary": "В 2027 году в Минске продолжат внедрять искусственный интеллект в медицинскую практику. Читать далее…",
-          "image": "https://content.onliner.by/news/thumbnail/c0531bfec2fac8d6ce80bf6c51f7ecff.jpg",
-          "publishedAt": "2026-12-11T08:02:44.000Z",
-          "titleEn": "So as not to distract the doctor. In Minsk the results of fluorography will be analyzed by AI",
-          "summaryEn": "In 2027 in Minsk will continue to introduce artificial intelligence into medical practice. Read on for more..."
         }
       ]
     },
@@ -210,87 +188,67 @@
         "homepage": "https://www.belta.by",
         "lang": "ru"
       },
-      "fetchedAt": "2026-12-13T07:17:19.500Z",
+      "fetchedAt": "2026-12-13T20:36:18.104Z",
       "items": [
         {
-          "title": "Украина планирует построить завод по производству ядерного топлива",
-          "link": "https://belta.by/world/view/ukraina-planiruet-postroit-zavod-po-proizvodstvu-jadernogo-topliva-815289-2026/",
-          "summary": "Украина продолжает модернизировать ядерную стратегию. \"Мы проектируем и разрабатываем документацию для строительства предприятия по производству ядерного топлива\", - сказал Денис Шмыгаль.",
-          "publishedAt": "2026-12-13T07:05:53.000Z",
-          "titleEn": "Ukraine plans to build a nuclear fuel plant",
-          "summaryEn": "Ukraine is continuing to modernize its nuclear strategy. \"We are designing and developing documentation for the construction of a nuclear fuel plant\", said Denis Schmygal."
+          "title": "Команда Якушева победила в хоккейном Матче легенд в Москве",
+          "link": "https://belta.by/sport/view/komanda-jakusheva-pobedila-v-hokkejnom-matche-legend-v-moskve-815351-2026/",
+          "summary": "Встреча состоялась в Москве после завершения Кубка Первого канала. Основное время поединка завершилось боевой ничьей - 9:9, а в серии послематчевых буллитов успех был на стороне команды Якушева - 2:1.",
+          "publishedAt": "2026-12-13T20:00:31.000Z"
         },
         {
-          "title": "G20 в Майами: торговые сделки, разногласия и украинский вопрос. Чего ждать от саммита \"двадцатки\"",
-          "link": "https://belta.by/world/view/g20-v-majami-torgovye-sdelki-raznoglasija-i-ukrainskij-vopros-chego-zhdat-ot-sammita-dvadtsatki-815288-2026/",
-          "summary": "Впервые за долгое время саммит может оказаться проверкой не только способности G20 вырабатывать общие решения, но и готовности ее участников сохранять сам формат международного экономического сотрудничества.",
-          "publishedAt": "2026-12-13T06:54:19.000Z",
-          "titleEn": "G20 in Miami: trade deals, disagreements and the Ukrainian issue. What to Expect at the Twenty Summit",
-          "summaryEn": "For the first time in a long time, the summit may prove to be a test not only of the G20's ability to come up with common solutions, but also of its participants' willingness to maintain the very format of international economic cooperation."
+          "title": "В Индии из-за взрыва в шахте погиб человек, еще 60 оказались заблокированы",
+          "link": "https://belta.by/world/view/v-indii-iz-za-vzryva-v-shahte-pogib-chelovek-esche-60-okazalis-zablokirovany-815350-2026/",
+          "summary": "Инцидент произошел в районе Култи. Спасатели обнаружили четырех пострадавших, которые впоследствии были госпитализированы.",
+          "publishedAt": "2026-12-13T19:57:36.000Z"
         },
         {
-          "title": "Спасатели предупредили о факторах опасности из-за гололедицы и сильного снега",
-          "link": "https://belta.by/society/view/spasateli-predupredili-o-faktorah-opasnosti-iz-za-gololeditsy-i-silnogo-snega-815286-2026/",
-          "summary": "Из-за непогоды возможно повреждение (обрыв) линий связи и электропередачи. Может быть затруднено движения транспорта, увеличивается вероятность возникновения ДТП, возникает риск травматизма.",
-          "publishedAt": "2026-12-13T06:35:14.000Z",
-          "titleEn": "Rescuers warned of hazardous factors due to snow and heavy snow",
-          "summaryEn": "Due to inclement weather it is possible to damage (break) the lines of communication and electrical transmission. Traffic can be hindered, the likelihood of an accident increases, the risk of injury increases."
+          "title": "Доминирование Starlink препятствует ЕС созданию собственной спутниковой системы - The Guardian",
+          "link": "https://belta.by/world/view/dominirovanie-starlink-prepjatstvuet-es-sozdaniju-sobstvennoj-sputnikovoj-sistemy-the-guardian-815349-2026/",
+          "summary": "\"В настоящее время в Европе нет игрока, способного развернуть спутниковую систему, которая могла бы работать в диапазонах частот, выделенных для мобильной связи\", - приводит издание мнение аналитика Брайана Поттерилла.",
+          "publishedAt": "2026-12-13T19:52:30.000Z"
         },
         {
-          "title": "Польша заблокировала переговоры по вступлению Украины в ЕС из-за рисков для сельского хозяйства страны",
-          "link": "https://belta.by/world/view/polsha-zablokirovala-peregovory-po-vstupleniju-ukrainy-v-es-iz-za-riskov-dlja-selskogo-hozjajstva-815285-2026/",
-          "summary": "Польские власти опасаются за регионы вблизи границы с Украиной. В частности, это может касаться юго-востока страны, где в 2023 году польские фермеры устроили массовые протесты из-за замещения их продуктов украинским…",
-          "publishedAt": "2026-12-13T06:26:24.000Z",
-          "titleEn": "Poland blocked talks on Ukraine's EU membership due to risks to the country's agriculture",
-          "summaryEn": "The Polish authorities fear for the regions near the border with Ukraine. In particular, this may apply to the southeast of the country, where in 2023 Polish farmers staged mass protests over the replacement of their products with Ukrainian..."
+          "title": "FT: диалог между США и Китаем по искусственному интеллекту зашел в тупик",
+          "link": "https://belta.by/world/view/ft-dialog-mezhdu-ssha-i-kitaem-po-iskusstvennomu-intellektu-zashel-v-tupik-815348-2026/",
+          "summary": "По данным Financial Times, в ноябре стороны не смогли провести запланированные переговоры по этой теме на полях саммита АТЭС в китайском Шэньчжэне.",
+          "publishedAt": "2026-12-13T19:41:49.000Z"
         },
         {
-          "title": "БЖД ввела новый график движения поездов",
-          "link": "https://belta.by/society/view/bzhd-vvela-novyj-grafik-dvizhenija-poezdov-815284-2026/",
-          "summary": "Учтены спрос на перевозки по направлениям и дням недели, сезонные изменения пассажиропотока, а также требования государственных социальных стандартов. На маршрутах, на которых особенно востребованы регулярные перевозки,…",
-          "publishedAt": "2026-12-13T06:17:49.000Z",
-          "titleEn": "Railways introduced a new schedule of trains",
-          "summaryEn": "Demand for transportation is taken into account, as well as seasonal changes in passenger traffic and the requirements of state social standards. On routes that are particularly in demand for regular transportation..."
+          "title": "Сергеенко: ВНС - мощнейшая площадка, где каждый делегат может внести вклад в развитие страны",
+          "link": "https://belta.by/society/view/sergeenko-vns-moschnejshaja-ploschadka-gde-kazhdyj-delegat-mozhet-vnesti-vklad-v-razvitie-strany-815347-2026/",
+          "summary": "Председатель Палаты представителей также обратил внимание, что в белорусском обществе назрела необходимость более активного, деятельного участия более широких слоев населения в жизни страны.",
+          "publishedAt": "2026-12-13T19:21:56.000Z"
         },
         {
-          "title": "Ожидаются ли в Беларуси снегопады, рассказали в Белгидромете",
-          "link": "https://belta.by/society/view/ozhidajutsja-li-v-belarusi-snegopady-rasskazali-v-belgidromete-815283-2026/",
-          "summary": "На отдельных участках дорог сохранится гололедица. Ветер прогнозируется юго-западный 3-8 м/с с порывами до 14 м/с.",
-          "publishedAt": "2026-12-13T06:02:52.000Z",
-          "titleEn": "Are snowfalls expected in Belarus, told in Belgidromet",
-          "summaryEn": "There will be ice on some sections of the road. The wind is forecast to be 3-8 m/s from the southwest, with winds up to 14 m/s."
+          "title": "Российские хоккеисты выиграли Кубок Первого канала, белорусы вторые",
+          "link": "https://belta.by/sport/view/rossijskie-hokkeisty-vyigrali-kubok-pervogo-kanala-belorusy-vtorye-815346-2026/",
+          "summary": "Победителями стали россияне, обыгравшие в заключительном поединке команду Казахстана со счетом 5:1. Второе место заняла сборная Беларуси, которая одолела казахстанцев - 3:2 (в овертайме) и уступила хозяевам с результатом…",
+          "publishedAt": "2026-12-13T19:18:29.000Z"
         },
         {
-          "title": "Чилийские ученые разработали состав для устойчивости кукурузы к засухе без генетической модификации",
-          "link": "https://belta.by/kaleidoscope/view/v-chili-sozdali-sostav-dlja-815280-2026/",
-          "summary": "Важная особенность разработки - возможность повысить устойчивость растений к засухе без генетической модификации. Вместо изменения генов ученые используют природные свойства микроорганизмов, которые помогают кукурузе…",
-          "publishedAt": "2026-12-12T22:01:00.000Z",
-          "titleEn": "Chilean scientists have developed a composition to make corn resistant to drought without genetic modification",
-          "summaryEn": "An important feature of the development is the ability to increase the resistance of plants to drought without genetic modification. Instead of changing genes, scientists use the natural properties of microorganisms that help corn..."
+          "title": "Чем уникален алгоритм формирования ВНС, пояснил председатель Конституционного Суда",
+          "link": "https://belta.by/society/view/chem-unikalen-algoritm-formirovanija-vns-pojasnil-predsedatel-konstitutsionnogo-suda-815345-2026/",
+          "summary": "\"Уникален алгоритм формирования ВНС. Представлены все три ветви власти (законодательная, исполнительная, судебная), представлены депутаты местных советов депутатов (причем всех трех уровней), субъекты гражданского…",
+          "publishedAt": "2026-12-13T19:11:50.000Z"
         },
         {
-          "title": "Хуситы заявили об атаке на предприятие Gasco и финансовый центр в Эр-Рияде",
-          "link": "https://belta.by/world/view/husity-zajavili-ob-atake-na-predprijatie-gasco-i-finansovyj-tsentr-v-er-rijade-815282-2026/",
-          "summary": "\"В ходе операции был нанесен удар по газовому заводу Gasco, снабжающему Эр-Рияд, столицу саудовского противника; на объекте возник пожар\", - сказал представитель вооруженных сил хуситов Яхья Сариа в эфире телеканала.",
-          "publishedAt": "2026-12-12T21:16:23.000Z",
-          "titleEn": "Houthis claimed to have attacked Gasco and financial center in Riyadh",
-          "summaryEn": "\"In the course of the operation, a strike was launched on the Gasco gas plant supplying Riyadh, the capital of the Saudi adversary; a fire broke out at the site\", Huthi armed forces spokesman Yahya Saria said on the air."
+          "title": "Кочанова рассказала, как принцип Президента \"самое главное - люди\" определяет развитие страны",
+          "link": "https://belta.by/politics/view/kochanova-rasskazala-kak-printsip-prezidenta-samoe-glavnoe-ljudi-opredeljaet-razvitie-strany-815344-2026/",
+          "summary": "Касаясь темы событий 2020 года, Наталья Кочанова обратила внимание, что в тот год Беларусь испытала на себе попытки развалить страну и что подобное может коснуться любого государства.",
+          "publishedAt": "2026-12-13T19:10:45.000Z"
         },
         {
-          "title": "Сербский оборонный завод \"Крушик\" приостановил работу после ЧП в Бариче",
-          "link": "https://belta.by/world/view/serbskij-oboronnyj-zavod-krushik-priostanovil-rabotu-posle-chp-v-bariche-815279-2026/",
-          "summary": "По последним данным республиканского штаба по ЧС, при взрыве на фабрике \"Прва искра\" в Бариче муниципалитета Обреновац погибли 11 и пострадали 1772 человека. Спасатели Сектора ЧС МВД извлекли из руин 48 человек.",
-          "publishedAt": "2026-12-12T20:32:12.000Z",
-          "titleEn": "Serbian defense plant \"Kruшик\" suspended work after an emergency in Barič",
-          "summaryEn": "According to the latest data of the Republican Emergency Staff, 11 people were killed and 1,772 injured in the explosion at the \"First Spark\" factory in Barice, Obrenovac municipality. Rescuers of the Ministry of Internal Affairs Emergency Sector have rescued 48 people from the ruins."
+          "title": "Почему в 1996 году правоохранительный блок был на пределе прочности? Ответил министр внутренних дел",
+          "link": "https://belta.by/society/view/pochemu-v-1996-godu-pravoohranitelnyj-blok-byl-na-predele-prochnosti-otvetil-ministr-vnutrennih-del-815343-2026/",
+          "summary": "\"1996 год - это был предел прочности правоохранительного блока. Бандформирования, которые появлялись, просто вырастали в каждом районе, ходили район на район\", - сказал Иван Кубраков.",
+          "publishedAt": "2026-12-13T19:09:31.000Z"
         },
         {
-          "title": "В Гамбурге во время молодежной демонстрации полиция начала задерживать участников",
-          "link": "https://belta.by/world/view/politsija-gamburga-nachala-zaderzhivat-uchastnikov-molodezhnoj-demonstratsii-815278-2026/",
-          "summary": "Демонстрация Gen Z regelt собрала около 1,3 тыс. человек. Протестующие вышли с антивоенными лозунгами и требовали отставки канцлера Фридриха Мерца.",
-          "publishedAt": "2026-12-12T19:56:01.000Z",
-          "summaryEn": "The Gen Z regelt demonstration gathered about 1,3 thousand people. The protesters came out with anti-war slogans and demanded the resignation of Chancellor Friedrich Mertz.",
-          "titleEn": "In Hamburg , during a youth demonstration , police began detaining participants ."
+          "title": "В Витебске в двухэтажном доме обрушилось потолочное перекрытие, пострадавших нет",
+          "link": "https://belta.by/incident/view/v-vitebske-v-zhilom-dome-obrushilos-potolochnoe-perekrytie-815342-2026/",
+          "summary": "На момент прибытия спасателей к месту происшествия наблюдалось обрушение чердачного перекрытия в квартире на втором этаже двухэтажного жилого дома.",
+          "publishedAt": "2026-12-13T18:54:14.000Z"
         }
       ]
     }
