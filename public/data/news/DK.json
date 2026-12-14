@@ -8,8 +8,24 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-13T20:36:28.580Z",
+      "fetchedAt": "2026-12-14T07:21:33.308Z",
       "items": [
+        {
+          "title": "Rekordmange pensionister i arbejde",
+          "link": "https://www.dr.dk/nyheder/seneste/rekordmange-pensionister-i-arbejde",
+          "publishedAt": "2026-12-14T06:51:34.000Z"
+        },
+        {
+          "title": "Tre nye naturområder er nu i spil til at blive naturnationalparker",
+          "link": "https://www.dr.dk/nyheder/seneste/tre-nye-naturomraader-er-nu-i-spil-til-blive-naturnationalparker",
+          "publishedAt": "2026-12-14T05:59:04.000Z"
+        },
+        {
+          "title": "Thomas Frank forværrer Manchester Uniteds krise med forløsende sejr",
+          "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039648#liveblog-embed",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/s4wj3qki/20261213-210308-4_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-13T20:59:47.000Z"
+        },
         {
           "title": "Klasseforskel: Midtjylland tæver FCK igen",
           "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039060#liveblog-embed",
@@ -47,25 +63,6 @@
           "title": "Taxa kørt ind i fitnesscenter i Aarhus",
           "link": "https://www.dr.dk/nyheder/seneste/taxa-koert-ind-i-fitnesscenter-i-aarhus",
           "publishedAt": "2026-12-13T09:20:43.000Z"
-        },
-        {
-          "title": "Vestjyder får flere direkte tog til hovedstaden",
-          "link": "https://www.dr.dk/nyheder/seneste/vestjyder-faar-flere-direkte-tog-til-hovedstaden",
-          "summary": "En ny køreplan fordobler antallet af direkte tog mellem Struer og København",
-          "publishedAt": "2026-12-13T09:19:59.000Z"
-        },
-        {
-          "title": "Republikanerne snupper de sidste to mandater i Repræsentanternes Hus",
-          "link": "https://www.dr.dk/nyheder/seneste/republikanerne-snupper-de-sidste-mandater-i-repraesentanternes-hus",
-          "publishedAt": "2026-12-13T03:31:23.000Z",
-          "titleEn": "Republicans take the last two terms in the House of Representatives"
-        },
-        {
-          "title": "Mistænkelig genstand i Hundested var en ufarlig kuffert",
-          "link": "https://www.dr.dk/nyheder/seneste/rykket-ud-til-mistaenkelig-genstand-i-hundested",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/eoedwujh/20261212-190640-l.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-12T18:31:13.000Z",
-          "titleEn": "Suspicious object in Hundested was a dangerous suitcase."
         }
       ]
     },
@@ -76,13 +73,69 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-13T20:36:29.112Z",
+      "fetchedAt": "2026-12-14T07:21:33.233Z",
       "items": [
+        {
+          "title": "Glemt telefon gav Anna Balslev et nyt perspektiv: »Det var ligesom at få snefri. Jeg fik faktisk en fantastisk dag«",
+          "link": "https://politiken.dk/kultur/art11068183/%C2%BBDet-var-ligesom-at-f%C3%A5-snefri.-Jeg-fik-faktisk-en-fantastisk-dag%C2%AB",
+          "summary": "Det Kgl. Teaters kommende skuespilchef har indført flere analoge benspænd. Særligt ét tiltag skal stimulere hendes børns evne til at tænke selv.",
+          "image": "https://politiken.dk/incoming/img11088388.agnb1f/ORIGINALS/original_960/Anna%20Balslev-Frictionmaxxing",
+          "publishedAt": "2026-12-14T06:58:22.000Z"
+        },
+        {
+          "title": "Anna er alt andet end almindelig. Hun er journalist i Rusland og arbejder på et medie, der er stemplet som udenlandsk agent",
+          "link": "https://politiken.dk/internationalt/art11037483/Anna-er-alt-andet-end-almindelig.-Hun-er-journalist-i-Rusland-og-arbejder-p%C3%A5-et-medie-der-er-stemplet-som-udenlandsk-agent",
+          "summary": "Anna sætter sin sikkerhed på spil, når hun går på arbejde. Politiken har mødt hende i en østeuropæisk storby, hvor hun fortæller om, hvordan det er at være uafhængig journalist i Rusland.",
+          "image": "https://politiken.dk/incoming/img11081219.inow9b/ORIGINALS/original_960/WEB%20Anna",
+          "publishedAt": "2026-12-14T06:30:27.000Z"
+        },
+        {
+          "title": "Tænk stævner tidligere Velkommen-direktør for kunders milliontab",
+          "link": "https://politiken.dk/danmark/forbrug/art11097298/T%C3%A6nk-st%C3%A6vner-tidligere-Velkommen-direkt%C3%B8r-for-kunders-milliontab",
+          "summary": "Ved Velkommens konkurs skyldte elkoncernen omkring 292 millioner kroner til kunder ifølge kuratorer.",
+          "image": "https://politiken.dk/incoming/img10940090.v7kqst/ORIGINALS/original_960/Elselskaberne%20i%20Velkommen-koncernen",
+          "publishedAt": "2026-12-14T06:22:08.000Z"
+        },
+        {
+          "title": "Danskerne har allerede knust elbilmålet for 2030",
+          "link": "https://politiken.dk/danmark/art11097231/Danskerne-har-allerede-knust-elbilm%C3%A5let-for-2030",
+          "summary": "Målet var at runde 750.000 danske elbiler i år 2030. Men det antal blev altså rundet tre år inden indgangen til 2027.",
+          "image": "https://politiken.dk/incoming/img11097243.2q2sp0/ORIGINALS/original_960/US-TRANSPORTATION-AUTO-SHOW",
+          "publishedAt": "2026-12-14T06:01:29.000Z"
+        },
+        {
+          "title": "Politikredse kommer med opfordring på grund af lumsk vejr flere steder i landet",
+          "link": "https://politiken.dk/danmark/art11097288/Politikredse-kommer-med-opfordring-p%C3%A5-grund-af-lumsk-vejr-flere-steder-i-landet",
+          "summary": "Mandag morgen er der flere steder i landet isglatte veje, hvorfor politiet opfordrer til at køre forsigtigt.",
+          "image": "https://politiken.dk/incoming/img11097291.f9ksqx/ORIGINALS/original_960/Sne",
+          "publishedAt": "2026-12-14T05:33:12.000Z"
+        },
+        {
+          "title": "61 meldes dræbt i jordskælv i Kina",
+          "link": "https://politiken.dk/internationalt/art11097270/61-meldes-dr%C3%A6bt-i-jordsk%C3%A6lv-i-Kina",
+          "summary": "Flere end 1000 redningsfolk og sundhedspersonale er udsendt til katastrofeområder.",
+          "image": "https://politiken.dk/incoming/img11097282.ka3h3w/ORIGINALS/original_960/Rescuers%20carry%20a%20person%20on%20a%20stretcher%20as%20they%20walk%20on%20rubble%20following%20a%20quake",
+          "publishedAt": "2026-12-14T05:15:19.000Z"
+        },
+        {
+          "title": "Thomas Frank får første sejr og trækker United tilbage i sølet",
+          "link": "https://politiken.dk/sport/fodbold/art11097240/Thomas-Frank-f%C3%A5r-f%C3%B8rste-sejr-og-tr%C3%A6kker-United-tilbage-i-s%C3%B8let",
+          "summary": "Crystal Palace vandt bundopgøret mod Manchester United efter to mål af Jean-Philippe Mateta.",
+          "image": "https://politiken.dk/incoming/img11097245.1qaus4/ORIGINALS/original_960/SOCCER-ENGLAND-CRY-MUN",
+          "publishedAt": "2026-12-13T21:08:29.000Z"
+        },
+        {
+          "title": "Lokal Bandidos-præsident styrede zoologisk have i kulissen",
+          "link": "https://politiken.dk/kultur/set_og_hoert/art11053525/Lokal-Bandidos-pr%C3%A6sident-styrede-zoologisk-have-i-kulissen",
+          "summary": "Ny dansk mini-dokumentarserie er en pendant til ’Tiger King’. Men mest af alt bare en tragedie, skriver Sune Højrup Bencke i denne klumme.",
+          "image": "https://politiken.dk/incoming/img11079813.4hlzza/ORIGINALS/original_960/den-forbandede-dyrep_6b0d5d5fbed14",
+          "publishedAt": "2026-12-13T20:45:19.000Z"
+        },
         {
           "title": "8-årige Shahan taler dansk og går i 2. b: Men han er også én af tusindvis af migrantbørn, der bor i centre i Europa",
           "link": "https://politiken.dk/danmark/art11094979/Men-han-er-ogs%C3%A5-%C3%A9n-af-tusindvis-af-migrantb%C3%B8rn-der-bor-i-centre-i-Europa",
           "summary": "Op mod 23.000 migrantbørn tilbageholdes i fængselslignende centre i Europa, viser en undersøgelse udført af det europæiske journalistiske netværk Lost in Europe. I Danmark bor børn på et åbent udrejsecenter, men…",
-          "image": "https://politiken.dk/incoming/img11095189.b2utln/ORIGINALS/original_960/Malihe%20og%20Shahan3",
+          "image": "https://politiken.dk/incoming/img11095189.rxelao/ORIGINALS/original_960/Malihe%20og%20Shahan3",
           "publishedAt": "2026-12-13T20:30:53.000Z"
         },
         {
@@ -91,62 +144,6 @@
           "summary": "Mens årsag til eksplosion i Serbien undersøges, skriver avis, at Serbien via mellemmænd har solgt materiel til Ukraine.",
           "image": "https://politiken.dk/incoming/img11097230.hrz7vj/ORIGINALS/original_960/TOPSHOT-SERBIA-EXPLOSION-FACTORY-WEAPONRY",
           "publishedAt": "2026-12-13T19:59:46.000Z"
-        },
-        {
-          "title": "Billeder af dræbte afghanere indgår i undersøgelse af britiske styrker",
-          "link": "https://politiken.dk/internationalt/art11097223/Billeder-af-dr%C3%A6bte-afghanere-indg%C3%A5r-i-unders%C3%B8gelse-af-britiske-styrker",
-          "summary": "Britiske specialstyrker efterforskes for ulovlige drab i Afghanistan. Billeder af døde afghanere undersøges.",
-          "image": "https://politiken.dk/incoming/img11097228.t5723t/ORIGINALS/original_960/FILES-AFGHANISTAN-WAR-CONFLICT-JUSTICE-UN-VICTIMS",
-          "publishedAt": "2026-12-13T19:50:10.000Z"
-        },
-        {
-          "title": "Jeg misunder alle, der ikke har læst denne roman",
-          "link": "https://politiken.dk/kultur/art10985109/Jeg-misunder-alle-der-ikke-har-l%C3%A6st-denne-roman",
-          "summary": "Harald Voetmanns ’Alt under månen’ er en overdådig litterær oplevelse, der for en stund giver os et tabt verdensbillede tilbage, skriver Jes Stein Pedersen i denne klumme.",
-          "image": "https://politiken.dk/incoming/img11083326.gjvqvr/ORIGINALS/original_960/B%C3%98GER%20Politikens%20Litteraturpris%201",
-          "publishedAt": "2026-12-13T19:22:46.000Z"
-        },
-        {
-          "title": "Danmarks førende forsker i kreativitet skyder myte om natten ned",
-          "link": "https://politiken.dk/kultur/art11032791/Danmarks-f%C3%B8rende-forsker-i-kreativitet-skyder-myte-om-natten-ned",
-          "summary": "I århundreder har kreative sjæle hævdet, at natten var den bedste tid til at arbejde. Måske findes der en måde, så vi mange medlemmer af de vågnes klub faktisk kan få noget ud af de ellers tilsyneladende spildte timer? I…",
-          "image": "https://politiken.dk/incoming/img11092890.5zzdii/ORIGINALS/original_960/polforside%20animation",
-          "publishedAt": "2026-12-13T19:18:07.000Z"
-        },
-        {
-          "title": "FCM ydmyger og sender FCK ud i pokalmørket",
-          "link": "https://politiken.dk/sport/fodbold/art11097221/FCM-ydmyger-og-sender-FCK-ud-i-pokalm%C3%B8rket",
-          "summary": "FC København blev udstillet endnu en gang af FC Midtjylland, som samlet vandt med 5-0 over rivalen.",
-          "image": "https://politiken.dk/incoming/img11097222.5087hy/ORIGINALS/original_960/Pokalfodbold%20FC%20Midtjylland-FC%20K%C3%B8benhavn",
-          "publishedAt": "2026-12-13T19:00:22.000Z"
-        },
-        {
-          "title": "Embedsmand: Israels nye premierminister besøger Trump i næste uge",
-          "link": "https://politiken.dk/internationalt/art11097218/Embedsmand-Israels-nye-premierminister-bes%C3%B8ger-Trump-i-n%C3%A6ste-uge",
-          "summary": "En højtstående israelsk embedsmand oplyser, at Israels nye leder, Gadi Eisenkot, besøger Trump i næste uge.",
-          "image": "https://politiken.dk/incoming/img11097220.6h6kx7/ORIGINALS/original_960/ISRAEL-POLITICS",
-          "publishedAt": "2026-12-13T18:58:19.000Z"
-        },
-        {
-          "title": "Rusland bruger kæmpemissilet Satan 2 til at signalere styrke, men forsker peger på en bredere atomtrussel",
-          "link": "https://politiken.dk/internationalt/art11097170/Rusland-bruger-k%C3%A6mpemissilet-Satan-2-til-at-signalere-styrke-men-forsker-peger-p%C3%A5-en-bredere-atomtrussel",
-          "summary": "Putin truer med et nyt Satan 2-missil, der fra Rusland vil kunne ramme Washington med atomsprænghoveder. Dansk ekspert er ikke bekymret for selve missilet - men for tendensen.",
-          "image": "https://politiken.dk/incoming/img11097203.dqnk9a/ORIGINALS/original_960/RUSSIA-POLITICS-AWARDS-DEFENCE",
-          "publishedAt": "2026-12-13T18:45:15.000Z"
-        },
-        {
-          "title": "BBC: Kongehus sendte advarsel om Andrew-forbindelses tur til Nordkorea",
-          "link": "https://politiken.dk/internationalt/art11097210/BBC-Kongehus-sendte-advarsel-om-Andrew-forbindelses-tur-til-Nordkorea",
-          "summary": "Forretningsmand, som Andrew havde omtalt som sin ’betroede pengemand’, rejste ifølge BBC i 2011 til Nordkorea.",
-          "image": "https://politiken.dk/incoming/img11097216.jgd2se/ORIGINALS/original_960/FILES-BRITAIN-US-ROYALS-EPSTEIN-COURT-ANDREW",
-          "publishedAt": "2026-12-13T18:30:47.000Z"
-        },
-        {
-          "title": "Bodø/Glimt generobrer det norske mesterskab",
-          "link": "https://politiken.dk/sport/fodbold/art11097209/Bod%C3%B8Glimt-generobrer-det-norske-mesterskab",
-          "summary": "Bodø/Glimt sikrede sig sit femte mesterskab siden 2020 ved at holde Viking bag sig i sidste spillerunde.",
-          "image": "https://politiken.dk/incoming/img11097213.1j4eym/ORIGINALS/original_960/dFddMSMqEwA",
-          "publishedAt": "2026-12-13T18:24:22.000Z"
         }
       ]
     },
@@ -157,76 +154,75 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-13T20:36:29.189Z",
+      "fetchedAt": "2026-12-14T07:21:34.121Z",
       "items": [
         {
-          "title": "Et flertal af danskerne vil forbyde tørklædet i folkeskolen. Forskel på generationer overrasker eksperter",
-          "link": "https://www.berlingske.dk/politik/et-flertal-af-danskerne-vil-forbyde-toerklaedet-i-folkeskolen-forskel-paa-generationer-overrasker-eksperter?referrer=RSS",
-          "summary": "Lidt over halvdelen af danskerne vil forbyde det muslimske tørklæde i folkeskolen, viser en ny Verian-måling for Berlingske. Eksperter er ikke overrasket, men bemærker de unges holdning, som de mener kan få stor…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169547497.webp?t[strip]=true&t[quality]=70&accessToken=f29d43d64105c660f51c26f12615beb2cb33eeda3848d61a01095426f04ed197",
-          "publishedAt": "2026-12-13T20:28:07.000Z"
+          "title": "Vi har 200 børn – og nej, det behøver ingen at have ondt i maven over",
+          "link": "https://www.berlingske.dk/synspunkter/vi-har-200-boern--og-nej-det-behoever-ingen-at-have-ondt-i-maven-over?referrer=RSS",
+          "summary": "Vi skal skabe små, trygge børnefællesskaber, men det kræver ikke nødvendigvis små institutioner.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169328943.webp?t[strip]=true&t[quality]=70&accessToken=09edfd881799ae8a8453e62f8a8cdcf4b6f2ab90e0ed7129c792c87f970ec9a2",
+          "publishedAt": "2026-12-14T07:21:10.000Z"
         },
         {
-          "title": "Tandløse Bayern lider første sæsonnederlag i Bundesligaen",
-          "link": "https://www.berlingske.dk/sport/tandloese-bayern-lider-foerste-saesonnederlag-i-bundesligaen?referrer=RSS",
-          "summary": "Et afbudsramt Bayern München var på hælene i Hoffenheim og fuldendte en sløj uge med første liganederlag.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169634141.webp?t[strip]=true&t[quality]=70&accessToken=fc656a093a5ccc230f587cc035ac687902aa857659dda0c24975bea0675ae744",
-          "publishedAt": "2026-12-13T20:26:46.000Z"
+          "title": "Terapeut møder par, hvor den ene har haft en »mikroromance«. Én ting er afgørende for deres chancer",
+          "link": "https://www.berlingske.dk/vores-liv/terapeut-moeder-par-hvor-den-ene-har-haft-enmikroromance-en-ting-er-afgoerende-for-deres-chancer?referrer=RSS",
+          "summary": "I 20 år har psykolog Lone Algot Jeppesen hjulpet par i terapi. Nu fortæller hun om, hvorfor utroskab og små forelskelser opstår, og hvad der skal til for at rette op på forholdet igen. Her er, hvad hun ville ønske, alle…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169164690.webp?t[strip]=true&t[quality]=70&accessToken=b50b39e65864f9779da2e2ad71aa97589ad4241666bc205e96ec241cd8a826a7",
+          "publishedAt": "2026-12-14T07:18:39.000Z"
         },
         {
-          "title": "Sanni Tegtmeier er én af næsten 100.000, der får del i de store gulerødder i jobfesten. »Der er noget pres, som forsvinder fra en«",
-          "link": "https://www.berlingske.dk/business/sanni-tegtmeier-er-en-af-naesten-100000-der-faar-del-i-de-store-guleroedder-i-jobfesten-der-er-noget-pres-som-forsvinder-fra-en?referrer=RSS",
-          "summary": "Både akademikere, faglærte og ufaglærte tager en ekstra tørn på arbejdsmarkedet, viser nye tal. Sanni Tegtmeier har en klar model for, hvordan hun har forlænget arbejdslivet.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/168691582.webp?t[strip]=true&t[quality]=70&accessToken=5487dd99d21fb27352fc6000dd82ea0d62e7378039367a4828e7787cd1deb269",
-          "publishedAt": "2026-12-13T20:15:05.000Z"
+          "title": "Kallas forventer at få godkendt sanktionspakke mod Rusland",
+          "link": "https://www.berlingske.dk/internationalt/kallas-forventer-at-faa-godkendt-sanktionspakke-mod-rusland?referrer=RSS",
+          "summary": "Den 22. sanktionspakke rammer energi, banker samt russiske sportsudøvere og soldater med visumforbud.",
+          "publishedAt": "2026-12-14T07:13:43.000Z"
         },
         {
-          "title": "Politi tilkalder hjælp til slukning af brand nær Nykøbing Sjælland",
-          "link": "https://www.berlingske.dk/indland/politi-tilkalder-hjaelp-til-slukning-af-brand-naer-nykoebing-sjaelland?referrer=RSS",
-          "summary": "Nedlagt virksomhed i Egebjerg brænder. Politiet opfordrer borgere til at lukke døre, vinduer og ventilation.",
-          "publishedAt": "2026-12-13T19:50:53.000Z"
+          "title": "Business-overblik: Investeringsgigant gør klar til nye opkøb i Danmark",
+          "link": "https://www.berlingske.dk/business/business-overblik-investeringsgigant-goer-klar-til-nye-opkoeb-i-danmark?referrer=RSS",
+          "summary": "Vi læser erhvervsnyhederne og tjekker aktiekurserne fra morgenstunden. Her er hele dit Business-overblik.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169639608.webp?t[strip]=true&t[quality]=70&accessToken=40a93d30cc5a22e13b74195586c6aa39b9a682981d6352bd0f9669e9bb261fdf",
+          "publishedAt": "2026-12-14T06:30:49.000Z"
         },
         {
-          "title": "New York Times: Krigsmateriel fra Serbien er endt i Ukraine",
-          "link": "https://www.berlingske.dk/internationalt/new-york-times-krigsmateriel-fra-serbien-er-endt-i-ukraine?referrer=RSS",
-          "summary": "Mens årsag til eksplosion undersøges, skriver avis, at Serbien via mellemmænd har solgt materiel til Ukraine.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169636394.webp?t[strip]=true&t[quality]=70&accessToken=fc60558d1bb6a612759a20ba9ccea68f7a4e16ec69e3b86ec9144d1a01075b74",
-          "publishedAt": "2026-12-13T19:50:48.000Z"
+          "title": "Berlingskes debatredaktør: »Hvis du har brug for hjælp fra AI til at skrive, så gør du bare det«",
+          "link": "https://www.berlingske.dk/indland/berlingskes-debatredaktoer-hvis-du-har-brug-for-hjaelp-fra-ai-til-at-skrive-saa-goer-du-bare-det?referrer=RSS",
+          "summary": "Som debatredaktør har Aminata Corr Thrane ikke lyst til at lave regler imod AI for de læsere, der har lyst til at bidrage til debatten.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169569368.webp?t[strip]=true&t[quality]=70&accessToken=db02c84af65134e5743d852e896b2e71523c13d5bdcc0d8750ca9a2dce22203d",
+          "publishedAt": "2026-12-14T06:25:07.000Z"
         },
         {
-          "title": "Regeringen mister vælgere til både højre og venstre: »Hun har startet et bål«",
-          "link": "https://www.berlingske.dk/politik/regeringen-mister-vaelgere-til-baade-hoejre-og-venstre-hun-har-startet-et-baal?referrer=RSS",
-          "summary": "Nyeste måling fra Verian rummer en grum sandhed for Mette Frederiksen – det kan hun ikke ignorere, siger ekspert.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169635331.webp?t[strip]=true&t[quality]=70&accessToken=2003b806b90924aff4941ac3e59316838b5c483c34e253825436973be18466f8",
-          "publishedAt": "2026-12-13T19:46:23.000Z"
+          "title": "61 meldes dræbt i jordskælv i det nordvestlige Kina",
+          "link": "https://www.berlingske.dk/internationalt/61-meldes-draebt-i-jordskaelv-i-det-nordvestlige-kina?referrer=RSS",
+          "summary": "Ifølge lokale myndigheder er mindst 61 døde som følge af et jordskælv i det sydvestlige Kina mandag morgen.",
+          "publishedAt": "2026-12-14T06:07:43.000Z"
         },
         {
-          "title": "Israels nye premierminister ventes at besøge Trump denne måned",
-          "link": "https://www.berlingske.dk/internationalt/israels-nye-premierminister-ventes-at-besoege-trump-denne-maaned?referrer=RSS",
-          "summary": "Embedsmænd fra Israel og USA oplyser, at Israels nye leder, Gadi Eisenkot, besøger Trump i denne måned.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169634721.webp?t[strip]=true&t[quality]=70&accessToken=805127296bb39c32cfa3d3c1897a75ee6dd115b41efe7638b5336961c443e7f5",
-          "publishedAt": "2026-12-13T19:39:45.000Z"
+          "title": "Tænk stævner tidligere Velkommen-direktør for kunders milliontab",
+          "link": "https://www.berlingske.dk/business/taenk-staevner-tidligere-velkommen-direktoer-for-kunders-milliontab?referrer=RSS",
+          "summary": "Ved Velkommens konkurs skyldte elkoncernen omkring 292 millioner kroner til kunder ifølge kuratorer.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169639019.webp?t[strip]=true&t[quality]=70&accessToken=2124e6b77bcf5a0f19f26b99ae97df4e64feaef4808277813fe90fa298b50613",
+          "publishedAt": "2026-12-14T06:03:46.000Z"
         },
         {
-          "title": "Billeder af dræbte afghanere indgår i undersøgelse af britiske styrker",
-          "link": "https://www.berlingske.dk/internationalt/billeder-af-draebte-afghanere-indgaar-i-undersoegelse-af-britiske-styrker?referrer=RSS",
-          "summary": "Britiske specialstyrker efterforskes for ulovlige drab i Afghanistan. Billeder af døde afghanere undersøges.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169635565.webp?t[strip]=true&t[quality]=70&accessToken=f83211797a877bb36a15db0546a736546bc1e951a49ccdcef6b25647d62f6d79",
-          "publishedAt": "2026-12-13T19:16:48.000Z"
+          "title": "Det østlige Danmark får nu chancen for at få en nationalpark",
+          "link": "https://www.berlingske.dk/politik/det-oestlige-danmark-faar-nu-chancen-for-at-faa-en-nationalpark?referrer=RSS",
+          "summary": "Tre naturområder i det østlige Danmark får nu også chancen for at blive udpeget til naturnationalpark.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169638993.webp?t[strip]=true&t[quality]=70&accessToken=e20afd30f2e761198454e9cf194dfbd03e6ffabda1a12540a1040e744aa7ec1c",
+          "publishedAt": "2026-12-14T06:00:45.000Z"
         },
         {
-          "title": "71-årig narkoboss kan ikke lade være. Da politiet dukkede op, sprang han i havet",
-          "link": "https://www.berlingske.dk/internationalt/71-aarig-narkoboss-kan-ikke-lade-vaere-da-politiet-dukkede-op-sprang-han-i-havet?referrer=RSS",
-          "summary": "Ret beset er han blot en skrupelløs og åbenbart uforbederlig dødens købmand. Alligevel aftvinger Sito Miñancos vilje til selv at gå forrest og tage de tærsk, der måtte falde af, en sær og modvillig respekt.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169489053.webp?t[strip]=true&t[quality]=70&accessToken=a23b5260aae9e05785097017b0c8f78dbbc5b127d75aa2bf5e76a3c6ffb4cb92",
-          "publishedAt": "2026-12-13T19:08:21.000Z"
+          "title": "Er du rigtig klog: Hvad ved du om spansk politik?",
+          "link": "https://www.berlingske.dk/vores-liv/er-du-rigtig-klog-hvad-ved-du-om-spansk-politik?referrer=RSS",
+          "summary": "Berlingskes journalister udfordrer dagligt med 10 nye spørgsmål inden for spændende emner.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169455441.webp?t[strip]=true&t[quality]=70&accessToken=dc90fe858685867d344bc5d884adc8fe966d5484757fcaa26581cde6a8be0f96",
+          "publishedAt": "2026-12-14T06:00:43.000Z"
         },
         {
-          "title": "FCM ydmyger og sender FCK ud i pokalmørket",
-          "link": "https://www.berlingske.dk/sport/fcm-ydmyger-og-sender-fck-ud-i-pokalmoerket?referrer=RSS",
-          "summary": "FC København blev udstillet endnu en gang af FC Midtjylland, som samlet vandt med 5-0 over rivalen.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169634945.webp?t[strip]=true&t[quality]=70&accessToken=ab3cb2689d8563bb1fcefe265afe1997cebd8bdc995f7b1115ec1aa59e4aa9a0",
-          "publishedAt": "2026-12-13T18:59:45.000Z"
+          "title": "Berlingske mener: Blå blok fortsætter det kaos, som kostede dem valgsejren",
+          "link": "https://www.berlingske.dk/ledere/berlingske-mener-blaa-blok-fortsaetter-det-kaos-som-kostede-dem-valgsejren?referrer=RSS",
+          "summary": "De borgerlige partier bør spørge sig selv, hvad der er vigtigst: at maksimere eget stemmetal eller at være en del af den vindende blok ved næste valg?",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169478642.webp?t[strip]=true&t[quality]=70&accessToken=2edf1bb3b8460c9a08b9b332132f216a2257ac08882f455339839e51ed1bf3f2",
+          "publishedAt": "2026-12-14T05:56:04.000Z"
         }
       ]
     }
