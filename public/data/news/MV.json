@@ -3,62 +3,123 @@
   "outlets": [
     {
       "outlet": {
+        "id": "sun-online",
+        "name": "Sun Online",
+        "homepage": "https://en.sun.mv",
+        "lang": "en-MV"
+      },
+      "fetchedAt": "2026-12-15T13:41:03.970Z",
+      "items": [
+        {
+          "title": "Parliament passes Real Estate Bill, paving way for Rasmale’ project",
+          "link": "https://see.mv/111345",
+          "publishedAt": "2026-12-15T12:34:45.000Z"
+        },
+        {
+          "title": "Health authorities monitor dengue and other disease risks after Cyclone Kaani",
+          "link": "https://see.mv/111344",
+          "publishedAt": "2026-12-15T11:58:39.000Z"
+        },
+        {
+          "title": "Maldives parliament passes bill to criminalize online gambling",
+          "link": "https://see.mv/111343",
+          "publishedAt": "2026-12-15T11:21:37.000Z"
+        },
+        {
+          "title": "Defamation bill passed; AI-generated content can trigger claims of up to MVR 500K",
+          "link": "https://see.mv/111342",
+          "publishedAt": "2026-12-15T10:57:12.000Z"
+        },
+        {
+          "title": "Maldives parliament passes bill to enforce death penalty by hanging",
+          "link": "https://see.mv/111341",
+          "publishedAt": "2026-12-15T10:41:54.000Z"
+        },
+        {
+          "title": "Parliament greenlights Hamdhy Ageel for appointment as head of Media Commission",
+          "link": "https://see.mv/111340",
+          "publishedAt": "2026-12-15T10:22:25.000Z"
+        },
+        {
+          "title": "STELCO opens applications for Malaysia engineering scholarships",
+          "link": "https://see.mv/111339",
+          "publishedAt": "2026-12-15T10:14:55.000Z"
+        },
+        {
+          "title": "Khaleel calls on ruling coalition MPs to halt passage of Real Estate Bill",
+          "link": "https://see.mv/111338",
+          "publishedAt": "2026-12-15T10:05:07.000Z"
+        },
+        {
+          "title": "Hira School co-founder and Islam teacher Amir Sir passes away",
+          "link": "https://see.mv/111337",
+          "publishedAt": "2026-12-15T09:53:12.000Z"
+        },
+        {
+          "title": "MDP supporters protest outside Parliament against Real Estate Bill",
+          "link": "https://see.mv/111336",
+          "publishedAt": "2026-12-15T08:58:13.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "psm-news",
         "name": "PSM News",
         "homepage": "https://psmnews.mv",
         "lang": "dv"
       },
-      "fetchedAt": "2026-12-14T23:53:23.969Z",
+      "fetchedAt": "2026-12-15T13:41:04.236Z",
       "items": [
         {
-          "title": "ސާކް އަލުން ދިރުވައި މަސައްކަތް ހަރުދަނާކުރުމާ ގުޅޭގޮތުން މަޝްވަރާކުރައްވައިފި",
-          "link": "https://psmnews.mv/194806",
-          "publishedAt": "2026-12-14T17:30:31.000Z"
+          "title": "މާލީ އިންވެސްޓްމެންޓުތަކާއެކު ޤައުމު ބިނާކުރެވޭ ފަދަ އިންވެސްޓްމެންޓުތަކަށް މަރުޙަބާކިޔާނަން: ރައީސް",
+          "link": "https://psmnews.mv/194879",
+          "publishedAt": "2026-12-15T13:36:59.000Z"
         },
         {
-          "title": "ފެރާރީގެ އެފް ވަން ޓީމު ޕްރިންސިޕަލް ވަސުއަރ އިސްތިއުފާ ދީފި",
-          "link": "https://psmnews.mv/194805",
-          "publishedAt": "2026-12-14T17:43:03.000Z"
+          "title": "ފޮޓޯ: ޔުނިވަރސިޓީ އޮފް ޑާކާއިން ރައީސުލްޖުމްހޫރިއްޔާއަށް އޮނަރެރީ ޑޮކްޓަރ އޮފް ލޯ އެރުވުން",
+          "link": "https://psmnews.mv/194876",
+          "publishedAt": "2026-12-15T11:01:34.000Z"
         },
         {
-          "title": "ޔުނައިޓެޑުން އައު ސްޓޭޑިއަމެއް ހެދުމާއި ސަޕޯޓަރުން ދެކޮޅު: ސާވޭ",
-          "link": "https://psmnews.mv/194804",
-          "publishedAt": "2026-12-14T17:34:26.000Z"
+          "title": "ވައިޓަލް ކެއާއިން އޭއައި މެދުވެރިކޮށް ދަތުގެ ސްކްރީނިން ހަދާ މެޝިނެއް ތަޢާރަފުކޮށްފި",
+          "link": "https://psmnews.mv/194875",
+          "publishedAt": "2026-12-15T12:24:29.000Z"
         },
         {
-          "title": "މީޑިއާ ކޮމިޝަންގެ ރައީސްކަމަށް ހަމްދީ އަގީލް އައްޔަންކުރަން ކޮމިޓީން ފާސްކޮށްފި",
-          "link": "https://psmnews.mv/194803",
-          "publishedAt": "2026-12-14T17:02:15.000Z"
+          "title": "ފޮޓޯ: ރައީސުލްޖުމްހޫރިއްޔާގެ ދެކަނބަލުން ބަންގްލަދޭޝްގައި ދިރިއުޅޭ ދިވެހި ރައްޔިތުންނާ ބައްދަލުކުރެއްވުން",
+          "link": "https://psmnews.mv/194874",
+          "publishedAt": "2026-12-15T10:57:34.000Z"
         },
         {
-          "title": "ތަރައްޤީގައި ބަންގްލަދޭޝްގެ ދައުރުބޮޑު، ދެޤައުމުގެ އަމާޒު ހުރީ އެއްމިސްރާބަކަށް: ރައީސް",
-          "link": "https://psmnews.mv/194800",
-          "publishedAt": "2026-12-14T16:40:29.000Z"
+          "title": "މޯލްޑިވްސް ބަންގްލަދޭޝް ބިޒްނަސް ފޯރަމް ބާއްވައިފި",
+          "link": "https://psmnews.mv/194872",
+          "publishedAt": "2026-12-15T11:44:08.000Z"
         },
         {
-          "title": "ބަންގްލަދޭޝަށް ކުރާ ވިޔަފާރި 5 އަހަރުތެރޭ 50 މިލިޔަން ޑޮލަރަށް އިތުރުކުރަނީ",
-          "link": "https://psmnews.mv/194799",
-          "publishedAt": "2026-12-14T16:34:05.000Z"
+          "title": "މަސްތުވާތަކެތީގެ މައްސަލައެއްގައި ހުޅުދޫމީދޫއިން މީހަކު ހައްޔަރުކޮށްފި",
+          "link": "https://psmnews.mv/194871",
+          "publishedAt": "2026-12-15T10:50:47.000Z"
         },
         {
-          "title": "ސިޓީން ކުރި އެޕީލް މަރުހަލާގެ އަޑުއެހުންތައް ފަށައިފި",
-          "link": "https://psmnews.mv/194797",
-          "publishedAt": "2026-12-14T15:42:59.000Z"
+          "title": "\"ވިޔަފާރި ފުޅާކޮށް އިގުތިސާދު ސިންދަފާތުކުރަން ބަންގްލަދޭޝަކީ މުހިންމު ބައިވެރިއެއް\"",
+          "link": "https://psmnews.mv/194870",
+          "publishedAt": "2026-12-15T10:41:29.000Z"
         },
         {
-          "title": "ގިނަ ދާއިރާތަކުން ގުޅުން ބަދަހިކުރުމުގެ ފުރުސަތު ތަނަވަސްވެއްޖެ: ބޮޑުވަޒީރު",
-          "link": "https://psmnews.mv/194796",
-          "publishedAt": "2026-12-14T16:10:22.000Z"
+          "title": "މުހިންމު ބަދަލުތަކާއެކު ކޯޓުތަކުގެ ގާނޫނަށް އިސްލާހުގެންނަން ފާސްކޮށްފި",
+          "link": "https://psmnews.mv/194869",
+          "publishedAt": "2026-12-15T10:37:05.000Z"
         },
         {
-          "title": "ބީޑަބްލިޔުއެފް ފައިނަލްސްގެ ފިރިހެން ޗެމްޕިއަންކަން އެންޓޮންސެން ހޯދައިފި",
-          "link": "https://psmnews.mv/194795",
-          "publishedAt": "2026-12-14T15:48:16.000Z"
+          "title": "ތ. އަތޮޅުގެ 13 ރަށެއްގެ އެސެސްމެންޓު ކުރިއަށް، 5 ރަށެއް ނިމިއްޖެ",
+          "link": "https://psmnews.mv/194868",
+          "publishedAt": "2026-12-15T12:19:58.000Z"
         },
         {
-          "title": "ތަޢިއްޒުގެ ހަސްފަތާލަކަށް ހަމަލާއެއް އަމާޒުވެ 5 މީހުން މަރުވެއްޖެ",
-          "link": "https://psmnews.mv/194793",
-          "publishedAt": "2026-12-14T14:56:19.000Z"
+          "title": "ދައުލަތަށް 39.2 ބިލިޔަން ރުފިޔާގެ އާމްދަނީއެއް، %8.5 ކުރިއެރުމެއް",
+          "link": "https://psmnews.mv/194866",
+          "publishedAt": "2026-12-15T10:45:45.000Z"
         }
       ]
     },
@@ -69,77 +130,77 @@
         "homepage": "https://atolltimes.mv",
         "lang": "en-MV"
       },
-      "fetchedAt": "2026-12-14T23:53:24.058Z",
+      "fetchedAt": "2026-12-15T13:41:04.441Z",
       "items": [
         {
-          "title": "Resorts yet to convert over $460 million under law: MMA",
-          "link": "https://atolltimes.mv/post/business/17967",
-          "summary": "According to the central bank, 90% of the dollars converted under the Foreign Exchange Act are acquired by the MMA.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/14/aeefadc5-9696-46d1-ba3e-3174d157e6a6.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-14T13:21:33.000Z"
+          "title": "Parliament extends vehicle lifespan to 25 years",
+          "link": "https://atolltimes.mv/post/news/17984",
+          "summary": "The amendments to the Act were submitted on behalf of the government by Dhidhdhoo MP Abdulla Latheef Mohamed on 30 November.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/15/242c630d-0641-4e89-a63b-a9070e752d8f.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-15T12:28:57.000Z"
         },
         {
-          "title": "MMA tightens foreign exchange rules, to name failing businesses",
-          "link": "https://atolltimes.mv/post/business/17966",
-          "summary": "Under the amended regulations, businesses will receive only one 15-day notice to rectify violations.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/14/973b5f99-56b2-4652-bc04-8b77a842c277.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-14T12:16:27.000Z"
+          "title": "Parliament passes homeschooling bill regardless of family income",
+          "link": "https://atolltimes.mv/post/news/17983",
+          "summary": "The amendment followed concerns over a provision in the original bill requiring parents or guardians to have the financial means to provide homeschooling.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/15/1b0408cb-5d9a-4db6-9e86-9a6988f2d4b7.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-15T12:10:46.000Z"
         },
         {
-          "title": "Immigration bill passed, introduces fines for passport negligence",
-          "link": "https://atolltimes.mv/post/news/17965",
-          "summary": "Once the bill is ratified and the new legislation comes into force, the existing Maldives Immigration Act and the Maldives Passport Act will be repealed.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/14/34e9df79-fe6e-4843-b460-d58269cb43ec.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-14T11:55:09.000Z"
+          "title": "Parliament passes real estate bill paving way for Ras Malé deal",
+          "link": "https://atolltimes.mv/post/news/17982",
+          "summary": "Under the bill, an area designated as an integrated real estate zone may be leased to a master developer for a maximum period of 99 years.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/15/1c1ea79e-3d4c-4ab9-bec2-8f47838624e3.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-15T12:06:02.000Z"
         },
         {
-          "title": "Maldives, Bangladesh agree to increase annual trade to $50M",
-          "link": "https://atolltimes.mv/post/business/17964",
-          "summary": "The two leaders discussed ways to strengthen longstanding relations between the two countries and identified new areas of bilateral cooperation.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/14/4b1d2194-387d-4292-b845-1721fd716c31.jpg?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-14T11:17:35.000Z"
+          "title": "Parliament criminalises gambling; prison sentences of 4 years",
+          "link": "https://atolltimes.mv/post/news/17981",
+          "summary": "Committee expanded the scope of the offences and introduced separate classifications and penalties for different gambling-related activities.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/15/559bd625-4cf3-45ab-ab02-7892780d6bd6.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-15T11:17:42.000Z"
         },
         {
-          "title": "Parliament approves legal framework for digital transformation",
-          "link": "https://atolltimes.mv/post/news/17963",
-          "summary": "Committee removed a provision requiring the establishment of a Digital Governance Advisory Committee to study technological developments.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/14/6696cc01-cb58-4dfb-80ff-a15f4e87f9ff.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-14T10:46:12.000Z"
+          "title": "Parliament passes bill to increase High Court judges to 15",
+          "link": "https://atolltimes.mv/post/news/17980",
+          "summary": "One of the main changes introduced through the bill is the restructuring of the High Court.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/15/11e47135-d7ef-49d8-9258-ac0609bebe2d.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-15T10:28:32.000Z"
         },
         {
-          "title": "Parliament passes personal data protection bill",
-          "link": "https://atolltimes.mv/post/news/17962",
-          "summary": "Under the bill, the primary responsibility for implementing the legislation will rest with a Privacy Commissioner appointed pursuant to its provisions.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/14/3f7afadd-fbf0-48cb-a737-ef6a17f45a0c.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-14T10:08:50.000Z"
+          "title": "Parliament passes bill to resume executions by hanging",
+          "link": "https://atolltimes.mv/post/news/17979",
+          "summary": "The main amendment was to limit the scope of the legislation to procedures governing the implementation of death sentences.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/15/c97115b8-2301-46da-81e4-5f62184918c5.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-15T10:21:58.000Z"
         },
         {
-          "title": "Maldives, Bangladesh strengthen ties with 12 agreements",
-          "link": "https://atolltimes.mv/post/news/17961",
-          "summary": "Official bilateral talks between the two countries were held following the welcome ceremony, with the agreements signed at the conclusion of the talks.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/14/36afc99a-37b8-429f-a78a-0648b2e1f363.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-14T10:07:35.000Z"
+          "title": "Parliament passes defamation bill with damages of MVR 500,000",
+          "link": "https://atolltimes.mv/post/news/17978",
+          "summary": "One of the main amendments introduced by the Judiciary Committee was the inclusion of digitally edited photographs and videos.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/15/4392f0b5-6c71-41b7-ac78-ff11b4f39ebc.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-15T10:20:13.000Z"
         },
         {
-          "title": "Parliament passes digital identity bill with data safeguards",
-          "link": "https://atolltimes.mv/post/news/17960",
-          "summary": "The bill also establishes procedures for operating the system while maintaining the security and reliability of information used for identity verification.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/14/e5bfaee3-03ff-4a4c-885a-1bb754ebdb39.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-14T10:02:49.000Z"
+          "title": "Parliament approves Hamdy Ageel as media commission president",
+          "link": "https://atolltimes.mv/post/news/17977",
+          "summary": "The position became vacant following the resignation of Mohamed Farshath as president of the Media Commission on 28 October.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/15/8ec7df48-87ed-4c7f-b60b-fc65c5a0680f.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-15T10:10:26.000Z"
         },
         {
-          "title": "Parliament committee passes real estate bill with amendments",
-          "link": "https://atolltimes.mv/post/news/17959",
-          "summary": "Shujau said feedback on the bill had been received from a large number of members of the public.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/14/df0e9366-f3dd-452b-96b9-7bf1971c00b4.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-14T06:53:48.000Z"
+          "title": "TMA crew member dies following seaplane accident",
+          "link": "https://atolltimes.mv/post/news/17976",
+          "summary": "The deceased has been identified as Ahmed Zidhan Zareer, 28.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/15/797c7840-b886-4f85-bd79-8b27f71b7452.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-15T08:42:43.000Z"
         },
         {
-          "title": "Committee approves 99-year lease limit in real estate bill",
-          "link": "https://atolltimes.mv/post/news/17958",
-          "summary": "The bill was also amended to require master developers to have experience in the real estate sector.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/14/0b82a4d2-ddd4-44a1-8083-6bdc87181cd9.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-14T04:38:17.000Z"
+          "title": "Anti-bullying bill with provisions for action against children",
+          "link": "https://atolltimes.mv/post/news/17975",
+          "summary": "The bill provides for action to be taken even when an act of bullying is committed by a child.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/15/b9c2e4df-515b-4f2d-b0cf-802dc32a3964.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-15T08:38:16.000Z"
         }
       ]
     }

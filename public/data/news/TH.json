@@ -3,102 +3,163 @@
   "outlets": [
     {
       "outlet": {
+        "id": "thairath",
+        "name": "Thairath (ไทยรัฐ)",
+        "homepage": "https://www.thairath.co.th",
+        "lang": "th"
+      },
+      "fetchedAt": "2026-12-15T13:41:33.433Z",
+      "items": [
+        {
+          "title": "“วิจิตรเจ้าพระยา 2569” สำเร็จเกินคาด เงินสะพัด 5,441 ล้านบาท หนุนท่องเที่ยวส่งท้ายปี",
+          "link": "https://www.thairath.co.th/news/governmentpolicy/2978496",
+          "summary": "ททท.เผยความสำเร็จ “วิจิตรเจ้าพระยา 2569” ตอกย้ำพลัง Festival Economy สร้างมูลค่าทางเศรษฐกิจกว่า 5,441 ล้านบาท หนุนเศรษฐกิจท่องเที่ยวไทยไตรมาสสุดท้าย",
+          "image": "https://static.thairath.co.th/media/Kg2lj2gY7z4zNnRd7cP6CDKuYI5TaGAGnVs.jpg",
+          "publishedAt": "2026-12-15T12:18:52.000Z"
+        },
+        {
+          "title": "เอ็นดูมาก \"เสืออ้วน\" แมวเซเลบประจำ MRT ล่าสุดมีน้องแล้ว เป็นแมวน้อยลายสลิด",
+          "link": "https://www.thairath.co.th/news/society/2978485",
+          "summary": "โซเชียลแห่เอ็นดู \"เสืออ้วน\" แมวเซเลบประจำ MRT สถานีศูนย์การประชุมแห่งชาติสิริกิติ์ ล่าสุดมีเพื่อนใหม่แล้ว เป็นแมวน้อยลายสลิด แต่ยังกลัวคน พี่วินเตรียมดูแลพาทำหมัน-ฉีดวัคซีน",
+          "image": "https://static.thairath.co.th/media/xWxt25hqwLj9p5GwnVLp65spJsjE9N38C2G4I9Z8.jpg",
+          "publishedAt": "2026-12-15T12:10:13.000Z"
+        },
+        {
+          "title": "พรรคประชาชาติ แตกเป็นเสี่ยง หลังมีมติ 12 ต่อ 5 ให้ถอนตัวจากพรรคร่วมรัฐบาล",
+          "link": "https://www.thairath.co.th/news/politic/2978499",
+          "summary": "มติพรรคประชาชาติ ให้ถอนตัวจากพรรคร่วมรัฐบาล ด้วยคะแนนเสียง 12 ต่อ 5 งดออกเสียง 4 ด้าน “วันนอร์”นำทีมลาออกที่ปรึกษาพรรค",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODpzxLIkIsSfq6.jpg",
+          "publishedAt": "2026-12-15T12:10:10.000Z"
+        },
+        {
+          "title": "คมนาคม จัดขนส่งสาธารณะรองรับประชาชนร่วมพระราชพิธีฯ ประเมินคนราว 4-6 หมื่น",
+          "link": "https://www.thairath.co.th/news/politic/2978493",
+          "summary": "“พิพัฒน์” เผย กระทรวงคมนาคม เตรียมขนส่งสาธารณะรองรับประชาชนร่วมพระราชพิธีถวายพระเพลิงพระบรมศพ “สมเด็จพระพันปีหลวง” ประเมินตัวเลขราว 4-6 หมื่นคน พร้อมขยายเวลาเดินรถหากจำเป็น",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODp0Tn79vz2DTt.jpg",
+          "publishedAt": "2026-12-15T11:51:37.000Z"
+        },
+        {
+          "title": "“ซูการ์โน มะทา” ประกาศลาออกเลขาธิการพรรคประชาชาติ คัดค้านมติถอนตัวร่วมรัฐบาล",
+          "link": "https://www.thairath.co.th/news/politic/2978497",
+          "summary": "“ซูการ์โน มะทา” ประกาศลาออกเลขาธิการพรรคประชาชาติ คัดค้านมติถอนตัวพรรคร่วมรัฐบาล เปิดทางให้พรรคขับพ้นสมาชิก",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODp0AlM9tvYMUM.jpg",
+          "publishedAt": "2026-12-15T11:51:02.000Z"
+        },
+        {
+          "title": "“วันนอร์” ลั่น เตรียมลาออกจากพรรคประชาชาติ หากถอนตัวร่วมรัฐบาล",
+          "link": "https://www.thairath.co.th/news/politic/2978488",
+          "summary": "“วันนอร์” ลั่น เตรียมลาออกจากพรรคประชาชาติ หากถอนตัวร่วมรัฐบาล ยันรักพรรคเพราะตั้งมากับมือ มีภารกิจสำคัญต้องทำงานให้รัฐบาล เจรจาผู้เห็นต่างเพื่อแก้ไขความขัดแย้ง",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODqcLiqMoc7hNN.jpg",
+          "publishedAt": "2026-12-15T11:38:39.000Z"
+        },
+        {
+          "title": "กระทรวงมหาดไทย เตรียมความพร้อมศูนย์ประสานงานพระราชพิธีถวายพระเพลิง ตลอด 24 ชั่วโมง",
+          "link": "https://www.thairath.co.th/news/politic/2978484",
+          "summary": "ปลัด มท. เผยวันแรกของการจัดตั้ง “ศูนย์ประสานงานการจัดงานพระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง ประสานงานตลอด 24 ชั่วโมง",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODqchf1mvP81xJ.jpg",
+          "publishedAt": "2026-12-15T11:32:58.000Z"
+        },
+        {
+          "title": "ปิดตำนาน \"น้องใหม่\" จระเข้ศักดิ์สิทธิ์วัดลำบัวลอย ตายแล้ว สายมูช็อก ตั้งใจมาแก้บน",
+          "link": "https://www.thairath.co.th/news/local/central/2978483",
+          "summary": "ปิดตำนาน \"น้องใหม่\" จระเข้ศักดิ์สิทธิ์ คู่วัดลำบัวลอย จ.นครนายก ตายแล้ว หลังคนเจอนอนหงายท้องแน่นิ่งในน้ำ เจ้าอาวาสทำพิธีขุดหลุมฝัง ท่ามกลางความโศกเศร้าของชาวบ้าน",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODqcyNeqHVQh9i.jpg",
+          "publishedAt": "2026-12-15T11:30:53.000Z"
+        },
+        {
+          "title": "มท.3 กำชับ ปภ. เฝ้าระวัง “PM 2.5” ใช้ Cell Broadcast เตือนประชาชน รับมือฝุ่นเกินมาตรฐาน",
+          "link": "https://www.thairath.co.th/news/politic/2978482",
+          "summary": "“เจเศรษฐ์” รมช.มหาดไทย กำชับ ปภ. เฝ้าระวังฝุ่น PM 2.5 เตรียมเฮลิคอปเตอร์ KA-32 ดับไฟป่า ใช้ Cell Broadcast เตือนประชาชนรับมือฝุ่นเกินมาตรฐาน",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODqct9ILzBpHVF.jpg",
+          "publishedAt": "2026-12-15T11:29:41.000Z"
+        },
+        {
+          "title": "ครม. ไฟเขียว เก็บภาษีสรรพสามิต อาหารเสริมชนิดเหลว พร้อมภาษีความหวาน",
+          "link": "https://www.thairath.co.th/news/governmentpolicy/2978478",
+          "summary": "ครม. เห็นชอบจัดเก็บภาษีสรรพสามิตผลิตภัณฑ์เสริมอาหารรูปแบบของเหลวขนาด 100 มล. ขึ้นไป อัตรา 3-14% พร้อมภาษีความหวาน 0-5 บาทต่อลิตร สร้างความเป็นธรรมให้ตลาดเครื่องดื่ม",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODsMdwmvJ3Wv6i.jpg",
+          "publishedAt": "2026-12-15T11:22:00.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "matichon",
         "name": "Matichon (มติชน)",
         "homepage": "https://www.matichon.co.th",
         "lang": "th"
       },
-      "fetchedAt": "2026-12-14T23:53:48.452Z",
+      "fetchedAt": "2026-12-15T13:41:33.673Z",
       "items": [
         {
-          "title": "อนุทิน หัวโต๊ะถก กรอ. ผนึกเอกชนลุยควิกบิ๊กวินร่วมบูมศก. เล็งเป้าลงทุน 30% จีดีพี เดินหน้าเป็น ‘เฮลธ์ฮับ’",
-          "link": "https://www.matichon.co.th/politics/news_6014119",
-          "summary": "อนุทิน หัวโต๊ะถกกรอ. ผนึกเอกชนลุยควิกบิ๊กวิน ร่วมบูมศก. […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/a43-1.jpg",
-          "publishedAt": "2026-12-14T23:45:03.000Z",
-          "titleEn": "Particle head, wait. The private seal of the Louis Vuitton-Brigin Boomers. Targeting 30% of GDP, moving to the Health Hub.",
-          "summaryEn": "Particle head is waiting. The private seal of the Louis Vuitton Brigade is booming. I'm not sure what to do."
+          "title": "บกปภ.ช. เฝ้าระวัง 4 แม่น้ำเหนือ พบสารหนูเกินเกณฑ์ 6 จุด ผลผลิตเกษตร 64 ตัวอย่างผ่านมาตรฐาน",
+          "link": "https://www.matichon.co.th/local/news_6015368",
+          "summary": "บกปภ.ช.เฝ้าระวัง 4 แม่น้ำเหนือ พบสารหนูเกินเกณฑ์ 6 จุด […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/a73-1.jpg",
+          "publishedAt": "2026-12-15T13:37:35.000Z"
         },
         {
-          "title": "นายกฯ เมินยุทธการโรยเกลือฝ่ายค้าน ทำได้ตามสิทธิ ถอนฟ้องคดีหมิ่นฮั้วส.ว.ยิ่งชีพ",
-          "link": "https://www.matichon.co.th/politics/news_6014117",
-          "summary": "นายกฯ เมินยุทธการโรยเกลือฝ่ายค้าน ทำได้ตามสิทธิ ถอนฟ้อง […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/a40.jpg",
-          "publishedAt": "2026-12-14T23:30:20.000Z",
-          "titleEn": "General, the opposition's salt-blooded strategy, rightly so, is to dismiss the case of the defamation of H.W.T.",
-          "summaryEn": "General, the opposition has successfully withdrawn the lawsuit."
+          "title": "สรรเพชญ สั่งตรวจสอบด่วน รถไฟชนรถตู้รับส่งนักเรียน อ.จะนะ สงขลา",
+          "link": "https://www.matichon.co.th/politics/news_6015357",
+          "summary": "สรรเพชญ สั่งตรวจสอบด่วน เหตุรถไฟชนรถตู้รับส่งนักเรียน อ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/sun1.jpg",
+          "publishedAt": "2026-12-15T13:30:58.000Z"
         },
         {
-          "title": "ธีรรัตน์ ลุยเชียงรายเร่งขุดลอกแม่น้ำสาย นักสิ่งแวดล้อมเชียงราย ชี้เป้าเรือแร่น้ำโขงหวั่นเกี่ยวพันสารหนูพุ่ง",
-          "link": "https://www.matichon.co.th/politics/news_6014118",
-          "summary": "‘ธีรรัตน์’ ลุยเชียงรายเร่งขุดลอกแม่น้ำสาย น […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/a37-1.jpg",
-          "publishedAt": "2026-12-14T23:10:29.000Z",
-          "titleEn": "Thirton, the Shenyang Liang, is digging a river of wire. The Shenyang environmentalists are pointing to a shallow water craft that's involved in a rat poison.",
-          "summaryEn": "Thera Ratna, the Seneca River, is rapidly digging up the river."
+          "title": "ตร. แสดงความอาลัย ‘ร.ต.ท.เชษฐา’ เสียชีวิต เหตุรถทัวร์พุ่งเข้าจุดตรวจ สภ.บ้านแฮด",
+          "link": "https://www.matichon.co.th/local/news_6015346",
+          "summary": "สำนักงานตำรวจแห่งชาติ ขอแสดงความอาลัย ‘ร.ต.ท.เชษฐ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/5465132-1.jpg",
+          "publishedAt": "2026-12-15T13:09:42.000Z"
         },
         {
-          "title": "ยิมนาสติก เน้นย้ำคัดตัว-เก็บตัวซีเกมส์ เหนื่อยหนักแน่ ห้ามท้อ-ห้ามถอย ทุกคนมีสิทธิติดธง",
-          "link": "https://www.matichon.co.th/sport/thai-sport/news_6013232",
-          "summary": "ยิมนาสติก เน้นย้ำคัดตัว-เก็บตัวซีเกมส์ เหนื่อยหนักแน่ ห […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1336256.jpg",
-          "publishedAt": "2026-12-14T21:04:38.000Z",
-          "titleEn": "Gymnastics emphasizes self-contained, tight-fitting, tight-knit, tight-lifted seams. Everyone is entitled to a flag.",
-          "summaryEn": "Gymnastics emphasizes self-contained seagulls."
+          "title": "เจมส์ลั่นซิกเซอร์สต้องแก้ปัญหาทั้งเกมรุก-รับ หลังแพ้ 4 นัดติด",
+          "link": "https://www.matichon.co.th/sport/sport-inter/news_6014965",
+          "summary": "เจมส์ลั่นซิกเซอร์สต้องแก้ปัญหาทั้งเกมรุก-รับ หลังแพ้ 4 […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/2026-12-15T001302Z_1163961263_MT1USATODAY30590910_RTRMADP_3_NBA-.jpg",
+          "publishedAt": "2026-12-15T13:09:01.000Z"
         },
         {
-          "title": "KBU SPORT POLL เผยผลสำรวจ บันทึกที่สุดของวงการกีฬาไทยในปี 2569",
-          "link": "https://www.matichon.co.th/sport/thai-sport/news_6013231",
-          "summary": "KBU SPORT POLL เผยผลสำรวจ บันทึกที่สุดของวงการกีฬาไทยใน […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/441614.jpg",
-          "publishedAt": "2026-12-14T19:02:35.000Z",
-          "titleEn": "KBU SPORT POLL reveals the most recent records of Thai sports in 2569",
-          "summaryEn": "KBU SPORT POLL reveals the most recent record of Thai sports in [...]"
+          "title": "สลด! เก๋งเสียหลักพุ่งชนเสาไฟฟ้า อัดก๊อบปี้หลวงพ่อวัย 69 ปี ดับคาซาก",
+          "link": "https://www.matichon.co.th/region/news_6015318",
+          "summary": "สลด! เก๋งเสียหลักพุ่งชนเสาไฟฟ้า อัดก๊อบปี้หลวงพ่อวัย 69 […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/kenchonn1.jpg",
+          "publishedAt": "2026-12-15T12:25:07.000Z"
         },
         {
-          "title": "UFC คัมแบ๊กญี่ปุ่น บุกนาโกย่า ลั่นกลองรบเตรียมระเบิดศึก 27-28 มี.ค. ปีหน้า",
-          "link": "https://www.matichon.co.th/sport/boxing/news_6013252",
-          "summary": "UFC คัมแบ๊กญี่ปุ่น บุกนาโกย่า ลั่นกลองรบเตรียมระเบิดศึก […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/316652.jpg",
-          "publishedAt": "2026-12-14T17:01:16.000Z",
-          "titleEn": "UFC Japanese Combat, Buk Nagoya, ready to bomb March 27-28. Next year.",
-          "summaryEn": "UFC Japanese Combat, Bukanagoya, the bombing of the battlefield [...]"
+          "title": "สลด รถไฟชนรถตู้นักเรียน เสียชีวิต 1 เจ็บอีก 3 ศปภ.รฟท.ยันมีไม้กั้นอัตโนมัติ",
+          "link": "https://www.matichon.co.th/region/news_6015315",
+          "summary": "สลด รถไฟชนรถตู้นักเรียน เสียชีวิต 1 เจ็บอีก 3 ศปภ.รฟท.เ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/a70-1.jpg",
+          "publishedAt": "2026-12-15T12:19:11.000Z"
         },
         {
-          "title": "แจ้งปิดจราจร 15-19 ธ.ค. งานพระราชพิธีถวายพระเพลิงพระบรมศพฯ แนะทางเลี่ยง-วิธีเดินทางเข้าร่วม",
-          "link": "https://www.matichon.co.th/local/news_6014180",
-          "summary": "กองบัญชาการตำรวจนครบาล แจ้งปิดจราจร 15-19 ธ.ค. ในพระราช […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/a52-2.jpg",
-          "publishedAt": "2026-12-14T15:41:23.000Z",
-          "titleEn": "Traffic is shut down 15-19 hours. The ceremony of the burning of the funeral home provides a way-to-travel route to attend.",
-          "summaryEn": "The Central Police Command has closed traffic between 15 and 19 hours. In the Kingdom of [...]"
+          "title": "สถ. ฟันไม่เลี้ยง 5,925 รายโกงสอบ ตัดสิทธิ์บรรจุ-สกัดทำงานรัฐ จ่อเรียกคืนค่าจ้างมศว 111 ล้าน!",
+          "link": "https://www.matichon.co.th/politics/news_6015275",
+          "summary": "สถ.เปิดความคืบหน้า คดีทุจริตสอบท้องถิ่น 5,925 ราย เอาผิ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/6541635132-1.jpg",
+          "publishedAt": "2026-12-15T12:17:17.000Z"
         },
         {
-          "title": "มูลนิธิสมเด็จพระญาณสังวรฯ จัดบรรพชาอุปสมบท 93 รูป ถวายเป็นพระราชกุศล พระพันปีหลวง",
-          "link": "https://www.matichon.co.th/local/news_6014168",
-          "summary": "มูลนิธิสมเด็จพระญาณสังวร สมเด็จพระสังฆราช วัดบวรนิเวศวิ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/S__4767751_0.jpg",
-          "publishedAt": "2026-12-14T15:06:31.000Z",
-          "titleEn": "The foundation of the diocese held 93 chapels dedicated to the Millennium.",
-          "summaryEn": "The foundation of the diocese, the monastery, the cathedral, the [...]"
+          "title": "‘เก้ายั่งยืน’ MOU กับ AIT ขับเคลื่อน AI เพื่อสังคม มอบ 6 ทุนพัฒนานักวิชาชีพไทย",
+          "link": "https://www.matichon.co.th/local/education/news_6015325",
+          "summary": "‘เก้ายั่งยืน’ MOU กับ AIT ขับเคลื่อน AI เพื่อสังคม มอบ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/IMG_1960.jpeg",
+          "publishedAt": "2026-12-15T12:15:51.000Z"
         },
         {
-          "title": "แซนดี้ ปิดซีซั่นดับเบิลโพเดียม คว้าแชมป์เรซสุดท้าย พร้อมพาบี-ควิก แอบโซลูต เรซซิ่ง ผงาดแชมป์ทีม",
-          "link": "https://www.matichon.co.th/sport/news_6013300",
-          "summary": "แซนดี้ ปิดซีซั่นดับเบิลโพเดียม คว้าแชมป์เรซสุดท้าย พร้อ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/Sandy-GT3_TSS2026-Event-5-2.jpg",
-          "publishedAt": "2026-12-14T15:02:57.000Z",
-          "titleEn": "Sandy shut down the podium double, won the final race with a PB-Quick, Absolute Racing, team championship.",
-          "summaryEn": "Sandy closed the podium double, won the final race with a [...]"
+          "title": "ผู้ว่าฯ สกลนคร ร่วมยินดี ‘เดวิด ทิด’ นักกรีฑาลูกหลานสกลนคร มอบบัตรประชาชนไทย ส่งกำลังใจสู่เวทีโอลิมปิก 2028",
+          "link": "https://www.matichon.co.th/sport/thai-sport/news_6015003",
+          "summary": "ผู้ว่าฯ สกลนคร ร่วมยินดี ‘เดวิด ทิด’ นักกรี […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1-188.jpg",
+          "publishedAt": "2026-12-15T12:00:33.000Z"
         },
         {
-          "title": "กขค. ลุยสอบแพลตฟอร์มบังคับร่วมโปรฯ ย้ำไม่แทรกแซงค่า GP แต่เปิดช่องส่งหลักฐานเอาผิด หากถูกเอาเปรียบ",
-          "link": "https://www.matichon.co.th/economy/news_6014165",
-          "summary": "กขค. จับตาปมบีบขึ้นค่า GP-บังคับร่วมโปรฯ เปิดช่องพ่อค้า […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/46565.jpg",
-          "publishedAt": "2026-12-14T14:51:03.000Z",
-          "titleEn": "So, the co-processing platform failed to interfere with the GP value, but opened the wrong evidence channel if it was taken.",
-          "summaryEn": "The GP-compliant joint venture has opened up a retail channel [...]"
+          "title": "ทวี เปิดใจ สาเหตุถอนตัวรัฐบาล พร้อมเป็นฝ่ายค้านสร้างสรรค์ ลั่นความถูกต้อง ต้องมาก่อนบุญคุณ",
+          "link": "https://www.matichon.co.th/politics/news_6015309",
+          "summary": "ทวี เปิดใจ สาเหตุถอนตัวรัฐบาล พร้อมเป็นฝ่ายค้านสร้างสรร […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/a66-2.jpg",
+          "publishedAt": "2026-12-15T11:51:03.000Z"
         }
       ]
     },
@@ -109,67 +170,67 @@
         "homepage": "https://www.bangkokpost.com",
         "lang": "en-TH"
       },
-      "fetchedAt": "2026-12-14T23:53:50.510Z",
+      "fetchedAt": "2026-12-15T13:41:35.312Z",
       "items": [
         {
-          "title": "Bangkok ranks 40th among 48 global charming cities",
-          "link": "https://www.bangkokpost.com/business/general/3372279/bangkok-ranks-40th-among-48-global-charming-cities",
-          "summary": "Bangkok has been ranked 40th out of 48 cities around the world for its ability to woo people to stay, according to a Japanese city index released on Monday.",
-          "publishedAt": "2026-12-14T11:16:00.000Z"
+          "title": "Policeman killed when bus crashes into checkpoint",
+          "link": "https://www.bangkokpost.com/thailand/general/3372924/policeman-killed-when-bus-crashes-into-checkpoint",
+          "summary": "KHON KAEN - A police officer was killed when a passenger bus travelling from Khon Kaen to Bangkok crashed into a traffic checkpoint in Ban Hat district on Tuesday morning.",
+          "publishedAt": "2026-12-15T09:03:00.000Z"
         },
         {
-          "title": "Chon Buri hotels report over 90% occupancy during Tomorrowland Thailand",
-          "link": "https://www.bangkokpost.com/business/general/3372276/chon-buri-hotels-report-over-90-occupancy-during-tomorrowland-thailand",
-          "summary": "Chon Buri’s tourism industry has hailed the inaugural Tomorrowland Thailand 2026 as a success, with hotel occupancy rates exceeding 90% during the music festival and demand spilling over from Pattaya to Si Racha, Bang…",
-          "publishedAt": "2026-12-14T10:14:00.000Z"
+          "title": "Cabinet approves B450 tourist arrival fee for foreigners",
+          "link": "https://www.bangkokpost.com/thailand/general/3372920/cabinet-approves-b450-tourist-arrival-fee-for-foreigners",
+          "summary": "The cabinet on Tuesday approved a revised draft regulation imposing a 450 baht tourism fee on foreign visitors entering Thailand through all channels, with the measure expected to generate around 14.9 billion baht…",
+          "publishedAt": "2026-12-15T09:03:00.000Z"
         },
         {
-          "title": "THAI to name Varangkana Luerojvong as first female CEO",
-          "link": "https://www.bangkokpost.com/business/general/3372254/thai-to-name-varangkana-luerojvong-as-first-female-ceo",
-          "summary": "Thai Airways International (THAI) is set to appoint its first female chief executive after a selection committee selected Varangkana Luerojvong for the position.",
-          "publishedAt": "2026-12-14T09:30:00.000Z"
+          "title": "Arnon and three others sentenced for lese-majeste",
+          "link": "https://www.bangkokpost.com/thailand/general/3372915/arnon-and-three-others-sentenced-for-lesemajeste",
+          "summary": "The Criminal Court on Tuesday sentenced human rights lawyer Arnon Nampa and three co-defendants to prison terms for royal defamation in connection with speeches made at a rally in September 2020.",
+          "publishedAt": "2026-12-15T08:46:00.000Z"
         },
         {
-          "title": "China earthquake kills 61, injures 121",
-          "link": "https://www.bangkokpost.com/world/3372205/china-earthquake-kills-61-injures-121",
-          "summary": "BEIJING — An earthquake struck a mountainous area of northwestern China on Monday, killing at least 61 people and injuring 121, and triggering a rescue operation in snowy, subzero conditions.",
-          "publishedAt": "2026-12-14T06:45:00.000Z"
+          "title": "Cabinet approves increase in rooftop solar subsidies",
+          "link": "https://www.bangkokpost.com/business/general/3372901/thailands-cabinet-approves-increase-in-rooftop-solar-subsidies",
+          "summary": "Thailand's cabinet ​has ​approved an ‌increase in rooftop solar subsidies to 75,000 ​baht (US$2,208) ⁠per household, up from ‌50,000 baht, Deputy Interior Minister Polapee Suwunchwee ⁠said on Tuesday.",
+          "publishedAt": "2026-12-15T07:16:00.000Z"
         },
         {
-          "title": "Round two at Wisdom Valley: Tomorrowland Thailand locks in Dec 2027 dates",
-          "link": "https://www.bangkokpost.com/thailand/general/3372104/round-two-at-wisdom-valley-tomorrowland-thailand-locks-in-dec-2027-dates",
-          "summary": "Barely hours after the curtains closed on its Asian debut, electronic music giant Tomorrowland has confirmed that Tomorrowland Thailand will return to Wisdom Valley in Pattaya from Dec 10-12 next year, with…",
-          "publishedAt": "2026-12-14T00:24:00.000Z"
+          "title": "Don’t make successors prove themselves on the old playing field",
+          "link": "https://www.bangkokpost.com/business/general/3372896/dont-make-successors-prove-themselves-on-the-old-playing-field",
+          "summary": "Imagine a family business where several senior executives have known the current CEO since childhood.",
+          "publishedAt": "2026-12-15T07:03:00.000Z"
         },
         {
-          "title": "Buriram drop points again after Ayutthaya stalemate",
-          "link": "https://www.bangkokpost.com/sports/3371815/buriram-drop-points-again-after-ayutthaya-stalemate",
-          "summary": "Defending champions Buriram United dropped points after being held to a 1-1 draw by Ayutthaya United in the Thai League 1 at Ayutthaya Stadium on Saturday night.",
-          "publishedAt": "2026-12-13T23:25:00.000Z"
+          "title": "Foreign minister says more than 20 Thais recruited as mercenaries for Russia",
+          "link": "https://www.bangkokpost.com/thailand/general/3372880/foreign-minister-says-more-than-20-thais-recruited-as-mercenaries-for-russia",
+          "summary": "Foreign Affairs Minister Sihasak Phuangketkeow confirmed that more than 20 Thai nationals have been recruited as mercenaries for Russia, adding that the government is coordinating with the Digital Economy and Society…",
+          "publishedAt": "2026-12-15T06:40:00.000Z"
         },
         {
-          "title": "Huawei launches AI solar system for Thai homes",
-          "link": "https://www.bangkokpost.com/business/general/3372055/huawei-launches-ai-solar-system-for-thai-homes",
-          "summary": "Huawei Digital Power has set its sights on dominating Thailand's emerging residential solar market, unveiling a next-generation artificial intelligence (AI)-powered home energy storage system designed to redefine how…",
-          "publishedAt": "2026-12-13T22:59:00.000Z"
+          "title": "Thai consumer confidence rises for first time in three months",
+          "link": "https://www.bangkokpost.com/business/general/3372876/thai-consumer-confidence-rises-for-first-time-in-three-months-in-november",
+          "summary": "⁠The consumer ​confidence index of the University ​of ‌the Thai Chamber of Commerce (UTCC) rose for the first time in three months to 52.5...",
+          "publishedAt": "2026-12-15T05:38:00.000Z"
         },
         {
-          "title": "General Insurance Fund set to pay B1.55bn in claims next year",
-          "link": "https://www.bangkokpost.com/business/general/3372020/general-insurance-fund-set-to-pay-b155bn-in-claims-next-year",
-          "summary": "The General Insurance Fund (GIF), a statutory fund established to protect policyholders and creditors when non-life insurers have their licences revoked, plans to pay 1.55 billion baht in claims in 2027 as it continues…",
-          "publishedAt": "2026-12-13T22:52:00.000Z"
+          "title": "Tomorrowland set for expansion",
+          "link": "https://www.bangkokpost.com/business/general/3372555/tomorrowland-set-for-expansion",
+          "summary": "The tourism sector strongly supports extending Tomorrowland Thailand to two weekends next year, with the aim of doubling the 5-billion-baht economic contribution generated by this year's debut. The first edition…",
+          "publishedAt": "2026-12-15T03:07:00.000Z"
         },
         {
-          "title": "Education reform essential to workforce upgrade",
-          "link": "https://www.bangkokpost.com/business/general/3372010/education-reform-essential-to-workforce-upgrade",
-          "summary": "The government needs to urgently reform the education system to improve the skills of the domestic workforce and prevent unemployment from becoming a widespread problem, says Yongyuth Chalamwong, an advisor on human…",
-          "publishedAt": "2026-12-13T22:48:00.000Z"
+          "title": "Govt eases fears over crop safety",
+          "link": "https://www.bangkokpost.com/thailand/general/3372525/govt-eases-fears-over-crop-safety",
+          "summary": "The Ministry of Agriculture and Cooperatives has detected elevated arsenic levels in soil at several locations in Chiang Rai's Kok and Sai river basins, but said the concentrations remain within the monitoring range and…",
+          "publishedAt": "2026-12-15T02:47:00.000Z"
         },
         {
-          "title": "Clean air bill can address haze",
-          "link": "https://www.bangkokpost.com/opinion/opinion/3372005/clean-air-bill-can-address-haze",
-          "summary": "This year, Southeast Asia experienced its most severe haze in decades, accelerated by an unusually strong El Niño event and record levels of heat. Transboundary haze returns every year, closing schools, grounding flights…",
-          "publishedAt": "2026-12-13T22:47:00.000Z"
+          "title": "PM drops Senate defamation suit",
+          "link": "https://www.bangkokpost.com/thailand/politics/3372590/pm-drops-senate-defamation-suit",
+          "summary": "The Criminal Court has allowed Prime Minister Anutin Charnvirakul to withdraw his defamation lawsuit against iLaw executive director Yingcheep Atchanont over remarks linking him and the Bhumjaithai Party to alleged…",
+          "publishedAt": "2026-12-15T02:28:00.000Z"
         }
       ]
     }

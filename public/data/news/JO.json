@@ -3,173 +3,74 @@
   "outlets": [
     {
       "outlet": {
-        "id": "roya",
-        "name": "Roya News (رؤيا)",
-        "homepage": "https://royanews.tv",
-        "lang": "ar"
-      },
-      "fetchedAt": "2026-12-13T07:17:40.811Z",
-      "items": [
-        {
-          "title": "جَدَلُ عَامِلَاتِ الوَطَنِ يواصل تَصَدَّرُ التَّفَاعُلَ فِي الأُرْدُنِّ وسط مواجهة عَبْرَ نَبْضِ البَلَدِ وَمُسَاءَلَةٌ نِيَابِيَّةٌ",
-          "link": "https://royanews.tv/news/403235",
-          "summary": "أَصْدَرَتْ شَرِكَةُ رُؤْيَةِ عَمَّان لِلْمُعَالَجَةِ وَإِعَادَةِ التَّدْوِيرِ التَّابِعَةُ لِأَمَانَةِ عَمَّانَ الكُبْرَى بَيَاناً تَوْضِيحِيّاً أَكَّدَتْ فِيهِ أَنَّ المَقْطَعَ المُتَدَاوَلَ مَادَّةٌ تَرْوِيجِيَّةٌ…",
-          "publishedAt": "2026-12-13T07:07:25.000Z",
-          "titleEn": "The schedule of homeland agents continues to weigh up interaction in Jordan amid a cross-country confrontation and stalemate.",
-          "summaryEn": "The Amman Vision Company for the Treatment and Rehabilitation of the Subsequent Circulations of Amman Security has issued an explanatory statement confirming that the intercepted fragment is a material of strategic..."
-        },
-        {
-          "title": "التطورات الدولية والمنصات: احتجاجات تل أبيب وجنوب سوريا وكوبا وكوريا الشمالية والنفط",
-          "link": "https://royanews.tv/news/403234",
-          "summary": "مِنَ اشْتِعَالِ تَلْ أَبِيبَ وَنِزَالِ العَمَالِقَةِ إِلَى ذَهَبِ الأُرْدُنِّ.. خَرِيطَةُ المَلَفَّاتِ الأَكْثَرِ تَفَاعُلاً عَلَى مَنَصَّاتِ التَّوَاصُلِ. تَشْهَدُ الفَضَاءَاتُ الرَّقْمِيَّةُ وَمُحَرِّكَاتُ البَحْثِ…",
-          "publishedAt": "2026-12-13T06:48:36.000Z",
-          "titleEn": "International developments and platforms: protests in Tel Aviv, southern Syria, Cuba, North Korea and oil",
-          "summaryEn": "From the rise of the Hill of Abib and the descent of the Amalekites to the golden Jordan... Map of the most interactive winding on the connecting poles. Digital spaces and search engines testify..."
-        },
-        {
-          "title": "دراسة علمية: تدفق الماء إلى الدماغ أثناء النوم ودوره في استعادة النشاط وتنقية الفضلات",
-          "link": "https://royanews.tv/news/403233",
-          "summary": "دِرَاسَةٌ عِلْمِيَّةٌ تَكْشِفُ كَيْفَ يُسْهِمُ تَدَفُّقُ المَاءِ إِلَى الدِّمَاغِ أَثْنَاءَ النَّوْمِ فِي اسْتِعَادَةِ نَشَاطِهِ. كَشَفَتْ دِرَاسَةٌ عِلْمِيَّةٌ حَدِيثَةٌ، نُشِرَتْ فِي دَوْرِيَّةِ سْلِيب العِلْمِيَّةِ ،…",
-          "publishedAt": "2026-12-13T06:43:41.000Z",
-          "titleEn": "A scientific study: the flow of water to the brain during sleep and its role in restoring activity and cleaning up waste",
-          "summaryEn": "A scientific study reveals how the flow of water to the brain contributes to the double sleep in preparing for its activity. A new scientific study, published in Slip's Scientific Cycle, has revealed..."
-        },
-        {
-          "title": "السبت المقدس يشعل خلافا سياسيا في كيان الاحتلال بعد اتصالات دبلوماسية أجراها لابيد",
-          "link": "https://royanews.tv/news/403232",
-          "summary": "لَابِيد قَدْ أَجْرَى مُنْذُ تَوَلِّيهِ مَنْصِبَهُ مَسَاءَ الخَمِيسِ المَاضِي سِلْسِلَةَ اتِّصَالَاتٍ دِبْلُومَاسِيَّةٍ. شَنَّ حِزْبُ شَاس اليَهُودِيُّ المُتَشَدِّدُ هُجُوماً حَادّاً عَلَى وَزِيرِ خَارِجِيَّةِ كِيَانِ…",
-          "publishedAt": "2026-12-13T06:41:20.000Z",
-          "titleEn": "Holy Saturday has ignited a political dispute in the occupying entity after diplomatic contacts he made with Lapped.",
-          "summaryEn": "Lapid has since assuming his post last Thursday evening conducted a series of diplomatic contacts. The resilient Jewish Shaash Party has launched a sharp attack on the foreign minister of Kian..."
-        },
-        {
-          "title": "تعرّف إلى أسعار الذهب والليرات في الأردن الأحد",
-          "link": "https://royanews.tv/news/403231",
-          "summary": "وللاطلاع على أسعار الذهب أولا بأول اضغط هنا لزيارة موقع رؤيا أسعار الذهب. أَعْلَنَتِ النِّقَابَةُ الْعَامَّةُ لِأَصْحَابِ مَحَلَّاتِ تِجَارَةِ وَصِيَاغَةِ الْحُلِيِّ وَالْمَجُوهَرَاتِ، صَبَاحَ يَوْمِ الْأَحَدِ، عَنِ…",
-          "publishedAt": "2026-12-13T06:32:26.000Z",
-          "titleEn": "Get acquainted with the gold and silver prices in Jordan on Sunday .",
-          "summaryEn": "To find out about gold prices first click here to visit the gold price site. The General Syndicate has announced to the owners of shopping malls, jewellery and jewellery design, on Sunday morning, from..."
-        },
-        {
-          "title": "مقتل المحامية نور مطيع إسماعيل في دمشق: التفاصيل وحيلة الفرار من مشفى الرشيد",
-          "link": "https://royanews.tv/news/403230",
-          "summary": "مقتل المحامية الشابة نور مطيع إسماعيل في دمشق وتشييعها في ريف طرطوس وسط مطالبات بالعدالة. لَقِيَتِ الْمُحَامِيَةُ السورية نُور مُطِيع إِسْمَاعِيل (23 عَامًا) مَصْرَعَهَا فِي الْعَاصِمَةِ دِمَشْقَ إِثْرَ إِطْلَاقِ نَارٍ…",
-          "publishedAt": "2026-12-13T05:55:59.000Z",
-          "titleEn": "Murder of lawyer Noor Matey Ismail in Damascus: details and escape from Rashid Hospital",
-          "summaryEn": "The murder of the young lawyer Noor Ismayil in Damascus and her conversion to Islam in the countryside of Tartous amid demands for justice. Syrian lawyer Nur Ismail, 23, found her firm in the capital Damascus after a fire..."
-        },
-        {
-          "title": "أسعار الخيار والدجاج والأسماك: شكاوى المواطنين ودعوات لمقاطعة الخيار عند دينارين",
-          "link": "https://royanews.tv/news/403229",
-          "summary": "مواطنون يشتكون من تتابع ارتفاع أسعار الدجاج والأسماك والخيار ويتساءلون عن إجراءات ضبط السوق قبل رمضان. أَبْدَى مُوَاطِنُونَ تَذَمُّرَهُمْ مِنْ تَبَادُلِ ارْتِفَاعِ الْأَسْعَارِ بَيْنَ السِّلَعِ الْأَسَاسِيَّةِ، حَيْثُ…",
-          "publishedAt": "2026-12-13T05:33:18.000Z",
-          "titleEn": "Prices of option, chicken and fish: complaints of citizens and calls for the boycott of option at Dinarin",
-          "summaryEn": "Citizens complain about the rising prices of chicken, fish and options and question market regulation before Ramadan. Residents have started complaining about the exchange of price increases between basic commodities, where..."
-        },
-        {
-          "title": "مركز صحي القصور الأولي ومدرسة سلمى الأنصارية وجبل التاج: تفاصيل جولة رئيس الوزراء في عمان",
-          "link": "https://royanews.tv/news/403228",
-          "summary": "الخدمات الصحية في عمان: تفاصيل مركز صحي القصور الأولي وتمديد دوام الهاشمي الشمالي. تَفَقَّدَ رَئِيسُ الْوُزَرَاءِ الدُّكْتُور جَعْفَر حَسَّان مَرْكَزَ صِحِّي الْقُصُورِ الْأَوَّلِيَّ فِي مِنْطَقَةِ الْهَاشِمِيِّ…",
-          "publishedAt": "2026-12-13T07:00:19.000Z",
-          "titleEn": "Primary Health Centre, Salma Ansar School and the Taj Mountain: details of the Prime Minister's visit to Oman",
-          "summaryEn": "Health services in Amman: details of the Primary Health Centre and the extension of the Northern Limb Period. Chief Minister Dr. Jafar Hassan has checked out the first palace health centre in the Hashemite region..."
-        },
-        {
-          "title": "حركة السير في عمان والطرق الخارجية صباح الأحد: تفاصيل الدوريات الخارجية والسير",
-          "link": "https://royanews.tv/news/403227",
-          "summary": "الدوريات الخارجية والسير توضحان حالة الطرق الصباحية وتفاصيل التعامل مع الأعطال والحوادث. أَفَادَتْ غُرْفَةُ عَمَلِيَّاتِ الدَّوْرِيَّاتِ الْخَارِجِيَّةِ بِأَنَّ الْحَرَكَةَ الْمُرُورِيَّةَ صَبَاحَ الْيَوْمِ الْأَحَدِ…",
-          "publishedAt": "2026-12-13T05:20:01.000Z",
-          "titleEn": "March in Oman and outer roads Sunday morning: details of outer patrols and march",
-          "summaryEn": "External patrols and walks show the condition of the roads in the morning and details of dealing with malfunctions and accidents. The Outer Circle Operations Room reported that the traffic passed through on Sunday morning..."
-        },
-        {
-          "title": "مقاطعة الدجاج في الأردن: تفاصيل الأسعار في المحافظات وعمان وتصريحات ماهر حجات",
-          "link": "https://royanews.tv/news/403226",
-          "summary": "ماهر حجات يوضح مستويات أسعار الدجاج الطازج والنتافات في المحافظات وعمان. رَصَدَ النَّاطِقُ بِاسْمِ جَمْعِيَّةِ حِمَايَةِ الْمُسْتَهْلِكِ فِي الْأُرْدُنِّ مَاهِر حَجَّات عُزُوفًا مَلْحُوظًا مِنْ شَرِيحَةٍ وَاسِعَةٍ مِنَ…",
-          "publishedAt": "2026-12-13T05:09:30.000Z",
-          "titleEn": "Chicken county in Jordan: price details in the provinces of Oman and remarks by Maher Hajat",
-          "summaryEn": "Hajat's expert illustrates fresh chicken prices and highs in the provinces and Oman. The speaker on behalf of the protective assembly of the destroyer in Jordan noted the expert arguments of a remarkable orchestra from an extensive law of..."
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "alwakeel",
         "name": "Alwakeel News (الوكيل)",
         "homepage": "https://alwakeelnews.com",
         "lang": "ar"
       },
-      "fetchedAt": "2026-12-14T23:53:10.531Z",
+      "fetchedAt": "2026-12-15T13:40:53.130Z",
       "items": [
         {
-          "title": "رضائي يهدد باستهداف أي قاعدة أمريكية تنطلق منها هجمات ضد إيران",
-          "link": "https://s.alwakeelnews.com/803181",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/1220261505439376781319.jpg",
-          "publishedAt": "2026-12-15T00:55:14.000Z",
-          "titleEn": "My satisfaction threatens to target any US base from which attacks against Iran are launched ."
+          "title": "إسرائيل تعلن ضبط شحنة كبيرة من المخدرات يُشتبه في تهريبها من مصر",
+          "link": "https://s.alwakeelnews.com/803315",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/12202615162635656598353.jpg",
+          "publishedAt": "2026-12-15T16:26:39.000Z"
         },
         {
-          "title": "وظائف حكومية شاغرة.. وآخرون فاقدون لوظائفهم - أسماء",
-          "link": "https://s.alwakeelnews.com/803179",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/1120262571842160051349.jpg",
-          "publishedAt": "2026-12-15T00:42:52.000Z",
-          "titleEn": "Government jobs are vacant. - Others are out of a job. - Names."
+          "title": "وزير الخارجية يجري لقاءات مع سياسيين ودبلوماسيين وممثلي شركات ومنظمات إنسانية في روما",
+          "link": "https://s.alwakeelnews.com/803314",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/7202611161711580098845.jpg",
+          "publishedAt": "2026-12-15T16:18:29.000Z"
         },
         {
-          "title": "ترامب ينتقد بعض المشاركين في قمة العشرين بميامي بسبب طول كلماتهم",
-          "link": "https://s.alwakeelnews.com/803178",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/11202621204314579510932.jpg",
-          "publishedAt": "2026-12-15T00:22:24.000Z",
-          "titleEn": "Trump is criticizing some of the top twenty in Miami for the length of their words ."
+          "title": "قانون الضمان الاجتماعي تحت قبة البرلمان الأحد المقبل",
+          "link": "https://s.alwakeelnews.com/803313",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/12202615161138796225837.jpg",
+          "publishedAt": "2026-12-15T16:11:46.000Z"
         },
         {
-          "title": "وفيات الثلاثاء 15-12-2026",
-          "link": "https://s.alwakeelnews.com/803177",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/102026200197478131163.jpg",
-          "publishedAt": "2026-12-15T00:10:10.000Z",
-          "titleEn": "Deaths on Tuesday 15-12-2026"
+          "title": "11.1 مليون دينار حجم التداول في بورصة عمان",
+          "link": "https://s.alwakeelnews.com/803312",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/10202615144135791906914.jpg",
+          "publishedAt": "2026-12-15T15:56:30.000Z"
         },
         {
-          "title": "انخفاض مؤشرات الأسهم الأميركية",
-          "link": "https://s.alwakeelnews.com/803176",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/10202629232929283539119.jpg",
-          "publishedAt": "2026-12-14T23:49:40.000Z",
-          "titleEn": "The U.S. stock index is down ."
+          "title": "بعد سنوات من الغياب.. ناصر القصبي يعود بعمل ينتظره الجمهور",
+          "link": "https://s.alwakeelnews.com/803311",
+          "summary": "بعد غياب نحو 10 سنوات، يستعد مسلسل \"سيلفي\" للعودة بجزء رابع، بمشاركة الفنان السعودي ناصر القصبي، وذلك بعد نجاح مواسمه الثلاثة السابقة التي ناقشت قضايا اجتماعية وإنسانية وسياسية بأسلوب كوميدي جريء.",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/1220261515497435341312.jpg",
+          "publishedAt": "2026-12-15T15:50:56.000Z"
         },
         {
-          "title": "المغرب يرفع تمثيله الدبلوماسي لدى إسرائيل ويعين أول سفيرة في تاريخه",
-          "link": "https://s.alwakeelnews.com/803175",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/1220261423329409268137.jpg",
-          "publishedAt": "2026-12-14T23:32:22.000Z",
-          "titleEn": "Morocco is elevating its diplomatic representation to Israel and appointing its first ambassador in history."
+          "title": "منح دراسية للأردنيين في هنغاريا تشمل الإعفاء من الرسوم والسكن وبدلاً شهرياً",
+          "link": "https://s.alwakeelnews.com/803310",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/12202615154958687233166.jpg",
+          "publishedAt": "2026-12-15T15:50:02.000Z"
         },
         {
-          "title": "الفيصلي ينفرد بصدارة درع الاتحاد تحت 21 عاما",
-          "link": "https://s.alwakeelnews.com/803174",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/1220261423307171120527.jpg",
-          "publishedAt": "2026-12-14T23:30:47.000Z",
-          "titleEn": "Fizilian is single-handedly leading the Union's under-21s."
+          "title": "الحاج توفيق رئيسا لغرفة تجارة عمان",
+          "link": "https://s.alwakeelnews.com/803309",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/82024583337384129149.jpg",
+          "publishedAt": "2026-12-15T15:47:13.000Z"
         },
         {
-          "title": "النوم 6 ساعات يوميا.. هل تكفي للحفاظ على صحتك؟",
-          "link": "https://s.alwakeelnews.com/803173",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/620251093231196115991.jpg",
-          "publishedAt": "2026-12-14T23:05:12.000Z",
-          "titleEn": "Six hours of sleep a day. Is it enough to keep you healthy?"
+          "title": "في اللحظة الأخيرة.. سرعة بديهة تنقذ امرأة من حادث خطير في إسطنبول - فيديو",
+          "link": "https://s.alwakeelnews.com/803308",
+          "summary": "نجت امرأة تركية من حادث خطير في مدينة إسطنبول، بفضل سرعة بديهتها، بعدما احتمت داخل محل تجاري قبل سقوط عمود كهربائي بالقرب منها.",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/12202615154242745431238.jpg",
+          "publishedAt": "2026-12-15T15:43:01.000Z"
         },
         {
-          "title": "النواب يستكمل مناقشة الموازنة الثلاثاء",
-          "link": "https://s.alwakeelnews.com/803172",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/82026973250429675234.jpg",
-          "publishedAt": "2026-12-14T23:01:54.000Z",
-          "titleEn": "The House is continuing its debate on the budget on Tuesday ."
+          "title": "خارجية النواب تزور المركز الوطني للأمن وإدارة الأزمات",
+          "link": "https://s.alwakeelnews.com/803307",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/12202615154044668302381.jpg",
+          "publishedAt": "2026-12-15T15:40:48.000Z"
         },
         {
-          "title": "المركزي الروسي يرفع أسعار صرف الدولار واليورو واليوان مقابل الروبل",
-          "link": "https://s.alwakeelnews.com/803171",
-          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/12202614225533979655090.jpg",
-          "publishedAt": "2026-12-14T22:56:26.000Z",
-          "titleEn": "The Russian Central Bank is raising the exchange rates of the dollar , euro and yuan against the ruble ."
+          "title": "الميثاق الوطني يناقش مع حجازي دور الأحزاب في تعزيز النزاهة ومكافحة الفساد",
+          "link": "https://s.alwakeelnews.com/803306",
+          "image": "https://www.alwakeelnews.com/Content/Upload/Slider/12202615153448736368727.jpg",
+          "publishedAt": "2026-12-15T15:38:46.000Z"
         }
       ]
     },
@@ -180,87 +81,67 @@
         "homepage": "https://hala.jo",
         "lang": "ar"
       },
-      "fetchedAt": "2026-12-14T23:53:09.785Z",
+      "fetchedAt": "2026-12-15T13:40:54.295Z",
       "items": [
         {
-          "title": "كفر راكب يفوز على دير أبي سعيد بدوري الدرجة الأولى لكرة السلة",
-          "link": "https://www.hala.jo/2026/12/%d9%83%d9%81%d8%b1-%d8%b1%d8%a7%d9%83%d8%a8-%d9%8a%d9%81%d9%88%d8%b2-%d8%b9%d9%84%d9%89-%d8%af%d9%8a%d8%b1-%d8%a3%d8%a8%d9%8a-%d8%b3%d8%b9%d9%8a%d8%af-%d8%a8%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%af/",
-          "summary": "هلا أخبار – حقق فريق كفر راكب فوزا على فريق دير أبي سعيد بنتيجة 120-66، في المباراة التي جمعتهما اليوم الاثنين، ضمن منافسات دوري أندية الدرجة الأولى لكرة السلة. وقدم فريق كفر راكب أداء قويا خلال المباراة، ونجح في فرض…",
-          "publishedAt": "2026-12-14T20:19:39.000Z",
-          "titleEn": "An unbelieving passenger wins my father's happy first-class basketball game.",
-          "summaryEn": "Can you tell me? The Kafir Rakhp team won the match against the Deir Abhi Said team by 120-66, in the match they gathered today, in the competitions of the Premier League of Basketball. The infidel team made a strong performance during the game, and succeeded in imposing..."
+          "title": "إقرار مشروع الموازنة التقديرية لشركة المنطقة الحرة السورية الأردنية المشتركة للعام 2027",
+          "link": "https://www.hala.jo/2026/12/%d8%a5%d9%82%d8%b1%d8%a7%d8%b1-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b2%d9%86%d8%a9-%d8%a7%d9%84%d8%aa%d9%82%d8%af%d9%8a%d8%b1%d9%8a%d8%a9-%d9%84%d8%b4%d8%b1%d9%83%d8%a9/",
+          "summary": "هلا أخبار – أقر مجلس إدارة شركة المنطقة الحرة السورية الأردنية المشتركة، خلال اجتماعه الذي عقد برئاسة الأمينة العامة لوزارة الصناعة والتجارة والتموين، رئيس مجلس الإدارة، دانا الزعبي، مشروع الموازنة التقديرية للشركة للعام…",
+          "publishedAt": "2026-12-15T13:34:54.000Z"
         },
         {
-          "title": "القيادة المركزية الأمريكية: تغيير مسار 170 سفينة كانت تحاول الإبحار نحو الموانئ الإيرانية",
-          "link": "https://www.hala.jo/2026/12/%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d8%aa%d8%ba%d9%8a%d9%8a%d8%b1-%d9%85%d8%b3%d8%a7/",
-          "summary": "هلا أخبار – أعلنت القيادة المركزية الأمريكية (سنتكوم)، اليوم الإثنين، تغيير مسار 170 سفينة كانت تحاول الإبحار نحو الموانئ الإيرانية أو المغادرة منها. وذكرت سنتكوم في أن “الطائرات العسكرية الأمريكية تُجري دوريات في أجواء…",
-          "publishedAt": "2026-12-14T20:07:11.000Z",
-          "titleEn": "U.S. Central Command: Route changed to 170 ships trying to sail to Iranian ports",
-          "summaryEn": "U.S. Central Command Sentcom announced Monday that it has changed the course of 170 ships that were trying to sail to or from Iranian ports. Centcom said that U.S. military aircraft are patrolled in the air."
+          "title": "وزير الخارجية يجري لقاءات مع سياسيين ودبلوماسيين وممثلي شركات ومنظمات إنسانية في روما",
+          "link": "https://www.hala.jo/2026/12/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d9%8a%d8%ac%d8%b1%d9%8a-%d9%84%d9%82%d8%a7%d8%a1%d8%a7%d8%aa-%d9%85%d8%b9-%d8%b3%d9%8a%d8%a7%d8%b3%d9%8a%d9%8a%d9%86-%d9%88/",
+          "summary": "هلا أخبار – أجرى نائب رئيس الوزراء ووزير الخارجية وشؤون المغتربين أيمن الصفدي لقاءات مع سياسيين ودبلوماسيين وممثلي شركات ومنظمات إنسانية، في العاصمة الإيطالية روما. واجتمع الصفدي مع رئيس لجنة الشؤون الخارجية في مجلس…",
+          "publishedAt": "2026-12-15T12:55:55.000Z"
         },
         {
-          "title": "رئيس النواب يؤكد أهمية التعاون بين المجلس والمؤسسات المعنية بالعمل البرلماني",
-          "link": "https://www.hala.jo/2026/12/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%86%d9%88%d8%a7%d8%a8-%d9%8a%d8%a4%d9%83%d8%af-%d8%a3%d9%87%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%85/",
-          "summary": "هلا أخبار – التقى رئيس مجلس النواب، الدكتور إبراهيم الطراونة، اليوم الاثنين، وفداً من مؤسسة آدم سميث الدولية، بحضور رئيس ديوان المحاسبة الدكتور راضي الحمادين، وأمين عام مجلس النواب عواد الغويري. وأكد الطراونة أهمية…",
-          "publishedAt": "2026-12-14T19:35:02.000Z",
-          "titleEn": "The Speaker stresses the importance of co-operation between the Council and the institutions concerned with parliamentary work .",
-          "summaryEn": "The Speaker of the House of Representatives, Dr. Ibrahim Taroua, met today, Monday, with a delegation from the Adam Smith International Foundation, in the presence of the Chairman of the Accounting Department, Dr. Rati Al-Hamidin, and the Secretary General of the House, Awad Ghouri. And he emphasized the importance of..."
+          "title": "“التربية” تعلن عن منح دراسية في هنغاريا (تفاصيل)",
+          "link": "https://www.hala.jo/2026/12/%d8%a7%d9%84%d8%aa%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d8%b9%d9%86-%d9%85%d9%86%d8%ad-%d8%af%d8%b1%d8%a7%d8%b3%d9%8a%d8%a9-%d9%81%d9%8a-%d9%87%d9%86%d8%ba%d8%a7%d8%b1%d9%8a%d8%a7/",
+          "summary": "هلا أخبار- أعلنت وزارة التربية والتعليم وتنمية الموارد البشرية، تنفيذاً لمذكرة التفاهم حول التعاون ضمن إطار برنامج المنح الهنغارية الموقعة بين البلدين الصديقين، عن بدء التقدم للاستفادة من المنح المقدمة دولة هنغاريا…",
+          "publishedAt": "2026-12-15T12:49:05.000Z"
         },
         {
-          "title": "إفتتاح فعاليات مهرجان الأغنية الأردنية",
-          "link": "https://www.hala.jo/2026/12/%d8%a5%d9%81%d8%aa%d8%aa%d8%a7%d8%ad-%d9%81%d8%b9%d8%a7%d9%84%d9%8a%d8%a7%d8%aa-%d9%85%d9%87%d8%b1%d8%ac%d8%a7%d9%86-%d8%a7%d9%84%d8%a3%d8%ba%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d8%a7%d8%b1%d8%af%d9%86/",
-          "summary": "هلا أخبار – رعى وزير الثقافة مصطفى الرواشدة، مساء اليوم الاثنين، في المسرح الرئيس بالمركز الثقافي الملكي بعمان، افتتاح فعاليات مهرجان الأغنية الأردنية بالعرض الفني “حصاد النغم..توفيق النمري عندما غنى الأردن على مسمع…",
-          "publishedAt": "2026-12-14T18:53:59.000Z",
-          "titleEn": "Opening of the Jordanian Song Festival",
-          "summaryEn": "Can you tell us that the Minister of Culture, Mustafa Roashida, sponsored this Monday evening, at the main theatre of the Royal Cultural Center in Amman, the opening of the Jordanian Song Festival with artistic performance"
+          "title": "“تحالف دعم الشرعية في اليمن”: اعتراض 6 مسيرات أطلقها الحوثيون باتجاه السعودية",
+          "link": "https://www.hala.jo/2026/12/%d8%a7%d9%84%d8%aa%d8%ad%d8%a7%d9%84%d9%81-%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d8%b6-6-%d9%85%d8%b3%d9%8a%d8%b1%d8%a7%d8%aa-%d8%ad%d9%88%d8%ab%d9%8a%d8%a9-%d8%a8%d8%a7%d8%aa%d8%ac%d8%a7%d9%87-%d8%a7/",
+          "summary": "هلا أخبار – أعلن المتحدث باسم قوات “تحالف دعم الشرعية في اليمن”، اللواء الركن تركي المالكي، اليوم الثلاثاء، أن الدفاعات الجوية السعودية اعترضت 6 طائرات مسيرة أطلقها الحوثيون باتجاه أراضي المملكة العربية السعودية. وأوضح…",
+          "publishedAt": "2026-12-15T12:44:29.000Z"
         },
         {
-          "title": "كريف الأردن تجدد دعمها لمؤسسة الحسين للسرطان",
-          "link": "https://www.hala.jo/2026/12/%d9%83%d8%b1%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86-%d8%aa%d8%ac%d8%af%d8%af-%d8%af%d8%b9%d9%85%d9%87%d8%a7-%d9%84%d9%85%d8%a4%d8%b3%d8%b3%d8%a9-%d8%a7%d9%84%d8%ad%d8%b3%d9%8a%d9%86-%d9%84/",
-          "summary": "هلا أخبار – جددت شركة كريف الأردن دعمها لمؤسسة الحسين للسرطان، لمساندة جهودها في دعم مرضى السرطان، ضمن التزام الشركة بالمسؤولية المجتمعية. وقالت الشركة في بيان، إن هذا الدعم يأتي تعبيرا عن تقديرها لرسالة المؤسسة ودورها…",
-          "publishedAt": "2026-12-14T18:09:10.000Z",
-          "titleEn": "Kreev Jordan renews her support for the Hussein Cancer Foundation .",
-          "summaryEn": "Can you tell me? Crave Jordan has renewed its support to the Hussein Cancer Foundation, to support its efforts in supporting cancer patients, within the company's commitment to community responsibility. The company said in a statement that this support is an expression of its appreciation for the mission and role of the foundation."
+          "title": "11.1 مليون دينار حجم التداول في بورصة عمّان",
+          "link": "https://www.hala.jo/2026/12/11-1-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%8a%d9%86%d8%a7%d8%b1-%d8%ad%d8%ac%d9%85-%d8%a7%d9%84%d8%aa%d8%af%d8%a7%d9%88%d9%84-%d9%81%d9%8a-%d8%a8%d9%88%d8%b1%d8%b5%d8%a9-%d8%b9%d9%85%d9%91%d8%a7/",
+          "summary": "هلا أخبار – بلغ حجم التداول الإجمالي في بورصة عمان، اليوم الثلاثاء، 11.1 مليون دينار وعدد الأسهم المتداولة 3.3 مليون سهم، نفذت من خلال 2614 عقدا. وعن مستويات الأسعار، فقد انخفض الرقم القياسي العام لأسعار الأسهم إلى 4105…",
+          "publishedAt": "2026-12-15T12:43:29.000Z"
         },
         {
-          "title": "العين العلي تؤكد أهمية توظيف الذكاء الاصطناعي في تطوير المنظومة التشريعية",
-          "link": "https://www.hala.jo/2026/12/%d8%a7%d9%84%d8%b9%d9%8a%d9%86-%d8%a7%d9%84%d8%b9%d9%84%d9%8a-%d8%aa%d8%a4%d9%83%d8%af-%d8%a3%d9%87%d9%85%d9%8a%d8%a9-%d8%aa%d9%88%d8%b8%d9%8a%d9%81-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84/",
-          "summary": "هلا أخبار – أكدت مساعد رئيس مجلس الأعيان، ورئيسة لجنة التحول الرقمي والذكاء الاصطناعي في مجلس الأعيان، العين سهير العلي، أهمية توظيف التكنولوجيا والذكاء الاصطناعي في تطوير المنظومة التشريعية، وتبسيط النصوص القانونية،…",
-          "publishedAt": "2026-12-14T18:07:41.000Z",
-          "titleEn": "The upper eye underscores the importance of AI in the development of the legislative system.",
-          "summaryEn": "Would you please tell me? Assistant Speaker of the House of Representatives, and Chair of the Digital Transformation and Artificial Intelligence Committee of the House, Al Ain al-Shair Ali, stressed the importance of using technology and AI in the development of the legislative system, simplifying the legal texts,"
+          "title": "خليل الحاج توفيق رئيسا لغرفة تجارة عمّان",
+          "link": "https://www.hala.jo/2026/12/%d8%ae%d9%84%d9%8a%d9%84-%d8%a7%d9%84%d8%ad%d8%a7%d8%ac-%d8%aa%d9%88%d9%81%d9%8a%d9%82-%d8%b1%d8%a6%d9%8a%d8%b3%d8%a7-%d9%84%d8%ba%d8%b1%d9%81%d8%a9-%d8%aa%d8%ac%d8%a7%d8%b1%d8%a9-%d8%b9%d9%85%d9%91-2/",
+          "summary": "هلا أخبار – انتخب مجلس إدارة غرفة تجارة عمان الجديد، خلال اجتماعه الأول الذي عقده اليوم الثلاثاء، خليل الحاج توفيق، رئيسا للمجلس للسنوات الأربع المقبلة. كما انتخب المجلس نبيل الخطيب، نائبا أول للرئيس، وقيس أبو طويلة،…",
+          "publishedAt": "2026-12-15T12:29:00.000Z"
         },
         {
-          "title": "بلدية اربد تبحث استقطاب تمويل لعدد من المشاريع",
-          "link": "https://www.hala.jo/2026/12/%d8%a8%d9%84%d8%af%d9%8a%d8%a9-%d8%a7%d8%b1%d8%a8%d8%af-%d8%aa%d8%a8%d8%ad%d8%ab-%d8%a7%d8%b3%d8%aa%d9%82%d8%b7%d8%a7%d8%a8-%d8%aa%d9%85%d9%88%d9%8a%d9%84-%d9%84%d8%b9%d8%af%d8%af-%d9%85%d9%86-%d8%a7/",
-          "summary": "هلا أخبار – بحثت بلدية إربد الكبرى مع شركة “إنوفيشن ثريدز للاستشارات” أوجه التعاون بما يضمن استقطاب تمويل لعدد من المشاريع التي وضعتها البلدية ضمن خطتها المقبلة. وأكد رئيس لجنة البلدية، عماد العزام، خلال لقائه ممثلي…",
-          "publishedAt": "2026-12-14T18:04:48.000Z",
-          "titleEn": "Urban municipality is looking to attract funding for a number of projects.",
-          "summaryEn": "The municipality of Erbad Greater has researched with the consultancy company Innovation Threads partnerships to secure funding for a number of projects the municipality has developed as part of its next plan. And the chairman of the city council, Mayor Al-Bazzam, confirmed during his meeting with my representatives..."
+          "title": "ضبط وردم بئر مخالفة وإزالة اعتداءات كهربائية بالسويمة في الشونة الجنوبية",
+          "link": "https://www.hala.jo/2026/12/%d8%b6%d8%a8%d8%b7-%d9%88%d8%b1%d8%af%d9%85-%d8%a8%d8%a6%d8%b1-%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%a9-%d9%88%d8%a5%d8%b2%d8%a7%d9%84%d8%a9-%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1%d8%a7%d8%aa-%d9%83%d9%87/",
+          "summary": "هلا أخبار – نفذت كوادر الرقابة الداخلية في سلطة المياه، وبالتعاون مع مديرية الأحواض ومديرية المشاغل المركزية وشركة الكهرباء الوطنية، حملة أمنية وفنية في منطقة سويمة بلواء الشونة الجنوبية، أمس الاثنين. وقالت الوزارة في…",
+          "publishedAt": "2026-12-15T12:01:17.000Z"
         },
         {
-          "title": "قوات الاحتلال تعتقل 116 فلسطينيا بالضفة",
-          "link": "https://www.hala.jo/2026/12/%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d8%aa%d8%b9%d8%aa%d9%82%d9%84-116-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a%d8%a7-%d8%a8%d8%a7%d9%84%d8%b6%d9%81%d8%a9/",
-          "summary": "هلا أخبار – شنت قوات الاحتلال الإسرائيلي، اليوم الاثنين، حملة اقتحامات ومداهمات واعتقالات واسعة في مناطق متفرقة من الضفة الغربية. وقال نادي الأسير الفلسطيني، في بيان، إن قوات الاحتلال اعتقلت 116 فلسطينيا، غالبيتهم من…",
-          "publishedAt": "2026-12-14T17:17:06.000Z",
-          "titleEn": "The occupying forces have captured 116 Palestinians in the Bay .",
-          "summaryEn": "The Israeli occupation forces, on Monday, launched a campaign of large-scale raids and arrests across the West Bank. The Palestinian Prisoners Club said in a statement that the occupation forces had arrested 116 Palestinians, most of them from..."
+          "title": "“مالية الأعيان” تبحث استراتيجيات وخطط وزارتي “النقل والثقافة”",
+          "link": "https://www.hala.jo/2026/12/%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d8%b9%d9%8a%d8%a7%d9%86-%d8%aa%d8%a8%d8%ad%d8%ab-%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a7%d8%aa-%d9%88%d8%ae%d8%b7%d8%b7-3/",
+          "summary": "هلا أخبار – بحثت اللجنة المالية والاقتصادية في مجلس الأعيان، اليوم الثلاثاء، خلال اجتماعين منفصلين، برئاسة العين الدكتور رجائي المعشر، خطط واستراتيجيات وزارتي النقل ووزارة الثقافة. وجاء الاجتماع الأول مع وزير النقل…",
+          "publishedAt": "2026-12-15T11:56:50.000Z"
         },
         {
-          "title": "10 شهداء في غزة خلال 24 ساعة",
-          "link": "https://www.hala.jo/2026/12/10-%d8%b4%d9%87%d8%af%d8%a7%d8%a1-%d9%81%d9%8a-%d8%ba%d8%b2%d8%a9-%d8%ae%d9%84%d8%a7%d9%84-24-%d8%b3%d8%a7%d8%b9%d8%a9/",
-          "summary": "هلا أخبار – استشهد 10 فلسطينيين، وأصيب 22 آخرون في قطاع غزة، خلال الساعات الـ24 الماضية، بنيران قوات الاحتلال الإسرائيلي. وقالت مصادر طبية، إن حصيلة عدوان الاحتلال على غزة منذ تشرين الأول 2023 ارتفع إلى 74903 شهداء،…",
-          "publishedAt": "2026-12-14T17:12:21.000Z",
-          "titleEn": "10 martyrs in Gaza in 24 hours .",
-          "summaryEn": "10 Palestinians have been killed and 22 others wounded in the Gaza Strip in the last 24 hours by Israeli occupation forces. According to medical sources, the proceeds of the occupation of Gaza since October 2023 have risen to 74,903 martyrs,"
+          "title": "ولي العهد يطلع على جهود الحكومة في الارتقاء بجودة الخدمات المقدمة للمواطنين",
+          "link": "https://www.hala.jo/2026/12/%d9%88%d9%84%d9%8a-%d8%a7%d9%84%d8%b9%d9%87%d8%af-%d9%8a%d8%b7%d9%84%d8%b9-%d8%b9%d9%84%d9%89-%d8%ac%d9%87%d9%88%d8%af-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%a7%d8%b1/",
+          "summary": "هلا أخبار – اطلع سمو الأمير الحسين بن عبدﷲ الثاني ولي العهد، اليوم الثلاثاء، على الجهود الحكومية الرامية للارتقاء بجودة الخدمات المقدمة للمواطنين، من خلال استثمار الموارد وتعزيز الإنتاجية وتطوير الموارد البشرية، ضمن إطار…",
+          "publishedAt": "2026-12-15T11:30:42.000Z"
         },
         {
-          "title": "تعاون أردني سوري لتبادل الخبرات وتطوير مشاريع التنمية البيئية المستدامة",
-          "link": "https://www.hala.jo/2026/12/%d8%aa%d8%b9%d8%a7%d9%88%d9%86-%d8%a3%d8%b1%d8%af%d9%86%d9%8a-%d8%b3%d9%88%d8%b1%d9%8a-%d9%84%d8%aa%d8%a8%d8%a7%d8%af%d9%84-%d8%a7%d9%84%d8%ae%d8%a8%d8%b1%d8%a7%d8%aa-%d9%88%d8%aa%d8%b7%d9%88%d9%8a/",
-          "summary": "هلا أخبار – استقبلت وزارة البيئة، اليوم، وفداً من وزارة الإدارة المحلية والبيئة في الجمهورية العربية السورية، برئاسة معاون وزير الإدارة المحلية والبيئة لشؤون البيئة الدكتور يوسف شرف، وذلك على هامش مشاركة الوفد السوري في…",
-          "publishedAt": "2026-12-14T16:28:03.000Z",
-          "titleEn": "Jordanian-Syrian cooperation to share experience and develop sustainable environmental development projects",
-          "summaryEn": "The Ministry of Environment, today, welcomed a delegation from the Ministry of Local Administration and Environment in the Syrian Arab Republic, headed by the Assistant Minister of Local Administration & Environment for Environmental Affairs Dr. Youssef Sharaf, on the margins of the Syrian delegation's participation in..."
+          "title": "“التربية” تعلن أسماء الفائزين بقرعة الحج من المعلمين والموظفين",
+          "link": "https://www.hala.jo/2026/12/%d8%a7%d9%84%d8%aa%d8%b1%d8%a8%d9%8a%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-%d8%a3%d8%b3%d9%85%d8%a7%d8%a1-%d8%a7%d9%84%d9%81%d8%a7%d8%a6%d8%b2%d9%8a%d9%86-%d8%a8%d9%82%d8%b1%d8%b9%d8%a9-%d8%a7%d9%84-2/",
+          "summary": "هلا أخبار – أعلنت وزارة التربية والتعليم وتنمية الموارد البشرية، اليوم الثلاثاء، أسماء المعلمين والموظفين الفائزين بقرعة الحج للموسم المقبل، والتي أجرتها عبر بث مباشر على صفحتها الرسمية في منصة “فيسبوك”. ​وهنأت أمين عام…",
+          "publishedAt": "2026-12-15T11:21:20.000Z"
         }
       ]
     }
