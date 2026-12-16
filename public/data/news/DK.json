@@ -8,8 +8,14 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-16T01:43:53.785Z",
+      "fetchedAt": "2026-12-16T08:20:57.620Z",
       "items": [
+        {
+          "title": "To ishockeystjerner blandt finalisterne til Årets Sportsnavn",
+          "link": "https://www.dr.dk/sporten/seneste-sport/ishockeystjerner-blandt-finalisterne-til-aarets-sportsnavn",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/jxmlgqb5/20260615-071650-l_crop001_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-16T06:29:03.000Z"
+        },
         {
           "title": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
           "link": "https://www.dr.dk/nyheder/seneste/nvidia-har-mistet-halvdelen-af-vaerdien-efter-topchefs-sidespring",
@@ -65,12 +71,6 @@
           "link": "https://www.dr.dk/nyheder/seneste/strudsfugl-loes-i-vendsyssel",
           "publishedAt": "2026-12-14T18:17:50.000Z",
           "titleEn": "Owl loose in the wind"
-        },
-        {
-          "title": "Syv anholdt i sag om salg af amfetamin",
-          "link": "https://www.dr.dk/nyheder/seneste/syv-anholdt-i-sag-om-salg-af-amfetamin",
-          "publishedAt": "2026-12-14T16:07:17.000Z",
-          "titleEn": "Seven arrested in connection with the sale of amphetamine"
         }
       ]
     },
@@ -81,8 +81,36 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-16T01:43:53.874Z",
+      "fetchedAt": "2026-12-16T08:20:58.516Z",
       "items": [
+        {
+          "title": "Medie: Folketingets formand beskyldes for at have solgt grise uden regning – kan ikke afvise en svipser",
+          "link": "https://politiken.dk/danmark/politik/art11100601/Medie-Folketingets-formand-beskyldes-for-at-have-solgt-grise-uden-regning-%E2%80%93-kan-ikke-afvise-en-svipser",
+          "summary": "TV 2 har talt med ni personer, som mener, at Henrik Frandsen har solgt grise kontant og uden regning.",
+          "image": "https://politiken.dk/incoming/img11100549.9yhv54/ORIGINALS/original_960/2",
+          "publishedAt": "2026-12-16T07:45:20.000Z"
+        },
+        {
+          "title": "»Er du vimmer«: Bruxelles' vigtigste klimaværktøj udløser vrede – selv om det kan virke ironisk",
+          "link": "https://politiken.dk/internationalt/art11090557/%C2%BBEr-du-vimmer%C2%AB-Bruxelles-vigtigste-klimav%C3%A6rkt%C3%B8j-udl%C3%B8ser-vrede-%E2%80%93-selv-om-det-kan-virke-ironisk",
+          "summary": "EU’s klimakvoter er blevet højrefløjens største hadeobjekt. I en grad, så både ministre og EU-Parlament har måttet droppe at nå til enighed om et nyt system inden jul, skriver Karin Axelsson og Lea Wind-Friis i denne…",
+          "image": "https://politiken.dk/incoming/img11100135.l6s2ju/ORIGINALS/original_960/Cementfabrik%20p%C3%A5%20Gotland",
+          "publishedAt": "2026-12-16T06:59:03.000Z"
+        },
+        {
+          "title": "Influencer Christina Sander: Nu skal vi overveje, om grænsen skal flyttes",
+          "link": "https://politiken.dk/kultur/medier/art11090614/Influencer-Christina-Sander-Nu-skal-vi-overveje-om-gr%C3%A6nsen-skal-flyttes",
+          "summary": "Datatilsynet har afgjort, at influencere ikke må dele billeder af deres børn på deres sociale medier. Men får det influencerne til at slette børnene fra profilerne? Politiken har spurgt to agenturer.",
+          "image": "https://politiken.dk/incoming/img11099560.7maqhy/ORIGINALS/original_960/Christina%20Sander",
+          "publishedAt": "2026-12-16T05:53:23.000Z"
+        },
+        {
+          "title": "Analyse: Billedet bragte sindene i kog og viste, hvad der egentlig foregik i Miami",
+          "link": "https://politiken.dk/internationalt/art11099666/Analyse-Billedet-bragte-sindene-i-kog-og-viste-hvad-der-egentlig-foregik-i-Miami",
+          "summary": "Europæiske ledere forsøgte at presse Donald Trump på G20-mødet i Miami. Men i stedet blev Europas svaghed udstillet af den amerikanske præsident og hans topfolk, skriver Bo Søndergaard i denne analyse.",
+          "image": "https://politiken.dk/incoming/img11100541.g85ygb/ORIGINALS/original_960/G20-SUMMIT-LAVROV-US",
+          "publishedAt": "2026-12-16T05:12:26.000Z"
+        },
         {
           "title": "Medie: Nvidia-topchef havde affærer med flere udenlandske kvinder",
           "link": "https://politiken.dk/internationalt/art11100498/Medie-Nvidia-topchef-havde-aff%C3%A6rer-med-flere-udenlandske-kvinder",
@@ -136,42 +164,6 @@
           "publishedAt": "2026-12-15T19:49:04.000Z",
           "titleEn": "City tips: Christmas unconventional, cool and casual",
           "summaryEn": "The city will give you recommendations for the week in Copenhagen."
-        },
-        {
-          "title": "Pomfritter, kister og el-biler: Den anden kinesiske 'chokbølge' skyller ind over et famlende Europa",
-          "link": "https://politiken.dk/internationalt/art11099317/Pomfritter-kister-og-el-biler-Den-anden-kinesiske-chokb%C3%B8lge-skyller-ind-over-et-famlende-Europa",
-          "summary": "Kina har for alvor rettet blikket mod Europa som marked og konkurrent, blandt andet fordi USA har hævet tolden på kinesisk import.",
-          "image": "https://politiken.dk/incoming/img11099745.nib6ho/ORIGINALS/original_960/PHILIPPINES-US-ISRAEL-IRAN-WAR-ECONOMY-LOG",
-          "publishedAt": "2026-12-15T19:25:52.000Z",
-          "titleEn": "French fries, caskets and electric cars: China's second shock wave washes over a scorching Europe",
-          "summaryEn": "China has seriously focused its attention on Europe as a market and competitor, in part because the United States has increased the duty on Chinese imports."
-        },
-        {
-          "title": "Danmarks oscarhåb slipper igennem nåleøje",
-          "link": "https://politiken.dk/kultur/film_og_tv/art11100394/Danmarks-oscarh%C3%A5b-slipper-igennem-n%C3%A5le%C3%B8je",
-          "summary": "’Kvinde ukendt’ er blandt de 15 film, som kan få en af de fem nomineringer for Bedste Internationale Film.",
-          "image": "https://politiken.dk/incoming/img10926273.y8hv00/ORIGINALS/original_960/Kvinde%20ukendt",
-          "publishedAt": "2026-12-15T19:14:43.000Z",
-          "titleEn": "Denmark's Oscar hopes slip through the eye of a needle",
-          "summaryEn": "⁇ Women Unknown ⁇  is among the 15 films eligible for one of the five nominations for Best International Film."
-        },
-        {
-          "title": "Psykolog sagde nej til 'Alle elsker Rasmus'",
-          "link": "https://politiken.dk/kultur/medier/art11100387/Psykolog-sagde-nej-til-Alle-elsker-Rasmus",
-          "summary": "En meget erfaren krisepsykolog var ifølge psykolog Ulla Dyrløv nødvendig til fupprogram, siger hun til DR.",
-          "image": "https://politiken.dk/incoming/img11100395.q9t3v7/ORIGINALS/original_960/Ulla%20Dyrl%C3%B8v",
-          "publishedAt": "2026-12-15T19:05:26.000Z",
-          "titleEn": "The psychologist said no to 'Everybody loves Rasmus'",
-          "summaryEn": "According to psychologist Ulla Dyrløv, a highly experienced crisis psychologist was needed for a fup program, she tells Dr."
-        },
-        {
-          "title": "Tidligere museumsinspektør: »Det, at han får lov til det, undrer mig mest«",
-          "link": "https://politiken.dk/kultur/art11097593/Tidligere-museumsinspekt%C3%B8r-%C2%BBDet-at-han-f%C3%A5r-lov-til-det-undrer-mig-mest%C2%AB",
-          "summary": "De mange private foredrag, Rane Willerslev finder tid til ved siden af sin direktørpost på Nationalmuseet, vækker nu kritik fra flere kanter.",
-          "image": "https://politiken.dk/incoming/img11093943.m4tnr2/ORIGINALS/original_960/Title%20mangler",
-          "publishedAt": "2026-12-15T18:52:11.000Z",
-          "titleEn": "Former museum inspector:  ⁇ The fact that he is allowed to do this is what surprises me most ⁇",
-          "summaryEn": "The many private lectures that Rane Willerslev finds time to give alongside his director's position at the National Museum are now arousing criticism from several quarters."
         }
       ]
     },
@@ -182,93 +174,76 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-16T01:43:54.429Z",
+      "fetchedAt": "2026-12-16T08:20:58.991Z",
       "items": [
         {
-          "title": "Politiet i Los Angeles finder 15 lig i stjålet flyttebil",
-          "link": "https://www.berlingske.dk/internationalt/politiet-i-los-angeles-finder-15-lig-i-stjaalet-flyttebil?referrer=RSS",
-          "summary": "Retsmedicinere arbejder på at identificere 15 lig, der blev fundet i en efterladt flyttebil nær Los Angeles.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169870622.webp?t[strip]=true&t[quality]=70&accessToken=1181b2a9a7eaec16aa26530e2c29e5f62d2141b8d6cd55dbc86ac8d3c5397ca3",
-          "publishedAt": "2026-12-16T01:15:53.000Z",
-          "titleEn": "LAPD finds 15 bodies in a stolen moving van",
-          "summaryEn": "Forensics is working on identifying 15 bodies found in an abandoned moving car near Los Angeles."
+          "title": "Trump er åben for AI-regler sammen med Kina",
+          "link": "https://www.berlingske.dk/internationalt/trump-er-aaben-for-ai-regler-sammen-med-kina?referrer=RSS",
+          "summary": "Trump afviser global regulering af kunstig intelligens, men er klar til sikkerhedsregler, hvis Kina er med.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169870718.webp?t[strip]=true&t[quality]=70&accessToken=72101832af64bbd425ac6b0cc84d4e31317edc9600581ac82c2ebe8e67e03188",
+          "publishedAt": "2026-12-16T08:15:48.000Z"
         },
         {
-          "title": "Medie: Nvidia-topchef havde affærer med flere udenlandske kvinder",
-          "link": "https://www.berlingske.dk/internationalt/medie-nvidia-topchef-havde-affaerer-med-flere-udenlandske-kvinder?referrer=RSS",
-          "summary": "Under en lukket høring i sidste uge fortalte Jensen Huang ifølge medie om hidtil ukendte sidespring.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169870620.webp?t[strip]=true&t[quality]=70&accessToken=61d2d6fe4769bbb239b7df823ea4c75962de669ae27ce1d76ba776b98f4a0695",
-          "publishedAt": "2026-12-16T01:15:47.000Z",
-          "titleEn": "Media: Nvidia CEO had affairs with several foreign women",
-          "summaryEn": "During a closed-door hearing last week, Jensen Huang told media reports of previously unknown side leaps."
+          "title": "Vestas afviser designfejl på møllevinge: Aktien stiger",
+          "link": "https://www.berlingske.dk/business/vestas-afviser-designfejl-paa-moellevinge-aktien-stiger?referrer=RSS",
+          "summary": "De foreløbige undersøgelser viser ifølge Vestas, at det var fejlagtig håndtering, der førte til knækket vinge.",
+          "publishedAt": "2026-12-16T08:15:45.000Z"
         },
         {
-          "title": "Syv personer meldes dræbt i russisk angreb på Kyiv",
-          "link": "https://www.berlingske.dk/internationalt/syv-personer-meldes-draebt-i-russisk-angreb-paa-kyiv?referrer=RSS",
-          "summary": "Kyivs borgmester melder om angreb i Ukraines hovedstad. De dræbte ventede på bussen, siger politiker.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169870545.webp?t[strip]=true&t[quality]=70&accessToken=fa76213011413c75a7c14059e67f31cd9fd472ac5429828b055b9aabdd6520d5",
-          "publishedAt": "2026-12-16T00:07:47.000Z",
-          "titleEn": "Seven people reportedly killed in Russian attack on Kyiv",
-          "summaryEn": "Kyiv's mayor is reporting an attack on the Ukrainian capital. The killers were waiting for the bus, politicians say."
+          "title": "35-årig mand forblødte efter knivstik i brystet",
+          "link": "https://www.berlingske.dk/indland/35-aarig-mand-forbloedte-efter-knivstik-i-brystet?referrer=RSS",
+          "summary": "En mand blev i april stukket med kniv og døde. En 29-årig mand er blevet tiltalt for drab i sagen.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169878053.webp?t[strip]=true&t[quality]=70&accessToken=c221a0617e10af39d09f4e2eda4ec729d90545b836a124ba49c6a1f1b935d8fb",
+          "publishedAt": "2026-12-16T08:06:49.000Z"
         },
         {
-          "title": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
-          "link": "https://www.berlingske.dk/internationalt/nvidia-har-mistet-halvdelen-af-vaerdien-efter-topchefs-sidespring?referrer=RSS",
-          "summary": "Tirsdag faldt Nvidia-aktie med 3,6 procent. Siden topchefens affære kom frem, er værdi skrumpet til halvdelen.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169870467.webp?t[strip]=true&t[quality]=70&accessToken=79442f0baf9093ca6e278caa73a34dc15e161acc90b4030e248e7ebbacb54894",
-          "publishedAt": "2026-12-15T23:51:45.000Z",
-          "titleEn": "Nvidia lost half its value after the top-chief's side jump.",
-          "summaryEn": "On Tuesday, Nvidia's stock fell by 3.6 percent. Since the CEO's affair came to light, the value has shrunk by half."
+          "title": "Københavnerne har fået en kæmpe blespand: »Symbolpolitik i ekstrem grad«",
+          "link": "https://www.berlingske.dk/metropol/koebenhavnerne-har-faaet-en-kaempe-blespand-symbolpolitik-i-ekstrem-grad?referrer=RSS",
+          "summary": "Gevinsten står ikke mål med udgiften, og i øvrigt er staten og EU bedre til det. Københavns Kommune bliver kritiseret for at føre ineffektiv klimapolitik, efter den har besluttet, at bleer nu også skal affaldssorteres.…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169794304.webp?t[strip]=true&t[quality]=70&accessToken=6bd7d23f092287242954fd283e2b94e3bcb31cd48f5aa00e0a88fc754ddb67b7",
+          "publishedAt": "2026-12-16T08:06:34.000Z"
         },
         {
-          "title": "Trump på G20-topmøde: Vi har Grønland for evigt",
-          "link": "https://www.berlingske.dk/internationalt/trump-paa-g20-topmoede-vi-har-groenland-for-evigt?referrer=RSS",
-          "summary": "Danmark, Grønland og USA indgik sikkerhedsaftale i september. Trump siger nu, at USA har Grønland for altid.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169870465.webp?t[strip]=true&t[quality]=70&accessToken=f85c36727c28c6c67e858917f0ca3528288fe29a63a75707f47cbb5451b238cc",
-          "publishedAt": "2026-12-15T23:22:46.000Z",
-          "titleEn": "Trump at the G20 summit: We have Greenland forever",
-          "summaryEn": "Denmark, Greenland and the United States signed a security agreement in September. Now Trump is saying that the United States has Greenland forever."
+          "title": "»Glem nu Mette Frederiksen,« sagde Løkke iklædt fez og røbede dyb uenighed i regeringen om muslimske tørklæder",
+          "link": "https://www.berlingske.dk/politik/glem-nu-mette-frederiksen-sagde-loekke-iklaedt-fez-og-roebede-dyb-uenighed-i-regeringen-om-muslimske-toerklaeder?referrer=RSS",
+          "summary": "Dagens politiske morgenpost: Folketingets formand anklages for at have solgt »grise ud af bagdøren«, Løkke og Frederiksen er uenige om det muslimske tørklæde og statsministeren har boligejerne i sit sigtekorn. Hele dit…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169871608.webp?t[strip]=true&t[quality]=70&accessToken=d28168cf57780d6b7b27080e12ec3362b79e846d018f2df4cd9b4fa57e71baf3",
+          "publishedAt": "2026-12-16T08:05:00.000Z"
         },
         {
-          "title": "Det ser ud til, at alle de aftalte lempelser i skatter og afgifter kun vedgår et absolut mindretal af danskerne",
-          "link": "https://www.berlingske.dk/laesere/det-ser-ud-til-at-alle-de-aftalte-lempelser-i-skatter-og-afgifter-kun-vedgaar-et-absolut-mindretal-af-danskerne?referrer=RSS",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169728706.webp?t[strip]=true&t[quality]=70&accessToken=faf8ed20c1e0b90e4d38f6a1b813c7fac751f9bd0c9fede305bf12c4b50c0f65",
-          "publishedAt": "2026-12-15T23:22:20.000Z",
-          "titleEn": "It seems that all the agreed tax and tax breaks are being accepted only by an absolute minority of Danes."
+          "title": "Nu får Tesla-ejere snart lov at køre uden hænder i hele EU",
+          "link": "https://www.berlingske.dk/virksomheder/nu-faar-tesla-ejere-snart-lov-at-koere-uden-haender-i-hele-eu?referrer=RSS",
+          "summary": "Elon Musks elbilproducent bliver den første, som får godkendelse i alle 27 EU-lande. Europæiske bilproducenter ventes at tage konkurrencen op meget snart. Godkendelsen vækker dog ikke udelt begejstring.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169872802.webp?t[strip]=true&t[quality]=70&accessToken=3802c7753b5839e64325c8ca1b42b543e937c4741fac4ba008bd27baa2f90a16",
+          "publishedAt": "2026-12-16T07:54:41.000Z"
         },
         {
-          "title": "Dyre og forsinkede krigsskibe er endnu et slag i ansigtet på Forsvarsministeriet",
-          "link": "https://www.berlingske.dk/ledere/dyre-og-forsinkede-krigsskibe-er-endnu-et-slag-i-ansigtet-paa-forsvarsministeriet?referrer=RSS",
-          "summary": "Prisen på de arktiske krigsskibe er mere end fordoblet. Det er pinligt, men værre er det, at bygningen af dem endnu ikke er påbegyndt.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169807432.webp?t[strip]=true&t[quality]=70&accessToken=dec0fe098e8f34583196ea81c0d02597d677c9ed94beceac88689615d44c7050",
-          "publishedAt": "2026-12-15T23:20:43.000Z",
-          "titleEn": "Costly and delayed warships are another blow to the face of the Department of Defense.",
-          "summaryEn": "The price of the Arctic warships has more than doubled. It's embarrassing, but worse, the construction of them hasn't started yet."
+          "title": "Anklageres tørklædeforbud gælder også uden for retssalen",
+          "link": "https://www.berlingske.dk/indland/anklageres-toerklaedeforbud-gaelder-ogsaa-uden-for-retssalen?referrer=RSS",
+          "summary": "Dagen efter at justitsminister bad om nye retningslinjer med tørklædeforbud til anklagere, trådte de i kraft.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169874644.webp?t[strip]=true&t[quality]=70&accessToken=5c7c9eee1d0fd838945dd7dfaf3137ec05f114f6321d990afd0a808b9dbc3be3",
+          "publishedAt": "2026-12-16T07:38:45.000Z"
         },
         {
-          "title": "DAGENS LÅGE: 16. DECEMBER",
-          "link": "https://www.berlingske.dk/spil-og-quiz/dagens-laage-16-december-1?referrer=RSS",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/166892537.webp?t[strip]=true&t[quality]=70&accessToken=d80039f88c58a3e6cff6cac449d6f48d2f90753c116d25a7bc7cd4adab2a9e97",
-          "publishedAt": "2026-12-15T23:01:43.000Z",
-          "titleEn": "Law of the Day: 16. December"
+          "title": "TV 2: Folketingets formand beskyldes for at have solgt grise sort",
+          "link": "https://www.berlingske.dk/politik/tv-2-folketingets-formand-beskyldes-for-at-have-solgt-grise-sort?referrer=RSS",
+          "summary": "TV 2 har talt med ni personer, som mener, at Henrik Frandsen har solgt grise kontant og uden regning.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169874319.webp?t[strip]=true&t[quality]=70&accessToken=07d5d81122eda8ca99046566d6b1c53f1704567a4d2d9304bc752184630fd157",
+          "publishedAt": "2026-12-16T07:34:46.000Z"
         },
         {
-          "title": "Zelenskyj vil træde tilbage hvis Rusland stopper krigen",
-          "link": "https://www.berlingske.dk/internationalt/zelenskyj-vil-traede-tilbage-hvis-rusland-stopper-krigen?referrer=RSS",
-          "summary": "Ukraines præsident er villig til at stoppe som præsident, hvis det betyder, at Putin afslutter konflikten.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169870308.webp?t[strip]=true&t[quality]=70&accessToken=28a3c3c2b11d0a354994ec18830125612342bfd0bebc60630f67061c13bb1c35",
-          "publishedAt": "2026-12-15T22:24:46.000Z",
-          "titleEn": "Zelensky will step down if Russia stops the war",
-          "summaryEn": "The president of Ukraine is willing to step down as president if it means that Putin ends the conflict."
+          "title": "DF vil dele milliarder ud på finansloven uden at finde pengene. Ordfører afviser enhver tvivl",
+          "link": "https://www.berlingske.dk/politik/df-vil-dele-milliarder-ud-paa-finansloven-uden-at-finde-pengene-ordfoerer-afviser-enhver-tvivl?referrer=RSS",
+          "summary": "I Dansk Folkepartis ændringsforslag til finansloven for 2027 mangler der 17 milliarder kroner – og dertil kommer et endnu større hul i partiets pensionspolitik. Finansordfører Anders Vistisen beskylder Berlingske for at…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169780682.webp?t[strip]=true&t[quality]=70&accessToken=f6258ccb371a0965765eeedad987ac7642907616cbcf8bbdd9fad1b42148f4c1",
+          "publishedAt": "2026-12-16T07:13:57.000Z"
         },
         {
-          "title": "Der fiskes mest i Danmarks beskyttede havområder",
-          "link": "https://www.berlingske.dk/danmark/der-fiskes-mest-i-danmarks-beskyttede-havomraader?referrer=RSS",
-          "summary": "96 procent af fiskeriet i beskyttede havområder foregår med bundslæbende redskaber, viser ny analyse.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169870298.webp?t[strip]=true&t[quality]=70&accessToken=ae61e83bdccdf99aa0ee6fa420398922b48f7c4b34eb029d825a150e2db75f3a",
-          "publishedAt": "2026-12-15T22:18:44.000Z",
-          "titleEn": "Most fish are caught in protected marine areas of Denmark",
-          "summaryEn": "96 per cent of fisheries in protected marine areas are carried out using bottom cutting tools, new analysis shows."
+          "title": "Eli Lilly får EU-godkendelse til sin vægttabspille",
+          "link": "https://www.berlingske.dk/business/eli-lilly-faar-eu-godkendelse-til-sin-vaegttabspille?referrer=RSS",
+          "summary": "Snart bliver det også muligt at gå i behandling for vægttab med Eli Lillys modsvar til Novos Wegovy-pille.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169872554.webp?t[strip]=true&t[quality]=70&accessToken=fe986436e8c1620f03552f0e668b8f660839f323f0e97116388f6860832d2c5b",
+          "publishedAt": "2026-12-16T07:05:44.000Z"
         }
       ]
     }
