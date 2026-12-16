@@ -8,17 +8,44 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-16T16:29:17.513Z",
+      "fetchedAt": "2026-12-16T23:44:25.694Z",
       "items": [
         {
-          "title": "To FN-soldater meldes dræbt i Syrien af Israels militær",
+          "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
+          "link": "https://www.dr.dk/nyheder/seneste/spanier-bliver-ny-formand-den-europaeiske-centralbank",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/iiphof1z/20261207-163133-l-4640x3093ma.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-16T22:07:56.000Z"
+        },
+        {
+          "title": "To olietankskibe ramt af droner ved irakisk havneby",
+          "link": "https://www.dr.dk/nyheder/seneste/olietankskibe-ramt-af-droner-ved-irakisk-havneby",
+          "publishedAt": "2026-12-16T20:45:04.000Z"
+        },
+        {
+          "title": "Dansk skuespiller nomineret til fornem filmpris i Sverige",
+          "link": "https://www.dr.dk/nyheder/seneste/dansk-skuespiller-nomineret-til-fornem-filmpris-i-sverige",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/4iuok2zg/20260617-120101-1.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-16T19:35:02.000Z"
+        },
+        {
+          "title": "Familie til afdød fransk Holocaust-overlever deltager i hyldestceremoni",
+          "link": "https://www.dr.dk/nyheder/seneste/familie-til-afdoed-fransk-holocaust-overlever-deltager-i-hyldestceremoni",
+          "publishedAt": "2026-12-16T19:26:47.000Z"
+        },
+        {
+          "title": "Knivstikkeri i Nysted på Lolland",
+          "link": "https://www.dr.dk/nyheder/seneste/knivstikkeri-i-nysted-paa-lolland",
+          "publishedAt": "2026-12-16T18:27:12.000Z"
+        },
+        {
+          "title": "Fire FN-soldater dræbt i Syrien af Israels militær",
           "link": "https://www.dr.dk/nyheder/seneste/fn-soldater-meldes-draebt-i-syrien-af-israels-militaer",
-          "publishedAt": "2026-12-16T16:05:16.000Z",
-          "titleEn": "Two UN soldiers reportedly killed in Syria by Israeli military"
+          "publishedAt": "2026-12-16T16:05:16.000Z"
         },
         {
           "title": "Person alvorligt forbrændt efter lækage på fjernvarmerør i Oslo",
           "link": "https://www.dr.dk/nyheder/seneste/person-alvorligt-forbraendt-efter-laekage-paa-fjernvarmeroer-i-oslo",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/eycl5x33/20261216-171746-l.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
           "publishedAt": "2026-12-16T15:21:27.000Z",
           "titleEn": "Person seriously burned after leakage of a district heating tube in Oslo"
         },
@@ -39,38 +66,6 @@
           "link": "https://www.dr.dk/nyheder/seneste/politiet-finder-stjaalne-nvidia-chips-over-1-4-milliarder-kroner",
           "publishedAt": "2026-12-16T15:00:03.000Z",
           "titleEn": "Police find stolen Nvidia chips worth more than $1.4 billion"
-        },
-        {
-          "title": "35-årig idømmes forvaring for seksuelt motiveret drab på 79-årig",
-          "link": "https://www.dr.dk/nyheder/seneste/35-aarig-idoemmes-forvaring-seksuelt-motiveret-drab-paa-79-aarig",
-          "publishedAt": "2026-12-16T14:27:25.000Z",
-          "titleEn": "35-year-old convicted of sexually motivated murder at age 79"
-        },
-        {
-          "title": "Influenzatilfælde stiger og er nu på et højt niveau",
-          "link": "https://www.dr.dk/nyheder/seneste/influenzatilfaelde-stiger-og-er-nu-paa-et-hoejt-niveau",
-          "publishedAt": "2026-12-16T13:31:37.000Z",
-          "titleEn": "Influenza cases are on the rise and are now at a high level"
-        },
-        {
-          "title": "Marilyn Manson spiller alligevel ikke på Copenhell",
-          "link": "https://www.dr.dk/nyheder/seneste/marilyn-manson-spiller-alligevel-ikke-paa-copenhell",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/vmhj2qix/19970701-619112-3.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-16T13:18:28.000Z",
-          "titleEn": "Marilyn Manson is not playing Copenhell anyway."
-        },
-        {
-          "title": "Danish Crown tilbagekalder en række oksekødsprodukter",
-          "link": "https://www.dr.dk/nyheder/seneste/danish-crown-tilbagekalder-en-raekke-oksekoedsprodukter",
-          "publishedAt": "2026-12-16T11:52:22.000Z",
-          "titleEn": "Danish Crown withdraws a number of beef products"
-        },
-        {
-          "title": "Laudrup-Dufour frygter for sin sports fremtid",
-          "link": "https://www.dr.dk/sporten/seneste-sport/laudrup-dufour-frygter-sin-sports-fremtid",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/zm2dlxff/20250221-152705-l_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-16T11:50:18.000Z",
-          "titleEn": "Laudrup-Dufour fears for the future of his sport"
         }
       ]
     },
@@ -81,8 +76,71 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-16T16:29:17.410Z",
+      "fetchedAt": "2026-12-16T23:44:25.639Z",
       "items": [
+        {
+          "title": "Efter afsløring: Kristoffer Storm opsiger omstridt assistent »efter gensidig aftale«",
+          "link": "https://politiken.dk/danmark/art11102870/Kristoffer-Storm-opsiger-omstridt-assistent-%C2%BBefter-gensidig-aftale%C2%AB",
+          "summary": "Fredag kunne Politiken sammen med to andre medier beskrive, hvordan Kristoffer Storm (DD) havde ansat en kontroversiel højrefløjsinfluencer, Matthias Victorian, i en stilling som assistent. Nu er han blevet opsagt »efter…",
+          "image": "https://politiken.dk/incoming/img11093766.r0t59g/ORIGINALS/original_960/Matthias_Victorian_in_2026%201%20CROPPED",
+          "publishedAt": "2026-12-16T21:02:46.000Z"
+        },
+        {
+          "title": "Han er altså ikke noget misforstået geni",
+          "link": "https://politiken.dk/kultur/set_og_hoert/art11053539/Han-er-alts%C3%A5-ikke-noget-misforst%C3%A5et-geni",
+          "summary": "Hvorfor er Justin Timberlake blevet så upopulær? Det forsøger han selv at finde svaret på i ny dybt underholdende dokumentar, skriver Alexander Vesterlund i denne klumme.",
+          "image": "https://politiken.dk/incoming/img11098087.2lt5rc/ORIGINALS/original_960/Timberlake_102_F10144F_f",
+          "publishedAt": "2026-12-16T20:59:35.000Z"
+        },
+        {
+          "title": "De har fotograferet Københavns fester i årevis. Og noget i natten har forandret sig",
+          "link": "https://politiken.dk/ibyen/ibyenartikler/art10974170/De-har-fotograferet-K%C3%B8benhavns-fester-i-%C3%A5revis.-Og-noget-i-natten-har-forandret-sig",
+          "summary": "Du husker måske 00’ernes billeder fra et løssluppent natteliv fuld af nøgenfester og spontane bodytequilaer. Nu er klubfotografiet tilbage. Men noget har ændret sig.",
+          "image": "https://politiken.dk/incoming/img11094580.z9qlfp/ORIGINALS/original_960/s%C3%B8%20collage",
+          "publishedAt": "2026-12-16T20:01:38.000Z"
+        },
+        {
+          "title": "En 15-årig dansk pige stævner Meta i opsigtsvækkende sag med »potentiale til at række langt ud over Danmarks grænser«",
+          "link": "https://politiken.dk/danmark/art11093708/En-15-%C3%A5rig-dansk-pige-st%C3%A6vner-Meta-i-opsigtsv%C3%A6kkende-sag-med-%C2%BBpotentiale-til-at-r%C3%A6kke-langt-ud-over-Danmarks-gr%C3%A6nser%C2%AB",
+          "summary": "Dansk teenagepige rejser en principiel sag mod Meta for at høste hendes data med en ugyldig kontrakt. Eksperter vurderer, at udfaldet kan få enorme konsekvenser for techgiganterne.",
+          "image": "https://politiken.dk/incoming/img11102845.ttl3e8/ORIGINALS/original_960/Forsideanimation",
+          "publishedAt": "2026-12-16T19:57:11.000Z"
+        },
+        {
+          "title": "Jeg kedede mig helt ubehjælpeligt",
+          "link": "https://politiken.dk/kultur/film_og_tv/filmanmeldelser/art11050726/Jeg-kedede-mig-helt-ubehj%C3%A6lpeligt",
+          "summary": "Ny Avengers-film samler alle Marvel-koncernens superhelte, men giver dem intet meningsfyldt at lave. Det er næsten som at se ’Aftenshowet’.",
+          "image": "https://politiken.dk/incoming/img11100344.gxf8fd/ORIGINALS/original_960/XEC1440_comp_WTA_v0650",
+          "publishedAt": "2026-12-16T19:03:17.000Z"
+        },
+        {
+          "title": "Dansk skuespiller nomineret til fornem filmpris i Sverige",
+          "link": "https://politiken.dk/kultur/film_og_tv/art11102807/Dansk-skuespiller-nomineret-til-fornem-filmpris-i-Sverige",
+          "summary": "Sofie Topp Christensen har imponeret det svenske filminstitut med sin rolle i dramaet ’Lykke Post Partum’.",
+          "image": "https://politiken.dk/incoming/img10720933.8sdlpj/ORIGINALS/original_960/Eliza%20Doolittle%20Sofie%20Topp%20Christensen%20i%20Covent%20Garden-My%20Fair%20Lady-Det%20Ny%20Teater-Fotograf%20Camilla%20Winther",
+          "publishedAt": "2026-12-16T18:43:10.000Z"
+        },
+        {
+          "title": "Danmark kan snart blive ramt af den globale krise – men står stærkt på to kritiske punkter",
+          "link": "https://politiken.dk/internationalt/art11088480/Danmark-kan-snart-blive-ramt-af-den-globale-krise-%E2%80%93-men-st%C3%A5r-st%C3%A6rkt-p%C3%A5-to-kritiske-punkter",
+          "summary": "Den globale fertilitetskrise øger både ulighed og politisk polarisering. Men kigger man nærmere på tallene, står Danmark godt rustet. På sigt lurer dog to forhold, som kan rokke dansk økonomi, skriver Frank Hvid Petersen…",
+          "image": "https://politiken.dk/incoming/img11098507.ebs2v6/ORIGINALS/original_960/Reportage-privat%20f%C3%B8deklinik%20og%20barselshotel",
+          "publishedAt": "2026-12-16T18:29:17.000Z"
+        },
+        {
+          "title": "Det står klart, at ’noget’ længe er foregået i det skjulte",
+          "link": "https://politiken.dk/internationalt/art11100844/Det-st%C3%A5r-klart-at-%E2%80%99noget%E2%80%99-l%C3%A6nge-er-foreg%C3%A5et-i-det-skjulte",
+          "summary": "Ifølge den hollandske avis Volkskrant deltager europæiske efterretningstjenester i en cyberkrig mod Rusland. Kravene til politisk overvågning øges, tilmed på et svært gennemskueligt område, skriver Michael Jarlner i…",
+          "image": "https://politiken.dk/incoming/img11102557.fbe5hw/ORIGINALS/original_960/Comp%201_2",
+          "publishedAt": "2026-12-16T17:01:06.000Z"
+        },
+        {
+          "title": "Svensk medie kritiseres for foto af nyopereret Mette-Marit",
+          "link": "https://politiken.dk/kultur/medier/art11102715/Svensk-medie-kritiseres-for-foto-af-nyopereret-Mette-Marit",
+          "summary": "Sveriges svar på Pressenævnet i Danmark mener, at billede af lungetransplanteret Mette-Marit er en krænkelse.",
+          "image": "https://politiken.dk/incoming/img11102748.hrufr9/ORIGINALS/original_960/NORWAY-ROYALS-METTEMARIT",
+          "publishedAt": "2026-12-16T16:45:01.000Z"
+        },
         {
           "title": "Finansbyen er mere end penge og pølser",
           "link": "https://politiken.dk/rejser/art11076847/Finansbyen-er-mere-end-penge-og-p%C3%B8lser",
@@ -90,85 +148,6 @@
           "publishedAt": "2026-12-16T16:14:06.000Z",
           "titleEn": "The City of Finance is more than money and sausages.",
           "summaryEn": "When it comes to finer gastronomy, Frankfurt has long been in the shadow of Berlin and Munich. But now the Michelin stars are raining down on the city of finance, where a new generation of chefs is experimenting."
-        },
-        {
-          "title": "Gør plads til en ny dramaqueen i dansk litteratur",
-          "link": "https://politiken.dk/kultur/boger/boganmeldelser/art11094794/G%C3%B8r-plads-til-en-ny-dramaqueen-i-dansk-litteratur",
-          "summary": "Dramatiker Alexandra Moltke debuterer med en helt henrivende børnebog.",
-          "image": "https://politiken.dk/incoming/img11097590.n820m0/ORIGINALS/original_960/Alexandra%20Moltke%20af%20Sofie%20Amalie%20Klougart%202",
-          "publishedAt": "2026-12-16T16:14:02.000Z",
-          "titleEn": "Make room for a new dramaque in Danish literature",
-          "summaryEn": "Playwright Alexandra Moltke is making her debut with an absolutely captivating children's book."
-        },
-        {
-          "title": "Politiet anholder endnu en person i sag om attentatforsøg mod ukrainsk rapper",
-          "link": "https://politiken.dk/danmark/art11102605/Politiet-anholder-endnu-en-person-i-sag-om-attentatfors%C3%B8g-mod-ukrainsk-rapper",
-          "summary": "Retsmøde i Lyngby torsdag med endnu en person, som mistænkes for at forberede drab på Kyivstoner.",
-          "image": "https://politiken.dk/incoming/img11069688.ijwthu/ORIGINALS/original_960/KYIVSTONER",
-          "publishedAt": "2026-12-16T15:14:34.000Z",
-          "titleEn": "Police arrest another person in the case of attempted murder of Ukrainian rapper",
-          "summaryEn": "A court hearing in Lyngby on Thursday with another person suspected of preparing the murder of Kyiv Stones."
-        },
-        {
-          "title": "Trump vil lave tre aftaler, der kan ændre verdenskortet",
-          "link": "https://politiken.dk/internationalt/art11100670/Trump-vil-lave-tre-aftaler-der-kan-%C3%A6ndre-verdenskortet",
-          "summary": "Den amerikanske præsident er på vej med tre gigantiske aftaler, som kan ændre magtbalancen fra Nato til Mellemøsten og Cuba, skriver Anders Jerichow i denne nyhedsanalyse.",
-          "image": "https://politiken.dk/incoming/img11102546.l0wdru/ORIGINALS/original_960/TOPSHOT-US-POLITICS-TRUMP",
-          "publishedAt": "2026-12-16T14:56:48.000Z",
-          "titleEn": "Trump's gonna make three deals that could change the world map.",
-          "summaryEn": "The U.S. president is on the path to three giant deals that could shift the balance of power from NATO to the Middle East and Cuba, Anders Jerichow writes in this news analysis."
-        },
-        {
-          "title": "Copenhell fjerner skandaliseret hovednavn fra plakaten – men sender ham til et andet spillested",
-          "link": "https://politiken.dk/kultur/musik/art11101744/Copenhell-fjerner-skandaliseret-hovednavn-fra-plakaten-%E2%80%93-men-sender-ham-til-et-andet-spillested",
-          "summary": "Marilyn Manson spiller alligevel ikke på Copenhell. I stedet giver den kontroversielle musiker koncert i K.B. Hallen.",
-          "image": "https://politiken.dk/incoming/img11101751.9uk9gc/ORIGINALS/original_960/CopenHell",
-          "publishedAt": "2026-12-16T13:22:47.000Z",
-          "titleEn": "Copenhell removes the scandalous main name from the poster but sends him to another playground",
-          "summaryEn": "Marilyn Manson is not playing at Copenhell anyway. Instead, the controversial musician will give a concert at K.B. The hall."
-        },
-        {
-          "title": "Medie: Vestlige lande samarbejder tæt om at gennemføre sabotage mod udvalgte mål i Rusland",
-          "link": "https://politiken.dk/internationalt/art11100577/Medie-Vestlige-lande-samarbejder-t%C3%A6t-om-at-gennemf%C3%B8re-sabotage-mod-udvalgte-m%C3%A5l-i-Rusland",
-          "summary": "Et hidtil hemmeligholdt samarbejde mellem en række europæiske lande slår igen, når russerne gennemfører deres cyberangreb, skriver hollandsk avis.",
-          "image": "https://politiken.dk/incoming/img11101423.kk6uxs/ORIGINALS/original_960/Comp%201_1",
-          "publishedAt": "2026-12-16T12:57:23.000Z",
-          "titleEn": "Media: Western countries working closely to sabotage selected targets in Russia",
-          "summaryEn": "A previously classified cooperation between a number of European countries will resume when the Russians carry out their cyberattacks, reports the Dutch newspaper."
-        },
-        {
-          "title": "EU-landene er enige om fiskekvoter i Nordsøen, Skagerrak og Kattegat",
-          "link": "https://politiken.dk/danmark/art11101421/EU-landene-er-enige-om-fiskekvoter-i-Nords%C3%B8en-Skagerrak-og-Kattegat",
-          "summary": "EU-landene skærer torskekvoten i Nordsøen med en tredjedel og lukker for rekreativt torskefiskeri i Kattegat.",
-          "image": "https://politiken.dk/incoming/img11101433.6ztp6j/ORIGINALS/original_960/RB%20PLUS%20PFS%20Undg%C3%A5%20fusk%20i%20fiskedisken",
-          "publishedAt": "2026-12-16T12:06:30.000Z",
-          "titleEn": "EU countries agree fishing quotas in the North Sea, Skagerrak and Kattegat",
-          "summaryEn": "EU countries cut their cod quota in the North Sea by one third and shut down recreational cod fishing in Kattegat."
-        },
-        {
-          "title": "Oksekød tilbagekaldes på grund af risiko for små blå plaststykker",
-          "link": "https://politiken.dk/danmark/forbrug/art11101372/Oksek%C3%B8d-tilbagekaldes-p%C3%A5-grund-af-risiko-for-sm%C3%A5-bl%C3%A5-plaststykker",
-          "summary": "Oksekød med risiko for plastfragmenter er ikke sundhedsskadeligt, men er ikke egnet til at indtage.",
-          "publishedAt": "2026-12-16T11:55:25.000Z",
-          "titleEn": "Meat is recalled due to the risk of small blue plastic pieces",
-          "summaryEn": "Meat at risk of plastic fragments is not harmful to health but is not suitable for consumption."
-        },
-        {
-          "title": "Musvitter og blåmejser skal bekæmpe larver på københavnske kirkegårde",
-          "link": "https://politiken.dk/danmark/hovedstaden/art11101350/Musvitter-og-bl%C3%A5mejser-skal-bek%C3%A6mpe-larver-p%C3%A5-k%C3%B8benhavnske-kirkeg%C3%A5rde",
-          "summary": "København opsætter 300 fuglekasser på de fem kommunale kirkegårde for at bekæmpe egeprocessionsspinderen.",
-          "image": "https://politiken.dk/incoming/img11101368.me0tgn/ORIGINALS/original_960/Assistens%20kirkeg%C3%A5rd",
-          "publishedAt": "2026-12-16T11:43:41.000Z",
-          "titleEn": "Mouse and Blue Mouse to Fight Larvae at Copenhagen Cemetery",
-          "summaryEn": "Copenhagen is setting up 300 bird cages in the five municipal cemeteries to fight the spider of the eggs procession."
-        },
-        {
-          "title": "Drab og lig i kloak udløser 14 års fængsel til dansk-polsk par",
-          "link": "https://politiken.dk/danmark/art11101268/Drab-og-lig-i-kloak-udl%C3%B8ser-14-%C3%A5rs-f%C3%A6ngsel-til-dansk-polsk-par",
-          "summary": "Drabet på 26-årig polsk mand, der blev fundet dræbt i kloak ved Harlev, udløser 14 års fængsel.",
-          "publishedAt": "2026-12-16T11:28:43.000Z",
-          "titleEn": "Murder and body in sewer leads to 14 years in prison for Danish-Polish couple",
-          "summaryEn": "The murder of a 26-year-old Polish man found dead in a sewer at Harlev is a 14-year prison sentence."
         }
       ]
     },
@@ -179,95 +158,75 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-16T16:29:18.146Z",
+      "fetchedAt": "2026-12-16T23:44:26.889Z",
       "items": [
         {
-          "title": "Fifa bekræfter 48 hold ved VM i 2030 og seks direkte kvalificerede",
-          "link": "https://www.berlingske.dk/sport/fifa-bekraefter-48-hold-ved-vm-i-2030-og-seks-direkte-kvalificerede?referrer=RSS",
-          "summary": "VM i 2030 får deltagelse af 48 hold, og alle seks værtslande er direkte kvalificerede.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169967421.webp?t[strip]=true&t[quality]=70&accessToken=d87b850a9ad19492a71602dc9fd71ea26ef7e40106800bf54e57d9a0a50f5170",
-          "publishedAt": "2026-12-16T16:24:48.000Z",
-          "titleEn": "FIFA confirms 48 teams at the 2030 World Cup and six direct qualifiers",
-          "summaryEn": "The 2030 World Cup will feature 48 teams and all six host countries are directly qualified."
+          "title": "Nadia Nadim efter CL-exit i overtiden: Det er så typisk os",
+          "link": "https://www.berlingske.dk/sport/nadia-nadim-efter-cl-exit-i-overtiden-det-er-saa-typisk-os?referrer=RSS",
+          "summary": "HB Køge fik vendt skrækstart med tre scoringer i anden halvleg, men til sidst gik det galt i Champions League.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169978599.webp?t[strip]=true&t[quality]=70&accessToken=097348c95d53d6cf4938ee83260f08754acfaf3f40fcca9d2b6d9248be79b274",
+          "publishedAt": "2026-12-16T23:26:45.000Z"
         },
         {
-          "title": "Dansk erhvervsliv forventer at EU-aftale med Indien vil øge eksport",
-          "link": "https://www.berlingske.dk/internationalt/dansk-erhvervsliv-forventer-at-eu-aftale-med-indien-vil-oege-eksport?referrer=RSS",
-          "summary": "DI og Dansk Erhverv glæder sig over EU's frihandelsaftale med Indien, som kan øge eksport med seks milliarder.",
-          "publishedAt": "2026-12-16T16:15:46.000Z",
-          "titleEn": "Danish businesses expect the EU agreement with India to increase exports",
-          "summaryEn": "DI and Danish Industry welcome the EU's free trade agreement with India, which could increase exports by 6 billion."
+          "title": "Ny afstemning giver ingen afklaring om FN-toppost",
+          "link": "https://www.berlingske.dk/internationalt/ny-afstemning-giver-ingen-afklaring-om-fn-toppost?referrer=RSS",
+          "summary": "António Guterres stopper om to uger som FN's generalsekretær. Kun én gang i historien har FN været uden leder.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169978528.webp?t[strip]=true&t[quality]=70&accessToken=d75227ae5af3714538650ea29a756e7f81dbe0b93a1287724a39088989836118",
+          "publishedAt": "2026-12-16T23:07:47.000Z"
         },
         {
-          "title": "EU ønsker at Indien opmuntrer Rusland til at slutte krigen",
-          "link": "https://www.berlingske.dk/internationalt/eu-oensker-at-indien-opmuntrer-rusland-til-at-slutte-krigen?referrer=RSS",
-          "summary": "Indien har fortsat en masse samhandel med Rusland og aftager både russisk olie, gas og våben.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169967157.webp?t[strip]=true&t[quality]=70&accessToken=f0e9e2714171f6f8c3ec835e73d1c387fb0a72a284734b22c5d3458486dfc160",
-          "publishedAt": "2026-12-16T16:09:45.000Z",
-          "titleEn": "The EU wants India to encourage Russia to end the war",
-          "summaryEn": "India has continued to trade heavily with Russia and is buying off both Russian oil, gas and weapons."
+          "title": "EU-ledere siger ja til at åbne sidste områder i Ukraines EU-forhandlinger",
+          "link": "https://www.berlingske.dk/internationalt/eu-ledere-siger-ja-til-at-aabne-sidste-omraader-i-ukraines-eu-forhandlinger?referrer=RSS",
+          "summary": "Ukraine tog onsdag endnu et skridt mod EU-medlemskab. Her gav ledere grønt lys til at åbne sidste områder.",
+          "publishedAt": "2026-12-16T23:04:50.000Z"
         },
         {
-          "title": "Svensk medie kritiseres for foto af nyopereret Mette-Marit",
-          "link": "https://www.berlingske.dk/internationalt/svensk-medie-kritiseres-for-foto-af-nyopereret-mette-marit?referrer=RSS",
-          "summary": "Sveriges svar på Pressenævnet i Danmark mener, at billede af lungetransplanteret Mette-Marit er en krænkelse.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169966940.webp?t[strip]=true&t[quality]=70&accessToken=6ff09db721936cce6c1f10f85a08e53d81b2f80db62b0e2546b0d637647c3005",
-          "publishedAt": "2026-12-16T16:06:48.000Z",
-          "titleEn": "Swedish media criticized for photo of newly operated Mette-Marit",
-          "summaryEn": "Sweden's response to the press conference in Denmark is that the image of Mette-Marit's lung transplant is a violation."
+          "title": "DAGENS LÅGE: 17. DECEMBER",
+          "link": "https://www.berlingske.dk/spil-og-quiz/dagens-laage-17-december-1?referrer=RSS",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/166892537.webp?t[strip]=true&t[quality]=70&accessToken=d80039f88c58a3e6cff6cac449d6f48d2f90753c116d25a7bc7cd4adab2a9e97",
+          "publishedAt": "2026-12-16T23:01:46.000Z"
         },
         {
-          "title": "Topøkonom punkterer boligdebatten: Boligmarkedet er ikke gået i stykker",
-          "link": "https://www.berlingske.dk/oekonomi/topoekonom-punkterer-boligdebatten-boligmarkedet-er-ikke-gaaet-i-stykker?referrer=RSS",
-          "summary": "Statsministeren mener, at boligmarkedet ikke fungerer. Men ifølge boligøkonom Curt Liliegreen er de rekordhøje priser i København snarere et udtryk for, at markedet følger de økonomiske spilleregler.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169946083.webp?t[strip]=true&t[quality]=70&accessToken=2f94a96966c417f1373369206c74e37b021b4f19dea76f2131fb53ad451b1d05",
-          "publishedAt": "2026-12-16T16:02:38.000Z",
-          "titleEn": "Top economist points to housing debate: housing market not broken",
-          "summaryEn": "The Prime Minister believes that the housing market is not working. However, according to housing economist Curt Liliegreen, the record high prices in Copenhagen are rather an expression that the market is following economic rules."
+          "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
+          "link": "https://www.berlingske.dk/internationalt/spanier-bliver-ny-formand-for-den-europaeiske-centralbank?referrer=RSS",
+          "summary": "EU-landenes ledere har onsdag godkendt Pablo Hernández de Cos som ny formand for Den Europæiske Centralbank.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169978244.webp?t[strip]=true&t[quality]=70&accessToken=df01f5a0843fb85fa998b16c447e94ff9894d76bc2233db9345cecabe299a79d",
+          "publishedAt": "2026-12-16T22:47:45.000Z"
         },
         {
-          "title": "Ny anholdelse i sag om påstået russisk drabsplan mod ukrainsk rapper",
-          "link": "https://www.berlingske.dk/indland/ny-anholdelse-i-sag-om-paastaaet-russisk-drabsplan-mod-ukrainsk-rapper?referrer=RSS",
-          "summary": "Retsmøde i Lyngby torsdag med endnu en person, som mistænkes for at forberede drab på Kyivstoner.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169962954.webp?t[strip]=true&t[quality]=70&accessToken=599cc11f308eb89ceaaaf49efc52866a3f8a954578b7dda720be22ffd10c12a2",
-          "publishedAt": "2026-12-16T16:00:47.000Z",
-          "titleEn": "New arrest in case of alleged Russian assassination plot against Ukrainian rapper",
-          "summaryEn": "A court hearing in Lyngby on Thursday with another person suspected of preparing the murder of Kyiv Stones."
+          "title": "Le Pens ankesag om EU-midler kan blive afgjort inden præsidentvalg",
+          "link": "https://www.berlingske.dk/internationalt/le-pens-ankesag-om-eu-midler-kan-blive-afgjort-inden-praesidentvalg?referrer=RSS",
+          "summary": "En domstol slog i 2025 fast, at Marine Le Pen havde spillet en central rolle i en sag om misbrug af EU-midler.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169978086.webp?t[strip]=true&t[quality]=70&accessToken=9ce88d32762bbb11a83ff6e1f87d994f0d3d2ca149031a37a78ea7db26d6c99c",
+          "publishedAt": "2026-12-16T22:20:51.000Z"
         },
         {
-          "title": "Berlingske mener: Efter G20 står det isnende klart. Vi er mere alene hjemme end Kevin i »Home Alone«",
-          "link": "https://www.berlingske.dk/ledere/berlingske-mener-efter-g20-staar-det-isnende-klart-vi-er-mere-alene-hjemme-end-kevin-i-home-alone?referrer=RSS",
-          "summary": "Mens Trump og hans topfolk drikker cocktails med Rusland, må vi i Europa indse, at vi er det geopolitiske svar på »Home Alone«.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169912799.webp?t[strip]=true&t[quality]=70&accessToken=1a97332eb873bea476e69163bf32dfcf157da0d0b4374fc8d31f2f05f34406e8",
-          "publishedAt": "2026-12-16T15:59:17.000Z",
-          "titleEn": "Mr Berlingske believes that after the G20 the situation is clear. We're more alone at home than Kevin is at home alone.",
-          "summaryEn": "While Trump and his top men are drinking cocktails with Russia, we in Europe need to realize that we are the geopolitical answer to Home Alone."
+          "title": "HB Køge er ude af Champions League efter vildt drama",
+          "link": "https://www.berlingske.dk/sport/hb-koege-er-ude-af-champions-league-efter-vildt-drama?referrer=RSS",
+          "summary": "HB Køge førte 3-2 i overtiden, men er ude af Champions League efter en sen udligning af Benfica.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169977995.webp?t[strip]=true&t[quality]=70&accessToken=5772d80778706ada9ca80a5b0c4434106a35d98c868421f68ab2548a22eee8c4",
+          "publishedAt": "2026-12-16T22:14:53.000Z"
         },
         {
-          "title": "To FN-soldater dræbt i Syrien af Israels militær",
-          "link": "https://www.berlingske.dk/internationalt/to-fn-soldater-draebt-i-syrien-af-israels-militaer?referrer=RSS",
-          "summary": "Ifølge IDF er to af FN's soldater onsdag blevet dræbt i et \"utilsigtet\" angreb mod et FN-anlæg i Syrien.",
-          "publishedAt": "2026-12-16T15:57:53.000Z",
-          "titleEn": "Two UN soldiers killed in Syria by Israeli forces",
-          "summaryEn": "According to the IDF, two UN soldiers were killed on Wednesday in an \"unintended\" attack on a UN facility in Syria."
+          "title": "Trump overvejer at følge Kinas kurs omkring AI-regler",
+          "link": "https://www.berlingske.dk/internationalt/trump-overvejer-at-foelge-kinas-kurs-omkring-ai-regler?referrer=RSS",
+          "summary": "Donald Trump og Xi Jinping diskuterede AI-sikkerhedsregler under afslutningsmiddag ved denne uges G20-topmøde.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169977912.webp?t[strip]=true&t[quality]=70&accessToken=3a9168829bf8c21df19fe052643181a75057638145a8eb770fac3284d495e992",
+          "publishedAt": "2026-12-16T22:07:53.000Z"
         },
         {
-          "title": "Rusland: Ukrainsk dronefabrik i Danmark kan få krig til at brede sig",
-          "link": "https://www.berlingske.dk/politik/rusland-ukrainsk-dronefabrik-i-danmark-kan-faa-krig-til-at-brede-sig?referrer=RSS",
-          "summary": "Beslutning om at lade ukrainsk virksomhed lave droner i Danmark kan få krig til at eskalere, siger ambassadør.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169966011.webp?t[strip]=true&t[quality]=70&accessToken=daad012f257905176ed6cb3c29ec16716068608254f320106dccc1467e386e27",
-          "publishedAt": "2026-12-16T15:57:47.000Z",
-          "titleEn": "Russia: Ukrainian drone factory in Denmark could cause war to spread",
-          "summaryEn": "The decision to let Ukrainian companies build drones in Denmark could escalate the war, the ambassador said."
+          "title": "Thomas Frank fører Crystal Palace videre til semifinale",
+          "link": "https://www.berlingske.dk/sport/thomas-frank-foerer-crystal-palace-videre-til-semifinale?referrer=RSS",
+          "summary": "Med 1-0 over Sunderland er Thomas Franks Crystal Palace klar til en semifinale i EFL Cuppen.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169977638.webp?t[strip]=true&t[quality]=70&accessToken=6dc554abcbd1ac359bd7deceeb3d533b2a0a683dfa4b466d6087e03f8f9172ad",
+          "publishedAt": "2026-12-16T22:00:51.000Z"
         },
         {
-          "title": "EU og Indien har underskrevet moderen af alle frihandelsaftaler",
-          "link": "https://www.berlingske.dk/internationalt/eu-og-indien-har-underskrevet-moderen-af-alle-frihandelsaftaler?referrer=RSS",
-          "summary": "EU og Indien har indgået \"moderen af alle handelsaftaler\", siger von der Leyen.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169961705.webp?t[strip]=true&t[quality]=70&accessToken=cbc82d55cf25eee307df5e3b16ba1e53ac38208274317aabb672058cd777d2b3",
-          "publishedAt": "2026-12-16T15:42:48.000Z",
-          "titleEn": "The EU and India have signed the mother of all free trade agreements",
-          "summaryEn": "The EU and India have concluded \"the mother of all trade agreements\", says von der Leyen."
+          "title": "Koncert juledag med Isam B aflyst af spillested: »Jeg er skuffet«",
+          "link": "https://www.berlingske.dk/musik/koncert-juledag-med-isam-b-aflyst-af-spillested-jeg-er-skuffet?referrer=RSS",
+          "summary": "Sangeren Isam B. retter kritik mod spillestedet D15, der har aflyst hans julekoncert med kort varsel på grund af arrangementets religiøse karakter. Direktøren oplyser til Berlingske, at man ikke tillader arrangementer af…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169977522.webp?t[strip]=true&t[quality]=70&accessToken=f2256b3bd187dd345c1ecb328314f43a52ae01be897d818d1c665512cb6e2e78",
+          "publishedAt": "2026-12-16T21:38:22.000Z"
         }
       ]
     }

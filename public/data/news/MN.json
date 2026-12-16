@@ -8,7 +8,7 @@
         "homepage": "https://ikon.mn",
         "lang": "mn"
       },
-      "fetchedAt": "2026-12-16T16:29:49.288Z",
+      "fetchedAt": "2026-12-16T23:44:57.727Z",
       "items": [
         {
           "title": "Баянхонгорын аймгийн арслан Э.Бямбадорж, Н.Эрдэнэгэрэл нарыг цагдан хорьжээ",
@@ -101,8 +101,14 @@
         "homepage": "https://www.mnb.mn",
         "lang": "mn"
       },
-      "fetchedAt": "2026-12-16T16:29:50.461Z",
+      "fetchedAt": "2026-12-16T23:44:58.771Z",
       "items": [
+        {
+          "title": "ЦАГ АГААР: Улаанбаатарт өдөртөө 20 хэм хүйтэн",
+          "link": "https://www.mnb.mn/article/tsag-agaar-ulaanbaatart-udurtuu-20-khem-khuiten-3846",
+          "image": "https://assets.mnb.mn/media/2026/12/ed3d10125dd2-00a40d825-x3ddght.full.webp",
+          "publishedAt": "2026-12-16T23:32:30.000Z"
+        },
         {
           "title": "ЭЗБХ: Оюу толгой ордоос 2027 онд монголын талд ногдох үр өгөөжийг иргэдэд хүртээх тухай хуулийн төслийг хэлэлцэхийг дэмжлээ",
           "link": "https://www.mnb.mn/article/ezbkh-oyuu-tolgoi-ordoos-2027-ond-mongolyn-tald-nogdokh-ur-uguujiig-irgeded-khurteekh-tukhai-khuuliin-tusliig-kheleltsekhiig-demjlee-8173",
@@ -165,13 +171,6 @@
           "image": "https://assets.mnb.mn/media/2026/12/5a3de1ee0426-viber-image-2026-12-16-10-58-44-6081.full.webp",
           "publishedAt": "2026-12-16T07:48:00.000Z",
           "titleEn": "We will have a unified electronic system for the construction industry."
-        },
-        {
-          "title": "Зургаан салбарын 23 зөвшөөрлийг мэргэжлийн нэгдсэн холбоодод шилжүүлэх эрхийг салбарын яамдад олголоо",
-          "link": "https://www.mnb.mn/article/zurgaan-salbaryn-23-zuvshuurliig-mergejliin-negdsen-kholboodod-shiljuulekh-erkhiig-salbaryn-yaamdad-olgoloo-7363",
-          "image": "https://assets.mnb.mn/media/2026/12/5552a6c22e55-viber-image-2026-12-16-10-17-56-2161.full.webp",
-          "publishedAt": "2026-12-16T07:44:00.000Z",
-          "titleEn": "The Ministry of Industry has been granted the right to transfer 23 licenses from six branches to professional associations."
         }
       ]
     },
@@ -182,11 +181,29 @@
         "homepage": "https://sonin.mn",
         "lang": "mn"
       },
-      "fetchedAt": "2026-12-16T16:29:49.640Z",
+      "fetchedAt": "2026-12-16T23:44:58.081Z",
       "items": [
         {
+          "title": "Монголын марк цуглуулагчид дэлхийд",
+          "link": "https://sonin.mn/newsDetail/20603",
+          "summary": "Олон улсын Филателийн Холбоо (FIP) байгуулагдсаны 100 жилийн ойд зориулсан “FIP 100 – Монголын филателистууд дэлхийд” тусгай үзэсгэлэн өчигдөр Занабазарын нэрэмжит Дүрслэх урлагийн музейд нээлтээ хийлээ. Энэ сарын…",
+          "publishedAt": "2026-12-16T23:19:00.000Z"
+        },
+        {
+          "title": "Согтуугаар тээврийн хэрэгсэл жолоодож хүний амь насыг хохироосон этгээдэд дөрвөн жилийн хорих ял оноов",
+          "link": "https://sonin.mn/newsDetail/20602",
+          "summary": "Гомдох, гоморхох, гомдоллох нь цаашаа цагаан ба хар атаархал руу хүргэнэ, нэгэнтээ атаархлаар жигүүрлээд авбал үзэн ядалт. Үзэн ядсан хүний амнаас ердөө хараал зүхэл, заналхийлэл урсана. Юун хүндлэл, ёс зүй, хүмүүжил,…",
+          "publishedAt": "2026-12-16T23:16:00.000Z"
+        },
+        {
+          "title": "Д.Баярхүү: Үг хэлэх доромжлох хоёр маш их ялгаатай",
+          "link": "https://sonin.mn/newsDetail/20601",
+          "summary": "Гомдох, гоморхох, гомдоллох нь цаашаа цагаан ба хар атаархал руу хүргэнэ, нэгэнтээ атаархлаар жигүүрлээд авбал үзэн ядалт. Үзэн ядсан хүний амнаас ердөө хараал зүхэл, заналхийлэл урсана. Юун хүндлэл, ёс зүй, хүмүүжил,…",
+          "publishedAt": "2026-12-16T23:10:00.000Z"
+        },
+        {
           "title": "Аймгийн арслан Э.Бямбадорж, Н.Эрдэнэгэрэл нарыг цагдан хорьжээ",
-          "link": "https://www.sonin.mn/newsDetail/20597",
+          "link": "https://sonin.mn/newsDetail/20597",
           "summary": "Нийслэлийн Баянзүрх дүүргийн прокурорын газрын хяналтын прокуророос яллагдагч Э.Бямбадорж, Н.Эрдэнэгэрэл нарыг Эрүүгийн хуулийн тусгай ангийн 12.1 дүгээр зүйлийн 3, 4 дэх хэсэгт заасан гэмт хэрэгт холбогдуулан эрүүгийн…",
           "publishedAt": "2026-12-16T13:56:00.000Z",
           "titleEn": "The local lions killed E. Byambadorje and N. Randegerel on time",
@@ -194,7 +211,7 @@
         },
         {
           "title": "Залуу үеийнхээ дуу хоолой, саналыг сонсохоор МАН-ын даргын захидлыг хүргүүллээ",
-          "link": "https://www.sonin.mn/newsDetail/20596",
+          "link": "https://sonin.mn/newsDetail/20596",
           "summary": "Монгол Улсын нийт хүн амын 30 орчим хувийг залуучууд эзэлдэг. Өнөөдөр гаргаж буй шийдвэрийн үр дагаврыг хамгийн урт хугацаанд үүрэх залуу үеийн дуу хоолой, санал бодлыг сонсох нь улс орны ирээдүйг тодорхойлоход чухал ач…",
           "publishedAt": "2026-12-16T09:09:00.000Z",
           "titleEn": "I sent a letter to the UN director to listen to the voices and opinions of their youth.",
@@ -202,7 +219,7 @@
         },
         {
           "title": "Татвар төлөгчдөд дэмжлэг үзүүлэх тухай Ерөнхий сайдын албан даалгавар гарлаа",
-          "link": "https://www.sonin.mn/newsDetail/20595",
+          "link": "https://sonin.mn/newsDetail/20595",
           "summary": "Засгийн газрын ээлжит хуралдаан 2026 оны арванхоёрдугаар сарын 16-нд болж, дараах шийдвэрүүдийг гаргалаа.",
           "publishedAt": "2026-12-16T08:16:00.000Z",
           "titleEn": "Prime Minister's mandate to support taxpayers",
@@ -210,7 +227,7 @@
         },
         {
           "title": "Хүрээлэн байгаа орчны эсрэг 30 хүнд холбогдох 15 хэргийг шүүхээр шийдвэрлүүллээ",
-          "link": "https://www.sonin.mn/newsDetail/20590",
+          "link": "https://sonin.mn/newsDetail/20590",
           "summary": "Прокурорын байгууллагаас 2026 оны 12 дугаар 11-ний өдрийн байдлаар Эрүүгийн хуулийн 24 дүгээр бүлэгт заасан “Хүрээлэн байгаа орчны эсрэг гэмт хэрэгт буруутгагдсан 746 хүний гэм буруугийн асуудлыг шүүхээр шийвэрлүүлэхээр…",
           "publishedAt": "2026-12-16T07:36:00.000Z",
           "titleEn": "The court has decided 15 cases against the building's environment involving 30 people.",
@@ -218,7 +235,7 @@
         },
         {
           "title": "Нийслэлийн иргэдэд нийлүүлж буй түлшний чанар, аюулгүй байдлыг холбогдох судалгаа, шинжилгээгээр нотолж чадахгүй бол хотын даргыг огцрохыг шаардлаа",
-          "link": "https://www.sonin.mn/newsDetail/20587",
+          "link": "https://sonin.mn/newsDetail/20587",
           "summary": "Өнөөдөр буюу 2026 оны 12 дугаар сарын 16-ны өдөр Нийслэлийн Ардчилсан намын дарга Б.Ган-Очир иргэдийн хамт Хангарьд ордонд Нийслэлийн Засаг дарга бөгөөд Улаанбаатар хотын Захирагч Б.Пүрэвдагвад таван заалт бүхий албан…",
           "publishedAt": "2026-12-16T05:48:00.000Z",
           "titleEn": "And if the quality and safety of the fuel that we're supplying to our citizens cannot be proven by relevant research and analysis, we're going to have to resign the mayor.",
@@ -226,7 +243,7 @@
         },
         {
           "title": "2026 онд 13 спортын 86 тамирчинд мөнгөн урамшуулал олгож байна",
-          "link": "https://www.sonin.mn/newsDetail/20586",
+          "link": "https://sonin.mn/newsDetail/20586",
           "summary": "2026 онд дэлхийн аварга шалгаруулах тэмцээн (олимп, паралимпын зай, жин, төрөл)-ээс медаль хүртсэн 13 спортын нийт 86 тамирчинд сар бүрийн мөнгөн урамшуулал олгож байна.",
           "publishedAt": "2026-12-16T05:23:00.000Z",
           "titleEn": "In 2026, 86 athletes in 13 sports will receive cash prizes.",
@@ -234,31 +251,11 @@
         },
         {
           "title": "Г.Уянгад дөрвөн удаа мэдэгдсэн ч шүүхэд очихоос татгалзсан тул шүүгчийн захирамжийг хэрэгжүүлсэн гэв",
-          "link": "https://www.sonin.mn/newsDetail/20585",
+          "link": "https://sonin.mn/newsDetail/20585",
           "summary": "Иргэн Г.Уянга өнөөдөр (2026.12.16) шүүх болон цагдаагийн байгууллагын үйл ажиллагаанд гомдолтой байгаагаа илэрхийлж, мэдээлэл хийсэн. Үүнтэй холбогдуулан Цагдаагийн ерөнхий газраас албан ёсны тайлбар өглөө.",
           "publishedAt": "2026-12-16T05:20:00.000Z",
           "titleEn": "Mr. Wang said that he had testified four times, but he refused to go to court, and he followed the judge's order.",
           "summaryEn": "Citizen G.Wyanga today (2026.12.16) expressed his complaint about the activities of the courts and the police. In this regard, a formal explanation was given by the Police Department."
-        },
-        {
-          "title": "ОХУ-ын Эрчим хүчний сайд С.Е.Цивилев Монгол Улсад шатахуун тасралтгүй нийлүүлэхэд бүх талын дэмжлэг үзүүлэхээ илэрхийлж, ирэх орны нийлүүлэлтийн хэмжээг баталгаажууллаа",
-          "link": "https://www.sonin.mn/newsDetail/20584",
-          "publishedAt": "2026-12-16T05:06:00.000Z",
-          "titleEn": "Minister of Energy of the USSR S.E. Civiliev expressed his full support for the continuous supply of coal to Mongolia and confirmed the volume of supply to the country."
-        },
-        {
-          "title": "Нийслэлийн Засаг даргын зөвлөх Quiza НИТХ-ын 2024 оны сонгуулийн ерөнхий менежерээр ажиллаж, гутамшигтайгаар ялагдуулсан Нийслэлийн АН-ын дарга Б.Ган-Очирт хариуцлага тооцох ёстой гэв",
-          "link": "https://www.sonin.mn/newsDetail/20580",
-          "summary": "Нийслэлийн АН-ын дарга Б.Ган-Очир тэргүүтэй тус намынхан Нийслэлийн Засаг Дарга Б.Пүрэвдагвыг өнгөрсөн 10 жилийн хугацаанд угаартаж нас барсан иргэдийн өмнө хариуцлага хүлээж, огцрохыг шаардан жагсаж эхэллээ.",
-          "publishedAt": "2026-12-16T04:30:00.000Z",
-          "titleEn": "Mayor's adviser Quiza said the mayor's deputy leader, B.Ghan-Ochir, who won the 2024 election as NITH's general manager, should be held accountable.",
-          "summaryEn": "The party, headed by B.Ghan-Ochir, the head of the National People's Congress, has begun a demonstration to demand the resignation of Mayor Darga B.Purevdev, who was stabbed to death over the past 10 years."
-        },
-        {
-          "title": "Орос, Украин олзлогдсон 3404 цэргийн алба хаагчийг солилцоно",
-          "link": "https://www.sonin.mn/newsDetail/20579",
-          "publishedAt": "2026-12-16T03:40:00.000Z",
-          "titleEn": "3,404 captured Russian and Ukrainian soldiers will be replaced"
         }
       ]
     }
