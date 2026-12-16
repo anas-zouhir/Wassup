@@ -3,153 +3,72 @@
   "outlets": [
     {
       "outlet": {
-        "id": "inquirer",
-        "name": "Philippine Daily Inquirer",
-        "homepage": "https://www.inquirer.net",
-        "lang": "en-PH"
-      },
-      "fetchedAt": "2026-12-13T20:37:06.204Z",
-      "items": [
-        {
-          "title": "Sea turtle deaths in Romblon reach 85 across 10 towns",
-          "link": "https://newsinfo.inquirer.net/2357132/sea-turtle-deaths-in-romblon-reach-85-across-10-towns",
-          "summary": "CALAPAN CITY, ORIENTAL MINDORO, Philippines —The number of sea turtles reported dead in Romblon province has reached 85 across 10 municipalities, while another was found alive but in critical condition, according to an…",
-          "image": "https://newsinfo.inquirer.net/files/2026/12/sea-turtles-romblon-14december2026.jpg",
-          "publishedAt": "2026-12-14T04:35:00.000Z"
-        },
-        {
-          "title": "Pangasinan fishers seek Senate probe into alleged Chinese-run fish cages",
-          "link": "https://newsinfo.inquirer.net/2357130/pangasinan-fishers-seek-senate-probe-into-alleged-chinese-run-fish-cages",
-          "summary": "LINGAYEN, PANGASINAN, Philippines — Small-scale fisherfolk in Sual and a group representing “bangus” (milkfish) producers in this province are urging the Senate to investigate the alleged foreign ownership and operation…",
-          "image": "https://newsinfo.inquirer.net/files/2026/11/fish-cage-Pangasinan-shoal-16November2026.jpg",
-          "publishedAt": "2026-12-14T04:30:00.000Z"
-        },
-        {
-          "title": "2027 budget talks spill into Monday after lawmakers miss deadline",
-          "link": "https://newsinfo.inquirer.net/2357199/2027-budget-talks-spill-into-monday-after-lawmakers-miss-deadline",
-          "summary": "MANILA, Philippines — Lawmakers are set to resume deliberations on the proposed P7.2-trillion national budget on Monday, with several contentious allocations still awaiting resolution as the bicameral conference…",
-          "image": "https://newsinfo.inquirer.net/files/2026/12/Bicam-14december2026.jpg",
-          "publishedAt": "2026-12-14T01:43:08.000Z"
-        },
-        {
-          "title": "More agencies clear bicam budget talks on Day 2",
-          "link": "https://newsinfo.inquirer.net/2357193/more-agencies-clear-bicam-budget-talks-on-day-2",
-          "summary": "MANILA, Philippines — More government agencies and offices hurdled the bicameral conference committee deliberations on the proposed 2027 national budget on Sunday, with lawmakers set to tackle contentious allocations…",
-          "image": "https://newsinfo.inquirer.net/files/2026/09/24sept2026-jvejer.jpg",
-          "publishedAt": "2026-12-14T00:52:08.000Z"
-        },
-        {
-          "title": "No winners of P713.19-M Ultra Lotto, P25-M Superlotto jackpots",
-          "link": "https://newsinfo.inquirer.net/2357114/no-winners-of-p713-19-m-ultra-lotto-p25-m-superlotto-jackpots",
-          "summary": "MANILA, Philippines — No bettor won the jackpots of Ultra Lotto 6/58 and Superlotto 6/49 during the Sunday, December 13, draws of the Philippine Charity Sweepstakes Office (PCSO). The winning combination for Ultra Lotto…",
-          "image": "https://newsinfo.inquirer.net/files/2022/10/pcso-lotto-logo-filephoto-10222-4.png",
-          "publishedAt": "2026-12-13T22:14:44.000Z"
-        },
-        {
-          "title": "Over 3,400 nabbed in Caraga 12-day ordinance crackdown",
-          "link": "https://newsinfo.inquirer.net/2357081/over-3400-nabbed-in-caraga-12-day-ordinance-crackdown",
-          "summary": "SAN FRANCISCO, Agusan del Sur — More than 3,400 individuals were apprehended across Caraga (Region 13) during a 12-day intensified crackdown on local ordinance violators, the regional police said Sunday. READ: 9,000…",
-          "image": "https://newsinfo.inquirer.net/files/2022/09/CARAGA-REGION-MAP-09082022.jpeg",
-          "publishedAt": "2026-12-13T22:06:46.000Z"
-        },
-        {
-          "title": "Leyte village chairman stabbed dead; cousin tagged as suspect",
-          "link": "https://newsinfo.inquirer.net/2357062/leyte-village-chairman-stabbed-dead-cousin-tagged-as-suspect",
-          "summary": "TACLOBAN CITY – A 46-year-old barangay chairman was stabbed to death during a drinking session at a Christmas party in Tanauan, Leyte, early Sunday, Dec. 13, with police arresting his 62-year-old cousin hours after the…",
-          "image": "https://newsinfo.inquirer.net/files/2022/09/Leyte-map-filephoto-091322.jpg",
-          "publishedAt": "2026-12-13T21:28:24.000Z"
-        },
-        {
-          "title": "Bicam 2027 budget talks may extend to day 3 – Ejercito",
-          "link": "https://newsinfo.inquirer.net/2357103/bicam-2027-budget-talks-may-extend-to-day-3-ejercito",
-          "summary": "MANILA, Philippines — The bicameral conference committee is unlikely to finish reconciling the Senate and House versions of the proposed P7.2-trillion national budget for 2027 on Sunday, with five contentious issues…",
-          "image": "https://newsinfo.inquirer.net/files/2026/12/20261204NJO-79.jpg",
-          "publishedAt": "2026-12-13T21:19:42.000Z"
-        },
-        {
-          "title": "P35M OPD building rises in Lanao Norte hospital",
-          "link": "https://newsinfo.inquirer.net/2357065/p35m-opd-building-rises-in-lanao-norte-hospital",
-          "summary": "ILIGAN CITY — The provincial government of Lanao del Norte has started the construction of the nearly P35 million outpatient department (OPD) building at the Sultan Naga Dimaporo Provincial Hospital as part of efforts to…",
-          "image": "https://newsinfo.inquirer.net/files/2026/12/P35M-OPD-building-rises-in-Lanao-Norte-hospital-13december2026.jpg",
-          "publishedAt": "2026-12-13T21:13:11.000Z"
-        },
-        {
-          "title": "Miner trapped in Surigao del Norte tunnel dies of gas poisoning",
-          "link": "https://newsinfo.inquirer.net/2357051/miner-trapped-in-surigao-del-norte-tunnel-dies-of-gas-poisoning",
-          "summary": "SAN FRANCISCO, Agusan del Sur — A 49-year-old miner died after inhaling toxic gases inside a tunnel in Barangay Magsaysay, Placer, Surigao del Norte, while attempting to retrieve a hose that was left behind, the Bureau…",
-          "image": "https://newsinfo.inquirer.net/files/2026/12/Miner-trapped-in-Surigao-Norte-tunnel-dies-of-gas-poisoning-13december2026.jpg",
-          "publishedAt": "2026-12-13T20:34:17.000Z"
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "philstar",
         "name": "The Philippine Star",
         "homepage": "https://www.philstar.com",
         "lang": "en-PH"
       },
-      "fetchedAt": "2026-12-15T13:41:17.123Z",
+      "fetchedAt": "2026-12-16T01:44:27.432Z",
       "items": [
         {
-          "title": "Filipinos find Sara Duterte’s SALN, family money claims most unacceptable — survey",
-          "link": "https://www.philstar.com/headlines/2026/12/15/2577038/filipinos-find-sara-dutertes-saln-family-money-claims-most-unacceptable-survey",
-          "summary": "A survey by Momentum Research found that most Filipinos considered Vice President Sara Duterte’s amended statement of assets, liabilities and net worth (SALN) and her claim that money in her personal bank accounts…",
-          "publishedAt": "2026-12-15T11:17:00.000Z"
+          "title": "Philippines seeks talks with Russia over Filipinos recruited to fight in Ukraine",
+          "link": "https://www.philstar.com/headlines/2026/12/16/2577208/philippines-seeks-talks-russia-over-filipinos-recruited-fight-ukraine",
+          "summary": "The Philippines is seeking the return of Filipinos recruited to serve in the Russian military, with a Philippine envoy set to meet Russia's defense minister in Moscow to discuss their repatriation, Foreign Affairs…",
+          "publishedAt": "2026-12-16T00:14:00.000Z"
         },
         {
-          "title": "‘Matter of scheduling’: Pope Leo may visit Philippines — ambassador",
-          "link": "https://www.philstar.com/headlines/2026/12/15/2577029/matter-scheduling-pope-leo-may-visit-philippines-ambassador",
-          "summary": "In an interview with Bilyonaryo News Channel on December 15, Lotilla said that the visit of the pontiff is a “matter of scheduling.”",
-          "publishedAt": "2026-12-15T09:47:00.000Z"
+          "title": "Napoles, 8 others convicted over Malampaya",
+          "link": "https://www.philstar.com/headlines/2026/12/16/2577154/napoles-8-others-convicted-over-malampaya",
+          "summary": "The Sandiganbayan convicted yesterday businesswoman Janet Lim Napoles, four of her employees and four former Department of Agrarian Reform officials of 194 counts of graft and malversation over the illegal disbursement…",
+          "publishedAt": "2026-12-15T16:00:00.000Z"
         },
         {
-          "title": "'Due process is owed to the public': Group questions dismissal of Escudero ethics rap",
-          "link": "https://www.philstar.com/headlines/2026/12/15/2577018/due-process-owed-public-group-questions-dismissal-escudero-ethics-rap",
-          "summary": "\"The Filipino people did not write 347 names to a complaint to be told, 438 days later, through a news post, that the matter is closed.\"",
-          "publishedAt": "2026-12-15T08:43:00.000Z"
+          "title": "Marcos OKs yearend incentives for government workers",
+          "link": "https://www.philstar.com/headlines/2026/12/16/2577157/marcos-oks-yearend-incentives-government-workers",
+          "summary": "Qualified regular employees, as well as contract of service and job order workers in government, will receive their cash incentives this Christmas season, President Marcos announced yesterday.",
+          "publishedAt": "2026-12-15T16:00:00.000Z"
         },
         {
-          "title": "Sara Duterte, 2 senators ask Supreme Court to restore 16-vote impeachment threshold",
-          "link": "https://www.philstar.com/headlines/2026/12/15/2577009/sara-duterte-2-senators-ask-supreme-court-restore-16-vote-impeachment-threshold",
-          "summary": "The motion challenges the Supreme Court’s December 9 ruling that the determination of what constitutes \"all the Members of the Senate\" is a non-justiciable political question.",
-          "publishedAt": "2026-12-15T07:37:00.000Z"
+          "title": "VP, allies ask SC to reconsider impeach vote ruling",
+          "link": "https://www.philstar.com/headlines/2026/12/16/2577161/vp-allies-ask-sc-reconsider-impeach-vote-ruling",
+          "summary": "Vice President Sara Duterte and Senators Robinhood Padilla and Bong Go have filed a “very urgent” motion calling on the Supreme Court to reverse its decision regarding the Senate impeachment court’s ruling on the number…",
+          "publishedAt": "2026-12-15T16:00:00.000Z"
         },
         {
-          "title": "PNP places entire country under full alert ahead of Sara Duterte impeachment verdict",
-          "link": "https://www.philstar.com/headlines/2026/12/15/2577010/pnp-places-entire-country-under-full-alert-ahead-sara-duterte-impeachment-verdict",
-          "summary": "The Philippine National Police has placed the entire country under full alert status ahead of the expected promulgation of the impeachment case against Vice President Sara Duterte on December 17.",
-          "publishedAt": "2026-12-15T07:20:00.000Z"
+          "title": "Marcos highlights importance of free, fair press",
+          "link": "https://www.philstar.com/headlines/2026/12/16/2577170/marcos-highlights-importance-free-fair-press",
+          "summary": "President Marcos yesterday emphasized the need for a free and fair media at a time when the internet is flooded with “entertainment” and “fake news” and when just about anyone can spread information.",
+          "publishedAt": "2026-12-15T16:00:00.000Z"
         },
         {
-          "title": "Basti Roque parents: Upsilon brothers ‘making up stories’ in ‘flimsy’ affidavit",
-          "link": "https://www.philstar.com/headlines/2026/12/15/2577004/basti-roque-parents-upsilon-brothers-making-stories-flimsy-affidavit",
-          "summary": "\"They are just simply making up stories. Gumagawa lang ng kwento. Flimsy ang affidavit nila (Their affidavit is flimsy),\" Nelson Roque said.",
-          "publishedAt": "2026-12-15T07:03:00.000Z"
+          "title": "Watchdogs walk out, hit Senate ‘Judas’ capitulation",
+          "link": "https://www.philstar.com/headlines/2026/12/16/2577180/watchdogs-walk-out-hit-senate-judas-capitulation",
+          "summary": "Budget watchdogs walked out of the bicameral conference committee deliberations on the proposed 2027 national budget early yesterday, protesting the restoration of billions of pesos in patronage-driven aid programs.",
+          "publishedAt": "2026-12-15T16:00:00.000Z"
         },
         {
-          "title": "Palace denies pressuring senators ahead of Sara Duterte impeachment vote",
-          "link": "https://www.philstar.com/headlines/2026/12/15/2577003/palace-denies-pressuring-senators-ahead-sara-duterte-impeachment-vote",
-          "summary": "The denial followed a statement by Sen. Loren Legarda where she claimed that the cases against senator-judges “cast a shadow over the impeachment.”",
-          "publishedAt": "2026-12-15T06:42:00.000Z"
+          "title": "CA confirms appointment of DICT chief",
+          "link": "https://www.philstar.com/headlines/2026/12/16/2577186/ca-confirms-appointment-dict-chief",
+          "summary": "The Commission on Appointments yesterday confirmed the ad interim appointment of Department of Information and Communications Technology Secretary Robert Joseph Montes de Claro.",
+          "publishedAt": "2026-12-15T16:00:00.000Z"
         },
         {
-          "title": "Fact check: Sara Duterte impeachment not halted by Supreme Court",
-          "link": "https://www.philstar.com/headlines/2026/12/15/2576999/fact-check-sara-duterte-impeachment-not-halted-supreme-court",
-          "summary": "A Facebook post falsely claims Supreme Court stopped Sara Duterte’s impeachment trial.",
-          "publishedAt": "2026-12-15T06:26:00.000Z"
+          "title": "Bicam restores P42.33 billion ‘soft pork’ in 2027 budget",
+          "link": "https://www.philstar.com/headlines/2026/12/16/2577192/bicam-restores-p4233-billion-soft-pork-2027-budget",
+          "summary": "The pork barrel allocations in the 2027 national budget – particularly in public works – will remain after all, as agreed upon by Senate and House leaders during their bicameral conference that they touted as the most…",
+          "publishedAt": "2026-12-15T16:00:00.000Z"
         },
         {
-          "title": "Sara Duterte calls Maria Ressa 'political opportunist' over 'purgatory' remark",
-          "link": "https://www.philstar.com/headlines/2026/12/15/2576988/sara-duterte-calls-maria-ressa-political-opportunist-over-purgatory-remark",
-          "summary": "The vice president criticized Ressa's characterization of the country, saying that her impeachment trial was \"fraught with allegations of bribery and political exchanges involving the national budget.\"",
-          "publishedAt": "2026-12-15T05:34:00.000Z"
+          "title": "NBI to arrest Bato if he appears at trial",
+          "link": "https://www.philstar.com/headlines/2026/12/16/2577199/nbi-arrest-bato-if-he-appears-trial",
+          "summary": "The National Bureau of Investigation will arrest Sen. Ronald “Bato” dela Rosa if he appears at the Senate on Dec. 17 for the voting on Vice President Sara Duterte’s impeachment case, NBI Director Melvin Matibag said…",
+          "publishedAt": "2026-12-15T16:00:00.000Z"
         },
         {
-          "title": "WATCH: Who takes over if a VP is removed?",
-          "link": "https://www.philstar.com/headlines/2026/12/15/2576986/watch-who-takes-over-if-vp-removed",
-          "summary": "As the country awaits the outcome of the trial, it is important to understand what could happen if Duterte is removed from office.",
-          "publishedAt": "2026-12-15T04:47:00.000Z"
+          "title": "‘Simbang Gabi more than a remembrance of Christ’s birth’",
+          "link": "https://www.philstar.com/headlines/2026/12/16/2577201/simbang-gabi-more-remembrance-christs-birth",
+          "summary": "The nine-day Simbang Gabi is not only a preparation for the coming of Jesus Christ, but it is also a time to enter into “the mystery of the divine presence,” Antipolo Bishop Ruperto Santos said yesterday.",
+          "publishedAt": "2026-12-15T16:00:00.000Z"
         }
       ]
     },
@@ -160,77 +79,77 @@
         "homepage": "https://www.gmanetwork.com/news/",
         "lang": "en-PH"
       },
-      "fetchedAt": "2026-12-15T13:41:17.905Z",
+      "fetchedAt": "2026-12-16T01:44:28.416Z",
       "items": [
         {
-          "title": "Robin Padilla questions suspension of permits to carry firearms in NCR",
-          "link": "https://www.gmanetwork.com/news/topstories/nation/1012746/robin-padilla-questions-suspension-of-permits-to-carry-firearms-in-ncr/story/",
-          "summary": "Senator Robin Padilla on Tuesday questioned the move by the Philippine National Police (PNP) to suspend permits to carry firearms in the National Capital Region (NCR) from Dec. 14 to 17 ahead of the Senate impeachment…",
-          "image": "https://images.gmanews.tv/webpics/2026/10/robin_2026_10_12_22_24_04.jpg",
-          "publishedAt": "2026-12-15T13:39:09.000Z"
+          "title": "Malou Tiquia to appear before NBI on Dec. 21 over bribery claims",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1012776/malou-tiquia-to-appear-before-nbi-on-dec-21-over-bribery-claims/story/",
+          "summary": "Political strategist Malou Tiquia will appear before the National Bureau of Investigation (NBI) on December 21, 2026, in compliance with the agency's subpoena regarding her claims of bribery for senator-judges to convict…",
+          "image": "https://images.gmanews.tv/webpics/2026/12/Political_analyst_Tiquia_to_appear_before_NBI_on_Dec_21_over_bribery_claims_GMA_News_image_20261216_2026_12_16_08_36_56.jpg",
+          "publishedAt": "2026-12-16T00:37:52.000Z"
         },
         {
-          "title": "4 na menor de edad at 2 iba pa, nasawi sa sunog sa Nueva Ecija",
-          "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1012745/4-na-menor-de-edad-at-2-iba-pa-nasawi-sa-sunog-sa-nueva-ecija/story/",
-          "summary": "Apat na menor de edad at dalawang iba pa ang nasawi sa naganap na sunog na tumupok sa may 20 bahay sa Santa Rosa, Nueva Ecija.",
-          "image": "https://images.gmanews.tv/webpics/2026/12/Untitled7_2026_12_15_21_34_27.jpg",
-          "publishedAt": "2026-12-15T13:35:12.000Z"
+          "title": "NCRPO vows maximum tolerance for protesters on Sara Duterte verdict day",
+          "link": "https://www.gmanetwork.com/news/topstories/metro/1012775/ncrpo-vows-maximum-tolerance-for-protesters-on-sara-duterte-verdict-day/story/",
+          "summary": "The National Capital Region Police Office (NCRPO) on Wednesday said it would exercise maximum tolerance toward protesters during the scheduled verdict day of the impeachment trial of Vice President Sara Duterte, adding…",
+          "image": "https://images.gmanews.tv/webpics/2026/12/day_1_impachment_rallyists_outside_senate_070626_2026_07_06_19_27_02_2026_12_16_08_19_55.jpg",
+          "publishedAt": "2026-12-16T00:22:40.000Z"
         },
         {
-          "title": "PNP probing driver of slain casino winner in QC",
-          "link": "https://www.gmanetwork.com/news/topstories/metro/1012740/pnp-probing-driver-of-slain-casino-winner-in-qc/story/",
-          "summary": "The Philippine National Police (PNP) said Tuesday it is investigating the driver of the casino winner who was killed in a heist in Quezon City.",
-          "image": "https://images.gmanews.tv/webpics/2026/12/Untitled7_2026_12_14_16_15_41.jpg",
-          "publishedAt": "2026-12-15T12:47:19.000Z"
+          "title": "ICYMI LIVE UPDATES: Sara Duterte Impeachment Trial (Dec. 16, 2026)",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1012771/icymi-live-updates-sara-duterte-impeachment-trial-dec-16-2026/story/",
+          "summary": "The impeachment trial of Vice President Sara Duterte will continue on Wednesday, December 16, 2026.",
+          "image": "https://images.gmanews.tv/webpics/2026/08/sara_duterte_impeachment_2026_08_25_10_59_55.jpg",
+          "publishedAt": "2026-12-15T22:48:18.000Z"
         },
         {
-          "title": "NBI chief Matibag, wish ngayong Pasko na madakip si Sen. Bato",
-          "link": "https://www.gmanetwork.com/news/balitambayan/balita/1012739/nbi-chief-matibag-wish-ngayong-pasko-na-madakip-si-sen-bato/story/",
-          "summary": "Sinabi ni Atty. Melvin Matibag, pinuno ng National Bureau of Investigation, na matutupad ang hiling niya ngayong Pasko kapag biglang sumipot si Senador Ronald “Bato” dela Rosa sa Senate Impeachment Court sa araw ng…",
-          "image": "https://images.gmanews.tv/webpics/2026/12/Untitled7_2026_12_15_20_31_06.jpg",
-          "publishedAt": "2026-12-15T12:33:00.000Z"
+          "title": "Sara Duterte impeachment trial Day 50: What to expect",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1012770/sara-duterte-impeachment-trial-day-50-what-to-expect/story/",
+          "summary": "With the evidentiary phase in the impeachment trial of Vice President Sara Duterte finally completed, the prosecution and defense panels are now set to deliver their closing arguments ahead of verdict day.",
+          "image": "https://images.gmanews.tv/webpics/2026/07/Sara_Duterte_Impeachment_2026_07_14_09_51_38.jpg",
+          "publishedAt": "2026-12-15T22:37:27.000Z"
         },
         {
-          "title": "Pope Leo urges global action to avert AI warfare spiral",
-          "link": "https://www.gmanetwork.com/news/topstories/world/1012736/pope-leo-urges-global-action-to-avert-ai-warfare-spiral/story/",
-          "summary": "Pope Leo decried the use of AI-assisted automatic targeting systems in warfare, saying they could cause flagrant violations of international law and urging world leaders to create a regulatory framework for AI…",
-          "image": "https://images.gmanews.tv/webpics/2026/11/2026-11-03T154358Z_1779849102_RC2CCOAQFI5A_RTRMADP_3_POPE-LATAM-HEALTH_2026_11_04_00_07_37.jpg",
-          "publishedAt": "2026-12-15T12:14:45.000Z"
+          "title": "Sara Duterte supporters pray for acquittal ahead of Senate vote",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1012766/sara-duterte-supporters-pray-for-acquittal-ahead-of-senate-vote/story/",
+          "summary": "Supporters of Vice President Sara Duterte held prayer vigils on Tuesday, calling for her acquittal in her impeachment trial.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/prayer_vigil_pro-sara_2026_12_16_01_31_04.jpg",
+          "publishedAt": "2026-12-15T18:16:01.000Z"
         },
         {
-          "title": "Marcos: PICC a symbol of Filipino ingenuity",
-          "link": "https://www.gmanetwork.com/news/topstories/nation/1012733/marcos-picc-a-symbol-of-filipino-ingenuity/story/",
-          "summary": "President Ferdinand Marcos Jr. on Tuesday described the Philippine International Convention Center (PICC) as a symbol of the country\"s ingenuity and its capacity to welcome the world, as the institution celebrates its…",
-          "image": "https://images.gmanews.tv/webpics/2026/12/picc_2026_12_15_19_55_35.jpg",
-          "publishedAt": "2026-12-15T11:56:43.000Z"
+          "title": "Watusi 2.0? 'Buhok ni Lola' firework being sold in Divisoria",
+          "link": "https://www.gmanetwork.com/news/topstories/metro/1012765/watusi-2-0-buhok-ni-lola-firework-being-sold-in-divisoria/story/",
+          "summary": "What appears to be a new version of the banned “watusi” firework is being sold in Divisoria, Manila.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/Screenshot_(1566)_2026_12_16_01_06_19.jpg",
+          "publishedAt": "2026-12-15T17:11:36.000Z"
         },
         {
-          "title": "Senate impeachment court admits all defense evidence in Sara Duterte trial",
-          "link": "https://www.gmanetwork.com/news/topstories/nation/1012731/senate-impeachment-court-admits-all-defense-evidence-in-sara-duterte-trial/story/",
-          "summary": "The Senate impeachment court on Tuesday admitted all documentary and object exhibits formally offered by the defense team of Vice President Sara Duterte, officially completing the evidentiary phase of her impeachment…",
-          "image": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-15_193924_2026_12_15_19_42_39.jpg",
-          "publishedAt": "2026-12-15T11:45:13.000Z"
+          "title": "Driver na kasama ng mag-asawang hinoldap matapos manalo sa casino, iniimbestigahan ng PNP",
+          "link": "https://www.gmanetwork.com/news/balitambayan/balita/1012764/driver-na-kasama-ng-mag-asawang-hinoldap-matapos-manalo-sa-casino-iniimbestigahan-ng-pnp/story/",
+          "summary": "Iniimbestigahan ng Philippine National Police (PNP) ang driver na kasama ng mag-asawang hinoldap ng mga salarin na nakasakay sa mga motorsiklo sa Quezon City. Ang mga biktima, sakay ng kotse at galing sa isang casino…",
+          "image": "https://images.gmanews.tv/webpics/2026/12/Untitled7_2026_12_16_00_43_15.jpg",
+          "publishedAt": "2026-12-15T16:43:57.000Z"
         },
         {
-          "title": "VP Sara impeachment not about 'a Duterte' but public office integrity -- religious group",
-          "link": "https://www.gmanetwork.com/news/topstories/nation/1012729/vp-sara-impeachment-not-about-a-duterte-but-public-office-integrity-religious-group/story/",
-          "summary": "The impeachment trial of Vice President Sara Duterte is not just about being a member of the Duterte family but about upholding the integrity of public office, the faith-based People\"s Impeachment Movement (PIM) said…",
-          "image": "https://images.gmanews.tv/webpics/2026/12/sara-banner_2026_12_04_23_30_18.jpg",
-          "publishedAt": "2026-12-15T11:32:30.000Z"
+          "title": "Patay na mga pawikan na nakita sa Romblon, umabot na sa 130",
+          "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1012763/patay-na-mga-pawikan-na-nakita-sa-romblon-umabot-na-sa-130/story/",
+          "summary": "Umabot na sa 130 ang mga pawikan na nakitang patay sa iba\"t ibang bayan ng Romblon, ayon sa provincial public information office nitong Martes.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/romblon_pawikan_remains_found_121526_2026_12_15_15_18_40.jpg",
+          "publishedAt": "2026-12-15T16:19:42.000Z"
         },
         {
-          "title": "Janet Napoles, 8 others found guilty in P900-M Malampaya fund misuse",
-          "link": "https://www.gmanetwork.com/news/topstories/nation/1012725/napoles-8-others-found-guilty-in-p900-m-malampaya-fund-misuse/story/",
-          "summary": "The Sandiganbayan has convicted businesswoman Janet Lim-Napoles, four of her employees and four former Department of Agrarian Reform (DAR) officials over the illegal disbursement of P900 million in Malampaya funds,…",
-          "image": "https://images.gmanews.tv/webpics/2019/04/ZZZ_042219_1_2019_04_22_14_54_27.jpg",
-          "publishedAt": "2026-12-15T10:55:23.000Z"
+          "title": "Southwestern University grad tops November 2026 dentists licensure exam",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1012759/southwestern-university-grad-tops-november-2026-dentists-licensure-exam/story/",
+          "summary": "A graduate of Southwestern University (SWU) topped the November licensure examination for dentists.",
+          "image": "https://images.gmanews.tv/webpics/2026/05/dentist_prc_2026_05_20_21_09_36.jpg",
+          "publishedAt": "2026-12-15T15:34:58.000Z"
         },
         {
-          "title": "Lacson on 2027 budget ratification: I don't think I can support",
-          "link": "https://www.gmanetwork.com/news/topstories/nation/1012722/lacson-on-2027-budget-ratification-i-don-t-think-i-can-support/story/",
-          "summary": "Senator Panfilo “Ping” Lacson said Tuesday he is unlikely to support the ratification of the proposed P7.2-trillion national budget for next year, citing a substantial funding hike for financial assistance programs.",
-          "image": "https://images.gmanews.tv/webpics/2026/11/ping_2026_11_25_23_52_48.jpg",
-          "publishedAt": "2026-12-15T10:35:08.000Z"
+          "title": "Toby Tiangco: I received P5-M after voting to impeach VP Sara",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1012758/toby-tiangco-i-received-p5-m-to-impeach-vp-sara/story/",
+          "summary": "Navotas City Representative Toby Tiangco said he received P5 million in checks after voting to have Vice President Sara Duterte impeached, however, he claimed that he did not deposit them.",
+          "image": "https://images.gmanews.tv/webpics/2026/11/rep_toby_tiangco_2026_11_10_19_06_41.jpg",
+          "publishedAt": "2026-12-15T15:22:01.000Z"
         }
       ]
     }
