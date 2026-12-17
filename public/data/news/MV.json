@@ -3,123 +3,62 @@
   "outlets": [
     {
       "outlet": {
-        "id": "sun-online",
-        "name": "Sun Online",
-        "homepage": "https://en.sun.mv",
-        "lang": "en-MV"
-      },
-      "fetchedAt": "2026-12-15T13:41:03.970Z",
-      "items": [
-        {
-          "title": "Parliament passes Real Estate Bill, paving way for Rasmale’ project",
-          "link": "https://see.mv/111345",
-          "publishedAt": "2026-12-15T12:34:45.000Z"
-        },
-        {
-          "title": "Health authorities monitor dengue and other disease risks after Cyclone Kaani",
-          "link": "https://see.mv/111344",
-          "publishedAt": "2026-12-15T11:58:39.000Z"
-        },
-        {
-          "title": "Maldives parliament passes bill to criminalize online gambling",
-          "link": "https://see.mv/111343",
-          "publishedAt": "2026-12-15T11:21:37.000Z"
-        },
-        {
-          "title": "Defamation bill passed; AI-generated content can trigger claims of up to MVR 500K",
-          "link": "https://see.mv/111342",
-          "publishedAt": "2026-12-15T10:57:12.000Z"
-        },
-        {
-          "title": "Maldives parliament passes bill to enforce death penalty by hanging",
-          "link": "https://see.mv/111341",
-          "publishedAt": "2026-12-15T10:41:54.000Z"
-        },
-        {
-          "title": "Parliament greenlights Hamdhy Ageel for appointment as head of Media Commission",
-          "link": "https://see.mv/111340",
-          "publishedAt": "2026-12-15T10:22:25.000Z"
-        },
-        {
-          "title": "STELCO opens applications for Malaysia engineering scholarships",
-          "link": "https://see.mv/111339",
-          "publishedAt": "2026-12-15T10:14:55.000Z"
-        },
-        {
-          "title": "Khaleel calls on ruling coalition MPs to halt passage of Real Estate Bill",
-          "link": "https://see.mv/111338",
-          "publishedAt": "2026-12-15T10:05:07.000Z"
-        },
-        {
-          "title": "Hira School co-founder and Islam teacher Amir Sir passes away",
-          "link": "https://see.mv/111337",
-          "publishedAt": "2026-12-15T09:53:12.000Z"
-        },
-        {
-          "title": "MDP supporters protest outside Parliament against Real Estate Bill",
-          "link": "https://see.mv/111336",
-          "publishedAt": "2026-12-15T08:58:13.000Z"
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "psm-news",
         "name": "PSM News",
         "homepage": "https://psmnews.mv",
         "lang": "dv"
       },
-      "fetchedAt": "2026-12-17T12:04:35.144Z",
+      "fetchedAt": "2026-12-17T21:45:17.995Z",
       "items": [
         {
-          "title": "ޓެކުމުގެ ކުށުގައި އަސްކޮއި ގްރޫޕުގެ ވެރިޔާގެ މައްޗަށް 30 ދައުވާއެއް",
-          "link": "https://psmnews.mv/195011",
-          "publishedAt": "2026-12-17T11:51:36.000Z"
+          "title": "ދުނިޔޭގެ އަރަބި ބަހުގެ ދުވަސް ރާއްޖޭގައި ފާހަގަކޮށްފި",
+          "link": "https://psmnews.mv/195034",
+          "publishedAt": "2026-12-17T20:19:35.000Z"
         },
         {
-          "title": "ޗުއްޓީ ދުވަސްވަރު ކަނޑުދަތުރުފަތުރު ކުރުމުގައި ސަމާލުވުމަށް އިލްތިމާސްކޮށްފި",
-          "link": "https://psmnews.mv/195009",
-          "publishedAt": "2026-12-17T12:00:40.000Z"
+          "title": "ފޮޓޯ: \"ނޮރަ ދޮށަ\" ފޯރަމް 2026",
+          "link": "https://psmnews.mv/195033",
+          "publishedAt": "2026-12-17T19:24:32.000Z"
         },
         {
-          "title": "ޖެޓީތަކެއް ހެދުމަށް ލޯކަލް މާރުކޭޓު ސަރަޙައްދުން އުޅަނދުތައް ނަގަން އަންގައިފި",
-          "link": "https://psmnews.mv/195008",
-          "publishedAt": "2026-12-17T11:45:31.000Z"
+          "title": "ފޮޓޯ: 50ވަނަ ގައުމީ ފެތުމުގެ މުބާރާތް ނިންމުމުގެ ރަސްމިއްޔާތު",
+          "link": "https://psmnews.mv/195032",
+          "publishedAt": "2026-12-17T19:25:54.000Z"
         },
         {
-          "title": "ތަޢިއްޒަށް ސިއްހީ ސާމާނު ނުވެއްދި އޮޕަރޭޝަން ތިއޭޓަރުތައް ހުއްޓުމަކަށް",
-          "link": "https://psmnews.mv/195007",
-          "publishedAt": "2026-12-17T11:13:50.000Z"
+          "title": "މޫސުން ގޯސްވާނެ ކަމަށް ލަފާކޮށް ދެކުނުގެ އަތޮޅުތަކަށް ހުދު ސަމާލު!",
+          "link": "https://psmnews.mv/195031",
+          "publishedAt": "2026-12-17T19:34:52.000Z"
         },
         {
-          "title": "ލުބުނާނަށް ބައިނަލްއަގުވާމީ ފައުޖެއް ފޮނުވަން ޙިޒްބުﷲއިން ދެކޮޅުހަދައިފި",
-          "link": "https://psmnews.mv/195005",
-          "publishedAt": "2026-12-17T11:15:22.000Z"
+          "title": "ޤައުމީ ފެތުމުގެ މުބާރާތުގެ އެއްވަނަ މިފަހަރުވެސް ލައިފްގާޑު އެސޯސިއޭޝަނަށް",
+          "link": "https://psmnews.mv/195030",
+          "publishedAt": "2026-12-17T19:37:27.000Z"
         },
         {
-          "title": "ޝިއާއު މަރާލީ ސާހިލްކަން ސާބިތުވެއްޖެ، އަދަބު ކަނޑައެޅުން މި މަހުގެ 29ގައި",
-          "link": "https://psmnews.mv/195004",
-          "publishedAt": "2026-12-17T10:31:14.000Z"
+          "title": "ކޮންމެ ތަނެއްގައި ދިރިއުޅުނަސް ހައުސިން އެހީގެ ސްކީމަށް ޝަރުތުހަމަވާ ގޮތަށް ބަދަލުކޮށްފި",
+          "link": "https://psmnews.mv/195028",
+          "publishedAt": "2026-12-17T18:33:35.000Z"
         },
         {
-          "title": "ޖިބޫޓީ ކައިރިން ތެޔޮބޯޓެއްގައި ރޯވެ، 7 މީހުން ގެއްލިއްޖެ",
-          "link": "https://psmnews.mv/195002",
-          "publishedAt": "2026-12-17T10:29:53.000Z"
+          "title": "\"ވޮކޭޝަނަލް ތަމްރީނުތަކަށް ހުރި ހުރަސްތައް ނައްތާލަން މަސައްކަތްކޮށްދޭނަން\"",
+          "link": "https://psmnews.mv/195026",
+          "publishedAt": "2026-12-17T19:05:16.000Z"
         },
         {
-          "title": "ރަށްފުށު ޓޭސްޓްގެ އެއްވެސް ބާވަތެއް ވިއްކުމާއި ބޭނުންކުރުން މަނާކޮށްފި",
-          "link": "https://psmnews.mv/195001",
-          "publishedAt": "2026-12-17T11:43:24.000Z"
+          "title": "ޕެޑްރޯ އެނބުރި އައުމުގެ އުއްމީދާއެކު ޗެލްސީއަށް ހިތްހަމަ ޖެހުމެއް",
+          "link": "https://psmnews.mv/195025",
+          "publishedAt": "2026-12-17T17:41:10.000Z"
         },
         {
-          "title": "ކާނި ތޫފާން: 3 އަތޮޅެއްގެ %80 ދަނޑުވެރިންނަށް އެކިވަރުގެ ގެއްލުން",
-          "link": "https://psmnews.mv/195000",
-          "publishedAt": "2026-12-17T10:29:53.000Z"
+          "title": "އަލަށް ހުވައިކުރެއްވި ބޭފުޅުންނާއެކު، ރާއްޖޭގެ ވަކީލުންގެ އަދަދު 2000 އިން މައްޗަށް",
+          "link": "https://psmnews.mv/195022",
+          "publishedAt": "2026-12-17T19:18:56.000Z"
         },
         {
-          "title": "މެލޭޝިއާގެ ސަރުކާރު ވައްޓައިލަން ކުރާ މަސައްކަތް މަޑުޖެހިއްޖެ: އަންވަރު",
-          "link": "https://psmnews.mv/194997",
-          "publishedAt": "2026-12-17T09:53:40.000Z"
+          "title": "\"އަރަބި ބަސް ދަސްކުރުމަކީ އިހުތިޔާރީ ކަމެއްގެ ގޮތުގައި ދޫކޮށްލާވަރުގެ ކަމެއް ނޫން\"",
+          "link": "https://psmnews.mv/195020",
+          "publishedAt": "2026-12-17T16:17:39.000Z"
         }
       ]
     },
@@ -130,8 +69,22 @@
         "homepage": "https://atolltimes.mv",
         "lang": "en-MV"
       },
-      "fetchedAt": "2026-12-17T12:04:35.434Z",
+      "fetchedAt": "2026-12-17T21:45:19.099Z",
       "items": [
+        {
+          "title": "Cyclone Kaani damages more than 220 homes across 12 islands",
+          "link": "https://atolltimes.mv/post/news/17999",
+          "summary": "Figures released by the NDMA on Thursday show that damage to 83 homes has been reported in Thimarafushi alone.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/17/b0694496-8379-4105-a168-3e0599c6c306.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-17T13:28:25.000Z"
+        },
+        {
+          "title": "Cyclone Kaani: MVR 4M in financial aid confirmed",
+          "link": "https://atolltimes.mv/post/news/17998",
+          "summary": "Pakistan is sending 95,125 kilogrammes (95.1 tonnes) of relief supplies, which are expected to arrive in the Maldives on Saturday, the NDMA said.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/17/de85d7a3-b25f-4133-a914-abfe87d85c7d.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-17T13:25:41.000Z"
+        },
         {
           "title": "Shahil found guilty of murder and rape in Shiau case",
           "link": "https://atolltimes.mv/post/news/17997",
@@ -187,20 +140,6 @@
           "summary": "The ministry said a special permit would be required to export metals for recycling, as scrap or for any other purpose.",
           "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/16/26de1be4-0efa-4331-a5ba-3c8dd0aec1aa.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
           "publishedAt": "2026-12-16T15:44:24.000Z"
-        },
-        {
-          "title": "Police warn of rise in AI-powered cyberattacks in Maldives",
-          "link": "https://atolltimes.mv/post/news/17989",
-          "summary": "Police said the trend reflected the growing use of agentic AI hacking tools, which can independently plan and execute tasks with limited human intervention.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/16/52d4fe8a-43b2-48cd-9d79-55114072ad43.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-16T15:42:50.000Z"
-        },
-        {
-          "title": "Heavy rainfall floods Maavah, water enters more than 13 homes",
-          "link": "https://atolltimes.mv/post/news/17988",
-          "summary": "The resident said the impact of Wednesday's rainfall was greater than what the island experienced during Cyclone Kaani last week.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/16/aa84a317-e6ae-40a5-a787-17ff307bd147.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-16T10:20:58.000Z"
         }
       ]
     }

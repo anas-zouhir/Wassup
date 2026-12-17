@@ -3,203 +3,82 @@
   "outlets": [
     {
       "outlet": {
-        "id": "thairath",
-        "name": "Thairath (ไทยรัฐ)",
-        "homepage": "https://www.thairath.co.th",
-        "lang": "th"
-      },
-      "fetchedAt": "2026-12-15T13:41:33.433Z",
-      "items": [
-        {
-          "title": "“วิจิตรเจ้าพระยา 2569” สำเร็จเกินคาด เงินสะพัด 5,441 ล้านบาท หนุนท่องเที่ยวส่งท้ายปี",
-          "link": "https://www.thairath.co.th/news/governmentpolicy/2978496",
-          "summary": "ททท.เผยความสำเร็จ “วิจิตรเจ้าพระยา 2569” ตอกย้ำพลัง Festival Economy สร้างมูลค่าทางเศรษฐกิจกว่า 5,441 ล้านบาท หนุนเศรษฐกิจท่องเที่ยวไทยไตรมาสสุดท้าย",
-          "image": "https://static.thairath.co.th/media/Kg2lj2gY7z4zNnRd7cP6CDKuYI5TaGAGnVs.jpg",
-          "publishedAt": "2026-12-15T12:18:52.000Z",
-          "titleEn": "The visit of the doctor 2569 has exceeded expectations, with a total of 5.441 million tourist funds at the end of the year",
-          "summaryEn": "Tatt. declared success. Visiting the Virgin 2569 ⁇  highlighted the strength of the Festival Economy, creating an economic value of more than 5.441 crore."
-        },
-        {
-          "title": "เอ็นดูมาก \"เสืออ้วน\" แมวเซเลบประจำ MRT ล่าสุดมีน้องแล้ว เป็นแมวน้อยลายสลิด",
-          "link": "https://www.thairath.co.th/news/society/2978485",
-          "summary": "โซเชียลแห่เอ็นดู \"เสืออ้วน\" แมวเซเลบประจำ MRT สถานีศูนย์การประชุมแห่งชาติสิริกิติ์ ล่าสุดมีเพื่อนใหม่แล้ว เป็นแมวน้อยลายสลิด แต่ยังกลัวคน พี่วินเตรียมดูแลพาทำหมัน-ฉีดวัคซีน",
-          "image": "https://static.thairath.co.th/media/xWxt25hqwLj9p5GwnVLp65spJsjE9N38C2G4I9Z8.jpg",
-          "publishedAt": "2026-12-15T12:10:13.000Z",
-          "titleEn": "Look at that, fat tiger, the most recent MRT series to have a sibling.",
-          "summaryEn": "Social Endeavour, MRT's regular mosquito mask, the National Convention Center, recently made a new friend, a little cat that slipped, but was still afraid of people, a brother who'd been taking care of a fat-injected vaccine."
-        },
-        {
-          "title": "พรรคประชาชาติ แตกเป็นเสี่ยง หลังมีมติ 12 ต่อ 5 ให้ถอนตัวจากพรรคร่วมรัฐบาล",
-          "link": "https://www.thairath.co.th/news/politic/2978499",
-          "summary": "มติพรรคประชาชาติ ให้ถอนตัวจากพรรคร่วมรัฐบาล ด้วยคะแนนเสียง 12 ต่อ 5 งดออกเสียง 4 ด้าน “วันนอร์”นำทีมลาออกที่ปรึกษาพรรค",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODpzxLIkIsSfq6.jpg",
-          "publishedAt": "2026-12-15T12:10:10.000Z",
-          "titleEn": "The National Party is at risk after voting 12 to 5 to withdraw from the ruling coalition.",
-          "summaryEn": "The National Party voted to withdraw from the ruling coalition with 12 votes to 5, four against, leading the party's advisory team to resign."
-        },
-        {
-          "title": "คมนาคม จัดขนส่งสาธารณะรองรับประชาชนร่วมพระราชพิธีฯ ประเมินคนราว 4-6 หมื่น",
-          "link": "https://www.thairath.co.th/news/politic/2978493",
-          "summary": "“พิพัฒน์” เผย กระทรวงคมนาคม เตรียมขนส่งสาธารณะรองรับประชาชนร่วมพระราชพิธีถวายพระเพลิงพระบรมศพ “สมเด็จพระพันปีหลวง” ประเมินตัวเลขราว 4-6 หมื่นคน พร้อมขยายเวลาเดินรถหากจำเป็น",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODp0Tn79vz2DTt.jpg",
-          "publishedAt": "2026-12-15T11:51:37.000Z",
-          "titleEn": "Public transportation received an estimated 4 to 6 thousand people.",
-          "summaryEn": "The Ministry of Transport has arranged public transportation to welcome the public to the ceremony of the inauguration of the Holy Sepulchre, estimating the number of about 4 to 60,000 people with extended travel time if necessary."
-        },
-        {
-          "title": "“ซูการ์โน มะทา” ประกาศลาออกเลขาธิการพรรคประชาชาติ คัดค้านมติถอนตัวร่วมรัฐบาล",
-          "link": "https://www.thairath.co.th/news/politic/2978497",
-          "summary": "“ซูการ์โน มะทา” ประกาศลาออกเลขาธิการพรรคประชาชาติ คัดค้านมติถอนตัวพรรคร่วมรัฐบาล เปิดทางให้พรรคขับพ้นสมาชิก",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODp0AlM9tvYMUM.jpg",
-          "publishedAt": "2026-12-15T11:51:02.000Z",
-          "titleEn": "Tsugaro Matao announced the resignation of the National Party Secretary, opposing the resignations of the government.",
-          "summaryEn": "Tsugaro Matao announced the resignation of the Nationalist Party's secretary general, the opposition to the removal of the coalition government has opened the way for the party to expel members."
-        },
-        {
-          "title": "“วันนอร์” ลั่น เตรียมลาออกจากพรรคประชาชาติ หากถอนตัวร่วมรัฐบาล",
-          "link": "https://www.thairath.co.th/news/politic/2978488",
-          "summary": "“วันนอร์” ลั่น เตรียมลาออกจากพรรคประชาชาติ หากถอนตัวร่วมรัฐบาล ยันรักพรรคเพราะตั้งมากับมือ มีภารกิจสำคัญต้องทำงานให้รัฐบาล เจรจาผู้เห็นต่างเพื่อแก้ไขความขัดแย้ง",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODqcLiqMoc7hNN.jpg",
-          "publishedAt": "2026-12-15T11:38:39.000Z",
-          "titleEn": "On Monday, Mr. Norland is preparing to resign from the National Party if he withdraws from the government.",
-          "summaryEn": "If he resigns from the Nationalist Party, he loves the party because of its commitment to working for the government, to appeal to the opposition to resolve the conflict."
-        },
-        {
-          "title": "กระทรวงมหาดไทย เตรียมความพร้อมศูนย์ประสานงานพระราชพิธีถวายพระเพลิง ตลอด 24 ชั่วโมง",
-          "link": "https://www.thairath.co.th/news/politic/2978484",
-          "summary": "ปลัด มท. เผยวันแรกของการจัดตั้ง “ศูนย์ประสานงานการจัดงานพระราชพิธีถวายพระเพลิงพระบรมศพ สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง ประสานงานตลอด 24 ชั่วโมง",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODqchf1mvP81xJ.jpg",
-          "publishedAt": "2026-12-15T11:32:58.000Z",
-          "titleEn": "The Ministry of Maharashtra is preparing a 24-hour fire service center.",
-          "summaryEn": "Let go, Matt. The first day of the ceremony was marked by the co-ordination of the ceremonial burning ceremony of the Shrine of Our Lady of Mercy, the Royal Palace, the Millennium Palace, a 24-hour co-ordinating body."
-        },
-        {
-          "title": "ปิดตำนาน \"น้องใหม่\" จระเข้ศักดิ์สิทธิ์วัดลำบัวลอย ตายแล้ว สายมูช็อก ตั้งใจมาแก้บน",
-          "link": "https://www.thairath.co.th/news/local/central/2978483",
-          "summary": "ปิดตำนาน \"น้องใหม่\" จระเข้ศักดิ์สิทธิ์ คู่วัดลำบัวลอย จ.นครนายก ตายแล้ว หลังคนเจอนอนหงายท้องแน่นิ่งในน้ำ เจ้าอาวาสทำพิธีขุดหลุมฝัง ท่ามกลางความโศกเศร้าของชาวบ้าน",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODqcyNeqHVQh9i.jpg",
-          "publishedAt": "2026-12-15T11:30:53.000Z",
-          "titleEn": "Shut down the legend of the new brother, the sacred dragon, the floating dragon, the dead, and the Mushock, determined to rise.",
-          "summaryEn": "The legend of the \"new brother\", the holy sword, the couple's troubled, the governor, is dead, and after a man has fallen asleep deep in the water, the abbot performs a funeral in the midst of the grief of the villagers."
-        },
-        {
-          "title": "มท.3 กำชับ ปภ. เฝ้าระวัง “PM 2.5” ใช้ Cell Broadcast เตือนประชาชน รับมือฝุ่นเกินมาตรฐาน",
-          "link": "https://www.thairath.co.th/news/politic/2978482",
-          "summary": "“เจเศรษฐ์” รมช.มหาดไทย กำชับ ปภ. เฝ้าระวังฝุ่น PM 2.5 เตรียมเฮลิคอปเตอร์ KA-32 ดับไฟป่า ใช้ Cell Broadcast เตือนประชาชนรับมือฝุ่นเกินมาตรฐาน",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODqct9ILzBpHVF.jpg",
-          "publishedAt": "2026-12-15T11:29:41.000Z",
-          "titleEn": "He is the only one who has ever lived in the world. Watch out for 2.5PM using Cell Broadcast to warn the public of excessive dust handling.",
-          "summaryEn": "It's a tragedy. PM 2.5 dust alert, prepare a KA-32 helicopter to extinguish wildfires using Cell Broadcast to warn the public of excessive dust."
-        },
-        {
-          "title": "ครม. ไฟเขียว เก็บภาษีสรรพสามิต อาหารเสริมชนิดเหลว พร้อมภาษีความหวาน",
-          "link": "https://www.thairath.co.th/news/governmentpolicy/2978478",
-          "summary": "ครม. เห็นชอบจัดเก็บภาษีสรรพสามิตผลิตภัณฑ์เสริมอาหารรูปแบบของเหลวขนาด 100 มล. ขึ้นไป อัตรา 3-14% พร้อมภาษีความหวาน 0-5 บาทต่อลิตร สร้างความเป็นธรรมให้ตลาดเครื่องดื่ม",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYODsMdwmvJ3Wv6i.jpg",
-          "publishedAt": "2026-12-15T11:22:00.000Z",
-          "titleEn": "Farmer Green, collecting a husband's taxes, liquor supplements, and a sugar tax.",
-          "summaryEn": "Farmer approved the taxation of 100 million liquids in the form of dietary supplements. Up the rate of 3-14% with a sugar tax of 0-5 baht per liter, creating fairness for the beverage market."
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "matichon",
         "name": "Matichon (มติชน)",
         "homepage": "https://www.matichon.co.th",
         "lang": "th"
       },
-      "fetchedAt": "2026-12-17T12:04:57.027Z",
+      "fetchedAt": "2026-12-17T21:45:43.725Z",
       "items": [
         {
-          "title": "ไฟไหม้โรงงานเคมี ต.อ้อมน้อย สมุทรสาคร เจ็บแล้ว 3 จนท.เร่งระงับเหตุ",
-          "link": "https://www.matichon.co.th/local/news_6017552",
-          "summary": "ไฟไหม้โรงงานเคมี ต.อ้อมน้อย สมุทรสาคร เจ็บแล้ว 3 จนท.เร […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/firemai1.jpg",
-          "publishedAt": "2026-12-17T12:02:43.000Z",
-          "titleEn": "Fire at a chemical plant, Ministry of Mines, wounded, three emergency responders.",
-          "summaryEn": "Fire at a small chemical plant, Ministry of Mines, and wounded three officers."
+          "title": "แกะรอยต่างแดน : คฤหาสน์ ‘มาร์-อา-ลาโก’ ทำเนียบขาวฤดูหนาวของ ‘ทรัมป์’",
+          "link": "https://www.matichon.co.th/foreign/indepth/news_6015814",
+          "summary": "แกะรอยต่างแดน : คฤหาสน์ ‘มาร์-อา-ลาโก’ ทำเน […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/Mar-a-Lago-Club-6.jpg",
+          "publishedAt": "2026-12-17T18:12:21.000Z"
         },
         {
-          "title": "สร้างบุคลากรต่อเนื่อง! สมาคมกีฬาฟุตบอลฯ วางแผนสร้างผู้ฝึกสอน ในปี 2570",
-          "link": "https://www.matichon.co.th/sport/footballlocal/news_6016855",
-          "summary": "สร้างบุคลากรต่อเนื่อง! สมาคมกีฬาฟุตบอลฯ วางแผนสร้างผู้ฝ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1-214.jpg",
-          "publishedAt": "2026-12-17T12:00:30.000Z",
-          "titleEn": "Continuous staffing! The Football Association has plans to create a coach by 2570.",
-          "summaryEn": "Continuous staffing! The U.S. Soccer Association is planning to create a [...]"
+          "title": "‘นรสิทธิ์’ เผย LINE MAN เก็บ GP ต่ำสุด 3% ต่างจาก Marketplace ที่ลงทุนปั้นทราฟฟิกให้ร้าน",
+          "link": "https://www.matichon.co.th/economy/news_6017741",
+          "summary": "‘นรสิทธิ์’ เผย LINE MAN เก็บ GP ต่ำสุด 3% ต่างจาก Marke […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/78-4.png",
+          "publishedAt": "2026-12-17T17:24:38.000Z"
         },
         {
-          "title": "จุลพันธ์ ยินดี 104 ลูกจ้าง ชนะคดีเบอร์รี่สวีเดน สั่งจนท.ดูแลยื่นคำร้อง เงิน 17.3 ล้านต้องถึงมือโดยเร็ว",
-          "link": "https://www.matichon.co.th/local/quality-life/news_6017555",
-          "summary": "‘จุลพันธ์’ ยินดี 104 ลูกจ้าง ชนะคดีเบอร์รี่ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/58607087-1.jpg",
-          "publishedAt": "2026-12-17T11:48:26.000Z",
-          "titleEn": "Julgang congratulated 104 employees on winning the Swedish Berry case ordering the surgeon to file a complaint for $17.3 million to be quickly reached.",
-          "summaryEn": "\"Congratulations to the 104 employees who won the Berry case\"."
+          "title": "จับสลากประกบคู่ครบ 20 ทีม! ฟุตซอล WINGZ FA CUP รอบคัดเลือก ชิง 10 โควต้า ผ่านเข้าสู่รอบสุดท้าย",
+          "link": "https://www.matichon.co.th/sport/thai-sport/news_6017187",
+          "summary": "จับสลากประกบคู่ครบ 20 ทีม! ฟุตซอล WINGZ FA CUP รอบคัดเล […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1-221.jpg",
+          "publishedAt": "2026-12-17T17:05:30.000Z"
         },
         {
-          "title": "ชิงเก้าอี้ ก.ตร.ผู้ทรงคุณวุฒิ 4 วัน สมัครแล้ว 4 ราย ‘สมพงษ์ ชิงดวง’ มือปราบผู้พันตึ๋ง ยื่นใบสมัครด้วย",
-          "link": "https://www.matichon.co.th/local/crime/news_6017540",
-          "summary": "เปิดรับสมัคร ก.ตร.ผู้ทรงคุณวุฒิ ในส่วนของอดีตนายตำรวจที […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1200.1-97.jpg",
-          "publishedAt": "2026-12-17T11:44:09.000Z",
-          "titleEn": "Four days old senior chairman, four months old, four years old, four weeks old.",
-          "summaryEn": "Senior G.O. in the former police chief's division."
+          "title": "โรงเรียนพิมายวิทยา ร่วมไว้อาลัยนักเรียน ม.3 เสียชีวิต ส่งกำลังใจครอบครัว",
+          "link": "https://www.matichon.co.th/local/education/news_6017730",
+          "summary": "ร.ร.พิมายวิทยา ร่วมอาลัยนักเรียน ม.3 เสียชีวิต ส่งกำลัง […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1200.1-5.jpeg",
+          "publishedAt": "2026-12-17T16:07:11.000Z"
         },
         {
-          "title": "ไทย จับมือ‘เอฟเอโอ’ ตรวจสารหนูปนเปื้อน กมธ.ผงะเด็กเล็ก 0-5 ขวบ ‘สารตะกั่ว’เกินมาตรฐาน",
-          "link": "https://www.matichon.co.th/local/news_6017550",
-          "summary": "ไทย จับมือเอฟเอโอ ตรวจสารหนูปนเปื้อน น้ำ-ดิน-พืชผลการเก […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/iyoiyo10-wed.jpg",
-          "publishedAt": "2026-12-17T11:41:17.000Z",
-          "titleEn": "Hands on the FAO. Check for contaminated mice, kidneys 0 to 5 years old, excess urine.",
-          "summaryEn": "Tai, take the FAO hand to investigate contaminated mice, water-soil-crop rotation."
+          "title": "ยืนยันแบดมินตัน มีชิงชัยในกีฬาเครือจักรภพ 2030 ฉลองแข่งขันครบรอบ 100 ปีที่อาห์เมดาบัด อินเดีย",
+          "link": "https://www.matichon.co.th/sport/thai-sport/news_6017144",
+          "summary": "ยืนยันแบดมินตัน มีชิงชัยในกีฬาเครือจักรภพ 2030 ฉลองแข่ง […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1-220.jpg",
+          "publishedAt": "2026-12-17T16:00:37.000Z"
         },
         {
-          "title": "ไฟไหม้ไร่อ้อย จ.ชัยภูมิ วอดกว่า 100 ไร่ ทำค่าฝุ่นพุ่ง ชาวบ้านเดือดร้อนหนัก",
-          "link": "https://www.matichon.co.th/region/news_6017523",
-          "summary": "ไฟไหม้ไร่อ้อย จ.ชัยภูมิ วอดกว่า 100 ไร่ ทำค่าฝุ่นพุ่ง ช […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/mairai1.jpg",
-          "publishedAt": "2026-12-17T11:37:26.000Z",
-          "titleEn": "A small fire, over 100 acres of land, has caused heavy rainfall.",
-          "summaryEn": "Little fires in Chongqing, over 100 acres of land, causing dust and [...]"
+          "title": "สปส. แจงมติถ่ายทอดสดประชุมบอร์ด ด้านเพจดัง ย้อนถาม ยันทำหน้าที่สื่อให้ผู้ประกันตนได้รับรู้ข้อมูล",
+          "link": "https://www.matichon.co.th/local/news_6017724",
+          "summary": "สปส. แจงมติถ่ายทอดสดประชุมบอร์ด ด้านเพจดัง ย้อนถาม ยันท […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/iyoiyo18-wed.jpg",
+          "publishedAt": "2026-12-17T15:54:59.000Z"
         },
         {
-          "title": "กพร.ผนึก ตชด. พัฒนาทักษะอาชีพกำลังพล-ชุมชน 21 จว. ตั้งเป้าฝึก 640 คน ลดภัยพิบัติตามแนวชายแดน",
-          "link": "https://www.matichon.co.th/local/quality-life/news_6017530",
-          "summary": "กพร.ผนึก ตชด. พัฒนาทักษะอาชีพกำลังพล-ชุมชน 21 จว. ตั้งเ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/IMG_5683.jpeg",
-          "publishedAt": "2026-12-17T11:32:26.000Z",
-          "titleEn": "Blessed be the seal. Developing the skills of the military-community 21st century Target 640 trainers, disaster relief along the border.",
-          "summaryEn": "Blessed be the seal. Developing the skills of the military-community 21st century Since the [...]"
+          "title": "ราชกิจจาฯ เผยแพร่ประกาศ แต่งตั้งคณะอนุกรรมการจริยธรรมสภาผู้แทนราษฎร พล.อ.นิพัทธ์ ทองเล็ก นั่งปธ.",
+          "link": "https://www.matichon.co.th/politics/news_6017721",
+          "summary": "ราชกิจจาฯ เผยแพร่ประกาศ แต่งตั้งคณะอนุกรรมการจริยธรรมสภ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1200_0-2.png",
+          "publishedAt": "2026-12-17T15:28:46.000Z"
         },
         {
-          "title": "ป่าตองเตรียมเปิดรถเมล์ EV ม.ค. 70 วิ่งรอบเมือง 12 จุดจอด คนไทยจ่ายเดือนละ 600 บาท นั่งไม่อั้น",
-          "link": "https://www.matichon.co.th/region/news_6017448",
-          "summary": "ป่าตองเตรียมเปิดรถเมล์ EV ม.ค. 70 วิ่งรอบเมือง 12 จุดจอ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1200.1-96.jpg",
-          "publishedAt": "2026-12-17T11:20:39.000Z",
-          "titleEn": "The forest is ready to open the EV M.C. bus. 70 run around the city, 12 landings, Thai people pay 600 baht a month, sit still.",
-          "summaryEn": "The forest is ready to open the EV M.C. bus. 70 runs around the city 12 screens [...]"
+          "title": "อนุทิน ส่งเครื่องบินส่วนตัวสนับสนุนทีมแพทย์ รับหัวใจ-อวัยวะ ช่วยเหลือผู้ป่วยอีก 6 ชีวิต",
+          "link": "https://www.matichon.co.th/politics/news_6017699",
+          "summary": "อนุทิน ส่งเครื่องบินส่วนตัวสนับสนุนทีมแพทย์ รับหัวใจ-อว […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/iyoiyo17-wed.jpg",
+          "publishedAt": "2026-12-17T15:14:54.000Z"
         },
         {
-          "title": "เจ้าฟ้าสิริวัณณวรี ทรงร่วมริ้วขบวน อัญเชิญพระโกศพระบรมอัฐิพระพันปี เข้าสู่พระบรมมหาราชวัง",
-          "link": "https://www.matichon.co.th/royal/news_6017473",
-          "summary": "เจ้าฟ้าสิริวัณณวรี ทรงร่วมริ้วขบวน อัญเชิญพระโกศพระบรมอ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/iyoiyo7-wed.jpg",
-          "publishedAt": "2026-12-17T11:14:29.000Z",
-          "titleEn": "And the king of heaven, Lord Shiva, joined in the procession, and invited the Lamb of God into the palace of his kingdom.",
-          "summaryEn": "Lord Shivangudi is joined in the procession, inviting Lord Brahma [...]"
+          "title": "‘สุชาติ’ ส่ง ฉก.ทส.ตรวจเข้ม 3 โรงงานปราจีนฯ พบลอบสร้างเตาหลอม-ถมกากอุตฯ แจ้งความเอาผิด",
+          "link": "https://www.matichon.co.th/local/news_6017698",
+          "summary": "‘สุชาติ’ ส่ง ฉก.ทส.ตรวจเข้ม 3 โรงงานปราจีนฯ พบลอบสร้างเ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1200.1-104.jpg",
+          "publishedAt": "2026-12-17T15:13:22.000Z"
         },
         {
-          "title": "ตชด. “เอ็มโอยู” กรมพัฒนาฝีมือแรงงาน พัฒนาทักษะอาชีพ เสริมศักยภาพกำลังพล-ประชาชน",
-          "link": "https://www.matichon.co.th/local/news_6017443",
-          "summary": "เมื่อวันที่ 17 ธันวาคม ที่ห้องวิปุลากร กองบัญชาการตำรวจ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/%E0%B8%95%E0%B8%8A%E0%B8%94.3-2.jpg",
-          "publishedAt": "2026-12-17T11:13:12.000Z",
-          "titleEn": "The Ministry of Personnel Development, Vocational Skills Development and Empowerment of the People",
-          "summaryEn": "On December 17th, in the Chamber of Deputies, the Police Command [...]"
+          "title": "ราศีใดได้เดินทางไกลด้วยความฉุกละหุก ระยะนี้ไม่ควรทำการงานหนัก โชคดีในเรื่องการเงิน",
+          "link": "https://www.matichon.co.th/lifestyle/news_6016082",
+          "summary": "ดาวกับดวง วันศุกร์ที่ 18 ธันวาคม 2569 โดย พิมพ์พรร ท่าน […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/6.fri_-2.jpg",
+          "publishedAt": "2026-12-17T15:00:23.000Z"
         }
       ]
     },
@@ -210,7 +89,7 @@
         "homepage": "https://www.bangkokpost.com",
         "lang": "en-TH"
       },
-      "fetchedAt": "2026-12-17T12:04:58.855Z",
+      "fetchedAt": "2026-12-17T21:45:45.901Z",
       "items": [
         {
           "title": "Screening panel rejects Thaksin's amnesty petition",

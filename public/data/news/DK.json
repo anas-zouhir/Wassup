@@ -8,69 +8,59 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-17T12:04:05.591Z",
+      "fetchedAt": "2026-12-17T21:44:48.879Z",
       "items": [
+        {
+          "title": "Mindst 13 omkommet i mudderskred i Peru",
+          "link": "https://www.dr.dk/nyheder/seneste/mindst-13-omkommet-i-mudderskred-i-peru",
+          "publishedAt": "2026-12-17T17:45:15.000Z"
+        },
+        {
+          "title": "Repræsentanternes Hus stemmer for forbud mod kinesiske biler",
+          "link": "https://www.dr.dk/nyheder/seneste/repraesentanternes-hus-stemmer-forbud-mod-kinesiske-biler",
+          "publishedAt": "2026-12-17T16:52:04.000Z"
+        },
+        {
+          "title": "Nationalbanken følger ECB og hæver renten",
+          "link": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3",
+          "publishedAt": "2026-12-17T16:10:44.000Z"
+        },
+        {
+          "title": "Formodet bagmand i narkosag udleveret fra Dubai og varetægtsfængslet",
+          "link": "https://www.dr.dk/nyheder/seneste/formodet-bagmand-i-narkosag-udleveret-fra-dubai-og-varetaegtsfaengslet",
+          "publishedAt": "2026-12-17T15:57:43.000Z"
+        },
+        {
+          "title": "Lidl tilbagekalder ænder",
+          "link": "https://www.dr.dk/nyheder/seneste/lidl-tilbagekalder-aender",
+          "publishedAt": "2026-12-17T15:17:39.000Z"
+        },
+        {
+          "title": "21-årig tiltalt for at fremme terror på sociale medier",
+          "link": "https://www.dr.dk/nyheder/seneste/21-aarig-tiltalt-fremme-terror-paa-sociale-medier",
+          "publishedAt": "2026-12-17T14:31:18.000Z"
+        },
+        {
+          "title": "Flere anholdt efter knivstikkeri i Nysted på Lolland",
+          "link": "https://www.dr.dk/nyheder/seneste/flere-anholdt-efter-knivstikkeri-i-nysted-paa-lolland",
+          "publishedAt": "2026-12-17T14:19:26.000Z"
+        },
+        {
+          "title": "ECB hæver renten",
+          "link": "https://www.dr.dk/nyheder/seneste/ecb-haever-renten",
+          "publishedAt": "2026-12-17T13:38:04.000Z"
+        },
+        {
+          "title": "Imran Rashid er ny formand for Børnerådet",
+          "link": "https://www.dr.dk/nyheder/seneste/imran-rashid-er-ny-formand-boerneraadet",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/juepwmub/20230602-171309-1.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-17T13:09:01.000Z"
+        },
         {
           "title": "Til februar bliver de første spadestik taget til Københavns nye metrolinje",
           "link": "https://www.dr.dk/nyheder/seneste/til-februar-bliver-de-foerste-spadestik-taget-til-koebenhavns-nye-metrolinje",
           "publishedAt": "2026-12-17T11:43:50.000Z",
           "titleEn": "By February, the first pedestrian walks will be taken to Copenhagen's new metro lines"
-        },
-        {
-          "title": "Københavns Politi jagter fem gerningsmænd efter røveri mod guldsmed",
-          "link": "https://www.dr.dk/nyheder/seneste/koebenhavns-politi-jagter-fem-gerningsmaend-efter-roeveri-mod-guldsmed",
-          "publishedAt": "2026-12-17T11:42:10.000Z",
-          "titleEn": "Copenhagen police are hunting five perpetrators for robbery against gold ore"
-        },
-        {
-          "title": "EU vedtager den 22. sanktionspakke mod Rusland",
-          "link": "https://www.dr.dk/nyheder/seneste/eu-vedtager-den-22-sanktionspakke-mod-rusland",
-          "publishedAt": "2026-12-17T11:30:32.000Z",
-          "titleEn": "EU adopts the 22nd package of sanctions against Russia"
-        },
-        {
-          "title": "Fire historier er nomineret til Cavlingprisen",
-          "link": "https://www.dr.dk/nyheder/seneste/fire-historier-er-nomineret-til-cavlingprisen",
-          "publishedAt": "2026-12-17T10:59:57.000Z",
-          "titleEn": "Four stories have been nominated for the Cavling Prize"
-        },
-        {
-          "title": "Filippinernes vicepræsident fundet skyldig ved rigsret",
-          "link": "https://www.dr.dk/nyheder/seneste/filippinernes-vicepraesident-fundet-skyldig-ved-rigsret",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/zu3jqz2t/20261217-103139-7_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-17T09:59:41.000Z",
-          "titleEn": "Philippine Vice President Found Guilty in Crown Court"
-        },
-        {
-          "title": "Nyt stenrev har på et år skabt liv på havbunden",
-          "link": "https://www.dr.dk/nyheder/seneste/nyt-stenrev-har-paa-et-aar-skabt-liv-paa-havbunden",
-          "publishedAt": "2026-12-17T08:16:41.000Z",
-          "titleEn": "In one year, a new rock has created life on the seabed."
-        },
-        {
-          "title": "TV 2 bliver medejer af Ritzau",
-          "link": "https://www.dr.dk/nyheder/seneste/tv-2-bliver-medejer-af-ritzau",
-          "publishedAt": "2026-12-17T08:14:16.000Z",
-          "titleEn": "TV 2 will be co-owned by Ritzau"
-        },
-        {
-          "title": "Beredskaber får også ny kommunikationskanal",
-          "link": "https://www.dr.dk/nyheder/seneste/beredskaber-faar-ogsaa-ny-kommunikationskanal",
-          "publishedAt": "2026-12-17T07:04:00.000Z",
-          "titleEn": "Preparations also receive a new communication channel"
-        },
-        {
-          "title": "Skat skærper identitetstjek efter CPR-læk",
-          "link": "https://www.dr.dk/nyheder/seneste/skat-skaerper-identitetstjek-efter-cpr-laek",
-          "publishedAt": "2026-12-17T04:51:03.000Z",
-          "titleEn": "Tax increases identity checks after CPR leaks"
-        },
-        {
-          "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
-          "link": "https://www.dr.dk/nyheder/seneste/spanier-bliver-ny-formand-den-europaeiske-centralbank",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/iiphof1z/20261207-163133-l-4640x3093ma.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-16T22:07:56.000Z",
-          "titleEn": "Spain becomes new President of the European Central Bank"
         }
       ]
     },
@@ -81,97 +71,75 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-17T12:04:05.473Z",
+      "fetchedAt": "2026-12-17T21:44:48.821Z",
       "items": [
         {
-          "title": "Trods kras kritik og modstand ser en medieombudsmand dagens lys",
-          "link": "https://politiken.dk/kultur/medier/art11103911/Trods-kras-kritik-og-modstand-ser-en-medieombudsmand-dagens-lys",
-          "summary": "Medieombudsmanden skal holde øje med, hvad influencere og debattører foretager sig på sociale medier.",
-          "image": "https://politiken.dk/incoming/img11103951.4l3sye/ORIGINALS/original_960/Christiansborg",
-          "publishedAt": "2026-12-17T11:44:42.000Z",
-          "titleEn": "Despite crashing criticism and resistance, a media outlet sees the light of day",
-          "summaryEn": "The Ombudsman must keep an eye on what influencers and debaters do on social media."
+          "title": "Trump: Fantastisk hvis både Rubio og Vance stiller op til præsidentvalg",
+          "link": "https://politiken.dk/internationalt/int_usa/art11105085/Trump-Fantastisk-hvis-b%C3%A5de-Rubio-og-Vance-stiller-op-til-pr%C3%A6sidentvalg",
+          "summary": "Der skal i 2028 vælges en ny amerikansk præsident. Trump håber, at hans to tætteste støtter stiller op.",
+          "image": "https://politiken.dk/incoming/img11105087.2bjcgk/ORIGINALS/original_960/USA-VENEZUELA-OIL-VITOL",
+          "publishedAt": "2026-12-17T21:13:24.000Z"
         },
         {
-          "title": "Det danske elnet skal opjusteres for 94 milliarder kroner",
-          "link": "https://politiken.dk/danmark/art11103871/Det-danske-elnet-skal-opjusteres-for-94-milliarder-kroner",
-          "summary": "Energinet har offentliggjort en plan for udbygning af det danske transmissionsnet, som består af 14 projekter.",
-          "image": "https://politiken.dk/incoming/img11103887.psdxzd/ORIGINALS/original_960/H%C3%B8jsp%C3%A6ndingsmaster%20ved%20F%C3%B8rslev",
-          "publishedAt": "2026-12-17T11:36:59.000Z",
-          "titleEn": "The Danish electricity needs to be adjusted for NOK 94 billion",
-          "summaryEn": "Energinet has published a plan for the expansion of the Danish transmission network, comprising 14 projects."
+          "title": "Torsdagsbaren udviklede sig intenst. Men dagen efter var det, som om ingenting var sket",
+          "link": "https://politiken.dk/ibyen/brevkasse/art11089144/Torsdagsbaren-udviklede-sig-intenst.-Men-dagen-efter-var-det-som-om-ingenting-var-sket",
+          "summary": "Ibyens brevkasse giver ugentlige råd til byens hjerter. Denne uge handler det om stemningen dagen derpå.",
+          "image": "https://politiken.dk/incoming/img11089151.3zgz51/ORIGINALS/original_960/Storrumspigen",
+          "publishedAt": "2026-12-17T21:00:48.000Z"
         },
         {
-          "title": "Bog fra svinestald og systemsvigt i Flextrafik kæmper om Cavlingprisen",
-          "link": "https://politiken.dk/kultur/medier/art11103853/Bog-fra-svinestald-og-systemsvigt-i-Flextrafik-k%C3%A6mper-om-Cavlingprisen",
-          "summary": "Fire journalistiske projekter er nomineret til Cavlingprisen, der uddeles 15. januar.",
-          "image": "https://politiken.dk/incoming/img11103880.5rw9zc/ORIGINALS/original_960/Uddeling%20af%20Cavling-prisen",
-          "publishedAt": "2026-12-17T11:33:28.000Z",
-          "titleEn": "Book from pigsty and system failure in Flextrafik fighting for the Cavling Prize",
-          "summaryEn": "Four journalistic projects have been nominated for the Cavling Prize, to be awarded on 15 January."
+          "title": "Lutnick gav de andre skylden for Nvidia-kaos",
+          "link": "https://politiken.dk/internationalt/art11103284/Lutnick-gav-de-andre-skylden-for-Nvidia-kaos",
+          "summary": "USA’s handelsminister pegede på alle andre end sig selv, da han skulle forklare, hvordan Nvidias chips blev sendt uden om eksportforbuddet og ind i Kina.",
+          "image": "https://politiken.dk/incoming/img11105054.sqxn31/ORIGINALS/original_960/US-COMMERCE-SECRETARY-LUTNICK-TESTIFIES-BEFORE-SENATE-BANKING-CO",
+          "publishedAt": "2026-12-17T20:44:06.000Z"
         },
         {
-          "title": "TikTok får milliardbøde",
-          "link": "https://politiken.dk/kultur/medier/art11103810/TikTok-f%C3%A5r-milliardb%C3%B8de",
-          "summary": "TikTok fungerer som en ’spillemaskine’, der suger mindreårige ind i sit vanedannende design, mener EU.",
-          "image": "https://politiken.dk/incoming/img11103818.9h1uh4/ORIGINALS/original_960/EU-SOCIALMEDIA",
-          "publishedAt": "2026-12-17T11:11:58.000Z",
-          "titleEn": "TikTok to be fined a billion dollars",
-          "summaryEn": "TikTok works like a 'game machine' sucking minors into its addictive design, the EU believes."
+          "title": "Anonym spanier skal nu styre EU's pengepolitik: »Hvis der kommer en krise i eurozonen, får vi problemer i Danmark«",
+          "link": "https://politiken.dk/internationalt/art11103281/Anonym-spanier-skal-nu-styre-EUs-pengepolitik-%C2%BBHvis-der-kommer-en-krise-i-eurozonen-f%C3%A5r-vi-problemer-i-Danmark%C2%AB",
+          "summary": "Den nye chef for den Europæiske Centralbank står over for en gigantisk opgave i den kommende tid, hvor den måske mest magtfulde spanier i moderne historie skal tøjle en mulig krise.",
+          "image": "https://politiken.dk/incoming/img11104983.1zd6jv/ORIGINALS/original_960/Hearing%20of%20candidates%20for%20ECB%20president%20and%20executive%20board%20members%20in%20European%20Parliament",
+          "publishedAt": "2026-12-17T20:00:10.000Z"
         },
         {
-          "title": "Jacobsen udtager knæskadet stregspiller til VM i håndbold",
-          "link": "https://politiken.dk/sport/haandbold/art11103710/Jacobsen-udtager-kn%C3%A6skadet-stregspiller-til-VM-i-h%C3%A5ndbold",
-          "summary": "Rasmus Lauge, Lasse Andersson og Lukas Jørgensen er med i VM-truppen, mens Thomas Arnoldsen ikke er udtaget.",
-          "image": "https://politiken.dk/incoming/img11103914.rk9bpz/ORIGINALS/original_960/Nikolaj%20Jacobsen%20udtager%20truppen%20til%20VM",
-          "publishedAt": "2026-12-17T11:04:23.000Z",
-          "titleEn": "Jacobsen takes out a knee-injured linebacker for the World Handball Championship",
-          "summaryEn": "Rasmus Lauge, Lasse Andersson and Lukas Jørgensen are in the squad for the World Cup, while Thomas Arnoldsen is not out."
+          "title": "Egon Olsens bowlerhat får hammerslag på 95.000 kroner",
+          "link": "https://politiken.dk/kultur/art11105069/Egon-Olsens-bowlerhat-f%C3%A5r-hammerslag-p%C3%A5-95.000-kroner",
+          "summary": "Rekvisitter og kostumer fra nogle af Danmarks mest folkekære film og tv-serier har torsdag skiftet ejere.",
+          "image": "https://politiken.dk/incoming/img11105073.d55o68/ORIGINALS/original_960/5BY0V03K",
+          "publishedAt": "2026-12-17T19:50:32.000Z"
         },
         {
-          "title": "Han var nok lidt for gode venner med nazisterne",
-          "link": "https://politiken.dk/kultur/scene/art11054138/Han-var-nok-lidt-for-gode-venner-med-nazisterne",
-          "summary": "Dramatikeren Svend Borberg blev stemplet som nazisympatisør og skrevet ud af historien. Siden Anden Verdenskrig har ingen turdet spille hans debut – men dens temaer er superaktuelle, skriver Victor Skov Jeppesen i dette…",
-          "image": "https://politiken.dk/incoming/img11086450.atjbgc/ORIGINALS/original_960/Title%20mangler",
-          "publishedAt": "2026-12-17T10:57:16.000Z",
-          "titleEn": "He was probably a little too close to the Nazis.",
-          "summaryEn": "The playwright Svend Borberg was branded a Nazi sympathizer and written out of history. Since World War II, no one has dared to play his debut but its themes are super current, writes Victor Skov Jeppesen in this..."
+          "title": "21-årig mand tiltales for at fremme terror på TikTok og WhatsApp",
+          "link": "https://politiken.dk/danmark/art11105064/21-%C3%A5rig-mand-tiltales-for-at-fremme-terror-p%C3%A5-TikTok-og-WhatsApp",
+          "summary": "Sidste år blev en 21-årig mand anholdt for terrorfremme. I februar skal sagen behandles i Københavns Byret.",
+          "publishedAt": "2026-12-17T19:45:23.000Z"
         },
         {
-          "title": "Spørgeundersøgelse overrasker: »Måske tænker folk, at nu skal I fandeme lade vores jul være i fred«",
-          "link": "https://politiken.dk/danmark/art11101196/Sp%C3%B8rgeunders%C3%B8gelse-overrasker-%C2%BBM%C3%A5ske-t%C3%A6nker-folk-at-nu-skal-I-fandeme-lade-vores-jul-v%C3%A6re-i-fred%C2%AB",
-          "summary": "6,95 kroner for et halvt kilo flæskesteg. Tilbudsaviser og kølemontrer bugner med tilbud på gris til langt under, hvad det koster at lave øko- eller frilandskød.",
-          "image": "https://politiken.dk/incoming/img11103156.aqhegn/ORIGINALS/original_960/Comp%201",
-          "publishedAt": "2026-12-17T10:36:28.000Z",
-          "titleEn": "Surprisingly, people may think that now is the time to let our fucking Christmas go.",
-          "summaryEn": "$6.95 for a half a pound of pork chops. Offering magazines and cooling displays bowl with offers on pork far below what it costs to make organic or free-range meat."
+          "title": "Trump lider dobbelt nederlag: En samlet kongres vil tilsidesætte præsidentens Epstein-veto",
+          "link": "https://politiken.dk/internationalt/int_usa/art11105066/Trump-lider-dobbelt-nederlag-En-samlet-kongres-vil-tilsides%C3%A6tte-pr%C3%A6sidentens-Epstein-veto",
+          "summary": "Begge Kongressens kamre har stemt for at tilsidesætte Donald Trumps veto mod frigivelse af Epstein-filer.",
+          "image": "https://politiken.dk/internationalt/img11104991.2awgfm/ORIGINALS/original_960/Huset%20afstemning%20resultat%20Epstein%20veto",
+          "publishedAt": "2026-12-17T19:41:49.000Z"
         },
         {
-          "title": "Trump-kritikers talkshow fortsætter til 2028",
-          "link": "https://politiken.dk/kultur/medier/art11103500/Trump-kritikers-talkshow-forts%C3%A6tter-til-2028",
-          "summary": "Donald Trump har flere gange opfordret til, at Jimmy Kimmel blev fyret, og at talkshow på ABC blev skrottet.",
-          "image": "https://politiken.dk/incoming/img11103577.z574cl/ORIGINALS/original_960/Disneys%20Avengers%20Doomsday%20premiere",
-          "publishedAt": "2026-12-17T09:50:37.000Z",
-          "titleEn": "Trump critics' talk show continues until 2028",
-          "summaryEn": "Donald Trump has repeatedly called for Jimmy Kimmel to be fired and for ABC's talk show to be scrapped."
+          "title": "En gammel mand kom for sent. Thomas Levin blev forstyrret. Det fik konsekvenser på scenen",
+          "link": "https://politiken.dk/kultur/art11054336/En-gammel-mand-kom-for-sent.-Thomas-Levin-blev-forstyrret.-Det-fik-konsekvenser-p%C3%A5-scenen",
+          "summary": "Hver aften i november talte Thomas Levin non-stop i 53 minutter. Det er ti år siden, han sidst stod på en dansk teaterscene. Men ifølge ham går teatret »en stor og vild fremtid i møde«. For der er ét hæmmende spørgsmål,…",
+          "image": "https://politiken.dk/incoming/img11065613.hhcehg/ORIGINALS/original_960/INTERVIEW%20S%C3%A5dan%20husker%20Thomas%20Levin%2058%20minutters%20monolog",
+          "publishedAt": "2026-12-17T19:12:02.000Z"
         },
         {
-          "title": "Dansk skuespiller får fornem plads på filmfestivalen i Berlin",
-          "link": "https://politiken.dk/kultur/film_og_tv/art11103386/Dansk-skuespiller-f%C3%A5r-fornem-plads-p%C3%A5-filmfestivalen-i-Berlin",
-          "summary": "Mathilde Arcel er blandt de 10 stjerneskud, der har potentiale til at få et internationalt gennembrud.",
-          "image": "https://politiken.dk/incoming/img11103709.uunvjc/ORIGINALS/original_960/STR5038_300dpi",
-          "publishedAt": "2026-12-17T09:45:13.000Z",
-          "titleEn": "Danish actor takes a prominent place at the Berlin Film Festival",
-          "summaryEn": "Mathilde Arcel is one of the 10 stars who have the potential to make an international breakthrough."
+          "title": "Løkke: FN er en forstenet organisation",
+          "link": "https://politiken.dk/internationalt/art11103542/L%C3%B8kke-FN-er-en-forstenet-organisation",
+          "summary": "FN har hårdt brug for en handlekraftig generalsekretær, mener udenrigsminister Lars Løkke Rasmussen. Men lige om lidt løber tiden ud for Danmarks indflydelse på sagen.",
+          "image": "https://politiken.dk/incoming/img11104761.4f8oao/ORIGINALS/original_960/Lars%20L%C3%B8kke%20m%C3%B8der%20Xi%20Jingping",
+          "publishedAt": "2026-12-17T19:09:33.000Z"
         },
         {
-          "title": "EU efterforsker spansk højreparti i sag om mulig svindel",
-          "link": "https://politiken.dk/internationalt/art11103496/EU-efterforsker-spansk-h%C3%B8jreparti-i-sag-om-mulig-svindel",
-          "summary": "Mens det spanske parti Vox forhandler om regeringsdannelse, efterforsker EU-anklager i dets hovedkvarter.",
-          "image": "https://politiken.dk/incoming/img11103543.xpbaam/ORIGINALS/original_960/EU-SPAIN-VOX",
-          "publishedAt": "2026-12-17T09:43:28.000Z",
-          "titleEn": "EU investigates Spanish right-wing party in case of possible fraud",
-          "summaryEn": "While the Spanish party Vox negotiates government formation, EU prosecutors are investigating at its headquarters."
+          "title": "Slagter trodser sine discountnaboer: Kunder betaler for kvalitet, håndværk og tillid",
+          "link": "https://politiken.dk/danmark/art11103481/Slagter-trodser-sine-discountnaboer-Kunder-betaler-for-kvalitet-h%C3%A5ndv%C3%A6rk-og-tillid",
+          "summary": "Tilbudsaviserne bugner med flæskestege ned til 14 kroner pr. kilo. I Brønshøj tager Den Lille Gode Slagter ti gange så meget. Men Alexander Hoff og de andre kunder kommer alligevel trofast.",
+          "publishedAt": "2026-12-17T18:25:16.000Z"
         }
       ]
     },
@@ -182,94 +150,73 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-17T12:04:06.292Z",
+      "fetchedAt": "2026-12-17T21:44:49.149Z",
       "items": [
         {
-          "title": "Burnham lancerer 10-årsplan med gratis busrejser til nogle unge",
-          "link": "https://www.berlingske.dk/internationalt/burnham-lancerer-10-aarsplan-med-gratis-busrejser-til-nogle-unge?referrer=RSS",
-          "summary": "Britisk premierminister lægger plan for opgør med \"neoliberalisme\". Vandselskaber og busser er i fokus.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170030167.webp?t[strip]=true&t[quality]=70&accessToken=14c19c0506c73f1345cd2973efbb08496313f9437ce79b61605b5922d6a3399f",
-          "publishedAt": "2026-12-17T12:00:58.000Z",
-          "titleEn": "Burnham launches 10-year plan with free bus trips for some young people",
-          "summaryEn": "The British Prime Minister is planning a fight against \"neoliberalism\". Water companies and buses are in focus."
+          "title": "Selvfølgelig er det ikke kun kristne, der skal modtage julehjælp",
+          "link": "https://www.berlingske.dk/laesere/selvfoelgelig-er-det-ikke-kun-kristne-der-skal-modtage-julehjaelp?referrer=RSS",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169803874.webp?t[strip]=true&t[quality]=70&accessToken=f0ac0210b3b2e3ea7ee8e3921423ba4c8cafcee66b064bd7d461e7d348327d38",
+          "publishedAt": "2026-12-17T21:28:27.000Z"
         },
         {
-          "title": "Jeff Winther er årets golfspiller efter triumf i Kerteminde",
-          "link": "https://www.berlingske.dk/sport/jeff-winther-er-aarets-golfspiller-efter-triumf-i-kerteminde?referrer=RSS",
-          "summary": "38-årige Jeff Winther har for første gang i karrieren vundet Den Gyldne Golfbold, som gives til årets spiller.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170030125.webp?t[strip]=true&t[quality]=70&accessToken=a6b9ae4f3b70aea84eff8e392d7809f3623bd2c924be7a8a40398b70fca94cf5",
-          "publishedAt": "2026-12-17T12:00:48.000Z",
-          "titleEn": "Jeff Winther is the golfer of the year after winning Kerteminde.",
-          "summaryEn": "For the first time in his career, 38-year-old Jeff Winther has won the Golden Ball of the Year award."
+          "title": "Trump: Fantastisk hvis både Rubio og Vance stiller op til præsidentvalg",
+          "link": "https://www.berlingske.dk/internationalt/trump-fantastisk-hvis-baade-rubio-og-vance-stiller-op-til-praesidentvalg?referrer=RSS",
+          "summary": "Der skal i 2028 vælges en ny amerikansk præsident. Trump håber, at hans to tætteste støtter stiller op.",
+          "publishedAt": "2026-12-17T21:03:48.000Z"
         },
         {
-          "title": "Arbejdet med ny metrolinje i København begynder fra februar",
-          "link": "https://www.berlingske.dk/danmark/arbejdet-med-ny-metrolinje-i-koebenhavn-begynder-fra-februar?referrer=RSS",
-          "summary": "M5 får ni stationer mellem Hovedbanegården og Lynetteholm. De første seks stationer ventes åbnet i 2036.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170023083.webp?t[strip]=true&t[quality]=70&accessToken=25eb92aff5289c519853cb09edbf481b29cb9b5daa93e77d62378951d700e129",
-          "publishedAt": "2026-12-17T11:51:44.000Z",
-          "titleEn": "Work on new metro lines in Copenhagen begins from February",
-          "summaryEn": "The M5 will have nine stations between Main Train Station and Lynetteholm. The first six stations are expected to open in 2036."
+          "title": "Søren Frank: Det er muligt, at dyret ikke var skudt af Kongen selv, men nu hold kæft, hvor det smagte",
+          "link": "https://www.berlingske.dk/gastronomi/soeren-frank-det-er-muligt-at-dyret-ikke-var-skudt-af-kongen-selv-men-nu-hold-kaeft-hvor-det-smagte?referrer=RSS",
+          "summary": "Restaurant. Hummerklo og vildt skudt på en kongejagt. Der er gang i den genopståede fine dining-restaurant i kobbertårnet.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170024002.webp?t[strip]=true&t[quality]=70&accessToken=b38846fe71f62c50fe2ab2e3cbb79378b481a8091aafc995fffb725af81ae0c3",
+          "publishedAt": "2026-12-17T20:32:56.000Z"
         },
         {
-          "title": "SF-ordfører er »målløs« over tre Venstre-kvinders »tonedøve« svar på Børneoprøret",
-          "link": "https://www.berlingske.dk/synspunkter/sf-ordfoerer-ermaalloes-over-tre-venstre-kvinders-tonedoeve-svarpaa-boerneoproeret?referrer=RSS",
-          "summary": "Det er et politisk svigt, at forholdene ikke er bedre, mener SFs børneordfører, Nanna Bonde, som dermed går i rette med tre Venstre-kvinders kronik i Berlingske.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169887337.webp?t[strip]=true&t[quality]=70&accessToken=5c4746c339761747cf0457a1876f9757e658cb7278424a888636390159be85a4",
-          "publishedAt": "2026-12-17T11:49:21.000Z",
-          "titleEn": "SF commissioner's answer to the children's rebellion is unquestionable.",
-          "summaryEn": "It is a political failure that the situation is not better, says SF's Children's Commissioner, Nanna Bonde, who thus agrees with the chronicles of three left-wing women in Berlingske."
+          "title": "Julie Grove: Mette Frederiksen har lettet låget på noget, der længe har ulmet under overfladen",
+          "link": "https://www.berlingske.dk/kommentatorer/julie-grove-mette-frederiksen-har-lettet-laaget-paa-noget-der-laenge-har-ulmet-under-overfladen?referrer=RSS",
+          "summary": "At statsministeren selv anvender begrebet »befolkningsudskiftning«, der hidtil har været forbeholdt den politiske periferi, fremmer begrebets legitimitet. Katten er nu ude af sækken – og den er nationalsindet.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169927150.webp?t[strip]=true&t[quality]=70&accessToken=b7de9f7991d1b4664b8f3b7345de448c1099e1bec52457e453f54220f0b660e7",
+          "publishedAt": "2026-12-17T20:32:40.000Z"
         },
         {
-          "title": "Energinet vil poste 94 milliarder i elnettet",
-          "link": "https://www.berlingske.dk/business/energinet-vil-poste-94-milliarder-i-elnettet?referrer=RSS",
-          "summary": "Energinet har offentliggjort en plan for udbygning af det danske transmissionsnet, som består af 14 projekter.",
-          "publishedAt": "2026-12-17T11:45:43.000Z",
-          "titleEn": "The energy sector will put 94 billion dollars into the grid",
-          "summaryEn": "Energinet has published a plan for the expansion of the Danish transmission network, comprising 14 projects."
+          "title": "Politi undersøger dødsfald på Vestsjælland",
+          "link": "https://www.berlingske.dk/indland/politi-undersoeger-doedsfald-paa-vestsjaelland?referrer=RSS",
+          "summary": "Politiet kan på nuværende tidspunkt ikke sige, om der er sket noget kriminelt i forbindelse med mands død.",
+          "publishedAt": "2026-12-17T20:26:45.000Z"
         },
         {
-          "title": "Trods kras kritik og modstand ser en medieombudsmand dagens lys",
-          "link": "https://www.berlingske.dk/politik/trods-kras-kritik-og-modstand-ser-en-medieombudsmand-dagens-lys?referrer=RSS",
-          "summary": "Medieombudsmanden skal holde øje med, hvad influencere og debattører foretager sig på sociale medier.",
-          "publishedAt": "2026-12-17T11:42:48.000Z",
-          "titleEn": "Despite crashing criticism and resistance, a media outlet sees the light of day",
-          "summaryEn": "The Ombudsman must keep an eye on what influencers and debaters do on social media."
+          "title": "Afhoppet russisk officer til Berlingske: Her er Putins næste skridt i Østersøen",
+          "link": "https://www.berlingske.dk/internationalt/afhoppet-russisk-officer-til-berlingske-her-er-putins-naeste-skridt-i-oestersoeen?referrer=RSS",
+          "summary": "Der er voksende risiko for et »begrænset militært angreb« fra Rusland ind i selve NATO. Sådan lyder advarslen fra Forsvarets Efterretningstjenesten. En afhoppet russisk oberstløjtnant har et bud på, hvordan sådan en…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170062916.webp?t[strip]=true&t[quality]=70&accessToken=c15c319f907c504e924eac441d8eccb22990f9a335c1ce27b4a581f07402847a",
+          "publishedAt": "2026-12-17T20:16:53.000Z"
         },
         {
-          "title": "Fire LTF'ere er sigtet for drabsforsøg på ukrainsk rapper",
-          "link": "https://www.berlingske.dk/indland/fire-ltfere-er-sigtet-for-drabsforsoeg-paa-ukrainsk-rapper?referrer=RSS",
-          "summary": "Fire unge mænd, som ifølge politiet er fremtrædende LTF'ere, er fængslet for drabsforsøg på rapper Kyivstoner.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169985920.webp?t[strip]=true&t[quality]=70&accessToken=5808df3e3cc15696568ebdc767f2d9e156405f6968efd965357e94242934df1e",
-          "publishedAt": "2026-12-17T11:39:44.000Z",
-          "titleEn": "Four LTFs charged with attempted murder of Ukrainian rappers",
-          "summaryEn": "Four young men, who police say are prominent LTFs, have been jailed for attempted murder of rapper Kyivstones."
+          "title": "Senatet afviser Trumps veto mod lov om Epstein-filer",
+          "link": "https://www.berlingske.dk/internationalt/senatet-afviser-trumps-veto-mod-lov-om-epstein-filer?referrer=RSS",
+          "summary": "Begge Kongressens kamre har stemt for at tilsidesætte Donald Trumps veto mod frigivelse af Epstein-filer.",
+          "publishedAt": "2026-12-17T20:00:48.000Z"
         },
         {
-          "title": "EU skærper restriktioner mod russisk deltagelse i sport",
-          "link": "https://www.berlingske.dk/sport/eu-skaerper-restriktioner-mod-russisk-deltagelse-i-sport?referrer=RSS",
-          "summary": "Russiske atleter kan fortsat konkurrere under neutral status, men officielle russiske symboler forbydes.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170019263.webp?t[strip]=true&t[quality]=70&accessToken=9fac7e1eaa258fa0f0be30bb366d29c02f354176829dc2d421cc104f3b53b306",
-          "publishedAt": "2026-12-17T11:30:51.000Z",
-          "titleEn": "EU toughen restrictions on Russian participation in sport",
-          "summaryEn": "Russian athletes can continue to compete under neutral status, but official Russian symbols are prohibited."
+          "title": "Hundredvis af sosu’er er på vej fra Indien og Filippinerne. Men regeringens »prestigeprojekt« får hård medfart",
+          "link": "https://www.berlingske.dk/indland/hundredvis-af-sosuer-er-paa-vej-fra-indien-og-filippinerne-men-regeringens-prestigeprojekt-faar-haard-medfart?referrer=RSS",
+          "summary": "Der er ikke længere behov for læger og sygeplejersker fra udlandet. Til gengæld bruges der hundreder af millioner kroner på at få sosu-medarbejdere hertil og lære dem at tale dansk. Et kæmpe spild af penge, mener…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170002715.webp?t[strip]=true&t[quality]=70&accessToken=ace64f55fbfbc9c91a18a76ddbcef692fac45fa385caa937c3d8700326fd4c88",
+          "publishedAt": "2026-12-17T19:41:21.000Z"
         },
         {
-          "title": "Royal Unibrew går glip af Coca-Cola-rettigheder",
-          "link": "https://www.berlingske.dk/business/royal-unibrew-gaar-glip-af-coca-cola-rettigheder?referrer=RSS",
-          "summary": "Coca-Cola Europacific Partners overtager rettighederne til aftapning af Coca-Colas brands i Danmark.",
-          "publishedAt": "2026-12-17T11:27:47.000Z",
-          "titleEn": "Royal Unibrew is missing the Coca-Cola rights",
-          "summaryEn": "Coca-Cola Europacific Partners acquires the rights to dispose of Coca-Cola brands in Denmark."
+          "title": "Egon Olsens bowlerhat får hammerslag på 95.000 kroner",
+          "link": "https://www.berlingske.dk/danmark/egon-olsens-bowlerhat-faar-hammerslag-paa-95000-kroner?referrer=RSS",
+          "summary": "Rekvisitter og kostumer fra nogle af Danmarks mest folkekære film og tv-serier har torsdag skiftet ejere.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170090608.webp?t[strip]=true&t[quality]=70&accessToken=def29a1c9558ba22b8496a9e79487d391a45b537614ce11430c4bd20546a7a11",
+          "publishedAt": "2026-12-17T19:38:45.000Z"
         },
         {
-          "title": "Bog fra svinestald og systemsvigt i Flextrafik kæmper om Cavlingprisen",
-          "link": "https://www.berlingske.dk/danmark/bog-fra-svinestald-og-systemsvigt-i-flextrafik-kaemper-om-cavlingprisen?referrer=RSS",
-          "summary": "Fire journalistiske projekter er nomineret til Cavlingprisen, der uddeles 15. januar.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170021877.webp?t[strip]=true&t[quality]=70&accessToken=126ff8626f7e8e450eb1b5dd97bb7db206d5709c2889476ef55c50ff55fc7676",
-          "publishedAt": "2026-12-17T11:24:49.000Z",
-          "titleEn": "Book from pigsty and system failure in Flextrafik fighting for the Cavling Prize",
-          "summaryEn": "Four journalistic projects have been nominated for the Cavling Prize, to be awarded on 15 January."
+          "title": "For en, der samler på forbud, har 2026 været et rigtig godt år. Her er den vilde liste",
+          "link": "https://www.berlingske.dk/politik/for-en-der-samler-paa-forbud-har-2026-vaeret-et-rigtig-godt-aar-her-er-den-vilde-liste?referrer=RSS",
+          "summary": "Analyse: I et par år har jeg noteret ned, hver gang nogen i den offentlige debat vil indføre et nyt forbud i Danmark. Det bliver til mange. Her er nogle eksempler og et bud på, hvorfor det vrimler med dem.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170032736.webp?t[strip]=true&t[quality]=70&accessToken=5e9e4bc02334af99abc08fd173f5a9a79a1e55ef815f71aa55df82ecf88024e5",
+          "publishedAt": "2026-12-17T19:14:23.000Z"
         }
       ]
     }
