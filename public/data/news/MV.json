@@ -3,62 +3,123 @@
   "outlets": [
     {
       "outlet": {
+        "id": "sun-online",
+        "name": "Sun Online",
+        "homepage": "https://en.sun.mv",
+        "lang": "en-MV"
+      },
+      "fetchedAt": "2026-12-18T21:32:33.623Z",
+      "items": [
+        {
+          "title": "Two migrants arrested for violence on Male' road while intoxicated",
+          "link": "https://see.mv/111433",
+          "publishedAt": "2026-12-18T18:01:04.000Z"
+        },
+        {
+          "title": "MDP activists launch campaign urging Solih to contest primary instead of Faisal",
+          "link": "https://see.mv/111432",
+          "publishedAt": "2026-12-18T17:53:31.000Z"
+        },
+        {
+          "title": "UCMAS Maldives students grab wins at international mental arithmetic competition",
+          "link": "https://see.mv/111431",
+          "publishedAt": "2026-12-18T16:22:26.000Z"
+        },
+        {
+          "title": "Health Ministry finds violations at 24 food establishments, six with serious breaches",
+          "link": "https://see.mv/111430",
+          "publishedAt": "2026-12-18T16:09:10.000Z"
+        },
+        {
+          "title": "Israel won't leave Gaza for foreseeable future: Eisenkot",
+          "link": "https://see.mv/111429",
+          "publishedAt": "2026-12-18T15:08:51.000Z"
+        },
+        {
+          "title": "36 new lawyers admitted to bar, taking total number beyond 2,000",
+          "link": "https://see.mv/111428",
+          "publishedAt": "2026-12-18T14:59:41.000Z"
+        },
+        {
+          "title": "NBAM holds Maldives Boating Awards 2026, opens nominations for 2027",
+          "link": "https://see.mv/111427",
+          "publishedAt": "2026-12-18T14:43:40.000Z"
+        },
+        {
+          "title": "MIRA to cease cash payments at regional offices starting next year",
+          "link": "https://see.mv/111426",
+          "publishedAt": "2026-12-18T14:21:14.000Z"
+        },
+        {
+          "title": "ERA warns action against individuals capturing migratory birds",
+          "link": "https://see.mv/111425",
+          "publishedAt": "2026-12-18T14:02:59.000Z"
+        },
+        {
+          "title": "NBAM: Pleas to develop safe harbor for safaris have gone unanswered",
+          "link": "https://see.mv/111424",
+          "publishedAt": "2026-12-18T13:46:19.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "psm-news",
         "name": "PSM News",
         "homepage": "https://psmnews.mv",
         "lang": "dv"
       },
-      "fetchedAt": "2026-12-18T11:46:22.555Z",
+      "fetchedAt": "2026-12-18T21:32:34.275Z",
       "items": [
         {
-          "title": "ލަންކާ ސަރަހައްދުގައި އުފެދެމުންދާ ލޯ ޕްރެޝަރުގެ ނުރައްކަލެއް ރާއްޖެއަށްނެތް",
-          "link": "https://psmnews.mv/195076",
-          "publishedAt": "2026-12-18T11:42:24.000Z"
+          "title": "ލަގްޒަރީ ސެންޓު ބްރޭންޑް \"އަލް މަޝާއިރު\" ރާއްޖެއަށް ތަޢާރަފުކޮށްފި",
+          "link": "https://psmnews.mv/195088",
+          "publishedAt": "2026-12-18T18:51:41.000Z"
         },
         {
-          "title": "އަވިލާ އަތުން ރެއާލަށް ފަސޭހަ މޮޅެއް",
-          "link": "https://psmnews.mv/195070",
-          "publishedAt": "2026-12-18T10:42:05.000Z"
+          "title": "ކުރިއަށްއޮތް 5 ދުވަހުވެސް ދުންފުހުގެ އަސަރު ކުރާނެ: މެޓް އޮފީސް",
+          "link": "https://psmnews.mv/195087",
+          "publishedAt": "2026-12-18T16:47:13.000Z"
         },
         {
-          "title": "ފީފާ ސުލްހައިގެ އިނާމު މިއަހަރު ނުދޭން ނިންމައިފި",
-          "link": "https://psmnews.mv/195068",
-          "publishedAt": "2026-12-18T10:15:44.000Z"
+          "title": "މާސޭއަށް ޔުއެފާގެ ބޮޑު އަދަބެއް",
+          "link": "https://psmnews.mv/195085",
+          "publishedAt": "2026-12-18T15:21:33.000Z"
         },
         {
-          "title": "ޣައްޒާގެ ހަސްފަތާލުތަކަށް ޤަޠަރުން 2.7 މިލިއަން ލީޓަރުގެ ތެޔޮ ފޯރުކޮށްދެނީ",
-          "link": "https://psmnews.mv/195065",
-          "publishedAt": "2026-12-18T10:19:26.000Z"
+          "title": "މަތިވެރީގައި އައިޑީ ކާޑު ޕްރިންޓްކުރުމުގެ ޚިދުމަތް ފަށައިފި",
+          "link": "https://psmnews.mv/195084",
+          "publishedAt": "2026-12-18T17:10:55.000Z"
         },
         {
-          "title": "\"ރާއްޖެ އައީ މާޒިޔާއާއެކު ލީގު ކާމިޔާބުކުރަން\"",
-          "link": "https://psmnews.mv/195064",
-          "publishedAt": "2026-12-18T10:05:23.000Z"
+          "title": "2030 އަދި 2034ގެ ވޯލްޑް ކަޕް، އެމެރިކާގެ ރައިޓްސް ނެޓްފްލިކްސްއަށް",
+          "link": "https://psmnews.mv/195083",
+          "publishedAt": "2026-12-18T14:58:55.000Z"
         },
         {
-          "title": "ޓީސީގެ އަމާޒަކީ ރެލިގޭޝަނުން ސަލާމަތްވުން: ނިޒާމް",
-          "link": "https://psmnews.mv/195063",
-          "publishedAt": "2026-12-18T10:05:45.000Z"
+          "title": "ވަސުއަރއަށްފަހު ޓްރެކް އިންޖިނިއަރުވެސް ފެރާރީއާ ދުރަށް",
+          "link": "https://psmnews.mv/195082",
+          "publishedAt": "2026-12-18T15:09:23.000Z"
         },
         {
-          "title": "އިޓަލީވިލާތަށް ދަތުރުކުރި ހިޖުރަވެރިންގެ ޑިންގީއެއް ފަރަކަށް އަރައި، 4 މީހުން މަރުވެއްޖެ",
-          "link": "https://psmnews.mv/195062",
-          "publishedAt": "2026-12-18T10:18:08.000Z"
+          "title": "އެޗްއާރްސީއެމްއާއި އޭސީސީން ހުޅުމާލޭގައި އާއިލީ ހަވީރެއް ބާއްވައިފި",
+          "link": "https://psmnews.mv/195081",
+          "publishedAt": "2026-12-18T18:54:13.000Z"
         },
         {
-          "title": "ހަނގުރާމައިގެ އުސޫލުތަކާ ޚިލާފަށް، އާންމުންގެ ތެރޭގައި އެމެރިކާ ސިފައިން ފޮރުވިކަމުގެ ތުހުމަތު",
-          "link": "https://psmnews.mv/195061",
-          "publishedAt": "2026-12-18T10:16:41.000Z"
+          "title": "އެޕީލް މަރުހަލާ ކުރިއަށް ދިއަޔަސް ކުޅުންތެރިން ޝައުގުވެރިވާނެ: މަރެސްކާ",
+          "link": "https://psmnews.mv/195080",
+          "publishedAt": "2026-12-18T14:56:42.000Z"
         },
         {
-          "title": "ކާނި ތޫފާނު: ސިއްހީ ޚިދުމަތްދޭ ތަންތަނަށް ލިބުނު ގެއްލުންތައް ވަގުތީ ގޮތުން ހައްލުކޮށްފި",
-          "link": "https://psmnews.mv/195057",
-          "publishedAt": "2026-12-18T10:03:49.000Z"
+          "title": "ޖަޕާން ކައިރިއަށް އައި ބިންހެލުމުގެ އަސަރު ރާއްޖެއަކަށް ނުކުރާނެ",
+          "link": "https://psmnews.mv/195079",
+          "publishedAt": "2026-12-18T14:14:08.000Z"
         },
         {
-          "title": "އެމެރިކާއާއެކު ސީރިއަސް މަޝްވަރާއެއް ކުރިއަކަށް ނުދޭ: އީރާން",
-          "link": "https://psmnews.mv/195056",
-          "publishedAt": "2026-12-18T08:19:20.000Z"
+          "title": "ބްރެޒިލްގެ ތާއީދު ވެސް އިންފަންޓީނޯއަށް",
+          "link": "https://psmnews.mv/195078",
+          "publishedAt": "2026-12-18T13:38:48.000Z"
         }
       ]
     },
@@ -69,7 +130,7 @@
         "homepage": "https://atolltimes.mv",
         "lang": "en-MV"
       },
-      "fetchedAt": "2026-12-18T11:46:23.452Z",
+      "fetchedAt": "2026-12-18T21:32:34.431Z",
       "items": [
         {
           "title": "BBM expands building products portfolio with House of Colours",

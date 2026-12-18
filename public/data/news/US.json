@@ -8,42 +8,63 @@
         "homepage": "https://www.nytimes.com",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-18T11:46:52.874Z",
+      "fetchedAt": "2026-12-18T21:33:03.147Z",
       "items": [
         {
-          "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
-          "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
-          "summary": "Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. Few Republicans expressed concern about incurring his wrath.",
-          "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-trump-epstein-bvqg/17dc-trump-epstein-bvqg-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-17T22:37:50.000Z"
+          "title": "Jacky Liang’s Immigrant Story Resonates for Funeral Mourners",
+          "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html",
+          "summary": "The Chinese chef’s funeral drew a diverse crowd, a reflection of the anger and grief that have followed his death.",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18subway-funeral-voices-01-dhef/18met-subway-funeral-promo-930am-ET-fwpz-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-18T16:26:21.000Z"
         },
         {
-          "title": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
-          "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
-          "summary": "The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.",
-          "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17pol-tpusa-opening-day-hvpk/17pol-tpusa-opening-day-hvpk-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-18T04:44:29.000Z"
-        },
-        {
-          "title": "The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway",
-          "link": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html",
-          "summary": "Videos taken from multiple angles show the moments that led from adolescent horsing around to the murder of Liang Jiecai.",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/17met-subway-ticktock-print/17met-subway-ticktock-print-mediumSquareAt3X-v2.jpg",
-          "publishedAt": "2026-12-18T03:03:42.000Z"
-        },
-        {
-          "title": "So Many Protested Liang Death, Even Asian American Activists Are Stunned",
+          "title": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
           "link": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
-          "summary": "Organizers hoped for 30 rallies to call for justice in the killing of Liang Jiecai. They got more than 100, all over the country.",
+          "summary": "Organizers hoped for 30 rallies to call for justice in the killing of Mr. Liang, a Chinese immigrant chef. They got more than 100, all over the country.",
           "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-asian-protest-vtlm/00nat-asian-protest-vtlm-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-18T10:02:54.000Z"
+          "publishedAt": "2026-12-18T19:24:04.000Z"
         },
         {
-          "title": "Jacky Liang Funeral to Draw Crowds, Including Mamdani and Hochul",
-          "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-subway-attack.html",
-          "summary": "Mr. Liang’s wife, son, brother and sister are also expected to attend the services in Brooklyn. The 42-year-old chef was fatally beaten on the subway last month.",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-qwzg/18met-funeral-qwzg-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-18T08:35:30.000Z"
+          "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+          "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+          "summary": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-18T20:11:03.000Z"
+        },
+        {
+          "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
+          "link": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
+          "summary": "After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-fqgj/18dc-cong-fqgj-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-18T15:46:02.000Z"
+        },
+        {
+          "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
+          "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
+          "summary": "Senators Mark Warner and Tom Cotton are seeking seven years of records to figure out how advanced Nvidia chips ended up in the country.",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-spy-chip-tjpw/18dc-spy-chip-tjpw-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-18T21:20:51.000Z"
+        },
+        {
+          "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+          "link": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+          "summary": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-lords-01-bmjt/18int-uk-lords-01-bmjt-mediumSquareAt3X-v2.jpg",
+          "publishedAt": "2026-12-18T16:34:16.000Z"
+        },
+        {
+          "title": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
+          "link": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
+          "summary": "In challenging conservative orthodoxy, the vice president has prompted a ferocious debate inside his party over what it means to be a Republican as President Trump begins heading toward the exit.",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-vance-top-tqbk/18dc-vance-top-tqbk-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-18T17:27:15.000Z"
+        },
+        {
+          "title": "How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?",
+          "link": "https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html",
+          "summary": "Chefs and owners have long wondered about the guide’s secret practices. Former employees shed some light.",
+          "image": "https://static01.nyt.com/images/2026/12/16/multimedia/Michelin-inspectors-cover1-mwzb/Michelin-inspectors-cover1-mwzb-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-18T19:48:33.000Z"
         },
         {
           "title": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
@@ -53,32 +74,11 @@
           "publishedAt": "2026-12-18T10:00:50.000Z"
         },
         {
-          "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
-          "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-          "summary": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-18T09:02:25.000Z"
-        },
-        {
-          "title": "Poland, U.K. Hacks by Secretive Russian Agency Signal Shift",
-          "link": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
-          "summary": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-FSB-kjwf/18int-FSB-kjwf-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-18T09:59:30.000Z"
-        },
-        {
-          "title": "Why Europe Struggles to Stop Russia’s Shadow War",
-          "link": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
-          "summary": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-nato-hybrid-kljq/18int-nato-hybrid-kljq-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-18T09:41:58.000Z"
-        },
-        {
-          "title": "What Howard Lutnick Won’t Say About Sending Chips to China",
-          "link": "https://www.nytimes.com/2026/12/18/magazine/howard-lutnick-chips-china.html",
-          "summary": "Export controls help policymakers balance commercial and national security interests. How well do they work?",
-          "image": "https://static01.nyt.com/images/2027/01/03/magazine/03mag-context-PROMO/03mag-context-PROMO-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-18T10:01:29.000Z"
+          "title": "Five Stunning Prices Approved by Medical Arbitrators",
+          "link": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
+          "summary": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
+          "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00dc-arbitrators-sidebar-khwq/00dc-arbitrators-sidebar-khwq-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-18T15:38:30.000Z"
         }
       ]
     },
@@ -89,67 +89,67 @@
         "homepage": "https://www.npr.org",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-18T11:46:52.987Z",
+      "fetchedAt": "2026-12-18T21:33:03.220Z",
       "items": [
         {
-          "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+          "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+          "publishedAt": "2026-12-18T15:53:15.000Z"
+        },
+        {
+          "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+          "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+          "publishedAt": "2026-12-18T15:52:14.000Z"
+        },
+        {
+          "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+          "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+          "publishedAt": "2026-12-18T15:26:52.000Z"
+        },
+        {
+          "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+          "summary": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.",
+          "publishedAt": "2026-12-18T14:15:36.000Z"
+        },
+        {
+          "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+          "summary": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
+          "publishedAt": "2026-12-18T14:01:47.000Z"
+        },
+        {
+          "title": "Remembering artist, writer and filmmaker Frank Miller",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+          "summary": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil. Originally broadcast in 2005.",
+          "publishedAt": "2026-12-18T13:12:39.000Z"
+        },
+        {
+          "title": "The organization Charlie Kirk founded looks to a post-Trump future",
+          "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+          "summary": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
+          "publishedAt": "2026-12-18T13:03:38.000Z"
+        },
+        {
+          "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+          "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+          "summary": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.",
+          "publishedAt": "2026-12-18T12:24:39.000Z"
+        },
+        {
+          "title": "How does parental leave affect consumption habits?",
+          "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+          "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+          "publishedAt": "2026-12-18T12:00:00.000Z"
+        },
+        {
+          "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
           "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
-          "summary": "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the month.",
+          "summary": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
           "publishedAt": "2026-12-18T11:00:00.000Z"
-        },
-        {
-          "title": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
-          "link": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
-          "summary": "Plus: How well do you know the Ten Commandments?",
-          "publishedAt": "2026-12-18T10:00:00.000Z"
-        },
-        {
-          "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-          "link": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-          "summary": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
-          "publishedAt": "2026-12-18T10:00:00.000Z"
-        },
-        {
-          "title": "Washington ditched a plan to teach kids to read. New research suggests it was working",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
-          "summary": "The program, Reading First, was abandoned by Congress over concerns about its effectiveness. Years later, some researchers have a different view.",
-          "publishedAt": "2026-12-18T10:00:00.000Z"
-        },
-        {
-          "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-          "summary": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
-          "publishedAt": "2026-12-18T10:00:00.000Z"
-        },
-        {
-          "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-          "summary": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
-          "publishedAt": "2026-12-18T10:00:00.000Z"
-        },
-        {
-          "title": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
-          "summary": "The killing of UnitedHealthcare CEO Brian Thompson has been described by prosecutors as a political execution. Letters from Thompson's family and Mangione's relatives detail personal devastation.",
-          "publishedAt": "2026-12-18T10:00:00.000Z"
-        },
-        {
-          "title": "Jacky Liang's family and community gather to mourn his death in Brooklyn",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
-          "summary": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway platform, has sparked outrage and sadness.",
-          "publishedAt": "2026-12-18T10:00:00.000Z"
-        },
-        {
-          "title": "British Prime Minister proposes abolishing the unelected House of Lords",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-          "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
-          "publishedAt": "2026-12-18T09:06:24.000Z"
-        },
-        {
-          "title": "Morning news brief",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
-          "summary": "Commerce Secretary Lutnick faced tough questions in Senate, Congress overrides President's veto of Epstein law, Mangione to be sentenced in federal court over killing of healthcare executive",
-          "publishedAt": "2026-12-18T09:01:41.000Z"
         }
       ]
     },
@@ -160,8 +160,32 @@
         "homepage": "https://www.washingtonpost.com",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-18T11:47:03.097Z",
+      "fetchedAt": "2026-12-18T21:33:03.464Z",
       "items": [
+        {
+          "title": "Billionaire blocks Santa from landing in iconic ski town: ‘I’m about to be Scrooge’",
+          "link": "https://www.washingtonpost.com/nation/2026/12/18/cloudflare-ceo-matthew-prince-blocks-santa-landing-park-city/",
+          "summary": "The Utah native said Santa can't use his Town Lift Plaza property thanks to an insurance dispute with Park City Mountain owner Vail Resorts.",
+          "publishedAt": "2026-12-18T19:45:00.000Z"
+        },
+        {
+          "title": "Mamdani pays tribute to subway beating victim Jacky Liang at funeral",
+          "link": "https://www.washingtonpost.com/nation/2026/12/18/mamdani-pays-tribute-subway-beating-victim-jacky-liang-funeral/",
+          "summary": "The New York mayor said he was “heartbroken that so many of our Asian-American neighbors saw themselves, their families, and their deepest fears reflected in the horror of Jacky’s killing.”",
+          "publishedAt": "2026-12-18T19:08:10.000Z"
+        },
+        {
+          "title": "Judge who blocked Trump’s golf course draws new suit over D.C. projects",
+          "link": "https://www.washingtonpost.com/nation/2026/12/18/judge-who-blocked-trumps-golf-course-draws-new-suit-over-dc-projects/",
+          "summary": "U.S. District Judge Ana Reyes will review whether the White House can set a special Dec. 31 meeting to expedite Trump’s projects.",
+          "publishedAt": "2026-12-18T15:00:00.000Z"
+        },
+        {
+          "title": "Theranos founder Elizabeth Holmes files motion to vacate conviction",
+          "link": "https://www.washingtonpost.com/nation/2026/12/18/theranos-founder-elizabeth-holmes-files-motion-vacate-conviction/",
+          "summary": "Holmes’s legal team accused the U.S. government of suppressing data during her trial.",
+          "publishedAt": "2026-12-18T13:32:20.000Z"
+        },
         {
           "title": "The surprising and complicated impact of GLP-1s on our drinking habits",
           "link": "https://www.washingtonpost.com/health/2026/12/18/surprising-complicated-impact-glp-1s-our-drinking-habits/",
@@ -169,21 +193,21 @@
           "publishedAt": "2026-12-18T11:00:01.000Z"
         },
         {
-          "title": "From Baylor to Syracuse, big-name colleges face steep deficits and cuts",
+          "title": "Even big-name colleges struggle financially as enrollment drops and costs rise",
           "link": "https://www.washingtonpost.com/education/2026/12/18/baylor-syracuse-big-name-colleges-face-steep-deficits-cuts/",
           "summary": "Rising expenses, declining enrollment and federal policies pushed by President Donald Trump’s administration are hammering the balance sheets of wealthy colleges.",
           "publishedAt": "2026-12-18T11:00:00.000Z"
         },
         {
-          "title": "When ‘The Nutcracker’ premiered, critics hated it",
-          "link": "https://www.washingtonpost.com/world/2026/12/18/when-nutcracker-premiered-critics-hated-it/",
-          "summary": "Tchaikovsky didn’t live to see what is likely the most watched ballet in history become a holiday institution.",
-          "publishedAt": "2026-12-18T10:00:00.000Z"
-        },
-        {
           "title": "Who really paid for the Statue of Liberty? Take our Gilded Age quiz.",
           "link": "https://www.washingtonpost.com/nation/interactive/2026/12/18/who-really-paid-statue-liberty-take-our-gilded-age-quiz/",
           "summary": "“The Gilded Age” makes for great TV. How much of what you’ve seen on screen really happened? Take our weekly history quiz!",
+          "publishedAt": "2026-12-18T10:00:00.000Z"
+        },
+        {
+          "title": "When ‘The Nutcracker’ premiered, critics hated it",
+          "link": "https://www.washingtonpost.com/world/2026/12/18/when-nutcracker-premiered-critics-hated-it/",
+          "summary": "Tchaikovsky didn’t live to see what is likely the most watched ballet in history become a holiday institution.",
           "publishedAt": "2026-12-18T10:00:00.000Z"
         },
         {
@@ -197,30 +221,6 @@
           "link": "https://www.washingtonpost.com/nation/2026/12/17/us-census-data-reveals-lowest-international-migration-decades/",
           "summary": "Twenty-six states saw declines in international migration, Census Bureau data shows.",
           "publishedAt": "2026-12-17T21:42:31.000Z"
-        },
-        {
-          "title": "Lutnick lays blame over Nvidia scandal elsewhere as senators demand answers",
-          "link": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/",
-          "summary": "Commerce Secretary Howard Lutnick faced grueling questioning Thursday over his agency’s handling of chip exports.",
-          "publishedAt": "2026-12-17T21:22:32.000Z"
-        },
-        {
-          "title": "How a first-time photographer captured the dawn of flight",
-          "link": "https://www.washingtonpost.com/nation/2026/12/17/how-first-time-photographer-captured-first-airplane-flight/",
-          "summary": "John T. Daniels was unsure he’d taken the picture of the Wright brothers’ Flyer aloft. It would be a week before the plate was developed.",
-          "publishedAt": "2026-12-17T17:58:23.000Z"
-        },
-        {
-          "title": "OpenAI turned 1 million potentially deceptive election images into cartoons",
-          "link": "https://www.washingtonpost.com/nation/2026/12/17/openai-turned-1-million-potentially-deceptive-election-images-into-cartoons/",
-          "summary": "The artificial intelligence company said it had seen only limited efforts to use its technology to interfere in elections around the world.",
-          "publishedAt": "2026-12-17T17:00:00.000Z"
-        },
-        {
-          "title": "The arrival of ‘The Simpsons’ sparked a national craze — and a major backlash",
-          "link": "https://www.washingtonpost.com/nation/2026/12/17/when-simpsons-debuted-toymakers-drew-line-bart-doll-that-burped/",
-          "summary": "When the show hit the airwaves 37 years ago Thursday, toymakers drew the line at a Bart doll that burped.",
-          "publishedAt": "2026-12-17T16:07:52.000Z"
         }
       ]
     }

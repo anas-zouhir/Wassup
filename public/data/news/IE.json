@@ -8,8 +8,29 @@
         "homepage": "https://www.rte.ie/news/",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-18T11:46:06.520Z",
+      "fetchedAt": "2026-12-18T21:32:20.499Z",
       "items": [
+        {
+          "title": "Council of State to examine bill to remove Triple Lock",
+          "link": "https://www.rte.ie/news/politics/2026/1218/1603360-triple-lock-ireland/",
+          "summary": "The Council of State is to meet next week to consider whether legislation that would remove the Triple Lock is constitutional.",
+          "image": "https://www.rte.ie/images/00244002-800.jpg",
+          "publishedAt": "2026-12-18T10:38:14.000Z"
+        },
+        {
+          "title": "'Profound loss' - €2m settlement over home birth death",
+          "link": "https://www.rte.ie/news/courts/2026/1218/1603398-fergal-mannion-courts/",
+          "summary": "The husband of a woman, who died after giving birth to a boy, has settled his High Court action against the HSE for €2 million.",
+          "image": "https://www.rte.ie/images/0023bd7c-800.jpg",
+          "publishedAt": "2026-12-18T13:03:29.000Z"
+        },
+        {
+          "title": "Violence no way to change US healthcare, says Mangione",
+          "link": "https://www.rte.ie/news/us/2026/1218/1603320-luigi-mangione-sentencing/",
+          "summary": "Luigi Mangione, facing the possibility of being sent to prison for life, has said in federal court that the US healthcare industry needs to change but that violence was ⁠not the right way to go about doing it.",
+          "image": "https://www.rte.ie/images/00258be0-800.jpg",
+          "publishedAt": "2026-12-18T04:26:11.000Z"
+        },
         {
           "title": "Union says 'Christmas saved' after strikes suspended",
           "link": "https://www.rte.ie/news/ireland/2026/1218/1603323-aer-lingus-forsa/",
@@ -18,67 +39,46 @@
           "publishedAt": "2026-12-18T06:21:53.000Z"
         },
         {
-          "title": "Central Bank warns of excessive reliance on corporate tax",
-          "link": "https://www.rte.ie/news/2026/1218/1603313-corporate-tax-warning/",
-          "summary": "The Central Bank has warned that \"more concerted action\" is needed to address dangers from Ireland's growing reliance on tax paid by multinational corporations.",
-          "image": "https://www.rte.ie/images/002589d9-800.jpg",
-          "publishedAt": "2026-12-18T00:00:00.000Z"
+          "title": "AFL player, French officer among new garda recruits",
+          "link": "https://www.rte.ie/news/2026/1218/1603424-garda-graduates-templemore/",
+          "summary": "Over 180 new gardaí graduated at the Garda College in Templemore, Co Tipperary, today.",
+          "image": "https://www.rte.ie/images/00258b1d-800.jpg",
+          "publishedAt": "2026-12-18T16:44:50.000Z"
         },
         {
-          "title": "Emergency planning - how prepared is Ireland?",
-          "link": "https://www.rte.ie/news/2026/1218/1603315-emergency-planning-ireland/",
-          "summary": "An increasing number of countries have issued guidance to stock-pile essential items in case of an emergency event, but how ready is Ireland?",
-          "image": "https://www.rte.ie/images/00258a22-800.jpg",
-          "publishedAt": "2026-12-18T06:01:00.000Z"
+          "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
+          "link": "https://www.rte.ie/news/world/2026/1218/1603450-unifil-lebanon/",
+          "summary": "The UN Security Council has adopted a resolution setting ⁠out how UNIFIL peacekeepers will withdraw from Lebanon during 2027 after nearly five decades.",
+          "image": "https://www.rte.ie/images/00258bbc-800.jpg",
+          "publishedAt": "2026-12-18T18:25:52.000Z"
         },
         {
-          "title": "Des Cahill bids farewell to Morning Ireland",
-          "link": "https://www.rte.ie/news/ireland/2026/1218/1603329-des-cahill/",
-          "summary": "After more than four decades on Morning Ireland, RTÉ broadcaster Des Cahill has presented his final sports bulletin on the programme this morning.",
-          "image": "https://www.rte.ie/images/00258a3c-800.jpg",
-          "publishedAt": "2026-12-18T09:21:12.000Z"
+          "title": "Israel won't leave Gaza for 'foreseeable future' - PM",
+          "link": "https://www.rte.ie/news/middle-east/2026/1218/1603414-israel-gaza/",
+          "summary": "Israeli troops will not withdraw from Gaza for a \"very long time\" as more than three years of war, in which thousands have died, have yet to defeat Hamas, new Prime Minister Gadi Eisenkot has said.",
+          "image": "https://www.rte.ie/images/00258bd7-800.jpg",
+          "publishedAt": "2026-12-18T14:42:22.000Z"
         },
         {
-          "title": "How Ireland's fishing 'betrayal' was decades in the making",
-          "link": "https://www.rte.ie/news/primetime/2026/1218/1603256-clarity-fishing-eu/",
-          "summary": "What is the root of Ireland's fisheries disagreement with a group of EU member states, and does Ireland have a case to argue in the European courts?",
-          "image": "https://www.rte.ie/images/00258923-800.jpg",
-          "publishedAt": "2026-12-18T06:00:22.000Z"
+          "title": "Law student on explosive charge accused of IRA membership",
+          "link": "https://www.rte.ie/news/courts/2026/1218/1603444-isobel-perrie-sullivan/",
+          "summary": "A law student, who is charged with possession of explosives, has appeared before the Special Criminal Court on an additional charge of IRA membership.",
+          "image": "https://www.rte.ie/images/0024c3fd-800.jpg",
+          "publishedAt": "2026-12-18T17:34:43.000Z"
         },
         {
-          "title": "Elizabeth Holmes moves to vacate fraud convictions",
-          "link": "https://www.rte.ie/news/us/2026/1218/1603353-elizabeth-holmes/",
-          "summary": "Former Theranos CEO Elizabeth Holmes has filed a motion to vacate her sentence after being convicted of four counts of defrauding investors who backed her company's supposedly revolutionary blood-testing technology.",
-          "image": "https://www.rte.ie/images/001a7a68-800.jpg",
-          "publishedAt": "2026-12-18T09:57:19.000Z"
+          "title": "Two men use bedsheets to escape from Belgian prison",
+          "link": "https://www.rte.ie/news/europe/2026/1218/1603432-belgium-prison-escape/",
+          "summary": "Two men have escaped from a prison in Belgium by sawing through the bars of their cell and using bedsheets to climb over the exterior wall.",
+          "image": "https://www.rte.ie/images/00258ba6-800.jpg",
+          "publishedAt": "2026-12-18T16:44:55.000Z"
         },
         {
-          "title": "Inquiry says no intelligence failures before Bondi attack",
-          "link": "https://www.rte.ie/news/world/2026/1218/1603319-bondi-beach-shooting-inquiry/",
-          "summary": "An Australian inquiry into last year's Bondi shootings said there was \"no reasonable basis\" to say intelligence failures had led to the nation's worst-ever antisemitic attack, but found a flawed process had led to one of…",
-          "image": "https://www.rte.ie/images/00258a17-800.jpg",
-          "publishedAt": "2026-12-18T01:18:35.000Z"
-        },
-        {
-          "title": "Father died from crossbow injuries after son's death",
-          "link": "https://www.rte.ie/news/ireland/2026/1218/1603365-gardai-sligo-deaths/",
-          "summary": "Gardaí investigating the deaths of a father and son found in a house in south Sligo eight days ago believe the son died first, after which the father died from injuries sustained from a crossbow.",
-          "image": "https://www.rte.ie/images/00257fc0-800.jpg",
-          "publishedAt": "2026-12-18T11:05:41.000Z"
-        },
-        {
-          "title": "Council of State on standby over Triple Lock bill",
-          "link": "https://www.rte.ie/news/ireland/2026/1218/1603360-triple-lock/",
-          "summary": "Members of the Council of State are understood to have been told they may be asked to attend a meeting next week over the constitutionality of the Bill to abolish the Triple Lock.",
-          "image": "https://www.rte.ie/images/00256521-800.jpg",
-          "publishedAt": "2026-12-18T10:38:14.000Z"
-        },
-        {
-          "title": "Ronan and Scott up for London Film Critics' Awards",
-          "link": "https://www.rte.ie/entertainment/2026/1218/1603330-ronan-and-scott-up-for-london-film-critics-awards/",
-          "summary": "Andrew Scott, Saoirse Ronan and Martin McDonagh are among the nominees for the 2027 London Critics' Circle Film Awards.",
-          "image": "https://www.rte.ie/images/00258a2b-800.jpg",
-          "publishedAt": "2026-12-18T07:38:45.000Z"
+          "title": "CMAT scores her first UK No. 1 single",
+          "link": "https://www.rte.ie/entertainment/2026/1218/1603423-cmat-scores-her-first-uk-no-1-single/",
+          "summary": "Irish singer CMAT has scored her first ever No 1 song in the UK with her duet with Elton John on Step Into Christmas.",
+          "image": "https://www.rte.ie/images/002549db-800.jpg",
+          "publishedAt": "2026-12-18T18:00:00.000Z"
         }
       ]
     },
@@ -89,77 +89,77 @@
         "homepage": "https://www.irishtimes.com",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-18T11:46:07.014Z",
+      "fetchedAt": "2026-12-18T21:32:20.659Z",
       "items": [
         {
-          "title": "‘It’s very difficult to live today’: People queue from 3am for food parcels in Dublin",
-          "link": "https://www.irishtimes.com/ireland/social-affairs/2026/12/18/its-very-difficult-to-live-today-people-queue-from-3am-for-food-parcels-in-dublin/",
-          "summary": "For its annual distribution of pre-Christmas help packs, the Capuchin Day Centre distributed 4,000 tickets – 500 more than last year",
-          "image": "https://www.irishtimes.com/resizer/v2/K75WQWDALNGSJKZ43GMCH5DE4I.JPG?auth=317bfb70b5969d8b5c93d430ea6e4e2237d8d826aa2c8a34ea14c022ebc4eca1&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-18T10:42:31.000Z"
+          "title": "Perception that migrant workers are exploitable must be challenged, says President",
+          "link": "https://www.irishtimes.com/ireland/2026/12/18/perception-that-migrant-workers-are-exploitable-must-be-challenged-says-president/",
+          "summary": "Ireland seeks out migrants to fill vital labour shortages while making life difficult on so many levels, Connolly says",
+          "image": "https://www.irishtimes.com/resizer/v2/IPN2WVSZJHRMK24K7FYVISSG4A.jpg?auth=55a592497d0032609b50d50c0394008f832afb51338e4a29ae20366608c8da18&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-18T21:24:14.000Z"
         },
         {
-          "title": "Weekend rain to clear before mild weather for Christmas week",
+          "title": "Christmas weather forecast: Weekend rain to clear before mild weather next week",
           "link": "https://www.irishtimes.com/environment/2026/12/18/weekend-rain-to-clear-before-mild-weather-for-christmas-week/",
-          "summary": "Showers and sunny spells are expected over the weekend, before a relatively mild Christmas week, according to Met Éireann",
-          "image": "https://www.irishtimes.com/resizer/v2/FSBAQBRMNVC27A3K36P3OYMSNI.JPG?auth=0068a324b1465afc37bad927aa30c4d15ca2416f367dbdd9f76e90ea14a90aac&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-18T10:38:33.000Z"
+          "summary": "Met Éireann says showers and sunny spells are expected over the weekend, before a relatively mild Christmas week",
+          "image": "https://www.irishtimes.com/resizer/v2/DJNFPTJK3ZGIFBQK7YSAVDIS7Q.jpg?auth=550a7c68bfffea9c8840efcf439d75b4bbe316162d55f20bf0a9bcad0e77a1eb&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-18T21:20:10.000Z"
         },
         {
-          "title": "Inquest into death of woman assaulted outside Cork soup kitchen adjourned",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/18/inquest-into-death-of-woman-assaulted-outside-cork-soup-kitchen-adjourned/",
-          "summary": "Vanessa O’Callaghan was attacked on Patrick Street in December 2024",
-          "image": "https://www.irishtimes.com/resizer/v2/VJX6R7DNF5HNNOTUJDU2SW6WG4.jpeg?auth=158b78057dff0a8bd15dffcc54aa43f50c1ccbbc16fda0499d8d935574022331&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-18T08:15:26.000Z"
+          "title": "Galway firefighter forced to retire wins age discrimination case",
+          "link": "https://www.irishtimes.com/ireland/2026/12/18/galway-firefighter-forced-to-retire-wins-age-discrimination-case/",
+          "summary": "Complaint well-founded but discrimination was unintentional, WRC rules",
+          "image": "https://www.irishtimes.com/resizer/v2/GOH3VS67URDRLCZY3SHTVXNFFA.jpg?auth=4ed02aa4fbce371dc7a38c02f2d18eadd6c1ba6b31c13ebe532445590f721e94&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-18T21:19:28.000Z"
         },
         {
-          "title": "Man (35) jailed for subjecting former partner to campaign of violence and coercive control",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/18/man-35-jailed-for-subjecting-former-partner-to-campaign-of-violence-and-coercive-control/",
-          "summary": "Conor Clarke, from Strabane, threatened to throw acid on woman’s face and publish intimate images online",
-          "image": "https://www.irishtimes.com/resizer/v2/N3UXA2RFYVDNXJDT6ZEWC3YFGM.jpg?auth=20a489abb70584f53920ba5a7f7d9c2a955faea22e4045c7ce3a6e8527d43cf1&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-18T08:00:00.000Z"
+          "title": "Woman (80s) suffers life-threatening injuries having been struck by car in south Dublin",
+          "link": "https://www.irishtimes.com/ireland/2026/12/18/woman-80s-suffers-life-threatening-injuries-having-been-struck-by-car-in-south-dublin/",
+          "summary": "Gardaí issue appeal for witnesses in Church View and Wyattville Road areas of Ballybrack",
+          "image": "https://www.irishtimes.com/resizer/v2/ZIXUVNEZRRBDLH7S5ZUKFRNH5I.JPG?auth=48ab9e9f5f3b8010117b901daf714af8d28875b2732d3bba5bf0c1389cc5c1a5&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-18T21:19:20.000Z"
         },
         {
-          "title": "Vulnerable man who held cocaine for friend in bedroom jailed for three years",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/18/vulnerable-man-who-held-cocaine-for-friend-in-bedroom-jailed-for-three-years/",
-          "summary": "Defendant was not on ‘Garda radar’ and did not make money from holding the drugs, court told",
-          "image": "https://www.irishtimes.com/resizer/v2/XNA3E44VW5HHLLXUO7LB4T7BT4.jpg?auth=151943cf75d0f3b8bd110b463704fa6597abed1ea0297f0e46f2edf33cb15be7&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-18T07:00:00.000Z"
+          "title": "Grafton Street’s Christmas Eve busk will be livestreamed",
+          "link": "https://www.irishtimes.com/ireland/2026/12/18/grafton-streets-christmas-eve-busk-will-be-livestreamed/",
+          "summary": "The Simon Community said the event will be particularly meaningful this year as they will be gathering to remember Glen Hansard",
+          "image": "https://www.irishtimes.com/resizer/v2/SMWLMH27GJGRPGHRKBR3KRY3TQ.jpg?auth=972ecee81a90f216c3ec8d40db7e8546047931c6f5d7d3f103f74277251530dc&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-18T21:01:42.000Z"
         },
         {
-          "title": "Lifetime of coercive control suspected in father-son crossbow deaths in Co Sligo",
-          "link": "https://www.irishtimes.com/crime-law/2026/12/18/lifetime-of-coercive-control-suspected-in-father-son-crossbow-deaths-in-co-sligo/",
-          "summary": "Paul Dower snr believed to have shot son and waited several days before turning weapon on himself",
-          "image": "https://www.irishtimes.com/resizer/v2/ES3ZRUX6OBCM7JQPWBG2QS5EQM.jpg?auth=367b781fae5e6b61e9c3e13657b4292a4929d2f87a158d0069d4c70e24167d01&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-18T06:00:01.000Z"
+          "title": "‘He told me he knew how to get rid of her’: the trial of Chloe Mitchell’s killer",
+          "link": "https://www.irishtimes.com/crime-law/2026/12/18/he-told-me-he-knew-how-to-get-rid-of-her-the-trial-of-chloe-mitchells-killer/",
+          "summary": "As family and friends searched frantically for the missing 21-year-old, Brandon John Rainey told lie after lie",
+          "image": "https://www.irishtimes.com/resizer/v2/EIWMM6VJH2UHU37QHYAKTNLJWM.jpg?auth=6dc185787869fa5a30ccbda4da79b0d15da8ca7aa3729fcfc6bbd59fc70509fe&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-18T20:22:34.000Z"
         },
         {
-          "title": "Church services",
-          "link": "https://www.irishtimes.com/ireland/social-affairs/2026/12/18/church-services/",
-          "summary": "Week beginning Saturday, December 19th, 2026",
-          "image": "https://www.irishtimes.com/resizer/v2/IN7OZZ6E2NGO5KX2KLF2SIQGJU.png?auth=d4b9e121d137a9aeef92fc18438df403b5c177f6a3855de62a93ccfae6ccb05d&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-18T06:00:01.000Z"
+          "title": "35 tonnes of oyster shells submerged in Tolka Estuary conservation project",
+          "link": "https://www.irishtimes.com/environment/2026/12/18/35-tonnes-of-oyster-shells-submerged-in-tolka-estuary-conservation-project/",
+          "summary": "Irish population of native oysters has declined over centuries due to overharvesting, pollution and disease",
+          "image": "https://www.irishtimes.com/resizer/v2/BMXJTJ37LFDKPOI7POXVXSITCQ.jpg?auth=b12774e8165225ec0dbc91386c7960d96ab20671401c30bc98a300f9664ae7c4&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-18T20:10:36.000Z"
         },
         {
-          "title": "‘There’s been hard days’: Natalie McNally’s family speak four years after her murder",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/18/theres-been-hard-days-natalie-mcnallys-family-speak-out-four-years-after-her-murder/",
-          "summary": "The 32-year-old from Armagh was killed by her partner Stephen McCullagh, who the family describe as a ‘monster’ and ‘sadistic’",
-          "image": "https://www.irishtimes.com/resizer/v2/GEA2C5ZP5BGXHPCGXYG2UORV7I.JPG?auth=5af0605a174e8a5ecee7024c5ad5f53d98c7254584de0fc5386b297b3856444c&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-18T06:00:00.000Z"
+          "title": "Doctor, convicted of exposure to girl (16) at McDonald’s, guilty of professional misconduct",
+          "link": "https://www.irishtimes.com/ireland/2026/12/18/doctor-convicted-of-exposure-to-girl-16-at-mcdonalds-guilty-of-professional-misconduct/",
+          "summary": "Dr Emmanuel Hafiz Ramsis Hakem, with an address in Dublin, was convicted on September 2nd, 2024",
+          "image": "https://www.irishtimes.com/resizer/v2/HGDXO7TQDRBTRAG4BQCI57MGEY.jpg?auth=1bbafff8ac1782d1ba3eb12500952ad2a3e5c2cd341fe74298db7d50037225c0&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-18T19:43:08.000Z"
         },
         {
-          "title": "Ballymun sustainability hub promotes value of repaired and upcycled gifts for Christmas",
-          "link": "https://www.irishtimes.com/ireland/2026/12/18/ballymun-sustainability-hub-promotes-value-of-repaired-and-upcycled-gifts-for-christmas/",
-          "summary": "Workshops originally set up to teach locals how to restore discarded furniture from the Ballymun flats",
-          "image": "https://www.irishtimes.com/resizer/v2/GBASHWNYOZD37IF2YKHEAGZS5M.JPG?auth=e4f944345ac974b2944577b693aeb56220fd2219193edef0f1962fa3b91dde71&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-18T06:00:00.000Z"
+          "title": "Dublin auctioneer jailed for stealing thousands of euro in home deposits",
+          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/18/auctioneer-jailed-for-stealing-thousands-of-euro-in-home-deposits/",
+          "summary": "Graham Farrington Christie (49) of Bushes Lane, Rathgar, Dublin told one client he had been a ‘bold boy’",
+          "image": "https://www.irishtimes.com/resizer/v2/XNPMLDLP35BBHNIILP26OMUV5Y.jpg?auth=c59c24c737112cf116398e907326c094f71980684b2fa13dcd4a2b4c67418fd1&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-18T19:13:28.000Z"
         },
         {
-          "title": "‘It felt like a betrayal’: The story behind the conviction of paedophile priest Edward Gallagher",
-          "link": "https://www.irishtimes.com/crime-law/2026/12/18/it-felt-like-a-betrayal-the-story-behind-the-conviction-of-paedophile-priest-edward-gallagher/",
-          "summary": "60-year-old was first cornered in Derry by a so-called paedophile hunter group hours after renewing his vows",
-          "image": "https://www.irishtimes.com/resizer/v2/NCV3OLFEDVGBRLSUSILQZ23ZS4.jpg?auth=fd7f4779d159b8da1dd5568c405e29bc64613f7859ebdac8b83b5258a6eb65d6&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-18T06:00:00.000Z"
+          "title": "Former top-ranking US tennis executive sues over allegedly defamatory X posts",
+          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/18/former-top-ranking-us-tennis-executive-sues-over-allegedly-defamatory-x-posts/",
+          "summary": "Social media platform provides IP and email addresses linked to anonymous account under new provisions of Defamation Act",
+          "image": "https://www.irishtimes.com/resizer/v2/RMPUAABB3VFOXJRZRF3GC6PWNY.jpg?auth=3d605bcbe3dec1a38ea061e270ae18039d0b1536d116493d54d8c28b9d08ffdf&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-18T19:03:16.000Z"
         }
       ]
     },
@@ -170,71 +170,71 @@
         "homepage": "https://www.independent.ie",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-18T11:46:06.977Z",
+      "fetchedAt": "2026-12-18T21:32:20.930Z",
       "items": [
         {
-          "title": "Vogue Ireland set to launch next year by Irish woman Ashley McDonnell",
-          "link": "https://www.independent.ie/irish-news/vogue-ireland-set-to-launch-next-year-by-irish-woman-ashley-mcdonnell/a/166356744.html",
-          "image": "https://prod-img.independent.ie/public/incoming/avogam-gettyimages-459392445.jpg/alternates/BASE_SIXTEEN_NINE/GettyImages-459392445.jpg",
-          "publishedAt": "2026-12-18T11:41:00.000Z"
+          "title": "Woman (80s) hospitalised following serious road traffic incident in Dublin",
+          "link": "https://www.independent.ie/irish-news/woman-80s-hospitalised-following-serious-road-traffic-incident-in-dublin/a/166503625.html",
+          "image": "https://prod-img.independent.ie/public/irish-news/4yqxqk-garda/alternates/BASE_SIXTEEN_NINE/Garda",
+          "publishedAt": "2026-12-18T21:11:21.000Z"
         },
         {
-          "title": "Niall O’Carroll resigns as Rowing Ireland high performance director",
-          "link": "https://www.independent.ie/sport/niall-ocarroll-resigns-as-rowing-ireland-high-performance-director/a/166460754.html",
-          "image": "https://prod-img.independent.ie/public/incoming/jnlxep-3105886.jpg/alternates/BASE_SIXTEEN_NINE/3105886.jpg",
-          "publishedAt": "2026-12-18T11:40:00.000Z"
+          "title": "Revolut to refund customers after overcharging on transfer fees",
+          "link": "https://www.independent.ie/irish-news/revolut-to-refund-customers-after-overcharging-on-transfer-fees/a/166502508.html",
+          "summary": "It involves the Jordanian dinar, Japanese yen, Malawian kwacha, Mexican peso and the Malaysian ringgit",
+          "image": "https://prod-img.independent.ie/public/incoming/ttlndf-photo-getty.jfif/alternates/BASE_SIXTEEN_NINE/Photo%20Getty.jfif",
+          "publishedAt": "2026-12-18T21:09:44.000Z"
         },
         {
-          "title": "Driver on drugs arrested in Kildare had a baseball bat and flick knife",
-          "link": "https://www.independent.ie/county/kildare/driver-on-drugs-arrested-in-kildare-had-a-baseball-bat-and-flick-knife/a/166448348.html",
-          "summary": "The driver tested positive for cocaine after they were caught speeding",
-          "image": "https://prod-img.independent.ie/public/incoming/99ejco-garda-stock-image/alternates/BASE_SIXTEEN_NINE/Garda%20stock%20image",
-          "publishedAt": "2026-12-18T11:40:00.000Z"
+          "title": "World Darts Championship: Meath’s Keane Barry beats Fallon Sherrock to make second round",
+          "link": "https://www.independent.ie/sport/other-sports/darts/world-darts-championship-meaths-keane-barry-beats-fallon-sherrock-to-make-second-round/a/166483788.html",
+          "summary": "Agony for Brendan Dolan as he exits at first round following marathon battle as Peter Wright also bows out",
+          "image": "https://prod-img.independent.ie/public/incoming/z8hkuv-britain-420.jpg/alternates/BASE_SIXTEEN_NINE/-BRITAIN%20420.jpg",
+          "publishedAt": "2026-12-18T21:06:00.000Z"
         },
         {
-          "title": "New agreement signed to deliver upgraded public car park in Clare’s capital town",
-          "link": "https://www.independent.ie/county/clare/new-agreement-signed-to-deliver-upgraded-public-car-park-in-clares-capital-town/a/166447158.html",
-          "image": "https://prod-img.independent.ie/public/incoming/si1uhs-clare-county-council-and-clare-gaa-have-signed-a-lease-that-will-enable-the-council-to-upgrade-and-operate-the-cloister-carpark-ennis-as-a-public-carpark/alternates/BASE_SIXTEEN_NINE/Clare%20County%20Council%20and%20Clare%20GAA%20have%20signed%20a%20lease%20that%20will%20enable%20the%20council%20to%20upgrade%20and%20operate%20the%20Cloister%20Carpark%20Ennis%20as%20a%20public%20carpark",
-          "publishedAt": "2026-12-18T11:40:00.000Z"
+          "title": "Met Éireann issues multiple Status Yellow warnings for eight counties this weekend",
+          "link": "https://www.independent.ie/weather/met-eireann-issues-multiple-status-yellow-warnings-for-eight-counties-this-weekend/a/166444973.html",
+          "image": "https://prod-img.independent.ie/public/incoming/d8tm7e-rain.jpg/alternates/BASE_SIXTEEN_NINE/rain.jpg",
+          "publishedAt": "2026-12-18T20:10:00.000Z"
         },
         {
-          "title": "Plans for Galway’s first pet crematorium refused",
-          "link": "https://www.independent.ie/county/galway/plans-for-galways-first-pet-crematorium-refused/a/166387695.html",
-          "image": "https://prod-img.independent.ie/public/incoming/xm0lnx-file881k9510ha9ikb2m131a/alternates/BASE_SIXTEEN_NINE/file881k9510ha9ikb2m131a",
-          "publishedAt": "2026-12-18T11:40:00.000Z"
+          "title": "Leinster v Glasgow Warriors preview: TV details and team news as Leo Cullen’s men look to bounce back against URC leaders",
+          "link": "https://www.independent.ie/sport/rugby/leinster-v-glasgow-warriors-preview-tv-details-and-team-news-as-leo-cullens-men-look-to-bounce-back-against-urc-leaders/a/166484850.html",
+          "image": "https://prod-img.independent.ie/public/incoming/nh5uj2-leinster-v-sale-sharks-investec-champions-cup-round-2/alternates/BASE_SIXTEEN_NINE/Leinster%20v%20Sale%20Sharks%20-%20Investec%20Champions%20Cup%20Round%202",
+          "publishedAt": "2026-12-18T19:00:00.000Z"
         },
         {
-          "title": "Wexford sporting community comes together to honour members with awards ceremony",
-          "link": "https://www.independent.ie/county/wexford/wexford-sporting-community-comes-together-to-honour-members-with-awards-ceremony/a/166195495.html",
-          "image": "https://prod-img.independent.ie/public/incoming/je2ydz-ge-oulart-the-ballagh-gaa-and-camogie-club-sean-gaeil-awards-13.jpg/alternates/BASE_SIXTEEN_NINE/GE%20Oulart%20the%20Ballagh%20GAA%20and%20Camogie%20Club%20Sean%20Gaeil%20Awards%2013.jpg",
-          "publishedAt": "2026-12-18T11:40:00.000Z"
+          "title": "The sports quiz of the week — do you know your Jack Moylans from your Fred Vasseurs?",
+          "link": "https://www.independent.ie/sport/the-sports-quiz-of-the-week-do-you-know-your-jack-moylans-from-your-fred-vasseurs/a/166351514.html",
+          "summary": "Have you been paying attention? Test your knowledge of the Irish Independent’s recent sports coverage",
+          "image": "https://prod-img.independent.ie/public/incoming/rycagc-euro-cross/alternates/BASE_SIXTEEN_NINE/Euro%20cross",
+          "publishedAt": "2026-12-18T19:00:00.000Z"
         },
         {
-          "title": "Calls for new public school transport scheme in New Ross",
-          "link": "https://www.independent.ie/county/wexford/calls-for-new-public-school-transport-scheme-in-new-ross/a/166006493.html",
-          "image": "https://prod-img.independent.ie/public/incoming/5do206-file87m2vif7ulu1ldvt6onj/alternates/BASE_SIXTEEN_NINE/file87m2vif7ulu1ldvt6onj",
-          "publishedAt": "2026-12-18T11:40:00.000Z"
+          "title": "Michael Flatley’s Lord of the Dance US tour faces ‘catastrophic situation’ without company switch, High Court hears",
+          "link": "https://www.independent.ie/irish-news/courts/michael-flatleys-lord-of-the-dance-us-tour-faces-catastrophic-situation-without-company-switch-high-court-hears/a/166499714.html",
+          "image": "https://prod-img.belfasttelegraph.co.uk/public/incoming/zebox7-michael-flatley-outside-belfast-high-court-liam-mcburneypa/alternates/BASE_SIXTEEN_NINE/Michael%20Flatley%20outside%20Belfast%20High%20Court%20%20Liam%20McBurneyPA",
+          "publishedAt": "2026-12-18T18:48:44.000Z"
         },
         {
-          "title": "Christmas craft fair celebrates Adamstown ICA with commemorative book launch",
-          "link": "https://www.independent.ie/county/wexford/christmas-craft-fair-celebrates-adamstown-ica-with-commemorative-book-launch/a/165804290.html",
-          "summary": "Michael Galway officially launched a commemorative book recalling how the organisation was re-established in 2001, attracting around 30 women to its first public meeting",
-          "image": "https://prod-img.independent.ie/public/incoming/8m7zfe-nr-dsc-7360.jpg/alternates/BASE_SIXTEEN_NINE/NR%20-%20DSC_7360.jpg",
-          "publishedAt": "2026-12-18T11:40:00.000Z"
+          "title": "CMAT secures first UK number one single with Elton John duet",
+          "link": "https://www.independent.ie/entertainment/cmat-secures-first-uk-number-one-single-with-elton-john-duet/a/166499829.html",
+          "image": "https://prod-img.independent.ie/public/incoming/5bruq8-a6c02439-5609-.jpg/alternates/BASE_SIXTEEN_NINE/a6c02439-5609-.jpg",
+          "publishedAt": "2026-12-18T18:48:00.000Z"
         },
         {
-          "title": "‘Monday was a day off’ - Mauricio Pochettino reacts to Marcus Rashford being seen at London nightclub after Man United loss",
-          "link": "https://www.independent.ie/sport/soccer/premier-league/monday-was-a-day-off-mauricio-pochettino-reacts-to-marcus-rashford-being-seen-at-london-nightclub-after-man-united-loss/a/166459852.html",
-          "summary": "After the loss to Crystal Palace, the England forward was spotted at a night spot, with Pochettino underlining the need to maintain standards and discipline",
-          "image": "https://prod-img.independent.ie/public/incoming/ctre7c-b6946903-cf01-.jpg/alternates/BASE_SIXTEEN_NINE/b6946903-cf01-.jpg",
-          "publishedAt": "2026-12-18T11:30:00.000Z"
+          "title": "Áine Donegan makes third-round move in card bid at LET Q-School in Morocco",
+          "link": "https://www.independent.ie/sport/golf/aine-donegan-makes-third-round-move-in-card-bid-at-let-q-school-in-morocco/a/166483569.html",
+          "summary": "Ennis native tied for 10th with 36 holes to play in the battle to make the top 20 and ties",
+          "image": "https://prod-img.independent.ie/public/incoming/rknufx-aine-donegan-in-action-at-the-final-stage-of-the-lalla-aicha-q-school-in-marrakech-morocco-letmaria-beautell/alternates/BASE_SIXTEEN_NINE/Aine%20Donegan%20in%20action%20at%20the%20Final%20Stage%20of%20the%20Lalla%20Aicha%20Q-School%20in%20Marrakech%20Morocco%20LETMaria%20Beautell",
+          "publishedAt": "2026-12-18T18:45:00.000Z"
         },
         {
-          "title": "Disgraced US fraudster Elizabeth Holmes launches bid to get out of prison",
-          "link": "https://www.independent.ie/world-news/disgraced-us-fraudster-elizabeth-holmes-launches-bid-to-get-out-of-prison/a/166458608.html",
-          "summary": "Holmes claims ‘hidden evidence’ will prove her innocence",
-          "image": "https://prod-img.independent.ie/public/incoming/3r2xjt-elizabeth-holmes-in-you-can-see-everything/alternates/BASE_SIXTEEN_NINE/Elizabeth%20Holmes%20in%20You%20Can%20See%20Everything",
-          "publishedAt": "2026-12-18T11:20:00.000Z"
+          "title": "Teen who kicked defenceless man to death involved in ‘violence’ and ‘incitement’ whilst in custody, court hears",
+          "link": "https://www.independent.ie/irish-news/courts/teen-who-kicked-defenceless-man-to-death-involved-in-violence-and-incitement-whilst-in-custody-court-hears/a/166498855.html",
+          "image": "https://prod-img.independent.ie/public/incoming/4wwqoc-stock-image/alternates/BASE_SIXTEEN_NINE/Stock%20image",
+          "publishedAt": "2026-12-18T18:25:00.000Z"
         }
       ]
     }

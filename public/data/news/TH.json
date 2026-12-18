@@ -3,102 +3,163 @@
   "outlets": [
     {
       "outlet": {
+        "id": "thairath",
+        "name": "Thairath (ไทยรัฐ)",
+        "homepage": "https://www.thairath.co.th",
+        "lang": "th"
+      },
+      "fetchedAt": "2026-12-18T21:32:58.176Z",
+      "items": [
+        {
+          "title": "แผ่นดินไหว 7.2 นอกชายฝั่งฮอกไกโด ญี่ปุ่น สั่นสะเทือนทั่วภาคเหนือ ยังไม่พบความเสียหาย",
+          "link": "https://www.thairath.co.th/news/foreign/2979114",
+          "summary": "ญี่ปุ่นเผชิญแผ่นดินไหวขนาด 7.2 นอกชายฝั่งทางตะวันออกของเกาะฮอกไกโด เจ้าหน้าที่ระบุยังไม่พบความเสียหายหรือความผิดปกติที่โรงไฟฟ้านิวเคลียร์โทมาริ",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS1gwZurS9NheyZ.jpg",
+          "publishedAt": "2026-12-18T17:36:25.000Z"
+        },
+        {
+          "title": "เรือผู้อพยพชนโขดหินนอกเกาะอิตาลี ดับอย่างน้อย 14 ศพ เด็ก 6 คน",
+          "link": "https://www.thairath.co.th/news/foreign/2979113",
+          "summary": "เรือยางบรรทุกผู้อพยพชนแนวชายฝั่งเกาะลัมเปดูซาของอิตาลี เสียชีวิตอย่างน้อย 14 ศพ ในจำนวนนี้เป็นผู้หญิง 8 คนและเด็ก 6 คน ช่วยผู้รอดชีวิตได้ 32 คน ยังสูญหายอีกหลายราย",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS1gweuRW2ABoJ4.jpg",
+          "publishedAt": "2026-12-18T16:57:11.000Z"
+        },
+        {
+          "title": "รัฐบาลนอร์เวย์เสนอร่างกม.ห้ามเด็กต่ำกว่า 16 ปีใช้โซเชียลมีเดีย เริ่มกรกฎาคม 2570",
+          "link": "https://www.thairath.co.th/news/foreign/2979111",
+          "summary": "รัฐบาลนอร์เวย์เสนอร่างกฎหมายจำกัดเด็กอายุต่ำกว่า 16 ปีเข้าถึงโซเชียลมีเดีย รวมถึงแพลตฟอร์มเกมและบริการส่งข้อความบางประเภทที่เป็นอันตราย ตั้งเป้าเริ่มบังคับใช้วันที่ 1 กรกฎาคม 2570",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS1gwp5ExhJCHcg.jpg",
+          "publishedAt": "2026-12-18T16:32:22.000Z"
+        },
+        {
+          "title": "ไวรัล \"คาปิบารา\" หลุด ล่าสุดพบเบาะแสรอยเท้าริมแม่น้ำปาย คาดเป็นอีกตัวที่ยังตามหา",
+          "link": "https://www.thairath.co.th/news/society/2979109",
+          "summary": "ไวรัล \"คาปิบารา\" หลุด ที่หย่อมบ้านกุงหมอกคราม จ.แม่ฮ่องสอน ล่าสุดพบเบาะแสรอยเท้าริมแม่น้ำปาย หลังโรงเรียนเวียงใต้ คาดเป็นอีกตัวที่ยังสูญหาย เจ้าหน้าที่อยู่ระหว่างติดตามตัว",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS1gPjVivI3j7QF.jpg",
+          "publishedAt": "2026-12-18T15:46:18.000Z"
+        },
+        {
+          "title": "สลด 2 ศพ รถยนต์กลับจากเที่ยวเขาค้อ ชนหกล้อจอดข้างทาง พ่อแม่ดับ ลูกชาย 1 ขวบสาหัส",
+          "link": "https://www.thairath.co.th/news/local/northeast/2979108",
+          "summary": "สลด 2 ศพที่ จ.นครราชสีมา รถยนต์กลับจากเที่ยวเขาค้อ เกิดอุบัติเหตุพุ่งชนท้ายรถหกล้อจอดข้างทาง พ่อแม่เสียชีวิตติดในรถ ลูกชายวัย 1 ขวบ เจ็บสาหัส",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS1gPoS3SdQrL7D.jpg",
+          "publishedAt": "2026-12-18T15:17:38.000Z"
+        },
+        {
+          "title": "ราชกิจจาฯ ประกาศขึ้นทางด่วนฟรี 2 เส้นทางช่วงเทศกาลปีใหม่ 2570 รวม 6 วัน",
+          "link": "https://www.thairath.co.th/news/politic/2979107",
+          "summary": "ราชกิจจานุเบกษา เผยแพร่ประกาศกระทรวงคมนาคม ยกเว้นค่าทางด่วน เส้นบางพลี-สุขสวัสดิ์ และสายบางนา-ชลบุรี ช่วงเทศกาลปีใหม่ 2570 ตั้งแต่ 30 ธ.ค. 69 เวลา 00.01 น. ถึงวันที่ 4 ม.ค. 70 เวลา 24.00 น.",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS1gQEoZYgdSRYh.jpg",
+          "publishedAt": "2026-12-18T14:55:22.000Z"
+        },
+        {
+          "title": "\"ดีเอสไอ\" เร่งสอบปมเจ้าหน้าที่เรียกรับเงิน แลกไม่ดำเนินคดีมูลนิธิ \"กัน จอมพลัง\"",
+          "link": "https://www.thairath.co.th/news/crime/2979106",
+          "summary": "\"อธิบดีดีเอสไอ\" สั่งตั้งกรรมการเร่งตรวจสอบข้อเท็จจริง ปมกล่าวอ้างเจ้าหน้าที่เรียกรับผลประโยชน์แลกกับการไม่ดำเนินคดีมูลนิธิ \"กัน จอมพลัง ช่วยสู้\" ยันหากพบกระทำผิด จะดำเนินการตามกฎหมายเด็ดขาด",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS1gQKGeWRc6e7b.jpg",
+          "publishedAt": "2026-12-18T14:42:11.000Z"
+        },
+        {
+          "title": "“ยศชนัน” ถกเกษตรกรแม่สาย คุมนาปรังเขตสีแดง 100 ไร่ เดินหน้ากดดันเหมืองเมียนมา",
+          "link": "https://www.thairath.co.th/news/politic/2979105",
+          "summary": "“ยศชนัน” ลุยแม่สาย คุยเกษตรกรกว่า 500 คน วางแผนรับมือนาปรังเขตสีแดง 100 ไร่ พร้อมรับซื้อข้าวปนเปื้อนไปทำลาย เดินหน้าการทูต-ทหาร กดดันต้นทางเมียนมา",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS1gP6JJE7SoscI.jpg",
+          "publishedAt": "2026-12-18T14:18:28.000Z"
+        },
+        {
+          "title": "TOA เปิดตัวเทรนด์สีปี 2027 จับมือ Antidotes พลิกมิติแห่งสีสัน ถ่ายทอดผ่านกลิ่นน้ำหอม",
+          "link": "https://www.thairath.co.th/news/local/bangkok/2979101",
+          "summary": "TOA เปิดตัวเทรนด์สีปี 2027 \"THE CHRONOSENSE\" ชูแนวคิด \"ทุกช่วงเวลามีสีสัน ทุกสีสันมีความรู้สึก\" พร้อมจับมือ \"Antidotes\" พลิกมิติใหม่แห่งสีสัน ต่อยอดสู่น้ำหอมคอลเลกชันสุดเอ็กซ์คลูซีฟ",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS1gQPsFSBN9jlA.jpg",
+          "publishedAt": "2026-12-18T13:45:45.000Z"
+        },
+        {
+          "title": "ปชป. จี้ตั้ง “บอร์ดสารพิษแห่งชาติ” หลังพบข้าวปราจีนฯ ปนเปื้อนแคดเมียมพุ่งเกินเกณฑ์",
+          "link": "https://www.thairath.co.th/news/politic/2979103",
+          "summary": "ปชป. จี้รัฐบาลตั้ง “บอร์ดสารพิษแห่งชาติ” นายกฯ นั่งหัวโต๊ะ – งัด ม.59 ประกาศเขตควบคุมมลพิษ หลังพบข้าวปราจีนฯ ปนเปื้อนแคดเมียม-สารพิษพุ่ง",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS1gQY2l5Eg8Cnu.jpg",
+          "publishedAt": "2026-12-18T13:38:44.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "matichon",
         "name": "Matichon (มติชน)",
         "homepage": "https://www.matichon.co.th",
         "lang": "th"
       },
-      "fetchedAt": "2026-12-18T11:46:47.455Z",
+      "fetchedAt": "2026-12-18T21:32:58.263Z",
       "items": [
         {
-          "title": "สรรเพชญ ลุยหาดใหญ่ตามโครงข่ายรถไฟ เดินหน้าพัฒนาทางคู่สายใต้ ย้ำปีใหม่ถึงที่หมายปลอดภัย",
-          "link": "https://www.matichon.co.th/economy/news_6018845",
-          "summary": "“สรรเพชญ” ลงพื้นที่หาดใหญ่ติดตามการพัฒนาโครงข่ายรถไฟ ย้ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/S__541950044-1.jpg",
-          "publishedAt": "2026-12-18T11:39:07.000Z",
-          "titleEn": "The Great Lakes along the railroad tracks, moving forward with the development of the southern double track, returning the New Year to a safe destination.",
-          "summaryEn": "The beaches are being drilled following the development of the railway system."
+          "title": "ศึกเดือดส่งท้ายปี 16 นักกีฬาพร้อมลุยล่าชัยในศึก ONE Fight Night 50",
+          "link": "https://www.matichon.co.th/sport/boxing/news_6017895",
+          "summary": "ศึกเดือดส่งท้ายปี 16 นักกีฬาพร้อมลุยล่าชัยในศึก ONE Fig […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/546564654.jpg",
+          "publishedAt": "2026-12-18T21:01:46.000Z"
         },
         {
-          "title": "เปิดสาระ หนังสือขอชี้แจง ทักษิณ ยื่นต่อ คกก.สันติสุข ยกคดีหุ้นชินคอร์ป ขอแยกช่วงเวลา",
-          "link": "https://www.matichon.co.th/politics/news_6018820",
-          "summary": "เปิดสาระ หนังสือขอชี้แจง ทักษิณ ยื่นต่อ คกก.สันติสุข ยก […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/798989886.jpg",
-          "publishedAt": "2026-12-18T11:37:50.000Z",
-          "titleEn": "Open the manual, file a petition with the Peace Corps, file a motion for summary judgment.",
-          "summaryEn": "Opening the Guide to the Practice of Peace and [...]"
+          "title": "ส.บอลประกาศรายชื่อ 30 ผู้ผ่านการคัดเลือกเข้าอบรมโค้ช FA Thailand G Diploma ร่วมกับ PTT Group ที่กระบี่",
+          "link": "https://www.matichon.co.th/sport/footballlocal/news_6018596",
+          "summary": "ส.บอลประกาศรายชื่อ 30 ผู้ผ่านการคัดเลือกเข้าอบรมโค้ช FA […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/54446565.jpg",
+          "publishedAt": "2026-12-18T19:00:50.000Z"
         },
         {
-          "title": "ยศชนัน ลงแม่สายถกเกษตรกรกว่า 500 คน วางแผนรับมือนาปรังเขตสีแดง 100 ไร่ พร้อมรับซื้อข้าวปนเปื้อนไปทำลาย",
-          "link": "https://www.matichon.co.th/politics/news_6018819",
-          "summary": "ยศชนัน ลงแม่สายถกเกษตรกรกว่า 500 คน วางแผนรับมือนาปรังเ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1-232.jpg",
-          "publishedAt": "2026-12-18T11:37:17.000Z",
-          "titleEn": "Yes, over 500 farmers are planning to take over 100 acres of Red Zone to buy contaminated grain.",
-          "summaryEn": "More than 500 farmers are planning to take the plunge."
+          "title": "หยู เหยา ปุย รีแมตช์ คานะ กติกามวยไทย ศึก ONE Fight Night 50",
+          "link": "https://www.matichon.co.th/sport/boxing/news_6018558",
+          "summary": "หยู เหยา ปุย รีแมตช์ คานะ กติกามวยไทย ศึก ONE Fight Nig […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1656545645.jpg",
+          "publishedAt": "2026-12-18T17:30:35.000Z"
         },
         {
-          "title": "‘จุลพันธ์’ รับ 3 ข้อเสนอแรงงาน ดันขึ้นค่าจ้างเป็นธรรม-ศึกษาโครงสร้างเงินเดือนเอกชน ยันปี 70 ขึ้นทัน 1 พ.ค.",
-          "link": "https://www.matichon.co.th/local/quality-life/news_6018835",
-          "summary": "‘จุลพันธ์’ รับ 3 ข้อเสนอแรงงาน ดันขึ้นค่าจ้างเป็นธรรม-ศ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/IMG_5694.jpeg",
-          "publishedAt": "2026-12-18T11:27:01.000Z",
-          "titleEn": "He received three job offers, a pay rise in the 1970s, a pay structure for private education, up to 1 billion.",
-          "summaryEn": "He received three job offers and a salary increase."
+          "title": "เจ้าฟ้าทีปังกรฯ เสด็จแทนพระองค์ไปในการบำเพ็ญกุศลกงเต๊ก ถวาย ‘เจ้าฟ้าพัชรกิติยาภาฯ’",
+          "link": "https://www.matichon.co.th/royal/news_6019066",
+          "summary": "เจ้าฟ้าทีปังกรฯ เสด็จแทนพระองค์ไปในการบำเพ็ญกุศลกงเต๊ก […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/919-1.jpg",
+          "publishedAt": "2026-12-18T17:27:55.000Z"
         },
         {
-          "title": "โปรจีโน่ติดโผนักกีฬาหญิงทำเงินสูงสุดอันดับ 19 ของโลก ประจำปี 2026",
-          "link": "https://www.matichon.co.th/sport/golf/news_6018376",
-          "summary": "โปรจีโน่ติดโผนักกีฬาหญิงทำเงินสูงสุดอันดับ 19 ของโลก ปร […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/AP26326770107001-2.jpg",
-          "publishedAt": "2026-12-18T11:22:27.000Z",
-          "titleEn": "Progeno is the 19th highest-paid female athlete in the world by 2026.",
-          "summaryEn": "Progino is the 19th highest-paid female athlete in the world, with [...]"
+          "title": "พอชเล็งดันดาวรุ่งจากอคาเดมีแมนยูขึ้นชุดใหญ่อีก ลั่นแม้สถานการณ์ไม่ดีก็ยังเป็นทีมที่ดึงดูดนักเตะดัง-แฟนบอล",
+          "link": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6018824",
+          "summary": "พอชเล็งดันดาวรุ่งจากอคาเดมีแมนยูขึ้นชุดใหญ่อีก ลั่นแม้ส […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/456465-1.jpg",
+          "publishedAt": "2026-12-18T16:15:38.000Z"
         },
         {
-          "title": "เปิดลิสต์ร้านอาหารใหม่ Gourmet Eats เอ็มควอเทียร์ ชวนค้นพบความอร่อยส่งท้ายปี กับ Bite Society",
-          "link": "https://www.matichon.co.th/lifestyle/food-travel/news_6018823",
-          "summary": "เปิดลิสต์ร้านอาหารใหม่ Gourmet Eats เอ็มควอเทียร์ ชวนค้ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/030.jpg",
-          "publishedAt": "2026-12-18T11:15:10.000Z",
-          "titleEn": "Open a new Gourmet Eats Emquarter restaurant list inviting you to discover a year-end delicacy with the Bite Society",
-          "summaryEn": "Open a new Gourmet Eats Emquarter restaurant list, the park is [...]"
+          "title": "ตร.ระแงะเร่งล่า มือปืน ยิงหนุ่มวัย 36 เจ็บ หลังมีปากเสียงหน้าบ้าน",
+          "link": "https://www.matichon.co.th/region/news_6019062",
+          "summary": "ตร.ระแงะเร่งล่า มือปืน ยิงหนุ่มวัย 36 เจ็บหน้าอก หลังมี […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/6565-1.jpg",
+          "publishedAt": "2026-12-18T15:48:05.000Z"
         },
         {
-          "title": "ส.ส.ปชน. จวก ผู้ว่าฯภูเก็ต อยู่มา 8 เดือนผลงานไม่ประจักษ์ แนะ ‘นายกฯ’ เปลี่ยนแม่ทัพจังหวัด",
-          "link": "https://www.matichon.co.th/politics/news_6018786",
-          "summary": "ส.ส.ปชน. จวก ผู้ว่าฯภูเก็ต อยู่มา 8 เดือนผลงานไม่ประจัก […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/651152.jpg",
-          "publishedAt": "2026-12-18T11:10:32.000Z",
-          "titleEn": "I'm not going to be able to do this. Lieutenant governor of the region has been out of action for eight months, so the governor-general has changed the governor's office.",
-          "summaryEn": "I'm not going to be able to do this. The governor of the region has been working for eight months."
+          "title": "จับได้แล้ว 2 ราย แก๊งแอบอ้าง DSI เรียกเงิน 2 ล้าน อ้างช่วยเคลียร์คดีกัน เร่งล่าอีก 1 หอบ 3 แสนหนี",
+          "link": "https://www.matichon.co.th/local/news_6019041",
+          "summary": "กิ๊ก ร้านทองนับเงิน” ซ้อนแผนจับแก๊งแอบอ้าง DSI เรียกเงิ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/16513211613.2.jpg",
+          "publishedAt": "2026-12-18T15:10:50.000Z"
         },
         {
-          "title": "ชาวไร่ข้าวโพดจี้รัฐตอบ 5 ข้อ ปมเปิดนำเข้า GMO 1 ล้านตัน หวั่นปนเปื้อนกระทบส่งออกแสนล้าน",
-          "link": "https://www.matichon.co.th/region/news_6018791",
-          "summary": "ชาวไร่ข้าวโพดจี้รัฐตอบ 5 ข้อ ปมเปิดนำเข้า GMO 1 ล้านตัน […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/cats-1-1.jpg",
-          "publishedAt": "2026-12-18T11:07:19.000Z",
-          "titleEn": "The state's grain farmers responded to five open calls for one million tonnes of GMO imports, hundreds of millions of contaminated grains.",
-          "summaryEn": "The state's rice farmers responded to five open calls for one million tonnes of GMO imported [...]"
+          "title": "10 นักกอล์ฟดาวรุ่ง ผ่านคัดเลือกเสริมทัพทีมชาติไทยปี 2570",
+          "link": "https://www.matichon.co.th/sport/golf/news_6018813",
+          "summary": "10 นักกอล์ฟดาวรุ่ง ผ่านคัดเลือกเสริมทัพทีมชาติไทยปี 257 […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/541416465.jpg",
+          "publishedAt": "2026-12-18T15:02:09.000Z"
         },
         {
-          "title": "ปชช. 3 จังหวัด รอมอบดอกไม้ ให้กำลังใจ วันนอร์-ซูการ์โน สนามบินนราธิวาส เนืองแน่น",
-          "link": "https://www.matichon.co.th/politics/news_6018792",
-          "summary": "ปชช. 3 จังหวัด รอมอบดอกไม้ ให้กำลังใจ วันนอร์-ซูการ์โน […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/50541.jpg",
-          "publishedAt": "2026-12-18T10:56:33.000Z",
-          "titleEn": "The three provinces of the Western Hemisphere are collecting flowers to encourage the Nor-Sugarno Day, Narathivas Airport, to be celebrated.",
-          "summaryEn": "The three provinces of the Philippines are collecting flowers to encourage the Nor-Sugarno Day [...]"
+          "title": "กห.แจง 4 เหตุผล ปมคืนตำแหน่ง พ.อ.หญิง เอี่ยวทุจริตยารพ.ทหารผ่านศึก ยันริบเงินเดือนจนกว่าคดีถึงที่สุด",
+          "link": "https://www.matichon.co.th/politics/news_6019035",
+          "summary": "กลาโหมแจง 4 เหตุผล ปมคืนตำแหน่ง ‘พ.อ.หญิง’ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1651321151.jpg",
+          "publishedAt": "2026-12-18T14:54:27.000Z"
         },
         {
-          "title": "ปชป.จี้รบ.ตั้ง ‘บอร์ดสารพิษแห่งชาติ’ หลังพบข้าวปราจีนฯ ปนเปื้อนแคดเมียมเกินมาตรฐาน",
-          "link": "https://www.matichon.co.th/politics/news_6018705",
-          "summary": "ปชป. จี้รัฐบาลตั้ง “บอร์ดสารพิษแห่งชาติ” นา […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1200.1-112.jpg",
-          "publishedAt": "2026-12-18T10:55:32.000Z",
-          "titleEn": "The National Toxicology Board has been set up after Chinese food was found to be contaminated with excessive amounts of cadmium.",
-          "summaryEn": "The government has set up the National Toxicology Board."
+          "title": "ดีเอสไอ ตั้งกก.สอบแล้ว ปมจนท.รีด 2 ล้านแลกไม่ดำเนินคดีกันจอมพลัง สั่งพ้นงานคดี ผิดจริงฟันแน่!",
+          "link": "https://www.matichon.co.th/local/news_6019031",
+          "summary": "ดีเอสไอตั้งกรรมการสอบข้อเท็จจริง ปมกล่าวหาเจ้าหน้าที่เร […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/454165365.jpg",
+          "publishedAt": "2026-12-18T14:45:13.000Z"
         }
       ]
     },
@@ -109,8 +170,26 @@
         "homepage": "https://www.bangkokpost.com",
         "lang": "en-TH"
       },
-      "fetchedAt": "2026-12-18T11:46:49.547Z",
+      "fetchedAt": "2026-12-18T21:32:59.845Z",
       "items": [
+        {
+          "title": "At least 35 Thais recruited for Russia, says minister",
+          "link": "https://www.bangkokpost.com/thailand/general/3374789/at-least-35-thais-recruited-for-russia-says-minister",
+          "summary": "At ⁠least ⁠35 Thai nationals ​have been recruited or deceived into fighting for ​Russia in its ‌war against Ukraine, with one confirmed dead and another still missing, Foreign Minister Sihasak Phuangketkeow said on…",
+          "publishedAt": "2026-12-18T13:48:00.000Z"
+        },
+        {
+          "title": "Huge backlog remains as telecom regulator’s meeting aborted",
+          "link": "https://www.bangkokpost.com/business/general/3374715/huge-backlog-remains-as-telecom-regulators-meeting-aborted",
+          "summary": "A special meeting of the National Broadcasting and Telecommunications Commission (NBTC) was postponed on Friday for lack of quorum, leaving 117 agenda items awaiting consideration amid the ongoing leadership dispute at…",
+          "publishedAt": "2026-12-18T11:50:00.000Z"
+        },
+        {
+          "title": "PM dismisses cabinet-reshuffle talk",
+          "link": "https://www.bangkokpost.com/thailand/politics/3374776/pm-dismisses-cabinetreshuffle-talk",
+          "summary": "Reports of an imminent cabinet reshuffle, including speculation that the Interior Ministry portfolio could be handed to the Klatham Party, were dismissed on Friday by Prime Minister Anutin Charnvirakul.",
+          "publishedAt": "2026-12-18T11:38:00.000Z"
+        },
         {
           "title": "Your weekly horoscope for Dec 18–24",
           "link": "https://www.bangkokpost.com/life/social-and-lifestyle/3374761/your-weekly-horoscope-for-dec-1824",
@@ -152,24 +231,6 @@
           "link": "https://www.bangkokpost.com/thailand/general/3374315/govt-eyes-peace-in-deep-south",
           "summary": "The government will resume southern peace talks in Malaysia from Dec 21-23, ruling out separatism but leaving open the possibility of a special administrative zone under the constitution.",
           "publishedAt": "2026-12-17T23:01:00.000Z"
-        },
-        {
-          "title": "A final journey of royal grandeur",
-          "link": "https://www.bangkokpost.com/photo/3374634/a-final-journey-of-royal-grandeur",
-          "summary": "Members of the royal family accompany the Royal Relics of Her Majesty Queen Sirikit The Queen Mother to Dusit Maha Prasat Throne Hall and her Royal Ashes to Phra Si Rattana Chedi at the Temple of the Emerald Buddha on…",
-          "publishedAt": "2026-12-17T22:53:00.000Z"
-        },
-        {
-          "title": "Nation unites in grief",
-          "link": "https://www.bangkokpost.com/thailand/general/3374280/nation-unites-in-grief",
-          "summary": "Their Majesties the King and Queen attended the ceremony to collect the remains of Her Majesty Queen Sirikit The Queen Mother at the royal crematorium at Sanam Luang on Thursday, following her cremation the previous day.",
-          "publishedAt": "2026-12-17T22:17:00.000Z"
-        },
-        {
-          "title": "Screening panel rejects Thaksin's amnesty petition",
-          "link": "https://www.bangkokpost.com/thailand/politics/3374184/screening-panel-rejects-thaksins-amnesty-petition",
-          "summary": "A screening subcommittee has rejected former prime minister Thaksin Shinawatra’s request for an amnesty, ruling that the corruption-related cases in which he was convicted do not meet the criteria.",
-          "publishedAt": "2026-12-17T10:58:00.000Z"
         }
       ]
     }

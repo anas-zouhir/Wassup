@@ -3,82 +3,143 @@
   "outlets": [
     {
       "outlet": {
+        "id": "ada-derana",
+        "name": "Ada Derana",
+        "homepage": "https://www.adaderana.lk",
+        "lang": "en-LK"
+      },
+      "fetchedAt": "2026-12-18T21:32:27.412Z",
+      "items": [
+        {
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "link": "https://adaderana.lk/news/253579",
+          "publishedAt": "2026-12-18T16:24:24.000Z"
+        },
+        {
+          "title": "President calls for expedited, scientifically guided conservation of historic Deegavapi Maha Seya",
+          "link": "https://adaderana.lk/news/253577",
+          "publishedAt": "2026-12-18T16:09:48.000Z"
+        },
+        {
+          "title": "ITAK raises concerns over proposed anti-terrorism & organised crime bills during EU visit",
+          "link": "https://adaderana.lk/news/253576",
+          "publishedAt": "2026-12-18T15:10:48.000Z"
+        },
+        {
+          "title": "Child online safety must be ensured through evidence-based national approach, not trend-driven decisions – PM",
+          "link": "https://adaderana.lk/news/253575",
+          "publishedAt": "2026-12-18T14:39:25.000Z"
+        },
+        {
+          "title": "Magnitude 7.2 quake shakes Japan",
+          "link": "https://adaderana.lk/news/253573",
+          "publishedAt": "2026-12-18T13:51:34.000Z"
+        },
+        {
+          "title": "Women's World Cup ticket sales pass 1 million mark",
+          "link": "https://adaderana.lk/news/253580",
+          "publishedAt": "2026-12-18T16:51:13.000Z"
+        },
+        {
+          "title": "Sri Lanka defeat Pakistan to enter Women's U-19 Asia Cup final",
+          "link": "https://adaderana.lk/news/253553",
+          "publishedAt": "2026-12-18T08:15:20.000Z"
+        },
+        {
+          "title": "Mendis, Rathnayake lead Sri Lanka's rise in latest ICC ODI rankings",
+          "link": "https://adaderana.lk/news/253486",
+          "publishedAt": "2026-12-17T04:07:13.000Z"
+        },
+        {
+          "title": "Brazil backs Gianni Infantino's FIFA re-election bid, citing stronger ties",
+          "link": "https://adaderana.lk/news/253478",
+          "publishedAt": "2026-12-17T02:29:44.000Z"
+        },
+        {
+          "title": "Siddharth Joon breaks IPL auction record for most expensive uncapped player",
+          "link": "https://adaderana.lk/news/253469",
+          "publishedAt": "2026-12-17T00:47:43.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "daily-mirror-lk",
         "name": "Daily Mirror",
         "homepage": "https://www.dailymirror.lk",
         "lang": "en-LK"
       },
-      "fetchedAt": "2026-12-18T11:46:14.803Z",
+      "fetchedAt": "2026-12-18T21:32:26.720Z",
       "items": [
         {
-          "title": "Airbus bribery case: Open warrants issued for Shamindra Rajapaksa and Priyanka Wijenayake",
-          "link": "https://www.dailymirror.lk/breaking-news/Airbus-bribery-case:-Open-warrants-issued-for-Shamindra-Rajapaksa-and-Priyanka-Wijenayake/108-357628",
-          "summary": "The Colombo Permanent High Court Trial-at-Bar today (18) ordered the issuance of open warrants for the arrest and production before court of Shamindra Rajapaksa and Priyanka Niyomali Wijenayake in connection with the…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_8fb7d8a31b.jpg",
-          "publishedAt": "2026-12-18T16:42:00.000Z"
+          "title": "Sri Lanka chase history in Ahmedabad decider",
+          "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-chase-history-in-Ahmedabad-decider/108-357643",
+          "summary": "India look to Rohit Sharma for another big performance as Sri Lanka target a first bilateral ODI series win on Indian soil",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_33e67be257.jpg",
+          "publishedAt": "2026-12-19T00:58:00.000Z"
         },
         {
-          "title": "Driving to Colombo for Christmas shopping? Police announce parking facilities",
-          "link": "https://www.dailymirror.lk/breaking-news/Driving-to-Colombo-for-Christmas-shopping--Police-announce-parking-facilities/108-357627",
-          "summary": "Sri Lanka Police has announced several designated parking facilities for motorists travelling to Colombo during the festive season.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_537ecd89b9.jpg",
-          "publishedAt": "2026-12-18T16:27:00.000Z"
+          "title": "Government yet to decide on vehicle import surcharge after Dec 31",
+          "link": "https://www.dailymirror.lk/breaking-news/Government-yet-to-decide-on-vehicle-import-surcharge-after-Dec-31/108-357640",
+          "summary": "The Government has not yet reached a final decision on whether to remove the surcharge imposed on vehicle imports after December 31, despite its commitment to the International Monetary Fund (IMF), Deputy Finance…",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_d906943503.jpg",
+          "publishedAt": "2026-12-18T20:45:00.000Z"
         },
         {
-          "title": "Heavy rainfall of around 100mm on the cards",
-          "link": "https://www.dailymirror.lk/breaking-news/Heavy-rainfall-of-around-100mm-on-the-cards/108-357625",
-          "summary": "A low-level atmospheric disturbance located southeast of Sri Lanka is expected to bring continued showery weather to several parts of the country, the Department of Meteorology said.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_9ff373837a.jpg",
-          "publishedAt": "2026-12-18T16:23:00.000Z"
+          "title": "Magnitude 7.2 earthquake strikes off Japan",
+          "link": "https://www.dailymirror.lk/international/Magnitude-7-2-earthquake-strikes-off-Japan/107-357637",
+          "summary": "A powerful offshore quake registering a preliminary magnitude of 7.2 struck near Japan’s northern main island of Hokkaido, the meteorological agency said.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_3032d7068a.jpg",
+          "publishedAt": "2026-12-18T19:40:00.000Z"
         },
         {
-          "title": "No NOCs for Shakib Al Hasan to play T20 leagues",
-          "link": "https://www.dailymirror.lk/breaking-news/No-NOCs-for-Shakib-Al-Hasan-to-play-T20-leagues/108-357624",
-          "summary": "The Bangladesh Cricket Board (BCB) has been instructed by the government not to issue No Objection Certificates (NOCs) to cricketer Shakib Al Hasan.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_669accd7c5.jpg",
-          "publishedAt": "2026-12-18T16:22:00.000Z"
+          "title": "Low-Pressure area develops Southeast of Sri Lanka, rough seas expected",
+          "link": "https://www.dailymirror.lk/breaking-news/Low-Pressure-area-develops-Southeast-of-Sri-Lanka--rough-seas-expected/108-357636",
+          "summary": "A low-level atmospheric disturbance located southeast of Sri Lanka has developed into a low-pressure area, the Department of Meteorology said.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_16d8cdfa46.jpg",
+          "publishedAt": "2026-12-18T19:37:00.000Z"
         },
         {
-          "title": "Sharing obscene content online could lead to legal action: Police",
-          "link": "https://www.dailymirror.lk/breaking-news/Sharing-obscene-content-online-could-lead-to-legal-action:-Police/108-357623",
-          "summary": "Sri Lanka Police has warned the public that distributing or publicly exhibiting obscene material, including through social media platforms, could constitute a punishable offence under the Penal Code.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_77462af240.jpg",
-          "publishedAt": "2026-12-18T15:45:00.000Z"
+          "title": "Airbus case: Defence questions legal basis for Namal’s detention",
+          "link": "https://www.dailymirror.lk/breaking-news/Airbus-case:-Defence-questions-legal-basis-for-Namal’s-detention/108-357635",
+          "summary": "Parliamentarian Namal Rajapaksa was ordered to be remanded till December 29 by the Colombo Chief Magistrate’s Court today, in accordance with the interim order issued by the High Court suspending the bail granted to him…",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_55072d2687.jpg",
+          "publishedAt": "2026-12-18T19:34:00.000Z"
         },
         {
-          "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-          "link": "https://www.dailymirror.lk/international/India-coalmine-explosion-kills-42-as-toxic-gases-impede-rescue-mission/107-357621",
-          "summary": "Rescuers battled toxic gases on the sixth day of operations ⁠at an underground coalmine in eastern India on Friday where dozens of workers are trapped after an explosion that has killed 42 people, the government said.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_e196869474.jpg",
-          "publishedAt": "2026-12-18T14:57:00.000Z"
+          "title": "Dialog Axiata leads marginal CSE recovery as broader market sentiment remains weak",
+          "link": "https://www.dailymirror.lk/breaking-news/Dialog-Axiata-leads-marginal-CSE-recovery-as-broader-market-sentiment-remains-weak/108-357634",
+          "summary": "The Colombo Stock Exchange ended its two-day losing streak on 18 December 2026, with both benchmark indices closing marginally higher, supported by a strong recovery in Dialog Axiata.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_986f6971f5.jpg",
+          "publishedAt": "2026-12-18T19:15:00.000Z"
         },
         {
-          "title": "Government may have to go for snap poll next year: MP",
-          "link": "https://www.dailymirror.lk/breaking-news/Government-may-have-to-go-for-snap-poll-next-year:-MP/108-357620",
-          "summary": "The government may have to go for a snap general election next year as a measure of securing its stability, Opposition MP S.M. Marikkar told during a media briefing today.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_56acba3d47.jpg",
-          "publishedAt": "2026-12-18T14:53:00.000Z"
+          "title": "Sri Lanka, Russia sign MoU to strengthen cooperation in sports",
+          "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka--Russia-sign-MoU-to-strengthen-cooperation-in-sports/108-357632",
+          "summary": "Sri Lanka and Russia have signed a Memorandum of Understanding (MoU) to strengthen bilateral cooperation in physical culture and sports, marking a further step in relations between the two countries ahead of the 70th…",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_b5e8b4a8fc.jpg",
+          "publishedAt": "2026-12-18T18:49:00.000Z"
         },
         {
-          "title": "Foreign currency borrowings projected to rise to 15% during 2029–2031: COPF",
-          "link": "https://www.dailymirror.lk/breaking-news/Foreign-currency-borrowings-projected-to-rise-to-15%-during-2029–2031:-COPF/108-357616",
-          "summary": "It was revealed at the Committee on Public Finance that the share of foreign currency borrowings is expected to increase to 15% for the 2029–2031 period.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_1343d61ae7.jpg",
-          "publishedAt": "2026-12-18T14:42:00.000Z"
+          "title": "Fuel leak from burning tanker could affect Sri Lankan waters, MEPA",
+          "link": "https://www.dailymirror.lk/breaking-news/Fuel-leak-from-burning-tanker-could-affect-Sri-Lankan-waters--MEPA/108-357631",
+          "summary": "The Marine Environment Protection Authority (MEPA) has warned that fuel leaking from a burning tanker in the Indian Ocean could potentially affect Sri Lankan waters, the Disaster Management Centre (DMC) said today (18).",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_0485940a36.jpg",
+          "publishedAt": "2026-12-18T18:08:00.000Z"
         },
         {
-          "title": "Buddhika Pathirana further remanded",
-          "link": "https://www.dailymirror.lk/breaking-news/Buddhika-Pathirana-further-remanded/108-357611",
-          "summary": "Former Member of Parliament Buddhika Pathirana has been further remanded until January 1 by the Matara Magistrate’s Court.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_cd8c96a13c.jpg",
-          "publishedAt": "2026-12-18T14:07:00.000Z"
+          "title": "Over 25 major reservoirs continue to spill",
+          "link": "https://www.dailymirror.lk/breaking-news/Over-25-major-reservoirs-continue-to-spill/108-357630",
+          "summary": "A total of 27 major reservoirs and 24 medium-sized reservoirs across Sri Lanka are continuing to spill, the Department of Irrigation said.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_55d7720516.jpg",
+          "publishedAt": "2026-12-18T17:48:00.000Z"
         },
         {
-          "title": "Forest officer arrested over alleged Rs. 50,000 bribery",
-          "link": "https://www.dailymirror.lk/breaking-news/Forest-officer-arrested-over-alleged-Rs--50-000-bribery/108-357610",
-          "summary": "An Additional Beat Forest Officer attached to the Mahiyanganaya Range Forest Office has been arrested over allegations of soliciting and accepting a bribe of Rs. 50,000.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_78100e788c.jpg",
-          "publishedAt": "2026-12-18T14:02:00.000Z"
+          "title": "LankaQR transaction data to help SMEs access bank loans",
+          "link": "https://www.dailymirror.lk/breaking-news/LankaQR-transaction-data-to-help-SMEs-access-bank-loans/108-357629",
+          "summary": "The Central Bank of Sri Lanka is exploring a mechanism to expand credit facilities for small and medium-sized enterprises (SMEs) by using transaction data generated through LankaQR digital payments.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_f1b2c470cb.jpg",
+          "publishedAt": "2026-12-18T17:25:00.000Z"
         }
       ]
     },
@@ -89,77 +150,77 @@
         "homepage": "https://www.newswire.lk",
         "lang": "en-LK"
       },
-      "fetchedAt": "2026-12-18T11:46:14.664Z",
+      "fetchedAt": "2026-12-18T21:32:26.789Z",
       "items": [
         {
-          "title": "Airbus case: Open arrest warrants issued for two accused; trial proceeds in their absence",
-          "link": "https://www.newswire.lk/2026/12/18/airbus-case-open-arrest-warrants-issued-for-two-accused-trial-proceeds-in-their-absence/",
-          "summary": "The Colombo Permanent High Court Trial-at-Bar today (December 18) permitted proceedings to go ahead in the Airbus transaction case againstContinue Reading The post Airbus case: Open arrest warrants issued for two…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Namal-Rajapaksa-1-1.jpg",
-          "publishedAt": "2026-12-18T11:20:03.000Z"
+          "title": "Government may be forced to dissolve Parliament next year – Marikkar",
+          "link": "https://www.newswire.lk/2026/12/19/government-may-be-forced-to-dissolve-parliament-next-year-marikkar/",
+          "summary": "Samagi Jana Balawegaya (SJB) MP S.M. Marikkar warned that the government could be forced to dissolve Parliament next year ifContinue Reading The post Government may be forced to dissolve Parliament next year – Marikkar…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261219_002632_YouTube.jpg",
+          "publishedAt": "2026-12-18T18:56:55.000Z"
         },
         {
-          "title": "Sri Lanka explores QR-based lending to SMEs",
-          "link": "https://www.newswire.lk/2026/12/18/sri-lanka-explores-qr-based-lending-to-smes/",
-          "summary": "Sri Lanka’s Central Bank, commercial banks and the Ministry of Digital Economy are examining cash-flow lending for small and medium-sizedContinue Reading The post Sri Lanka explores QR-based lending to SMEs appeared…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Images-86.jpg",
-          "publishedAt": "2026-12-18T10:55:28.000Z"
+          "title": "GCE A/L Results 2026 – Doenets.lk Department of Examination",
+          "link": "https://www.newswire.lk/2026/12/19/gce-a-l-results-2026-doenets-lk-department-of-examination-2/",
+          "summary": "The results of the 2026 G.C.E. Advanced Level Examination are expected to be released within this month, according to theContinue Reading The post GCE A/L Results 2026 – Doenets.lk Department of Examination appeared…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Exam-Dept.jpg",
+          "publishedAt": "2026-12-18T18:49:02.000Z"
         },
         {
-          "title": "Namal’s bail battle: Inside the legal arguments that failed to secure his release",
-          "link": "https://www.newswire.lk/2026/12/18/namals-bail-battle-inside-the-legal-arguments-that-failed-to-secure-his-release/",
-          "summary": "Colombo Chief Magistrate Asanga S. Bodaragama today (18) ordered that SLPP MP Namal Rajapaksa be further remanded until December 29Continue Reading The post Namal’s bail battle: Inside the legal arguments that failed to…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261218_161124_Editor-Lite.jpg",
-          "publishedAt": "2026-12-18T10:41:55.000Z"
+          "title": "China approves new Mercedes-Benz joint venture",
+          "link": "https://www.newswire.lk/2026/12/19/china-approves-new-mercedes-benz-joint-venture/",
+          "summary": "China has approved German luxury carmaker Mercedes-Benz’s plans to establish a new joint venture in Beijing. The new company willContinue Reading The post China approves new Mercedes-Benz joint venture appeared first on…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/image-363.png",
+          "publishedAt": "2026-12-18T18:39:25.000Z"
         },
         {
-          "title": "PM calls for evidence-based strategy to protect children online",
-          "link": "https://www.newswire.lk/2026/12/18/pm-calls-for-evidence-based-strategy-to-protect-children-online/",
-          "summary": "Prime Minister Dr Harini Amarasuriya has called for an evidence-based national strategy on child online safety rather than reactive, trend-drivenContinue Reading The post PM calls for evidence-based strategy to protect…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/whatsapp-image-2026-12-18-at-11.34.17_large.jpeg",
-          "publishedAt": "2026-12-18T10:35:38.000Z"
+          "title": "Sri Lanka and India move to resume ETCA negotiations",
+          "link": "https://www.newswire.lk/2026/12/19/sri-lanka-and-india-move-to-resume-etca-negotiations/",
+          "summary": "Sri Lanka and India have held discussions aimed at resuming negotiations on the proposed Economic and Technology Cooperation Agreement (ETCA),Continue Reading The post Sri Lanka and India move to resume ETCA negotiations…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/HZ0g1scaEAA5hWI.jpg",
+          "publishedAt": "2026-12-18T18:35:26.000Z"
         },
         {
-          "title": "Iran-Sri Lanka Friendship Association launched in Colombo",
-          "link": "https://www.newswire.lk/2026/12/18/iran-sri-lanka-friendship-association-launched-in-colombo/",
-          "summary": "The Sri Lanka–Iran Friendship Association was inaugurated in Colombo yesterday (December 17), with former Sri Lankan ambassador to Iran NoordeenContinue Reading The post Iran-Sri Lanka Friendship Association launched in…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000026528.jpg",
-          "publishedAt": "2026-12-18T10:33:18.000Z"
+          "title": "Wales becomes first UK nation to ban wet wipes containing plastic",
+          "link": "https://www.newswire.lk/2026/12/19/wales-becomes-first-uk-nation-to-ban-wet-wipes-containing-plastic/",
+          "summary": "Wales has become the first nation in the United Kingdom to ban the supply of single-use wet wipes containing plasticContinue Reading The post Wales becomes first UK nation to ban wet wipes containing plastic appeared…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261219_000031_Chrome.jpg",
+          "publishedAt": "2026-12-18T18:31:04.000Z"
         },
         {
-          "title": "Colombo festive season: Police issue parking advisory for motorists",
-          "link": "https://www.newswire.lk/2026/12/18/colombo-festive-season-police-issue-parking-advisory-for-motorists/",
-          "summary": "Sri Lanka Police have announced nine designated parking facilities for motorists entering Colombo during the festive season. Police have requestedContinue Reading The post Colombo festive season: Police issue parking…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261218_155307_Instagram.jpg",
-          "publishedAt": "2026-12-18T10:23:48.000Z"
+          "title": "GMOA meeting: President explains constraints on increasing doctors’ allowances",
+          "link": "https://www.newswire.lk/2026/12/18/gmoa-meeting-president-explains-constraints-on-increasing-doctors-allowances/",
+          "summary": "President Anura Kumara Dissanayake has highlighted the importance of maintaining fiscal discipline when considering requests to increase doctors’ allowances, statingContinue Reading The post GMOA meeting: President…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000026609-scaled.jpg",
+          "publishedAt": "2026-12-18T16:02:59.000Z"
         },
         {
-          "title": "Bangladesh government moves to block Shakib from overseas T20 leagues",
-          "link": "https://www.newswire.lk/2026/12/18/bangladesh-government-moves-to-block-shakib-from-overseas-t20-leagues/",
-          "summary": "The Bangladesh government has reportedly instructed the Bangladesh Cricket Board (BCB) to stop issuing No Objection Certificates (NOCs) to formerContinue Reading The post Bangladesh government moves to block Shakib from…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261218_153240_Chrome.jpg",
-          "publishedAt": "2026-12-18T10:03:06.000Z"
+          "title": "Magnitude 7.2 quake strikes off Japan’s Hokkaido with no tsunami risk",
+          "link": "https://www.newswire.lk/2026/12/18/magnitude-7-2-quake-strikes-off-japans-hokkaido-with-no-tsunami-risk/",
+          "summary": "A magnitude 7.2 offshore earthquake struck near Japan’s northern main island of Hokkaido on 18 December 2026, with no tsunamiContinue Reading The post Magnitude 7.2 quake strikes off Japan’s Hokkaido with no tsunami risk…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2025/04/istockphoto-1477081099-612x612-1.jpg",
+          "publishedAt": "2026-12-18T15:55:17.000Z"
         },
         {
-          "title": "10,000 of Sri Lanka’s 68,000 police officers on desk duty due to medical reasons, President reveals",
-          "link": "https://www.newswire.lk/2026/12/18/10000-of-sri-lankas-68000-police-officers-on-desk-duty-due-to-medical-reasons-president-reveals/",
-          "summary": "Around 10,000 of Sri Lanka’s approximately 68,000 police officers are currently assigned to office duties due to medical reasons, PresidentContinue Reading The post 10,000 of Sri Lanka’s 68,000 police officers on desk…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000026531.jpg",
-          "publishedAt": "2026-12-18T09:57:03.000Z"
+          "title": "Sri Lanka CERT and UNODC push cross-border cybercrime pact at Colombo summit",
+          "link": "https://www.newswire.lk/2026/12/18/sri-lanka-cert-and-unodc-push-cross-border-cybercrime-pact-at-colombo-summit/",
+          "summary": "Sri Lanka CERT, in collaboration with the Ministry of Digital Economy and the United Nations Office on Drugs and CrimeContinue Reading The post Sri Lanka CERT and UNODC push cross-border cybercrime pact at Colombo summit…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/UNODC-3.jpg",
+          "publishedAt": "2026-12-18T15:32:11.000Z"
         },
         {
-          "title": "Police warn against obscene social media content amid semi-nude TikTok probe",
-          "link": "https://www.newswire.lk/2026/12/18/police-warn-against-obscene-social-media-content-amid-semi-nude-tiktok-probe/",
-          "summary": "Sri Lanka Police have warned that the distribution or public exhibition of obscene material, including through social media, may constituteContinue Reading The post Police warn against obscene social media content amid…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/FB_IMG_1797586579414.jpg",
-          "publishedAt": "2026-12-18T09:39:42.000Z"
+          "title": "Vehicle prices and taxes: Deputy Finance Minister reveals Govt’s position",
+          "link": "https://www.newswire.lk/2026/12/18/vehicle-prices-and-taxes-deputy-finance-minister-reveals-govts-position/",
+          "summary": "Deputy Finance Minister Dr. Anil Jayantha Fernando says the government has yet to make a final decision on whether toContinue Reading The post Vehicle prices and taxes: Deputy Finance Minister reveals Govt’s position…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261218_194908_Editor-Lite.jpg",
+          "publishedAt": "2026-12-18T14:19:45.000Z"
         },
         {
-          "title": "Atmospheric disturbance located southeast of Sri Lanka : Weather update",
-          "link": "https://www.newswire.lk/2026/12/18/atmospheric-disturbance-located-southeast-of-sri-lanka-weather-update/",
-          "summary": "The Department of Meteorology says prevailing rainy conditions are expected to continue due to a low-level atmospheric disturbance located southeastContinue Reading The post Atmospheric disturbance located southeast of…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261218_145455_Zoom-Earth.jpg",
-          "publishedAt": "2026-12-18T09:37:19.000Z"
+          "title": "Indian Navy joins Sri Lanka Navy in Galle Face beach clean-up",
+          "link": "https://www.newswire.lk/2026/12/18/indian-navy-joins-sri-lanka-navy-in-galle-face-beach-clean-up/",
+          "summary": "The Indian and Sri Lanka navies carried out a joint beach clean up along the Galle Face coast in ColomboContinue Reading The post Indian Navy joins Sri Lanka Navy in Galle Face beach clean-up appeared first on Newswire.",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/938308890_1470745748064741_653147367873107592_n.jpg",
+          "publishedAt": "2026-12-18T14:08:05.000Z"
         }
       ]
     }
