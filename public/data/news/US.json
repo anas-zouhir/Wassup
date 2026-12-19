@@ -8,14 +8,28 @@
         "homepage": "https://www.nytimes.com",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-19T11:14:49.705Z",
+      "fetchedAt": "2026-12-19T20:51:15.872Z",
       "items": [
+        {
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+          "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
+          "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-19T20:04:12.000Z"
+        },
+        {
+          "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+          "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+          "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+          "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-19T18:17:53.000Z"
+        },
         {
           "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
           "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
           "summary": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
           "image": "https://static01.nyt.com/images/2026/12/17/us/00dc-scotus-justice-promo/00dc-scotus-justice-promo-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-19T10:00:59.000Z"
+          "publishedAt": "2026-12-19T13:31:33.000Z"
         },
         {
           "title": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
@@ -25,60 +39,46 @@
           "publishedAt": "2026-12-19T10:01:52.000Z"
         },
         {
-          "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
-          "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
-          "summary": "New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-biden-huang-top-cvfz/18dc-biden-huang-top-cvfz-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-18T23:41:05.000Z"
+          "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
+          "link": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
+          "summary": "Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.",
+          "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19pol-villegas-vftc/19pol-villegas-vftc-mediumSquareAt3X-v2.jpg",
+          "publishedAt": "2026-12-19T15:34:18.000Z"
         },
         {
-          "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
-          "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-          "summary": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-entity-list-01-pzgk/18dc-entity-list-01-pzgk-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-18T23:48:00.000Z"
+          "title": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
+          "link": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
+          "summary": "In challenging conservative orthodoxy, the vice president has prompted a ferocious debate inside his party over what it means to be a Republican as President Trump begins heading toward the exit.",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-vance-top-tqbk/18dc-vance-top-tqbk-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-18T17:27:15.000Z"
         },
         {
-          "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
-          "link": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
-          "summary": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-faa-ai-lgpq/18dc-faa-ai-lgpq-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-19T03:21:01.000Z"
+          "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+          "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
+          "summary": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
+          "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19dc-millers-02-cjft/19dc-millers-02-cjft-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-19T17:01:05.000Z"
         },
         {
-          "title": "As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing",
-          "link": "https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html",
-          "summary": "Commissioner Jessica Tisch’s embrace of federal involvement in two subway crime cases might seem to run counter to the wishes of Mayor Zohran Mamdani, but he has reasons to support her.",
-          "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-tisch-mamdani-01-gpbc/19met-tisch-mamdani-01-gpbc-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-19T08:00:17.000Z"
+          "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+          "link": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
+          "summary": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”",
+          "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19ST-DUNESDAY-01-tcmj/19ST-DUNESDAY-01-tcmj-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-19T10:02:02.000Z"
         },
         {
-          "title": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him",
-          "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
-          "summary": "Hundreds of mourners joined family and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-ledeall-01-zlkf/18met-funeral-ledeall-01-zlkf-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-19T03:10:24.000Z"
+          "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+          "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+          "summary": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
+          "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-19T19:29:36.000Z"
         },
         {
-          "title": "An Immigrant Chef, Liang “Jacky” Jiecai Became a Symbol After a Brutal Death",
-          "link": "https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html",
-          "summary": "He left a Chinese village known for its radishes and found work in Brooklyn restaurants. His fatal beating spurred a protest movement by Asian Americans.",
-          "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-liang-obit-zjfv/19met-liang-obit-zjfv-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-19T08:00:20.000Z"
-        },
-        {
-          "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
-          "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
-          "summary": "More than 4,400 Somalis without green cards could be forced to leave the country.",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-somalis-wkzp/18dc-somalis-wkzp-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-19T04:05:07.000Z"
-        },
-        {
-          "title": "At Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing",
-          "link": "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html",
-          "summary": "Several family members of Brian Thompson, the slain health care executive, all spoke publicly for the first time of their loss in the courtroom hearing.",
-          "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-ztqm/19met-mangione-ztqm-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-19T08:00:07.000Z"
+          "title": "Andrew Garfield Feels It All. Including in This Interview.",
+          "link": "https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html",
+          "summary": "The actor, who plays Sam Altman in his latest movie, is disgusted, overwhelmed — and flooded with gratitude.",
+          "image": "https://static01.nyt.com/images/2027/01/03/magazine/03mag-interview-garfield-04/03mag-interview-garfield-04-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-19T10:15:07.000Z"
         }
       ]
     },
@@ -89,8 +89,14 @@
         "homepage": "https://www.npr.org",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-19T11:14:49.644Z",
+      "fetchedAt": "2026-12-19T20:51:15.998Z",
       "items": [
+        {
+          "title": "As in-laws take their property, these widows have no time to mourn",
+          "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+          "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+          "publishedAt": "2026-12-19T11:58:09.000Z"
+        },
         {
           "title": "High fuel costs are eating into city budgets, which has a domino effect",
           "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
@@ -144,12 +150,6 @@
           "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
           "summary": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
           "publishedAt": "2026-12-18T14:01:47.000Z"
-        },
-        {
-          "title": "Remembering artist, writer and filmmaker Frank Miller",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
-          "summary": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil. Originally broadcast in 2005.",
-          "publishedAt": "2026-12-18T13:12:39.000Z"
         }
       ]
     },
@@ -160,12 +160,30 @@
         "homepage": "https://www.washingtonpost.com",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-19T11:14:59.782Z",
+      "fetchedAt": "2026-12-19T20:51:25.069Z",
       "items": [
+        {
+          "title": "Four men arrested in connection with shooting that killed Florida camper",
+          "link": "https://www.washingtonpost.com/nation/2026/12/19/four-men-arrested-connection-with-shooting-that-killed-florida-camper/",
+          "summary": "None of the men has been charged in the killing of Carey Washington “Wash” Vinson, who died on Nov. 22.",
+          "publishedAt": "2026-12-19T20:21:40.000Z"
+        },
+        {
+          "title": "Senate passes resolution honoring WNBA champs after objections from Ted Cruz",
+          "link": "https://www.washingtonpost.com/politics/2026/12/19/senate-passes-resolution-honoring-wnba-champs-after-objections-ted-cruz/",
+          "summary": "The Texas Republican tried to block the resolution honoring the Golden State Valkyries on Thursday, saying it was “advancing DEI.” Friday it passed unanimously.",
+          "publishedAt": "2026-12-19T19:30:00.000Z"
+        },
+        {
+          "title": "Critics slam Flock plan to erase records that helped expose police abuse",
+          "link": "https://www.washingtonpost.com/nation/2026/12/19/critics-slam-flock-plan-erase-records-that-helped-expose-police-abuse/",
+          "summary": "Flock’s announcement that it will delete records after two years was denounced by civil liberties experts who said it would make it difficult catch those who misuse the technology.",
+          "publishedAt": "2026-12-19T17:18:40.000Z"
+        },
         {
           "title": "His square-cut pizza with smoky cheese became a St. Louis institution",
           "link": "https://www.washingtonpost.com/obituaries/2026/12/19/his-square-cut-pizza-with-smoky-cheese-became-st-louis-institution/",
-          "summary": "Ed Imo, who co-founded the St. Louis pizza shop that went on to become into a local institution, has died at the age of 90.",
+          "summary": "Ed Imo, who co-founded the St. Louis pizza shop that went on to become a local institution, has died at the age of 90.",
           "publishedAt": "2026-12-19T11:00:01.000Z"
         },
         {
@@ -175,9 +193,9 @@
           "publishedAt": "2026-12-19T11:00:00.000Z"
         },
         {
-          "title": "Impeaching Bill Clinton seemed to backfire on Republicans. At least, at first.",
+          "title": "Did impeaching Bill Clinton backfire on Republicans?",
           "link": "https://www.washingtonpost.com/nation/2026/12/19/impeaching-bill-clinton-seemed-backfire-republicans-least-first/",
-          "summary": "The impeachment didn't dent Clinton's popularity, and it might have helped Democrats pick up five House seats. It also might have helped make George W. Bush president.",
+          "summary": "The impeachment didn't dent Clinton's popularity, and it might have helped Democrats pick up five House seats. It also might have made George W. Bush president.",
           "publishedAt": "2026-12-19T10:00:00.000Z"
         },
         {
@@ -203,24 +221,6 @@
           "link": "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/",
           "summary": "U.S. District Judge Sparkle Sooknanan on Friday prohibited the Trump administration from detaining immigrants at the Guantánamo Bay Naval Station in Cuba, saying the policy is unlawful, costly and fails to account for…",
           "publishedAt": "2026-12-18T22:30:00.000Z"
-        },
-        {
-          "title": "Florida officials to revisit decision not to file charges in death of camper",
-          "link": "https://www.washingtonpost.com/nation/2026/12/18/florida-officials-revisit-decision-not-file-charges-death-camper/",
-          "summary": "A state attorney said new information has raised questions requiring further investigation into the death of Carey Washington “Wash” Vinson, 19, during a camping trip.",
-          "publishedAt": "2026-12-18T22:01:21.000Z"
-        },
-        {
-          "title": "Billionaire blocks Santa from landing in iconic ski town: ‘I’m about to be Scrooge’",
-          "link": "https://www.washingtonpost.com/nation/2026/12/18/cloudflare-ceo-matthew-prince-blocks-santa-landing-park-city/",
-          "summary": "The Utah native said Santa can't use his Town Lift Plaza property thanks to an insurance dispute with Park City Mountain owner Vail Resorts.",
-          "publishedAt": "2026-12-18T19:45:00.000Z"
-        },
-        {
-          "title": "Mamdani pays tribute to subway beating victim Jacky Liang at funeral",
-          "link": "https://www.washingtonpost.com/nation/2026/12/18/mamdani-pays-tribute-subway-beating-victim-jacky-liang-funeral/",
-          "summary": "The New York mayor said he was “heartbroken that so many of our Asian-American neighbors saw themselves, their families, and their deepest fears reflected in the horror of Jacky’s killing.”",
-          "publishedAt": "2026-12-18T19:08:10.000Z"
         }
       ]
     }

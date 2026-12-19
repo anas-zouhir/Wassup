@@ -8,8 +8,44 @@
         "homepage": "https://www.svt.se",
         "lang": "sv"
       },
-      "fetchedAt": "2026-12-19T11:14:30.425Z",
+      "fetchedAt": "2026-12-19T20:51:01.319Z",
       "items": [
+        {
+          "title": "Fullt utvecklad lägenhetsbrand i centrala Halmstad",
+          "link": "https://www.svt.se/nyheter/lokalt/halland/fullt-utvecklad-lagenhetsbrand-i-centrala-halmstad",
+          "summary": "Det brinner i ett lägenhetshus i centrala Halmstad. Det är kraftig rökutveckling i området. Branden spridit sig från en lägenhet och lågor slår igenom taket. Räddningstjänsten är på plats med 16 enheter.",
+          "publishedAt": "2026-12-19T18:17:58.000Z"
+        },
+        {
+          "title": "Stigande dödstal efter haveri nära Lampedusa",
+          "link": "https://www.svt.se/nyheter/utrikes/stigande-dodstal-efter-haveri-nara-lampedusa",
+          "summary": "Ytterligare kroppar har hittats i havet efter fredagens båtolycka utanför den italienska ön Lampedusa. Minst 19 människor har omkommit.",
+          "publishedAt": "2026-12-19T13:57:47.000Z"
+        },
+        {
+          "title": "Polisen varnar personer på läckta kryptolistor",
+          "link": "https://www.svt.se/nyheter/inrikes/polisen-varnar-personer-pa-lackta-kryptolistor",
+          "summary": "Efter flera misstänkta kryptorån har polisen nu skickat sms till personer på läckta listor – för att varna att de kan bli måltavlor. – Vi har kontaktat individer på läckta listor som en brottsförebyggande åtgärd, uppger…",
+          "publishedAt": "2026-12-19T13:24:05.000Z"
+        },
+        {
+          "title": "Tränaren José Riveiro lämnar AIK: ”Framfört önskemål om att lämna”",
+          "link": "https://www.svt.se/sport/fotboll/jose-riveiro-lamnar-aik",
+          "summary": "Tränaren José Riveiro lämnar AIK. Det meddelar klubben på sin hemsida. ”José Riveiro har framfört önskemål om att lämna sitt uppdrag”, skriver AIK.",
+          "publishedAt": "2026-12-19T12:05:34.000Z"
+        },
+        {
+          "title": "Tonåring frisläppt – begärdes häktad efter skjutning i Sätra",
+          "link": "https://www.svt.se/nyheter/lokalt/gavleborg/ytterligare-en-tonaring-begars-haktad-efter-skjutning-i-satra",
+          "summary": "En minderårig pojke begärdes häktad misstänkt för inblandning i skjutningen i Sätra i Gävle i förra helgen, rapporterar lokala medier. Nu har han släppts.",
+          "publishedAt": "2026-12-19T11:57:18.000Z"
+        },
+        {
+          "title": "Uppmaningen till skåningarna inför jul: ”Spara på dricksvattnet”",
+          "link": "https://www.svt.se/nyheter/lokalt/skane/uppmaningen-till-skaningarna-infor-jul-spara-pa-dricksvattnet",
+          "summary": "Trots höstregn och en minskad vattenanvändning är läget fortsatt kritiskt i Skånes dricksvattenmagasin. – Den återhämtning vi behöver har inte kommit, säger Sydvattens vd Mattias Leijon.",
+          "publishedAt": "2026-12-19T11:13:28.000Z"
+        },
         {
           "title": "Kvinna misstänks ha trakasserat sina grannar i Vilhelmina: ”Skräckfilm”",
           "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/kvinna-misstanks-ha-trakasserat-sina-grannar-i-vilhelmina-skrackfilm",
@@ -41,54 +77,6 @@
           "publishedAt": "2026-12-19T05:00:00.000Z",
           "titleEn": "Witness: Casinodaddy tricks his audience",
           "summaryEn": "Casinodaddy has been a hit with its live casino game show. The jackpot-winning clip has been viewed millions of times, attracting spectators to the casinos that sponsor it. Now, former employees and sources with insight testify..."
-        },
-        {
-          "title": "Ricky, 37, jobbade vid SSAB – har besvär ett halvår senare",
-          "link": "https://www.svt.se/nyheter/lokalt/norrbotten/har-fatt-pausa-mitt-liv-ricky-37-har-kvar-besvar-efter-ssab-bygget",
-          "summary": "Ricky Davies körde bandtraktor vid bygget av SSAB:s elektrostålverk. Nu berättar han om besvären och sin oro för framtiden på arbetsmarknaden.",
-          "publishedAt": "2026-12-19T04:30:08.000Z",
-          "titleEn": "Ricky, 37, worked at SSAB. He's in trouble six months later.",
-          "summaryEn": "Ricky Davies drove band tractor during the construction of SSAB's electric steel plant. Now he talks about the difficulties and concerns about the future of the labour market."
-        },
-        {
-          "title": "Här är Sveriges minsta (?) lysande adventsljusstake",
-          "link": "https://www.svt.se/nyheter/lokalt/smaland/har-ar-sveriges-minsta-lysande-adventsljusstake",
-          "summary": "Fyra millimeter stor – eller kanske snarare liten – är den, den sjuarmade miniljusstaken som lyser i minibostaden i Minivärlden i Ljungby.",
-          "publishedAt": "2026-12-19T04:30:08.000Z",
-          "titleEn": "Here is Sweden's smallest (?) bright advent light stake",
-          "summaryEn": "Four millimeters in size  ⁇  or perhaps rather small  ⁇  is it, the seven-armed mini-light bulb that shines in the Miniworld apartment in Ljungby."
-        },
-        {
-          "title": "Sällsynt mygga hittad på Gotland – första exemplaret i Sverige",
-          "link": "https://www.svt.se/nyheter/lokalt/ost/sallsynt-mygga-hittad-pa-gotland-forsta-exemplaret-i-sverige",
-          "summary": "En sällsynt stickmygga har hittats på Gotland – för första gången i Sverige. Arten heter på latin, Culex martinii, och föreslås få namnet höstgrodmygga. Den tros ha en tidigare oupptäckt population på ön.",
-          "publishedAt": "2026-12-19T04:30:08.000Z",
-          "titleEn": "Rare mosquito found in Gotland  ⁇  first specimen in Sweden",
-          "summaryEn": "A rare stick mosquito has been found on Gotland for the first time in Sweden. The species is called Culex martinii in Latin, and it is suggested that it be named autumn frog. It's believed to have a previously undiscovered population on the island."
-        },
-        {
-          "title": "NBA-stjärnans bror om flytten – till Köping Stars",
-          "link": "https://www.svt.se/nyheter/lokalt/vastmanland/nba-stjarnans-bror-om-flytten-till-koping-stars",
-          "summary": "Giannis Antetokounmpo, ”The greek freak”, är en av världens bästa basketspelare i NBA. Men i december gjorde hans bror Alex Antetokounmpo en uppmärksammad flytt, efter en svår tid i Grekland – till Köping. – Att se mina…",
-          "publishedAt": "2026-12-19T04:30:08.000Z",
-          "titleEn": "The NBA star's brother about the move to Köping Stars",
-          "summaryEn": "Giannis Antetokounmpo, the Greek freak, is one of the best basketball players in the NBA. But in December his brother Alex Antetokounmpo made a notable escape, after a difficult time in Greece, to Köping. ⁇  To see my..."
-        },
-        {
-          "title": "Per, 37, dog – fick ingen vård trots upprepade larm",
-          "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/per-37-dog-fick-ingen-vardhjalp-trots-upprepade-larm",
-          "summary": "Per Nilsson Sandin, 37 år, dog efter att ha nekats hjälp av både 1177, SOS Alarm och hälsocentralen. Istället fick han ta en taxi till akuten i Umeå där han kollapsade och dog av hjärtstopp. – Det är det värsta som har…",
-          "publishedAt": "2026-12-19T04:30:08.000Z",
-          "titleEn": "Per, 37, died  ⁇  received no care despite repeated alarms",
-          "summaryEn": "Per Nilsson Sandin, 37, died after being denied help by both 1177, SOS Alarm and the health center. Instead, he took a taxi to the emergency room in Umeå, where he collapsed and died of cardiac arrest. It's the worst thing that's ever..."
-        },
-        {
-          "title": "Luigi Mangione döms efter mord på vd i New York",
-          "link": "https://www.svt.se/nyheter/utrikes/luigi-mangione-doms-for-mordet-pa-vd-i-new-york",
-          "summary": "Luigi Mangione döms till över 35 års fängelse för förföljelse i samband med mordet på United Healthcares vd Brian Thompson, rapporterar amerikanska medier. – Uppfattningen att jag skulle vara en hjälte och Brian Thompson…",
-          "publishedAt": "2026-12-18T21:28:03.000Z",
-          "titleEn": "Luigi Mangione is on trial for the murder of a CEO in New York.",
-          "summaryEn": "Luigi Mangione has been sentenced to more than 35 years in prison for persecution in connection with the murder of United Healthcare CEO Brian Thompson, U.S. media reports. The idea that I was going to be a hero and Brian Thompson..."
         }
       ]
     },
@@ -99,97 +87,77 @@
         "homepage": "https://www.dn.se",
         "lang": "sv"
       },
-      "fetchedAt": "2026-12-19T11:14:30.687Z",
+      "fetchedAt": "2026-12-19T20:51:01.723Z",
       "items": [
         {
-          "title": "Nathan Shachar: Våldet i Israel vill undergräva regeringens legitimitet",
-          "link": "https://www.dn.se/varlden/nathan-shachar-valdet-i-israel-vill-undergrava-regeringens-legitimitet/",
-          "summary": "Kravallerna nästan varje kväll sedan Israels regeringsskifte är en del av en plan. Försöken att lyncha araber och såra poliser ser ut som vilda uttryck för spontan vrede, men de är medveten politik.",
-          "image": "https://static.bonniernews.se/ba/b7befbc6-aac7-4548-8f4e-9cb648ff8167.jpeg?io=1&width=1000",
-          "publishedAt": "2026-12-19T11:08:22.000Z",
-          "titleEn": "Nathan Shachar: The violence in Israel is trying to undermine the legitimacy of the government",
-          "summaryEn": "The clashes almost every night since Israel's change of government are part of a plan. Attempts to lynch Arabs and wounded police officers look like wild expressions of spontaneous anger, but they're conscious politics."
+          "title": "Epsteinfilerna: Teorierna flödar om vad Trump vill dölja",
+          "link": "https://www.dn.se/varlden/epsteinfilerna-teorierna-flodar-om-vad-trump-vill-dolja/",
+          "summary": "President Donald Trump lade in sitt veto mot en ny Epsteinlag, men kongressen upphävde det direkt. Nu växer frågan om varför presidenten försökte stoppa offentliggörandet av de återstående dokumenten. – Det finns en del…",
+          "image": "https://static.bonniernews.se/ba/5ab6e429-183a-43a2-9063-63f986edeb5f.jpeg?io=1&width=1000",
+          "publishedAt": "2026-12-19T19:26:07.000Z"
         },
         {
-          "title": "Christoffer dömdes till 28 års fängelse – benådas av regeringen",
-          "link": "https://www.dn.se/sverige/christoffer-domdes-till-28-ars-fangelse-benadas-av-regeringen/",
-          "summary": "Christoffer Ekelund dömdes till 28 års fängelse för ett narkotikabrott i Kambodja. För några år sedan flyttades han till Sverige – och nu har han benådats. – Nu kommer ”Cookie” att kunna leva sitt liv som han vill, säger…",
-          "image": "https://static.bonniernews.se/ba/6c9c7137-86da-449d-8627-2d4003ffc05d.jpeg?io=1&width=1000",
-          "publishedAt": "2026-12-19T10:59:28.000Z",
-          "titleEn": "Christoffer was sentenced to 28 years in prison",
-          "summaryEn": "Christoffer Ekelund was sentenced to 28 years in prison for a drug offence in Cambodia. A few years ago he moved to Sweden and now he's been pardoned. Now Cookie will be able to live his life as he pleases, says..."
+          "title": "Hon vädjar till Trump för att få sin man frisläppt i Venezuela",
+          "link": "https://www.dn.se/varlden/hon-vadjar-till-trump-for-att-fa-sin-man-frislappt-i-venezuela/",
+          "summary": "CARACAS. Venezuelas interimspresident Delcy Rodríguez har benådat omkring tusen politiska fångar. Men fortfarande vägrar regimen att släppa alla. – Jag vill att min man friges före julafton, säger Jissan Ducato, 42, till…",
+          "image": "https://static.bonniernews.se/ba/a67b7050-801a-4c3b-8b44-4d20e7aa4f95.jpeg?io=1&width=1000",
+          "publishedAt": "2026-12-19T19:18:37.000Z"
         },
         {
-          "title": "DN Debatt Repliker. ”Förbud mot smarta glasögon skulle drabba blinda”",
-          "link": "https://www.dn.se/debatt/forbud-mot-smarta-glasogon-skulle-drabba-blinda/",
-          "summary": "REPLIK. Niklas Mattsson, Synskadades riksförbund: Med smarta glasögon kan en blind elev på hemkunskapen jämföra innehållsförteckningar samtidigt som klasskamraterna.",
-          "image": "https://static.bonniernews.se/ba/d7b89c62-b44e-495e-9965-aa0c389b0e57.jpeg?io=1&width=1000",
-          "publishedAt": "2026-12-19T10:28:02.000Z",
-          "titleEn": "I'm going to have to go back to the drawing board. A ban on smart glasses would affect the blind.",
-          "summaryEn": "The answer. Niklas Mattsson, National Federation of the Blind: With smart glasses, a blind home scholar can compare lists of contents at the same time as classmates."
+          "title": "DN Debatt. ”Är det adhd – eller bara brist på feminism i samhället?”",
+          "link": "https://www.dn.se/debatt/ar-det-adhd-eller-bara-brist-pa-feminism-i-samhallet/",
+          "summary": "DN DEBATT. Adhd-debatten har rasat under hösten. Får alltför många patienter piller? Och varför är det så många kvinnor? Svaret kan finnas bortom bättre diagnostik eller kunskap. Feminismen har tystnat i samhällsdebatten…",
+          "image": "https://static.bonniernews.se/ba/6a5281c0-f429-4457-b852-cd45a7837bc2.jpeg?io=1&width=1000",
+          "publishedAt": "2026-12-19T19:00:00.000Z"
         },
         {
-          "title": "”Jag vill inte lämna min kompis ensam på botten”",
-          "link": "https://www.dn.se/sport/jag-vill-inte-lamna-min-kompis-ensam-pa-botten/",
-          "summary": "Fullt fokus. Stenhård kamp. Utan att kunna andas. För att kunna lyckas i undervattensrugby krävs att lagkamraterna litar på varandra. – Det är fysiskt, men också mycket psyke. Jag vill inte lämna min lagkompis ensam nere…",
-          "image": "https://static.bonniernews.se/cfcdn-screen9/img/l/h/lhBccwoSCJE2U16l4X9GQg_image/image.jpg?io=1&width=1000",
-          "publishedAt": "2026-12-19T10:20:05.000Z",
-          "titleEn": "I don't want to leave my friend alone at the bottom.",
-          "summaryEn": "Full focus. It's been a tough fight. I couldn't breathe. To succeed in underwater rugby, teammates need to trust each other. It's physical, but it's also very psychic. I don't want to leave my teammate alone..."
+          "title": "Virusmätning av avloppsvatten stoppas: ”Påverkar beredskapen”",
+          "link": "https://www.dn.se/sverige/virusmatning-av-avloppsvatten-stoppas-paverkar-beredskapen/",
+          "summary": "Sveriges övervakning för att upptäcka virus i avloppsvatten avslutas vid årsskiftet. Att projektet stoppas kan göra oss mindre rustade för framtida pandemier, enligt Anna Székely, docent i biologi vid SLU. – Fortsätter…",
+          "image": "https://static.bonniernews.se/ba/92b63b93-b701-41fe-82e2-249fe0ccbfe7.jpeg?io=1&width=1000",
+          "publishedAt": "2026-12-19T18:44:42.000Z"
         },
         {
-          "title": "Regionen vill ha nya samtal om Arlanda – avgiften på bordet",
-          "link": "https://www.dn.se/ekonomi/regionen-vill-ha-nya-samtal-om-arlanda-avgiften-pa-bordet/",
-          "summary": "Det behöver bli lättare att ta sig till Arlanda. Det tycker styret i Region Stockholm som ska bjuda in till nya samtal om flygplatsen. Bland förslagen på bordet finns det om slopad extraavgift. – Vi som region ser att…",
-          "image": "https://static.bonniernews.se/ba/fa27fb99-08b2-4d29-9518-6ef9d54ac251.jpeg?io=1&width=1000",
-          "publishedAt": "2026-12-19T10:09:03.000Z",
-          "titleEn": "The region wants new talks on Arlanda  ⁇  the fee on the table",
-          "summaryEn": "It needs to be easier to get to Arlanda. It is the view of the Stockholm Regional Council to invite new discussions on the airport. Among the proposals on the table is the abolition of surcharges. ⁇  We as a region see that..."
+          "title": "Källor: USA pekar ut Ryssland efter explosionerna i Serbien",
+          "link": "https://www.dn.se/varlden/kallor-usa-pekar-ut-ryssland-efter-explosionerna-i-serbien/",
+          "summary": "USA bedömer att Ryssland ligger bakom explosionerna vid en sprängämnesfabrik i Serbien, enligt källuppgifter till New York Times. Rysslandsanalytikern Stefan Ingvarsson tycker att uppgifterna låter sannolika. – För…",
+          "image": "https://static.bonniernews.se/ba/5606331b-b435-4c7e-8485-60030bd59f11.jpeg?io=1&width=1000",
+          "publishedAt": "2026-12-19T18:05:52.000Z"
         },
         {
-          "title": "Hugo Simbergs änglar, djävlar och benrangel fängslar än i dag",
-          "link": "https://www.dn.se/kultur/hugo-simbergs-anglar-djavlar-och-benrangel-fangslar-an-i-dag/",
-          "summary": "Hugo Simberg tillhör Finlands mest älskade konstnärer och aktualiseras nu på Åbo konstmuseum med 70 verk i olika stilar och tekniker. En fascinerande symbolist som förmänskligade änglar och skelettfigurer, skriver…",
-          "image": "https://static.bonniernews.se/ba/6c6e1153-3be3-4d0c-9a42-6304dcaaa7e1.jpeg?io=1&width=1000",
-          "publishedAt": "2026-12-19T10:07:06.000Z",
-          "titleEn": "Hugo Simberg's angels, devils and bone marrow prisoners to this day",
-          "summaryEn": "Hugo Simberg is one of Finland's most beloved artists and is now being updated at the Åbo Art Museum with 70 works in different styles and techniques. A fascinating symbolist who personified angels and skeletal figures, writes..."
+          "title": "Trots trafikkaoset – 17 890 såg utomhusmatchen",
+          "link": "https://www.dn.se/sport/trots-trafikkaoset-17-890-sag-utomhusmatchen/",
+          "summary": "Första utomhusmatchen i SHL på 13 år – då kom närmare 18 000 åskådare till Tierp. Där fick de se Brynäs slå den suveräna serieledaren Färjestad med 4–2.",
+          "image": "https://static.bonniernews.se/ba/34b8782b-77eb-42f8-8d90-6127951ad4a4.jpeg?io=1&width=1000",
+          "publishedAt": "2026-12-19T17:28:23.000Z"
         },
         {
-          "title": "Gudomligt vackra och gåtfulla verk förgyller finländsk utställning",
-          "link": "https://www.dn.se/kultur/gudomligt-vackra-och-gatfulla-verk-forgyller-finlandsk-utstallning/",
-          "summary": "Konstmuseet Ateneum i Helsingfors visar en ambitiös kartläggning av nordiska kvinnor vars konst influerats av esoteriska idéer. ”Arcana Borealis” är en ojämn utställning men förgylld av åtskilliga guldkorn, tycker…",
-          "image": "https://static.bonniernews.se/ba/373ccc5b-6727-4eb4-a9fe-6bd58445895a.jpeg?io=1&width=1000",
-          "publishedAt": "2026-12-19T10:06:39.000Z",
-          "titleEn": "Divinely Beautiful and Mysterious Works Gilded the Finnish Exhibition",
-          "summaryEn": "The Ateneum Art Museum in Helsinki shows an ambitious survey of Nordic women whose art was influenced by esoteric ideas. The Arcana Borealis is an uneven exhibition but gilded with various gold grains, I think..."
+          "title": "Trump värvar ”Maga-krigare” till sin innersta krets",
+          "link": "https://www.dn.se/varlden/trump-varvar-maga-krigare-till-sin-innersta-krets/",
+          "summary": "Caroline Wren, som var med och organiserade demonstrationen inför stormningen av Kapitolium 2021, tar plats i Donald Trumps stab. Wren beskrivs som en sann ”Maga-krigare” och rekryteras av den nya stabschefen Stephen…",
+          "image": "https://static.bonniernews.se/ba/89d4e054-f4d0-4289-b6c2-3c684239725c.jpeg?io=1&width=1000",
+          "publishedAt": "2026-12-19T16:45:57.000Z"
         },
         {
-          "title": "Värsta elpriset kan vara bakom oss",
-          "link": "https://www.dn.se/ekonomi/varsta-elpriset-kan-vara-bakom-oss/",
-          "summary": "Vinterns värsta elprismånad i södra Sverige kan redan ha passerat. Snittpriset på el i december ligger hittills under novemberpriset per kilowattimme. Och väderprognoserna ser milda och slaskiga ut samtidigt som…",
-          "image": "https://static.bonniernews.se/ba/a2381aac-b05d-4212-8d7d-642f76edb3fa.jpeg?io=1&width=1000",
-          "publishedAt": "2026-12-19T09:59:59.000Z",
-          "titleEn": "The worst electricity prices could be behind us.",
-          "summaryEn": "The worst winter electricity price in southern Sweden may have already passed. The average price of electricity in December is thus far below the November price per kilowatt-hour. And the weather forecasts look mild and nasty while..."
+          "title": "Försvarsexpertens uppmaning till européerna: ”Slå ut bankomater och hissar i Moskva”",
+          "link": "https://www.dn.se/varlden/forsvarsexpertens-uppmaning-till-europeerna-sla-ut-bankomater-och-hissar-i-moskva/",
+          "summary": "BRYSSEL. Den tyske försvarsexperten Carlo Masala säger att väst måste svara på Rysslands skuggkrig med samma mynt. Genom att slå ut bankomater, hissar och frysboxar i Moskva, till exempel. – Priset för Kreml måste bli…",
+          "image": "https://static.bonniernews.se/ba/27f14b30-b352-4a77-962d-d636af5f71b1.jpeg?io=1&width=1000",
+          "publishedAt": "2026-12-19T16:35:36.000Z"
         },
         {
-          "title": "Humorn öppnar samtal om mänsklighetens värsta brott",
-          "link": "https://www.dn.se/kultur/humorn-oppnar-samtal-om-mansklighetens-varsta-brott/",
-          "summary": "Raphael Lemkin studerade folkmord, Hersch Lauterpacht brott mot mänskligheten. På Malmö stadsteater möts den internationella rättens två portalgestalter i ett fiktivt samtal. Som idé är Parrot-Jonzons pjäs lite larvig,…",
-          "image": "https://static.bonniernews.se/ba/97c3fef5-b9e7-471f-9029-123e17886a69.jpeg?io=1&width=1000",
-          "publishedAt": "2026-12-19T09:46:59.000Z",
-          "titleEn": "Humor opens up conversations about the worst crime in human history",
-          "summaryEn": "Raphael Lemkin studied genocide, Hersch Lauterpacht crimes against humanity. At the Malmö City Theatre, two portals of international law meet in a fictitious conversation. As an idea, Parrot-Johnson's play is a bit of a lax one."
+          "title": "Dousa: Ingen ny riktning i migrationspolitiken",
+          "link": "https://www.dn.se/sverige/dousa-ingen-ny-riktning-i-migrationspolitiken/",
+          "summary": "SD-ledaren Jimmie Åkesson anklagar migrationsminister Benjamin Dousa (M) för att vilja driva en mjukare migrationspolitik. Men Dousa har inga sådana planer. – Det blir ingen ny riktning, säger han till Aftonbladet.",
+          "image": "https://static.bonniernews.se/ba/7dc4391d-e4d6-464f-bca7-8826f794537d.jpeg?io=1&width=1000",
+          "publishedAt": "2026-12-19T16:12:36.000Z"
         },
         {
-          "title": "”Jag tror inte att det blir något tomterally i Sverige”",
-          "link": "https://www.dn.se/ekonomi/jag-tror-inte-att-det-blir-nagot-tomterally-i-sverige/",
-          "summary": "Julen närmar sig och i USA firas det ordentligt på börsen efter höstens AI-frossa. Samtidigt går åsikterna isär om året kommer att avslutas med ett tomterally eller inte. – Det kan mildra oron, säger Nordeas analytiker…",
-          "image": "https://static.bonniernews.se/ba/cb285ae3-d300-43a7-b615-256d76ecc0ed.jpeg?io=1&width=1000",
-          "publishedAt": "2026-12-19T09:14:19.000Z",
-          "titleEn": "I don't think there's going to be anything tomterally in Sweden.",
-          "summaryEn": "Christmas is coming up, and in the United States, it's celebrated properly on the stock exchange after the fall AI frost. At the same time, opinions are divided as to whether the year will end with a tomterally or not. \"It can ease anxiety\", says Nordea's analysts..."
+          "title": "Nu når frontens mest fruktade vapen Ukrainas näst största stad",
+          "link": "https://www.dn.se/varlden/nu-nar-frontens-mest-fruktade-vapen-ukrainas-nast-storsta-stad/",
+          "summary": "CHARKIV. Det ilskna surrandet har gett tusentals soldater mardrömmar – FPV-drönare som styrs med handkontroller är det mest fruktade vapnet vid fronten. Nu har de hittat in i de centrala delarna av Ukrainas näst största…",
+          "image": "https://static.bonniernews.se/ba/8a7546aa-3467-47ae-8d19-4249f8ce1acb.jpeg?io=1&width=1000",
+          "publishedAt": "2026-12-19T15:58:06.000Z"
         }
       ]
     },
@@ -200,95 +168,77 @@
         "homepage": "https://www.aftonbladet.se",
         "lang": "sv"
       },
-      "fetchedAt": "2026-12-19T11:14:30.382Z",
+      "fetchedAt": "2026-12-19T20:51:01.695Z",
       "items": [
         {
-          "title": "Polisen varnar för inbrottsvåg inför julen: ”Högtid för tjuvarna”",
-          "link": "https://www.aftonbladet.se/nyheter/a/3B6xVe/polisen-varnar-for-inbrott-under-julen?utm_medium=rss",
-          "summary": "Billiga knepen – för att skrämma tjuven i jul",
-          "image": "https://akamai.vgc.no/v2/images/5a30e415-c2ed-32d9-92ba-791532f88e79?format=auto&w=1000&s=38493e840765a4b9e99616fb1eca8793111feb77",
-          "publishedAt": "2026-12-19T10:41:55.000Z",
-          "titleEn": "Police warn of a break-in wave ahead of Christmas:",
-          "summaryEn": "Cheap tricks to scare the thieves at Christmas"
+          "title": "Kubas ledare om USA-hot: Helvetet väntar",
+          "link": "https://www.aftonbladet.se/nyheter/a/WmqxoL/kubas-ledare-om-usa-hot-helvetet-vantar?utm_medium=rss",
+          "summary": "Kubas president Miguel Díaz-Canel svarar på rykten om och hotet från USA om militära insatser på ön.",
+          "image": "https://akamai.vgc.no/v2/images/d2fcb28a-68ac-3581-a8ee-5f2859cab4f0?format=auto&w=1000&s=b1116b7737c327450f0d96c61fda7b4dc22c0015",
+          "publishedAt": "2026-12-19T20:38:02.000Z"
         },
         {
-          "title": "Åklagaren: Rånarna i Tyresö var ute efter krypto",
-          "link": "https://www.aftonbladet.se/nyheter/a/JnELMR/aklagaren-ranarna-i-tyreso-var-ute-efter-krypto?utm_medium=rss",
-          "summary": "Det brutala knivrånet mot ett par i en villa i Tyresö var ett så kallat kryptorån, bekräftar…",
-          "image": "https://akamai.vgc.no/v2/images/7a129567-1b49-33e0-baa9-e93faf6c8f99?format=auto&w=1000&s=6302bbb859f8b6ec17427446c10359bb5103eed9",
-          "publishedAt": "2026-12-19T10:39:03.000Z",
-          "titleEn": "Prosecutor: The pirates of Tyres Island were looking for crypto",
-          "summaryEn": "The brutal stabbing of a couple at a mansion on Tyresö was a so-called cryptographic theft, confirming..."
+          "title": "Kraftig brand i flerfamiljshus i Halmstad",
+          "link": "https://www.aftonbladet.se/nyheter/a/3B6o5M/kraftig-brand-i-flerfamiljshus-i-halmstad?utm_medium=rss",
+          "summary": "Det brinner kraftigt i ett flerfamiljshus i centrala Halmstad. Ambulans, polis och räddningstjänst…",
+          "image": "https://akamai.vgc.no/v2/images/b0c9708e-1508-3c6d-ba02-7d40314d97be?format=auto&w=1000&s=e414b894538ebabfa398e8d4daa9f1b8c9130eb4",
+          "publishedAt": "2026-12-19T20:02:02.000Z"
         },
         {
-          "title": "Storbrand på fransk försvarsfabrik",
-          "link": "https://www.aftonbladet.se/nyheter/a/j3zrXz/valdsam-brand-pa-fransk-forsvarsfabrik?utm_medium=rss",
-          "summary": "Det brinner på en fabrik tillhörande ett franskt försvarsindustribolag, rapporterar franska medier.",
-          "publishedAt": "2026-12-19T10:32:10.000Z",
-          "titleEn": "Big fire at French defence factory",
-          "summaryEn": "It's burning in a factory belonging to a French defense industry company, French media report."
+          "title": "Mätningar av virus i avloppsvattnet stoppas",
+          "link": "https://www.aftonbladet.se/nyheter/a/KLplLG/matningar-av-virus-i-avloppsvattnet-stoppas?utm_medium=rss",
+          "summary": "Vid årsskiftet slutar forskare mäta virusnivån i avloppsvatten, något som infördes under covid…",
+          "image": "https://akamai.vgc.no/v2/images/0cdf3f1a-5069-3f05-be3d-b352f0a33ffd?format=auto&w=1000&s=534343021af2cbf71ea32554a8a43d9e425c8cc7",
+          "publishedAt": "2026-12-19T19:34:26.000Z"
         },
         {
-          "title": "Fransk polis rustar inför väntad jätteprotest",
-          "link": "https://www.aftonbladet.se/nyheter/a/4Ezx0R/fransk-polis-rustar-infor-vantad-jatteprotest?utm_medium=rss",
-          "summary": "Frankrike kraftsamlar inför dagens väntade jätteprotester. Runt 70 000 poliser och gendarmer har…",
-          "image": "https://akamai.vgc.no/v2/images/fa277b66-0f42-3a13-867d-d48a28433dbe?format=auto&w=1000&s=4e93a00c943366d994a80faaee3403a20d15a030",
-          "publishedAt": "2026-12-19T10:17:52.000Z",
-          "titleEn": "French police equipped to face the huge protests",
-          "summaryEn": "France is rallying its forces in the face of today's huge protests. About 70,000 police and gendarmes have..."
+          "title": "Protester i Israel – demonstranter omringade talmannens hus",
+          "link": "https://www.aftonbladet.se/nyheter/a/1v7y6X/protester-i-israel-demonstranter-omringade-talmannens-hus?utm_medium=rss",
+          "summary": "”Bedräglig regering” ✓ Sätter in specialstyrkor",
+          "image": "https://akamai.vgc.no/v2/images/1302472c-f368-36d2-9336-da56b1bdddfb?format=auto&w=980&s=1cf9639daa7c42bb8dcc1a0a130b893e52f075ab",
+          "publishedAt": "2026-12-19T19:12:51.000Z"
         },
         {
-          "title": "Svensk gripen för människosmuggling i Estland",
-          "link": "https://www.aftonbladet.se/nyheter/a/z0rVbO/svensk-gripen-for-manniskosmuggling-i-estland?utm_medium=rss",
-          "summary": "En svensk man sitter häktad i Estland misstänkt för människosmuggling, rapporterar TV4 Nyheterna.",
-          "image": "https://akamai.vgc.no/v2/images/cb26dfae-a72d-3e51-945c-123edca24884?format=auto&w=1000&s=bb1552b4e1f5e474eb31fc2f102811c4b6a7dc29",
-          "publishedAt": "2026-12-19T10:15:03.000Z",
-          "titleEn": "Swedish arrest for human trafficking in Estonia",
-          "summaryEn": "A Swedish man is being detained in Estonia on suspicion of human trafficking, TV4 News reports."
+          "title": "Åsa, 49, vinterbadade med hundratals tomtar: ”Iskallt”",
+          "link": "https://www.aftonbladet.se/nyheter/a/2v3bEq/asa-49-vinterbadade-med-hundratals-tomtar-iskallt?utm_medium=rss",
+          "summary": "Åsa, 49: ”Blivit en tradition”",
+          "image": "https://akamai.vgc.no/v2/images/dbbd9a4e-f370-3678-a780-f39d669dc332?format=auto&w=1000&s=aadd7cc0f677488389fb51bd45da5f4778382af1",
+          "publishedAt": "2026-12-19T18:38:46.000Z"
         },
         {
-          "title": "Här är krypen som bor i granen",
-          "link": "https://www.aftonbladet.se/nyheter/a/Oy3aeb/har-ar-krypen-som-bor-i-granen?utm_medium=rss",
-          "summary": "Oavsett om du hugger egen gran i skogen eller köper på torget kan du räkna med att få hem en del…",
-          "image": "https://akamai.vgc.no/v2/images/374aa11b-f11d-317d-ac58-84e8f6dced0f?format=auto&w=1000&s=a3ed4802ef5fdfb5187e5bebd17a1f28fe611902",
-          "publishedAt": "2026-12-19T10:00:13.000Z",
-          "titleEn": "Here's the crab that lives in the bush",
-          "summaryEn": "Whether you're cutting your own tree in the woods or buying in the square, you can count on getting some..."
+          "title": "Efter kryptorånvåg: Identifierat misstänkta i Asien och Europa",
+          "link": "https://www.aftonbladet.se/nyheter/a/AR3JXn/efter-kryptoranvagen-identifierat-misstankta-i-asien-och-europa?utm_medium=rss",
+          "summary": "Varningen ✓ ”Det är hänsynslöst”",
+          "image": "https://akamai.vgc.no/v2/images/4e376fa3-7df6-32ad-9739-c899a7f3060e?format=auto&w=1000&s=c6d2867c1c9a0da66058c6997de682074d2b9314",
+          "publishedAt": "2026-12-19T18:05:41.000Z"
         },
         {
-          "title": "Krockade med tåg – två döda i Tyskland",
-          "link": "https://www.aftonbladet.se/nyheter/a/g30rRA/krockade-med-tag-tva-doda-i-tyskland?utm_medium=rss",
-          "summary": "Ett höghastighetståg har kört in i en bil vid en järnvägsövergång nära Berlin, rapporterar AFP.",
-          "publishedAt": "2026-12-19T09:54:48.000Z",
-          "titleEn": "Crashed by train  ⁇  Two dead in Germany",
-          "summaryEn": "A high-speed train has hit a car at a railway crossing near Berlin, AFP reports."
+          "title": "Uppgifter att Ryssland ligger bakom explosion – ”Oroväckande”",
+          "link": "https://www.aftonbladet.se/nyheter/a/KLplyX/medieuppgifter-ryssland-bakom-explosion-i-serbien?utm_medium=rss",
+          "summary": "Militärexpert: ”Största attentatet i modern tid”",
+          "image": "https://akamai.vgc.no/v2/images/29935d34-0919-3744-a95a-3ea7e30baf3b?format=auto&w=979&s=b88ec52c90d40db8c95c8668d35299441754f6a3",
+          "publishedAt": "2026-12-19T17:38:19.000Z"
         },
         {
-          "title": "Mor och dotter dödade av Israel i Gaza",
-          "link": "https://www.aftonbladet.se/nyheter/a/53nooK/kvinna-och-barn-dodade-av-israel-i-gaza?utm_medium=rss",
-          "summary": "Tre personer har dödats i en israelisk attack mot centrala Gazaremsan, uppger lokala…",
-          "image": "https://akamai.vgc.no/v2/images/4c44260c-ffff-379c-a30b-cb6cca91501e?format=auto&w=1000&s=cc26e1e10f6fa21fc602d6a4c0d87073fa8fb099",
-          "publishedAt": "2026-12-19T09:34:16.000Z",
-          "titleEn": "Mother and daughter killed by Israel in Gaza",
-          "summaryEn": "Three people have been killed in an Israeli attack on central Gaza, according to local..."
+          "title": "Medieuppgifter: Ryssland bakom explosion i Serbien",
+          "link": "https://www.aftonbladet.se/nyheter/a/7P5yKB/medieuppgifter-ryssland-bakom-explosion-i-serbien?utm_medium=rss",
+          "summary": "Den ryska underrättelsetjänsten GRU misstänks ha legat bakom explosionerna på en sprängämnesfabrik i…",
+          "image": "https://akamai.vgc.no/v2/images/76231f54-d931-37e3-a6c2-205de5def14c?format=auto&w=1000&s=6b8af7e2c09c8ec72a02238ff2b6de7ba4401979",
+          "publishedAt": "2026-12-19T17:35:00.000Z"
         },
         {
-          "title": "De hyllar mördaren: ”Wow, det här är klasskamp”",
-          "link": "https://www.aftonbladet.se/nyheter/a/9BO2jw/mordet-forde-dem-samman-nu-ar-de-the-mangionistas-och-hyllar-luigi-mangione?utm_medium=rss",
-          "summary": "Mangione hyllas ✓ 50-årig vd sköts",
-          "image": "https://akamai.vgc.no/v2/images/56520540-9b09-32f3-85ee-4edeb587ddf6?format=auto&w=1000&s=0d5a5132a4ab2cfe50da70345fb055d829d02a41",
-          "publishedAt": "2026-12-19T09:32:13.000Z",
-          "titleEn": "They're paying homage to the killer: \"Wow, this is class struggle\".",
-          "summaryEn": "Mangione celebrates 50 years of CEO shot"
+          "title": "800 kilo kopparkabel hittades i bil – man gripen",
+          "link": "https://www.aftonbladet.se/nyheter/a/QrxEoW/800-kilo-kopparkabel-hittades-i-bil-man-gripen?utm_medium=rss",
+          "summary": "Tullen stoppade en tungt lastad skåpbil utanför Nynäshamn. I fordonet hittades nästan 800 kilo…",
+          "image": "https://akamai.vgc.no/v2/images/b742e73a-8103-3928-a500-86807715d3ce?format=auto&w=1000&s=e0e3e7786887b554d2d0a9fe414ffd5157ad3b88",
+          "publishedAt": "2026-12-19T17:27:08.000Z"
         },
         {
-          "title": "Fanns hotbild mot Ebba Busch",
-          "link": "https://www.aftonbladet.se/nyheter/a/mM1VV0/fanns-hotbild-mot-ebba-busch?utm_medium=rss",
-          "summary": "Det fanns en känd hotbild mot utrikesminister Ebba Busch (KD) i samband med det misstänkta…",
-          "image": "https://akamai.vgc.no/v2/images/3b5d1007-c283-3431-b127-9d9d0db770e5?format=auto&w=1000&s=64f1e7d580a55a4dc373d4f23b5c7c11942174f9",
-          "publishedAt": "2026-12-19T09:23:57.000Z",
-          "titleEn": "There was a threat to Ebba Busch.",
-          "summaryEn": "There was a known threat to Secretary of State Ebba Busch (KD) in connection with the suspected..."
+          "title": "Adam, 28, vädjar till julfirarna: ”Jag är inte värd att dö”",
+          "link": "https://www.aftonbladet.se/nyheter/a/qORnXg/adam-28-vadjar-infor-jultrafiken-inte-vard-att-do?utm_medium=rss",
+          "summary": "10 tips blev virala",
+          "image": "https://akamai.vgc.no/v2/images/af6bee58-a2e9-3010-8619-dc02f664b1ad?format=auto&w=1000&s=e04f1f145bd23d9d30800ab5af68e4bfaa279c2e",
+          "publishedAt": "2026-12-19T17:18:20.000Z"
         }
       ]
     }
