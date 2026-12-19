@@ -177,7 +177,9 @@
           "link": "https://ici.radio-canada.ca/article/info/2308599/manifestations-france-cout-de-la-vie",
           "summary": "Au total, 73 000 personnes ont manifesté, dont 5 500 à Paris, a annoncé le ministère de l'Intérieur.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/manifestation-19-decembre-paris.jpg",
-          "publishedAt": "2026-12-19T19:22:47.000Z"
+          "publishedAt": "2026-12-19T19:22:47.000Z",
+          "titleEn": "Demonstrations in France: reduced turnout and tensions in several cities",
+          "summaryEn": "A total of 73,000 people demonstrated, including 5,500 in Paris, the Interior Ministry announced."
         },
         {
           "title": "Hélicos, destroyers et avions radar : où en sont les grands projets militaires?",
@@ -193,7 +195,9 @@
           "link": "https://ici.radio-canada.ca/article/info/2308604/tarif-carbone-mark-carney-alberta",
           "summary": "Ottawa prévoit mettre en place des prix de référence actualisés dans le courant de l'année prochaine.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeau-canadien-ges-pollution-changements-climatiques-environnement-climat-fumee-petrole.jpg",
-          "publishedAt": "2026-12-19T19:26:05.000Z"
+          "publishedAt": "2026-12-19T19:26:05.000Z",
+          "titleEn": "Carbon pricing in industry: should Canada draw inspiration from other markets?",
+          "summaryEn": "Ottawa plans to introduce updated reference prices over the course of next year."
         },
         {
           "title": "Décédée à l’hôpital : « Elle n’est jamais revenue… pour une cheville cassée »",
@@ -201,14 +205,17 @@
           "summary": "Claude St-Jacques est morte d'un sepsis urinaire.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/claude-st-jacques-12819.jpeg",
           "publishedAt": "2026-12-19T15:23:05.000Z",
-          "titleEn": "Died in the hospital:  ⁇  She never came back... for a broken ankle  ⁇"
+          "titleEn": "Died in the hospital:  ⁇  She never came back... for a broken ankle  ⁇",
+          "summaryEn": "Claude St-Jacques died of a sepsis in the urine."
         },
         {
           "title": "L’UE condamne des attaques russes contre des navires marchands près de la Roumanie",
           "link": "https://ici.radio-canada.ca/article/info/2308581/ue-condamne-attaques-russes-navires-marchands",
           "summary": "Le président roumain, Nicusor Dan, a accusé samedi Moscou d'être responsable de ces attaques de drones.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/antonio-costa-11378.jpg",
-          "publishedAt": "2026-12-19T17:04:51.000Z"
+          "publishedAt": "2026-12-19T17:04:51.000Z",
+          "titleEn": "The EU condemns Russian attacks on merchant ships near Romania",
+          "summaryEn": "Romanian President Nicusor Dan accused Moscow of being responsible for the drone strikes on Saturday."
         },
         {
           "title": "Où sont passés les films de Noël au grand écran?",
@@ -224,28 +231,36 @@
           "link": "https://ici.radio-canada.ca/article/info/2308516/silence-ministre-fuite-donnee-hack-pirate-nas",
           "summary": "Les victimes du piratage informatique ne sont toujours pas avisées.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/portefeuille-alberta-sante-mobile-5100.png",
-          "publishedAt": "2026-12-19T13:21:27.000Z"
+          "publishedAt": "2026-12-19T13:21:27.000Z",
+          "titleEn": "After the data leak in Alberta, no response from the minister",
+          "summaryEn": "Victims of hacking are still not warned."
         },
         {
           "title": "Gaza : le Hamas dénonce un « mépris flagrant » du cessez-le-feu après les propos d’Eisenkot",
           "link": "https://ici.radio-canada.ca/article/info/2308588/gaza-hamas-israel-cessez-le-feu-eisenkot",
           "summary": "Dans l’enclave palestinienne, les frappes israéliennes ont tué au moins six personnes, samedi.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/gadi-eisenkot-49624.jpg",
-          "publishedAt": "2026-12-19T18:39:18.000Z"
+          "publishedAt": "2026-12-19T18:39:18.000Z",
+          "titleEn": "Gaza: Hamas denounces blatant disregard for ceasefire after Eisenkot",
+          "summaryEn": "In the Palestinian enclave, Israeli strikes killed at least six people on Saturday."
         },
         {
           "title": "Dune 3 : la première en Chine annulée après une référence au dalaï-lama",
           "link": "https://ici.radio-canada.ca/article/info/2308574/dune-3-premiere-chine-annulee",
           "summary": "Le dirigeant bouddhiste tibétain de 91 ans, en exil en Inde, est considéré comme un séparatiste par Pékin.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/timothee-chalamet-dune-3-paul-atreides.jpeg",
-          "publishedAt": "2026-12-19T14:25:24.000Z"
+          "publishedAt": "2026-12-19T14:25:24.000Z",
+          "titleEn": "Dune 3: China's first cancelled after a Dalai Lama reference",
+          "summaryEn": "The 91-year-old Tibetan Buddhist leader, in exile in India, is considered a separatist by Beijing."
         },
         {
           "title": "Des paniers de Noël retrouvés à la poubelle à Shawinigan",
           "link": "https://ici.radio-canada.ca/article/info/2308578/paniers-noel-poubelle-shawinigan",
           "summary": "Cinq boîtes de dons contenant des denrées non périssables ont été retrouvées.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/paniers-noel-poubelles-ecole-shawinigan-32578.jpg",
-          "publishedAt": "2026-12-19T15:35:17.000Z"
+          "publishedAt": "2026-12-19T15:35:17.000Z",
+          "titleEn": "Christmas baskets found in the trash in Shawinigan",
+          "summaryEn": "Five gift boxes containing nonperishable food were found."
         }
       ]
     }
