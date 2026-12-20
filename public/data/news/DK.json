@@ -13,23 +13,27 @@
         {
           "title": "USA's militær dræber fire i bådangreb",
           "link": "https://www.dr.dk/nyheder/seneste/usa-s-militaer-draeber-fire-i-baadangreb",
-          "publishedAt": "2026-12-20T14:27:09.000Z"
+          "publishedAt": "2026-12-20T14:27:09.000Z",
+          "titleEn": "U.S. military kills four in a boat attack"
         },
         {
           "title": "Påkørt cyklist uden for livsfare",
           "link": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
-          "publishedAt": "2026-12-20T12:34:35.000Z"
+          "publishedAt": "2026-12-20T12:34:35.000Z",
+          "titleEn": "Driving a bicycle without life-threatening consequences"
         },
         {
           "title": "Dansk rekord slået med 0,01 sekund",
           "link": "https://www.dr.dk/nyheder/seneste/dansk-rekord-slaaet-med-0-01-sekund",
           "image": "https://asset.dr.dk/drdk/umbraco-images/c14fepty/rasmus-nickelsen-1_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-20T11:59:44.000Z"
+          "publishedAt": "2026-12-20T11:59:44.000Z",
+          "titleEn": "Danish record beaten by 0.01 seconds"
         },
         {
           "title": "Iran forbyder GTA 6",
           "link": "https://www.dr.dk/nyheder/seneste/iran-forbyder-gta-6",
-          "publishedAt": "2026-12-20T11:26:46.000Z"
+          "publishedAt": "2026-12-20T11:26:46.000Z",
+          "titleEn": "Iran bans GTA 6"
         },
         {
           "title": "Jordan henretter flere terrordømte",
@@ -83,70 +87,90 @@
           "link": "https://politiken.dk/danmark/art11090072/Fangere-og-fiskere-klar-til-at-hj%C3%A6lpe-med-at-forsvare-Gr%C3%B8nland",
           "summary": "Efter Trumps krav om at eje Grønland vil Danmark øge sin militære tilstedeværelse på verdens største ø. Et helt nyt koncept skal give forsvaret øjne og ører i selv de mest fjerntliggende bygder.",
           "image": "https://politiken.dk/incoming/img11099125.sgbhv1/ORIGINALS/original_960/Hundesl%C3%A6de",
-          "publishedAt": "2026-12-20T20:19:46.000Z"
+          "publishedAt": "2026-12-20T20:19:46.000Z",
+          "titleEn": "Catchers and fishermen ready to help defend Greenland",
+          "summaryEn": "Following Trump's claim to own Greenland, Denmark will increase its military presence on the world's largest island. A whole new concept must give the defense eyes and ears in even the most remote villages."
         },
         {
           "title": "Novo får kritik for kampagne om tjek af fædre i fodboldklubber",
           "link": "https://politiken.dk/danmark/sundhed/art11107647/Novo-f%C3%A5r-kritik-for-kampagne-om-tjek-af-f%C3%A6dre-i-fodboldklubber",
           "summary": "En lokal fodboldklub får 100 kroner af Novo, hver gang en forælder lader sig tjekke for en række sygdomme.",
           "image": "https://politiken.dk/incoming/img11107650.cnj555/ORIGINALS/original_960/Blodsukker",
-          "publishedAt": "2026-12-20T19:27:56.000Z"
+          "publishedAt": "2026-12-20T19:27:56.000Z",
+          "titleEn": "Novo receives criticism for his campaign to check out fathers in football clubs",
+          "summaryEn": "A local football club gets $100 from Novo every time a parent gets checked for a number of diseases."
         },
         {
           "title": "Rekordmaskinen tog til VM med blod på tanden og vendte hjem med blod i hele munden",
           "link": "https://politiken.dk/sport/svomning/art11095634/Rekordmaskinen-tog-til-VM-med-blod-p%C3%A5-tanden-og-vendte-hjem-med-blod-i-hele-munden",
           "summary": "Robert Falborg Pedersen satte søndag sin danske rekord nummer 29 i løbet af tre sæsoner. Tidligere på måneden satte han fire ved et VM, der alligevel endte som en frustrerende oplevelse.",
           "image": "https://politiken.dk/incoming/img11107503.w7x2sv/ORIGINALS/original_960/Rekord-Robert%20Jeg%20tog%20til%20VM%20med%20blod%20p%C3%A5%20tanden",
-          "publishedAt": "2026-12-20T19:18:22.000Z"
+          "publishedAt": "2026-12-20T19:18:22.000Z",
+          "titleEn": "The record machine went to the World Cup with blood on its teeth and came home with blood all over its mouth.",
+          "summaryEn": "Robert Falborg Pedersen set his Danish record of 29th in three seasons. Earlier this month, he placed fourth at a World Cup, which ended up being a frustrating experience."
         },
         {
           "title": "Arsenal planter United på sidstepladsen i medrivende kamp",
           "link": "https://politiken.dk/sport/fodbold/premierleague/art11107641/Arsenal-planter-United-p%C3%A5-sidstepladsen-i-medrivende-kamp",
           "summary": "Arsenal trak det længste strå i en underholdende kamp mod Manchester United, der er sidst i Premier League.",
           "image": "https://politiken.dk/incoming/img11107645.a0qxt6/ORIGINALS/original_960/SOCCER-ENGLAND-ARS-MUN",
-          "publishedAt": "2026-12-20T19:10:20.000Z"
+          "publishedAt": "2026-12-20T19:10:20.000Z",
+          "titleEn": "Arsenal put United in last place in the qualifying round.",
+          "summaryEn": "Arsenal pulled the longest straw in an entertaining match against Manchester United, who are last in the Premier League."
         },
         {
           "title": "»Jeg følte, at jeg skulle være der for ham, og det var jeg«",
           "link": "https://politiken.dk/kultur/art11104955/%C2%BBJeg-f%C3%B8lte-at-jeg-skulle-v%C3%A6re-der-for-ham-og-det-var-jeg%C2%AB",
           "summary": "Da kunstneren Maja Lisa Engelhardts mand blev alvorligt syg, gik hun ind i en fase af selvforglemmelse. Uden at hun et øjeblik følte sig som et offer. For hende kunne det ikke være anderledes.",
           "image": "https://politiken.dk/incoming/img11094282.6m0hmw/ORIGINALS/original_960/ESKEBJERG-FLEKSIBEL%20P%C3%A5r%C3%B8rendeserie%203%20intw%20med%20maja%20lisa%20engelhardt",
-          "publishedAt": "2026-12-20T19:00:34.000Z"
+          "publishedAt": "2026-12-20T19:00:34.000Z",
+          "titleEn": "I felt I had to be there for him, and I was.",
+          "summaryEn": "When the artist Maja Lisa Engelhardt's husband became seriously ill, she entered a phase of self-neglect. Without her feeling like a victim for a moment. It couldn't have been any different for her."
         },
         {
           "title": "Sublim indsats i målet sender Frankrig til tops i EM",
           "link": "https://politiken.dk/sport/haandbold/art11107642/Sublim-indsats-i-m%C3%A5let-sender-Frankrig-til-tops-i-EM",
           "summary": "Målvogter Laura Glauser blev afgørende, da Frankrigs håndboldkvinder slog Tyskland klart i EM-finalen.",
           "image": "https://politiken.dk/incoming/img11107644.of5qbu/ORIGINALS/original_960/HANDBALL-EURO-WOMEN-GER-FRA",
-          "publishedAt": "2026-12-20T18:49:56.000Z"
+          "publishedAt": "2026-12-20T18:49:56.000Z",
+          "titleEn": "Sublim efforts to achieve the goal sends France to the top of the European Championship",
+          "summaryEn": "Goalkeeper Laura Glauser was decisive when the French women's handball team beat Germany in the final."
         },
         {
           "title": "Har han lige lavet en Elizabeth Holmes på os?",
           "link": "https://politiken.dk/kultur/set_og_hoert/art11053533/Har-han-lige-lavet-en-Elizabeth-Holmes-p%C3%A5-os",
           "summary": "Mens den karismatiske spion Rob Moore studser buksbom og fortæller sin spektakulære historie i en dokumentarfilm, vokser tvivlen i mig om hans motiver, skriver Dorte Hygum i denne klumme.",
           "image": "https://politiken.dk/incoming/img11105252.uhtaf/ORIGINALS/original_960/5%20Rob%20Moore%20H%C3%A5vard%20Bustnes%20press%20photo",
-          "publishedAt": "2026-12-20T18:25:34.000Z"
+          "publishedAt": "2026-12-20T18:25:34.000Z",
+          "titleEn": "Did he just put an Elizabeth Holmes on us?",
+          "summaryEn": "As charismatic spy Rob Moore bounces his pants and tells his spectacular story in a documentary, doubts grow in me about his motives, writes Dorte Hygum in this column."
         },
         {
           "title": "En sprudlende hyldest til kvinder, der nægter at kende deres plads",
           "link": "https://politiken.dk/kultur/boger/art11094751/En-sprudlende-hyldest-til-kvinder-der-n%C3%A6gter-at-kende-deres-plads",
           "summary": "Annette Bjergfeldts skrivestil er ikke for alle. Men når den fungerer, slår det gnister i fortællingen om kvindeliv og opfindsomhed i 1910.",
           "image": "https://politiken.dk/incoming/img11094754.7ls7lb/ORIGINALS/original_960/AnnetteBjergfeldt_SifMeincke_1491",
-          "publishedAt": "2026-12-20T17:15:21.000Z"
+          "publishedAt": "2026-12-20T17:15:21.000Z",
+          "titleEn": "A sparkling tribute to women who refuse to know their place",
+          "summaryEn": "Annette Bjergfeldt's writing style is not for everyone. But when it works, it sparks the story of women's life and inventiveness in 1910."
         },
         {
           "title": "For første gang nogensinde: Chimpanse får indopereret en pacemaker",
           "link": "https://politiken.dk/internationalt/art11107361/Chimpanse-f%C3%A5r-indopereret-en-pacemaker",
           "summary": "Hjertesygdomme hos chimpanser er – ligesom hos mennesker – en stor sundhedsrisiko, men symptomerne er meget svære at opdage.",
           "image": "https://politiken.dk/incoming/img11107485.quds38/ORIGINALS/original_960/Roger%20leading%20his%20Family%20out%20on%20the%20Island",
-          "publishedAt": "2026-12-20T16:29:24.000Z"
+          "publishedAt": "2026-12-20T16:29:24.000Z",
+          "titleEn": "For the first time ever, a chimpanzee gets a pacemaker.",
+          "summaryEn": "Heart disease in chimpanzees is  ⁇  as much a health risk as in humans  ⁇  but the symptoms are very difficult to detect."
         },
         {
           "title": "Norge misser EM-medalje efter bronzedrama mod Ungarn",
           "link": "https://politiken.dk/sport/haandbold/art11107613/Norge-misser-EM-medalje-efter-bronzedrama-mod-Ungarn",
           "summary": "Ungarn vandt bronzekampen ved kvindernes håndbold-EM efter forlænget spilletid mod Norge.",
           "image": "https://politiken.dk/incoming/img11107614.izl88s/ORIGINALS/original_960/HANDBALL-EURO-WOMEN-NOR-HUN",
-          "publishedAt": "2026-12-20T16:27:35.000Z"
+          "publishedAt": "2026-12-20T16:27:35.000Z",
+          "titleEn": "Norway misses the European Championship medal after a bronze match against Hungary",
+          "summaryEn": "Hungary won the bronze medal in the women's handball tournament after an extended game against Norway."
         }
       ]
     },
@@ -164,69 +188,88 @@
           "link": "https://www.berlingske.dk/danmark/bazar-i-koebenhavn-er-politianmeldt-paa-grund-af-salg-af-farlig-kommen?referrer=RSS",
           "summary": "Styrelse har politianmeldt Nordvest Bazar i København, fordi butikken er fortsat med at sælge farlig kommen.",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170264196.webp?t[strip]=true&t[quality]=70&accessToken=17107b0859804424e04cda8b0810d0c520d71776fc12120378f0f170235ed725",
-          "publishedAt": "2026-12-20T20:45:46.000Z"
+          "publishedAt": "2026-12-20T20:45:46.000Z",
+          "titleEn": "Copenhagen's bazaar has been reported to the police for selling dangerous goods",
+          "summaryEn": "Police have reported the Northwest Bazar in Copenhagen because the store continues to sell dangerous goods."
         },
         {
           "title": "Jeg er muslim. Jeg fejrer ikke jul, men jeg har doneret 30.000 kroner til Røde Kors' julehjælp",
           "link": "https://www.berlingske.dk/laesere/jeg-er-muslim-jeg-fejrer-ikke-jul-men-jeg-har-doneret-30000-kroner-til-roede-kors-julehjaelp?referrer=RSS",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169866470.webp?t[strip]=true&t[quality]=70&accessToken=44e600ecc9259bec1a3c4075eb1a80ff526f57075c6e8574691dff78d9532022",
-          "publishedAt": "2026-12-20T20:40:56.000Z"
+          "publishedAt": "2026-12-20T20:40:56.000Z",
+          "titleEn": "I'm a Muslim, you know. I don't celebrate Christmas, but I donated $30,000 to the Red Cross for Christmas."
         },
         {
           "title": "Dit juletræ udstiller dig: Gør du det her, er du håbløst umoderne",
           "link": "https://www.berlingske.dk/tendens/dit-juletrae-udstiller-dig-goer-du-det-her-er-du-haabloest-umoderne?referrer=RSS",
           "summary": "Glem alt om gennemstylede hvide kugler. Når kriserne truer udefra, søger danskerne mod bordeauxfarvet velour, sanseligt gran og national modstandskraft. Livsstilseksperterne Anne Glad og Julia Lahme dissekerer julens…",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169368931.webp?t[strip]=true&t[quality]=70&accessToken=565a0ab4e5cb79c411181ff5dc8050a283aff01f51a1ac9bde598b1e9b888c1e",
-          "publishedAt": "2026-12-20T20:39:45.000Z"
+          "publishedAt": "2026-12-20T20:39:45.000Z",
+          "titleEn": "Your Christmas tree exposes you: If you do this, you're hopelessly out of fashion",
+          "summaryEn": "Forget all about the white balls. When crises threaten from the outside, the Danes are looking for the bordeaux velour, the sense of grass and national resistance. Lifestyle experts Anne Glad and Julia Lahme are dissecting the Christmas..."
         },
         {
           "title": "Mand er afgået ved døden efter påkørsel af tog i Odense",
           "link": "https://www.berlingske.dk/indland/mand-er-afgaaet-ved-doeden-efter-paakoersel-af-tog-i-odense?referrer=RSS",
           "summary": "Politiet skal afhøre vidner og se videomateriale for at klarlægge togpåkørsel af mand på Odense Banegård.",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170264057.webp?t[strip]=true&t[quality]=70&accessToken=e209eee0f02d8963151c51230a5f0b743502446b173bc9d499f7f0998d035dbd",
-          "publishedAt": "2026-12-20T20:32:46.000Z"
+          "publishedAt": "2026-12-20T20:32:46.000Z",
+          "titleEn": "Man has died after being hit by train in Odense",
+          "summaryEn": "The police are to interrogate witnesses and watch video footage to clear the train ride of a man at Odense railway station."
         },
         {
           "title": "Afvæbne Hizbollah? »Aldrig. Det er umuligt. De er jo libanesere. Ligesom os«",
           "link": "https://www.berlingske.dk/internationalt/afvaebne-hizbollahaldrig-det-er-umuligt-de-er-jo-libanesere-ligesom-os?referrer=RSS",
           "summary": "Donald Trump vil have Libanons hær til at afvæbne en iranskstøttet milits, så landet kan slutte fred med Israel. Et besøg i det sydlige Libanon viser, at det bliver op ad bakke.",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170070409.webp?t[strip]=true&t[quality]=70&accessToken=1b28c90e439cbf3e9666c8ad59aaeb1e874f5d4f5320a5f683a139dd1b107bb3",
-          "publishedAt": "2026-12-20T20:17:18.000Z"
+          "publishedAt": "2026-12-20T20:17:18.000Z",
+          "titleEn": "Disarming Hezbollah? I never did. It's not possible. They're Lebanese. Just like us",
+          "summaryEn": "Donald Trump wants the Lebanese army to disarm an Iranian-backed militia so that the country can make peace with Israel. A visit to southern Lebanon shows that it will be upside down."
         },
         {
           "title": "Sørine Gotfredsen har et råd til dig, der er meget bekymret for verdens tilstand: Stop med hele tiden »at mærke efter«",
           "link": "https://www.berlingske.dk/kommentatorer/soerine-gotfredsen-har-et-raad-til-dig-der-er-meget-bekymret-for-verdens-tilstand-stop-med-hele-tiden-at-maerke-efter?referrer=RSS",
           "summary": "Forestillingen om at mennesket skal mærke efter og føle sig frem har spillet fallit, for den fungerer ikke i krisetid. Når katastrofetanken erobrer ens sind, forstår man, at følelseslivet som konstant katalysator ganske…",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170045149.webp?t[strip]=true&t[quality]=70&accessToken=a29d8cc40b2c1dd64f5033a7cd236a52c501ac21933cba201ef9731a9b91f28d",
-          "publishedAt": "2026-12-20T19:54:22.000Z"
+          "publishedAt": "2026-12-20T19:54:22.000Z",
+          "titleEn": "Sørine Gotfredsen has a piece of advice for you, who are very concerned about the state of the world: Stop all the time",
+          "summaryEn": "The idea of human sensation has failed because it does not work in times of crisis. When the thought of disaster takes over your mind, you realize that the emotional life as a constant catalyst is quite..."
         },
         {
           "title": "Statist måtte bremse optagelserne til »Sygeplejeskolen« i sidste sekund: »Det er simpelthen ikke sådan, det er«",
           "link": "https://www.berlingske.dk/skaerm/statist-maatte-bremse-optagelserne-til-sygeplejeskolen-i-sidste-sekund-det-er-simpelthen-ikke-saadan-det-er?referrer=RSS",
           "summary": "Rollen som Anna i »Sygeplejeskolen« var Molly Egelinds første store hovedrolle. I dag kan hun se tilbage på otte sæsoner – med en stejl læringskurve og nogle forbudte ord. Og så drømmer hun om at gøre noget helt andet i…",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170041422.webp?t[strip]=true&t[quality]=70&accessToken=0a306b8b1b80ca8346475a1f143954435f178142126e9e3f4950b98c1ca95c10",
-          "publishedAt": "2026-12-20T19:41:46.000Z"
+          "publishedAt": "2026-12-20T19:41:46.000Z",
+          "titleEn": "Statist had to slow down admissions to the nursing school at the last second:",
+          "summaryEn": "The role of Anna in Nursehood was Molly Egelind's first major lead role. Today, she can look back on eight seasons with a steep learning curve and some forbidden words. And then she dreams of doing something completely different in..."
         },
         {
           "title": "»Han var den der jyde, der kom til København og sprang ud i livet«. Nu er Karsten Bach pludselig død",
           "link": "https://www.berlingske.dk/samfund/han-var-den-der-jyde-der-kom-til-koebenhavn-og-sprang-ud-i-livet-nu-er-karsten-bach-pludselig-doed?referrer=RSS",
           "summary": "Modemanden Karsten Bach, der blandt andet klædte skuespillere og kongelige på, døde torsdag efter kort tids sygdom.",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170257131.webp?t[strip]=true&t[quality]=70&accessToken=5f23e72b8cc72896a3bebc54107a2389628924f39ee89abf96c7e179d4116ed1",
-          "publishedAt": "2026-12-20T19:17:27.000Z"
+          "publishedAt": "2026-12-20T19:17:27.000Z",
+          "titleEn": "He was the Jew who came to Copenhagen and jumped out of life. Now Karsten Bach is suddenly dead.",
+          "summaryEn": "The fashion designer Karsten Bach, who, among other things, dressed actors and royals, died on Thursday after a short illness."
         },
         {
           "title": "Novo får kritik for kampagne om tjek af fædre i fodboldklubber",
           "link": "https://www.berlingske.dk/danmark/novo-faar-kritik-for-kampagne-om-tjek-af-faedre-i-fodboldklubber?referrer=RSS",
           "summary": "En lokal fodboldklub får 100 kroner af Novo, hver gang en forælder lader sig tjekke for en række sygdomme.",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170262676.webp?t[strip]=true&t[quality]=70&accessToken=8aaf28359d6f97e2d924b58d1f8ce6a059a6d4284101d255d8a33f7588f325b4",
-          "publishedAt": "2026-12-20T19:16:52.000Z"
+          "publishedAt": "2026-12-20T19:16:52.000Z",
+          "titleEn": "Novo receives criticism for his campaign to check out fathers in football clubs",
+          "summaryEn": "A local football club gets $100 from Novo every time a parent gets checked for a number of diseases."
         },
         {
           "title": "Ung svømmer sætter dansk rekord for 30. gang",
           "link": "https://www.berlingske.dk/sport/ung-svoemmer-saetter-dansk-rekord-for-30-gang?referrer=RSS",
           "summary": "Robert E. Falborg Pedersen satte to danske rekorder ved kortbane-DM i Gladsaxe.",
           "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170262674.webp?t[strip]=true&t[quality]=70&accessToken=0b16393841174209d3cecfb527adac3bbdb5e89d3ab3a328f2124671c758758e",
-          "publishedAt": "2026-12-20T19:16:46.000Z"
+          "publishedAt": "2026-12-20T19:16:46.000Z",
+          "titleEn": "Young swimmers set the Danish record 30 times.",
+          "summaryEn": "I'm not going to lie. Falborg Pedersen set two Danish records at Cardbahn-DM in Gladsaxe."
         }
       ]
     }
