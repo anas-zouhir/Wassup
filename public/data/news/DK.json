@@ -8,8 +8,29 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-20T11:23:02.579Z",
+      "fetchedAt": "2026-12-20T21:02:12.544Z",
       "items": [
+        {
+          "title": "USA's militær dræber fire i bådangreb",
+          "link": "https://www.dr.dk/nyheder/seneste/usa-s-militaer-draeber-fire-i-baadangreb",
+          "publishedAt": "2026-12-20T14:27:09.000Z"
+        },
+        {
+          "title": "Påkørt cyklist uden for livsfare",
+          "link": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
+          "publishedAt": "2026-12-20T12:34:35.000Z"
+        },
+        {
+          "title": "Dansk rekord slået med 0,01 sekund",
+          "link": "https://www.dr.dk/nyheder/seneste/dansk-rekord-slaaet-med-0-01-sekund",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/c14fepty/rasmus-nickelsen-1_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-20T11:59:44.000Z"
+        },
+        {
+          "title": "Iran forbyder GTA 6",
+          "link": "https://www.dr.dk/nyheder/seneste/iran-forbyder-gta-6",
+          "publishedAt": "2026-12-20T11:26:46.000Z"
+        },
         {
           "title": "Jordan henretter flere terrordømte",
           "link": "https://www.dr.dk/nyheder/seneste/jordan-henretter-flere-terrordoemte",
@@ -45,30 +66,6 @@
           "link": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-i-aarhus",
           "publishedAt": "2026-12-19T04:51:23.000Z",
           "titleEn": "Cyclist in critical condition after driving in Aarhus"
-        },
-        {
-          "title": "Trump truer med at trække soldater ud af Sydkorea",
-          "link": "https://www.dr.dk/nyheder/seneste/trump-truer-med-traekke-soldater-ud-af-sydkorea",
-          "publishedAt": "2026-12-18T23:08:15.000Z",
-          "titleEn": "Trump threatens to withdraw troops from South Korea"
-        },
-        {
-          "title": "Syv brandmænd dømt for dødsbrande i Chile",
-          "link": "https://www.dr.dk/nyheder/seneste/syv-brandmaend-doemt-doedsbrande-i-chile",
-          "publishedAt": "2026-12-18T21:05:42.000Z",
-          "titleEn": "Seven firefighters convicted of arson in Chile"
-        },
-        {
-          "title": "USA betegner NVE-netværk som terrororganisation",
-          "link": "https://www.dr.dk/nyheder/seneste/usa-betegner-nve-netvaerk-som-terrororganisation",
-          "publishedAt": "2026-12-18T19:03:11.000Z",
-          "titleEn": "The United States designates NVE as a terrorist organization"
-        },
-        {
-          "title": "Fire varetægtsfængslet for millionkup mod guldsmed",
-          "link": "https://www.dr.dk/nyheder/seneste/fire-varetaegtsfaengslet-millionkup-mod-guldsmed",
-          "publishedAt": "2026-12-18T16:53:04.000Z",
-          "titleEn": "Four in custody for millions of dollars' worth of gold"
         }
       ]
     },
@@ -79,95 +76,77 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-20T11:23:02.514Z",
+      "fetchedAt": "2026-12-20T21:02:12.847Z",
       "items": [
         {
-          "title": "Det drysser ikke, det hælder ikke, det visner ikke – og det sælger som aldrig før",
-          "link": "https://politiken.dk/danmark/art11102669/Det-drysser-ikke-det-h%C3%A6lder-ikke-det-visner-ikke-%E2%80%93-og-det-s%C3%A6lger-som-aldrig-f%C3%B8r",
-          "summary": "Flere butikker melder om stigning i salget af kunstige juletræer. »Jeg kan ikke forstå det«, siger branchedirektør for Danske Juletræer, som mener, at hele konceptet burde være i modvind.",
-          "image": "https://politiken.dk/incoming/img11107228.mn3p1t/ORIGINALS/original_960/Min%20f%C3%B8rste%20jul",
-          "publishedAt": "2026-12-20T11:05:44.000Z",
-          "titleEn": "It doesn't melt, it doesn't rain, it doesn 't whistle and it sells like never before.",
-          "summaryEn": "Several stores report an increase in sales of artificial Christmas trees. \"I can't understand that\", says the head of the Danish Christmas tree industry, who believes the whole concept should be in the wind."
+          "title": "Fangere og fiskere klar til at hjælpe med at forsvare Grønland",
+          "link": "https://politiken.dk/danmark/art11090072/Fangere-og-fiskere-klar-til-at-hj%C3%A6lpe-med-at-forsvare-Gr%C3%B8nland",
+          "summary": "Efter Trumps krav om at eje Grønland vil Danmark øge sin militære tilstedeværelse på verdens største ø. Et helt nyt koncept skal give forsvaret øjne og ører i selv de mest fjerntliggende bygder.",
+          "image": "https://politiken.dk/incoming/img11099125.sgbhv1/ORIGINALS/original_960/Hundesl%C3%A6de",
+          "publishedAt": "2026-12-20T20:19:46.000Z"
         },
         {
-          "title": "Den spillede kun en enkelt aften. Til gengæld var det årets aften",
-          "link": "https://politiken.dk/kultur/art10960116/Den-spillede-kun-en-enkelt-aften.-Til-geng%C3%A6ld-var-det-%C3%A5rets-aften",
-          "summary": "Hvad var årets største løgn? Og hvem havde den bedste pik? Politikens teateranmeldere Alexander Vesterlund og Victor Skov Jeppesen uddeler priser til det bedste og det værste i teateråret.",
-          "publishedAt": "2026-12-20T10:47:39.000Z",
-          "titleEn": "It only played one night. But it was this year's night.",
-          "summaryEn": "What was the biggest lie of the year? And who had the best dick? The political theatre journalists Alexander Vesterlund and Victor Skov Jeppesen award prizes for the best and worst of the theatre year."
+          "title": "Novo får kritik for kampagne om tjek af fædre i fodboldklubber",
+          "link": "https://politiken.dk/danmark/sundhed/art11107647/Novo-f%C3%A5r-kritik-for-kampagne-om-tjek-af-f%C3%A6dre-i-fodboldklubber",
+          "summary": "En lokal fodboldklub får 100 kroner af Novo, hver gang en forælder lader sig tjekke for en række sygdomme.",
+          "image": "https://politiken.dk/incoming/img11107650.cnj555/ORIGINALS/original_960/Blodsukker",
+          "publishedAt": "2026-12-20T19:27:56.000Z"
         },
         {
-          "title": "Byen er længe gået under radaren, men nu kan det blive landets næste ferieparadis",
-          "link": "https://politiken.dk/rejser/art11067594/Byen-er-l%C3%A6nge-g%C3%A5et-under-radaren-men-nu-kan-det-blive-landets-n%C3%A6ste-ferieparadis",
-          "summary": "Hvert år rejser millioner af turister til Schweiz’ imponerende bjerge og glimrende skipister, men længst mod syd kigger man langt efter besøgende.",
-          "publishedAt": "2026-12-20T09:03:10.000Z",
-          "titleEn": "The city has long been under the radar, but now it could be the country's next holiday paradise.",
-          "summaryEn": "Every year, millions of tourists visit Switzerland's impressive mountains and excellent skiers, but farther south, visitors are sought."
+          "title": "Rekordmaskinen tog til VM med blod på tanden og vendte hjem med blod i hele munden",
+          "link": "https://politiken.dk/sport/svomning/art11095634/Rekordmaskinen-tog-til-VM-med-blod-p%C3%A5-tanden-og-vendte-hjem-med-blod-i-hele-munden",
+          "summary": "Robert Falborg Pedersen satte søndag sin danske rekord nummer 29 i løbet af tre sæsoner. Tidligere på måneden satte han fire ved et VM, der alligevel endte som en frustrerende oplevelse.",
+          "image": "https://politiken.dk/incoming/img11107503.w7x2sv/ORIGINALS/original_960/Rekord-Robert%20Jeg%20tog%20til%20VM%20med%20blod%20p%C3%A5%20tanden",
+          "publishedAt": "2026-12-20T19:18:22.000Z"
         },
         {
-          "title": "16-årig dansk dreng sigtet for forsøg på bestillingsdrab i København",
-          "link": "https://politiken.dk/danmark/art11107356/16-%C3%A5rig-dansk-dreng-sigtet-for-fors%C3%B8g-p%C3%A5-bestillingsdrab-i-K%C3%B8benhavn",
-          "summary": "En dreng fremstilles i et grundlovsforhør søndag, hvor anklagemyndigheden vil kræve ham varetægtsfængslet.",
-          "image": "https://politiken.dk/incoming/img11107357.bhtm43/ORIGINALS/original_960/Cykelrazzia%20med%20politiet",
-          "publishedAt": "2026-12-20T07:51:08.000Z",
-          "titleEn": "16-year-old Danish boy charged with attempted murder in Copenhagen",
-          "summaryEn": "A boy is being presented in a constitutional hearing on Sunday, where the prosecutor's office will demand custody."
+          "title": "Arsenal planter United på sidstepladsen i medrivende kamp",
+          "link": "https://politiken.dk/sport/fodbold/premierleague/art11107641/Arsenal-planter-United-p%C3%A5-sidstepladsen-i-medrivende-kamp",
+          "summary": "Arsenal trak det længste strå i en underholdende kamp mod Manchester United, der er sidst i Premier League.",
+          "image": "https://politiken.dk/incoming/img11107645.a0qxt6/ORIGINALS/original_960/SOCCER-ENGLAND-ARS-MUN",
+          "publishedAt": "2026-12-20T19:10:20.000Z"
         },
         {
-          "title": "Et gammelt brev fik fælden til at klappe, da ministerium brugte bevis, der ikke findes",
-          "link": "https://politiken.dk/danmark/art11103418/Et-gammelt-brev-fik-f%C3%A6lden-til-at-klappe-da-ministerium-brugte-bevis-der-ikke-findes",
-          "summary": "Hvordan kunne ministeriet og Kammeradvokaten finde på at påstå, at den fynske kvinde Nadine som 13-årig havde søgt og fået udstedt bevis for opholdstilladelse? Politiken har søgt efter svaret.",
-          "image": "https://politiken.dk/incoming/img11107015.v5lb0l/ORIGINALS/original_960/Staten%20b%C3%B8jer%20sig",
-          "publishedAt": "2026-12-20T07:01:22.000Z",
-          "titleEn": "An old letter caught the trap when the ministry used evidence that doesn't exist.",
-          "summaryEn": "How could the Ministry and the Chamber of Deputies have claimed that the 13-year-old Fynish woman Nadine had applied for and been granted a residence permit? Politics has been looking for the answer."
+          "title": "»Jeg følte, at jeg skulle være der for ham, og det var jeg«",
+          "link": "https://politiken.dk/kultur/art11104955/%C2%BBJeg-f%C3%B8lte-at-jeg-skulle-v%C3%A6re-der-for-ham-og-det-var-jeg%C2%AB",
+          "summary": "Da kunstneren Maja Lisa Engelhardts mand blev alvorligt syg, gik hun ind i en fase af selvforglemmelse. Uden at hun et øjeblik følte sig som et offer. For hende kunne det ikke være anderledes.",
+          "image": "https://politiken.dk/incoming/img11094282.6m0hmw/ORIGINALS/original_960/ESKEBJERG-FLEKSIBEL%20P%C3%A5r%C3%B8rendeserie%203%20intw%20med%20maja%20lisa%20engelhardt",
+          "publishedAt": "2026-12-20T19:00:34.000Z"
         },
         {
-          "title": "Det er den bedste udstilling, jeg har set i år",
-          "link": "https://politiken.dk/kultur/design/art11052706/Det-er-den-bedste-udstilling-jeg-har-set-i-%C3%A5r",
-          "summary": "Det er svært ikke at falde i svime over ny udstilling om en helt særlig gruppe kvinder, som gjorde noget, ingen havde turdet før.",
-          "image": "https://politiken.dk/incoming/img11061583.216yce/ORIGINALS/original_960/kvinder%20i%20mandet%C3%B8j%202",
-          "publishedAt": "2026-12-20T07:00:36.000Z",
-          "titleEn": "It's the best exhibition I've seen this year.",
-          "summaryEn": "It's hard not to be overwhelmed by a new exhibition about a very special group of women who did something no one had ever dared before."
+          "title": "Sublim indsats i målet sender Frankrig til tops i EM",
+          "link": "https://politiken.dk/sport/haandbold/art11107642/Sublim-indsats-i-m%C3%A5let-sender-Frankrig-til-tops-i-EM",
+          "summary": "Målvogter Laura Glauser blev afgørende, da Frankrigs håndboldkvinder slog Tyskland klart i EM-finalen.",
+          "image": "https://politiken.dk/incoming/img11107644.of5qbu/ORIGINALS/original_960/HANDBALL-EURO-WOMEN-GER-FRA",
+          "publishedAt": "2026-12-20T18:49:56.000Z"
         },
         {
-          "title": "Værd at vide, før du booker rejsen: 145 flyselskaber må ikke flyve i EU",
-          "link": "https://politiken.dk/rejser/art11107124/145-flyselskaber-m%C3%A5-ikke-flyve-i-EU",
-          "summary": "Du bør altid tjekke den opdaterede liste over usikre flyselskaber, inden du tager ud at rejse, lyder opfordringen fra Trafikstyrelsen.",
-          "image": "https://politiken.dk/incoming/img11107135.qrxbsk/ORIGINALS/original_960/NEPAL-AIRPLANE",
-          "publishedAt": "2026-12-20T06:32:53.000Z",
-          "titleEn": "It is worth knowing before booking: 145 airlines are not allowed to fly in the EU",
-          "summaryEn": "You should always check the up-to-date list of unsafe airlines before you travel, says the call from the Transport Authority."
+          "title": "Har han lige lavet en Elizabeth Holmes på os?",
+          "link": "https://politiken.dk/kultur/set_og_hoert/art11053533/Har-han-lige-lavet-en-Elizabeth-Holmes-p%C3%A5-os",
+          "summary": "Mens den karismatiske spion Rob Moore studser buksbom og fortæller sin spektakulære historie i en dokumentarfilm, vokser tvivlen i mig om hans motiver, skriver Dorte Hygum i denne klumme.",
+          "image": "https://politiken.dk/incoming/img11105252.uhtaf/ORIGINALS/original_960/5%20Rob%20Moore%20H%C3%A5vard%20Bustnes%20press%20photo",
+          "publishedAt": "2026-12-20T18:25:34.000Z"
         },
         {
-          "title": "EU kommer med en skarp advarsel til Ukraine, der kan miste milliarder i støtte",
-          "link": "https://politiken.dk/internationalt/art11097991/EU-kommer-med-en-skarp-advarsel-til-Ukraine-der-kan-miste-milliarder-i-st%C3%B8tte",
-          "summary": "Ukraine er sat under maksimalt pres for at styrke retssikkerhed og bekæmpe korruption. 30 milliarder euro og muligheden for at blive optaget i EU er på spil. Alligevel bliver reformerne blokeret.",
-          "image": "https://politiken.dk/incoming/img11105168.u78gst/ORIGINALS/original_960/UKRAINE-RUSSIA-WAR-CORRUPTION-DEMO",
-          "publishedAt": "2026-12-20T06:32:47.000Z",
-          "titleEn": "The EU is issuing a sharp warning to Ukraine that it could lose billions in aid",
-          "summaryEn": "Ukraine is under maximum pressure to strengthen legal certainty and fight corruption. 30 billion euros and the possibility of joining the EU is at stake. Nevertheless, the reforms are blocked."
+          "title": "En sprudlende hyldest til kvinder, der nægter at kende deres plads",
+          "link": "https://politiken.dk/kultur/boger/art11094751/En-sprudlende-hyldest-til-kvinder-der-n%C3%A6gter-at-kende-deres-plads",
+          "summary": "Annette Bjergfeldts skrivestil er ikke for alle. Men når den fungerer, slår det gnister i fortællingen om kvindeliv og opfindsomhed i 1910.",
+          "image": "https://politiken.dk/incoming/img11094754.7ls7lb/ORIGINALS/original_960/AnnetteBjergfeldt_SifMeincke_1491",
+          "publishedAt": "2026-12-20T17:15:21.000Z"
         },
         {
-          "title": "Melania Trump går til modangreb på republikansk profil efter Epstein-beskyldninger",
-          "link": "https://politiken.dk/internationalt/art11107294/Melania-Trump-g%C3%A5r-til-modangreb-p%C3%A5-republikansk-profil-efter-Epstein-beskyldninger",
-          "summary": "Republikanske Thomas Massie har antydet, at nye Epstein-dokumenter indeholder materiale om USA’s førstedame.",
-          "image": "https://politiken.dk/incoming/img11107308.avnx9n/ORIGINALS/original_960/G20-SUMMIT-SPOUSES",
-          "publishedAt": "2026-12-20T05:34:28.000Z",
-          "titleEn": "Melania Trump is back on Republican profile after the Epstein charges.",
-          "summaryEn": "Republican Thomas Massie has hinted that new Epstein documents contain material about the First Lady of the United States."
+          "title": "For første gang nogensinde: Chimpanse får indopereret en pacemaker",
+          "link": "https://politiken.dk/internationalt/art11107361/Chimpanse-f%C3%A5r-indopereret-en-pacemaker",
+          "summary": "Hjertesygdomme hos chimpanser er – ligesom hos mennesker – en stor sundhedsrisiko, men symptomerne er meget svære at opdage.",
+          "image": "https://politiken.dk/incoming/img11107485.quds38/ORIGINALS/original_960/Roger%20leading%20his%20Family%20out%20on%20the%20Island",
+          "publishedAt": "2026-12-20T16:29:24.000Z"
         },
         {
-          "title": "Tydeligt irriteret Vance blev buhet af konservative: »Hvorfor letter du ikke røven og kommer herop?«",
-          "link": "https://politiken.dk/internationalt/art11107296/%C2%BBHvorfor-letter-du-ikke-r%C3%B8ven-og-kommer-herop%C2%AB",
-          "summary": "J.D. Vance talte lørdag på konference arrangeret af Turning Point USA, som Charlie Kirk var med til at stifte.",
-          "image": "https://politiken.dk/incoming/img11107307.2juqut/ORIGINALS/original_960/USA-TURNING%20POINT",
-          "publishedAt": "2026-12-20T05:20:13.000Z",
-          "titleEn": "Obviously irritated, Vance got the nod of the conservatives: \"Why don't you lighten your ass and come up here?\"",
-          "summaryEn": "J.D. Vance spoke Saturday at a conference organized by Turning Point USA, which Charlie Kirk co-founded."
+          "title": "Norge misser EM-medalje efter bronzedrama mod Ungarn",
+          "link": "https://politiken.dk/sport/haandbold/art11107613/Norge-misser-EM-medalje-efter-bronzedrama-mod-Ungarn",
+          "summary": "Ungarn vandt bronzekampen ved kvindernes håndbold-EM efter forlænget spilletid mod Norge.",
+          "image": "https://politiken.dk/incoming/img11107614.izl88s/ORIGINALS/original_960/HANDBALL-EURO-WOMEN-NOR-HUN",
+          "publishedAt": "2026-12-20T16:27:35.000Z"
         }
       ]
     },
@@ -178,96 +157,76 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-20T11:23:03.110Z",
+      "fetchedAt": "2026-12-20T21:02:12.726Z",
       "items": [
         {
-          "title": "Dansk mand fængslet for at planlægge at voldtage børn i Sverige",
-          "link": "https://www.berlingske.dk/indland/dansk-mand-faengslet-for-at-planlaegge-at-voldtage-boern-i-sverige?referrer=RSS",
-          "summary": "En dansk mand chattede ifølge politiet med en, han troede var en kvinde med to børn fra Malmø.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170230697.webp?t[strip]=true&t[quality]=70&accessToken=ff1a5ea735f452cbfa8dd26a1d723e71efd0eefadd5536364570745a0507e974",
-          "publishedAt": "2026-12-20T11:10:47.000Z",
-          "titleEn": "Danish man jailed for planning child rape in Sweden",
-          "summaryEn": "According to police, a Danish man was chatting with a woman he thought was a woman with two children from Malmö."
+          "title": "Bazar i København er politianmeldt på grund af salg af farlig kommen",
+          "link": "https://www.berlingske.dk/danmark/bazar-i-koebenhavn-er-politianmeldt-paa-grund-af-salg-af-farlig-kommen?referrer=RSS",
+          "summary": "Styrelse har politianmeldt Nordvest Bazar i København, fordi butikken er fortsat med at sælge farlig kommen.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170264196.webp?t[strip]=true&t[quality]=70&accessToken=17107b0859804424e04cda8b0810d0c520d71776fc12120378f0f170235ed725",
+          "publishedAt": "2026-12-20T20:45:46.000Z"
         },
         {
-          "title": "Statsministeren fik tæsk for at tale om »befolkningsudskiftning«. I City2 bakkede to top-socialdemokrater hende op",
-          "link": "https://www.berlingske.dk/politik/statsministeren-fik-taesk-for-at-tale-om-befolkningsudskiftning-i-city2-bakkede-to-top-socialdemokrater-hende-op?referrer=RSS",
-          "summary": "Med afsæt i Mette Frederiksens brug af ordet »befolkningsudskiftning« advarer to af Socialdemokratiets mest markante profiler nu om udviklingen i flere vestegnskommuner. Fra City2 langer Kaare Dybvad Bek og Mattias…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170046307.webp?t[strip]=true&t[quality]=70&accessToken=d967789b2e40654e8252ddd51fa421ce71456e5dedc409a01621fccbe1636e51",
-          "publishedAt": "2026-12-20T11:08:27.000Z",
-          "titleEn": "The Prime Minister was beaten up for talking about population change. In City2, two top Social Democrats supported her.",
-          "summaryEn": "Based on Mette Frederikssen's use of the word 'population change', two of the most prominent profiles of Social Democracy now warn of the development of several West German communes. From City2 to Kaare Dybvad Bek and Mattias..."
+          "title": "Jeg er muslim. Jeg fejrer ikke jul, men jeg har doneret 30.000 kroner til Røde Kors' julehjælp",
+          "link": "https://www.berlingske.dk/laesere/jeg-er-muslim-jeg-fejrer-ikke-jul-men-jeg-har-doneret-30000-kroner-til-roede-kors-julehjaelp?referrer=RSS",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169866470.webp?t[strip]=true&t[quality]=70&accessToken=44e600ecc9259bec1a3c4075eb1a80ff526f57075c6e8574691dff78d9532022",
+          "publishedAt": "2026-12-20T20:40:56.000Z"
         },
         {
-          "title": "Svensk firma beskylder babyfirma for at kopiere T-shirt",
-          "link": "https://www.berlingske.dk/business/svensk-firma-beskylder-babyfirma-for-at-kopiere-t-shirt?referrer=RSS",
-          "summary": "Et svensk firma mener, at Sø- og Handelsretten skal nedlægge midlertidigt forbud mod T-shirt fra Moonboon.",
-          "publishedAt": "2026-12-20T10:29:46.000Z",
-          "titleEn": "Swedish company accuses baby company of copying t-shirt",
-          "summaryEn": "A Swedish company believes that the Maritime and Commercial Court should temporarily ban Moonboon T-shirts."
+          "title": "Dit juletræ udstiller dig: Gør du det her, er du håbløst umoderne",
+          "link": "https://www.berlingske.dk/tendens/dit-juletrae-udstiller-dig-goer-du-det-her-er-du-haabloest-umoderne?referrer=RSS",
+          "summary": "Glem alt om gennemstylede hvide kugler. Når kriserne truer udefra, søger danskerne mod bordeauxfarvet velour, sanseligt gran og national modstandskraft. Livsstilseksperterne Anne Glad og Julia Lahme dissekerer julens…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169368931.webp?t[strip]=true&t[quality]=70&accessToken=565a0ab4e5cb79c411181ff5dc8050a283aff01f51a1ac9bde598b1e9b888c1e",
+          "publishedAt": "2026-12-20T20:39:45.000Z"
         },
         {
-          "title": "En glemt perle midt i Latinerkvarteret er blevet genfortryllet: C.F. Hansens hemmelige boligblok stråler igen",
-          "link": "https://www.berlingske.dk/arkitektur/en-glemt-perle-midt-i-latinerkvarteret-er-blevet-genfortryllet-cf-hansens-hemmelige-boligblok-straaler-igen?referrer=RSS",
-          "summary": "Efter en gennemgribende restaurering har »trøstens bolig« fået sine oprindelige, okkergule porte tilbage. Holger Dahl vender tilbage til sit gamle kollegium – og udsigten, der får tiden til at stå stille.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170122188.webp?t[strip]=true&t[quality]=70&accessToken=ef555fe5984a5db0c598ba476d6d45a2dc5ae8db0546f9e433dc08b3f9db1447",
-          "publishedAt": "2026-12-20T10:25:33.000Z",
-          "titleEn": "A forgotten pearl in the middle of the Latin Quarter has been re-enchanted: C.F. Hans's secret apartment building is shining again.",
-          "summaryEn": "Following a thorough restoration, the Trust's home has been restored to its original, octagonal doors. Holger Dahl returns to his old college and the view that makes time stand still."
+          "title": "Mand er afgået ved døden efter påkørsel af tog i Odense",
+          "link": "https://www.berlingske.dk/indland/mand-er-afgaaet-ved-doeden-efter-paakoersel-af-tog-i-odense?referrer=RSS",
+          "summary": "Politiet skal afhøre vidner og se videomateriale for at klarlægge togpåkørsel af mand på Odense Banegård.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170264057.webp?t[strip]=true&t[quality]=70&accessToken=e209eee0f02d8963151c51230a5f0b743502446b173bc9d499f7f0998d035dbd",
+          "publishedAt": "2026-12-20T20:32:46.000Z"
         },
         {
-          "title": "Træner forsvarer Manchester City-keeper efter ny fejl",
-          "link": "https://www.berlingske.dk/sport/traener-forsvarer-manchester-city-keeper-efter-ny-fejl?referrer=RSS",
-          "summary": "Enzo Maresca insisterer på at støtte og hjælpe Gianluigi Donnarumma, som træneren har ondt af.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170227165.webp?t[strip]=true&t[quality]=70&accessToken=28b643049c777fcfef09c054d505d8c495bfc7c8fbdc87346d243951a92b4830",
-          "publishedAt": "2026-12-20T10:20:47.000Z",
-          "titleEn": "Coach defends Manchester City keeper after new foul",
-          "summaryEn": "Enzo Maresca insists on supporting and assisting Gianluigi Donnarumma, who the coach feels sorry for."
+          "title": "Afvæbne Hizbollah? »Aldrig. Det er umuligt. De er jo libanesere. Ligesom os«",
+          "link": "https://www.berlingske.dk/internationalt/afvaebne-hizbollahaldrig-det-er-umuligt-de-er-jo-libanesere-ligesom-os?referrer=RSS",
+          "summary": "Donald Trump vil have Libanons hær til at afvæbne en iranskstøttet milits, så landet kan slutte fred med Israel. Et besøg i det sydlige Libanon viser, at det bliver op ad bakke.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170070409.webp?t[strip]=true&t[quality]=70&accessToken=1b28c90e439cbf3e9666c8ad59aaeb1e874f5d4f5320a5f683a139dd1b107bb3",
+          "publishedAt": "2026-12-20T20:17:18.000Z"
         },
         {
-          "title": "Tidligere DR-journalist Bent Stuckert er død - 83 år",
-          "link": "https://www.berlingske.dk/politik/tidligere-dr-journalist-bent-stuckert-er-doed-83-aar?referrer=RSS",
-          "summary": "Journalist Bent Stuckert, der dækkede politik i 48 år på DR, døde 18. december. Han blev 83 år.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170226962.webp?t[strip]=true&t[quality]=70&accessToken=bf20a8bd5e7277ae801c366d64563ba6be894ba346e209d52e215f0452bc93bb",
-          "publishedAt": "2026-12-20T10:10:00.000Z",
-          "titleEn": "Former DR journalist Bent Stuckert has died aged 83",
-          "summaryEn": "Journalist Bent Stuckert, who covered politics for 48 years at DR, died on December 18. He turned 83."
+          "title": "Sørine Gotfredsen har et råd til dig, der er meget bekymret for verdens tilstand: Stop med hele tiden »at mærke efter«",
+          "link": "https://www.berlingske.dk/kommentatorer/soerine-gotfredsen-har-et-raad-til-dig-der-er-meget-bekymret-for-verdens-tilstand-stop-med-hele-tiden-at-maerke-efter?referrer=RSS",
+          "summary": "Forestillingen om at mennesket skal mærke efter og føle sig frem har spillet fallit, for den fungerer ikke i krisetid. Når katastrofetanken erobrer ens sind, forstår man, at følelseslivet som konstant katalysator ganske…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170045149.webp?t[strip]=true&t[quality]=70&accessToken=a29d8cc40b2c1dd64f5033a7cd236a52c501ac21933cba201ef9731a9b91f28d",
+          "publishedAt": "2026-12-20T19:54:22.000Z"
         },
         {
-          "title": "Søren Pind: En ytringsfrihed, hvor flertallet helst vil tie, er de fås frihed",
-          "link": "https://www.berlingske.dk/kommentatorer/soeren-pind-en-ytringsfrihed-hvor-flertallet-helst-vil-tie-er-de-faas-frihed?referrer=RSS",
-          "summary": "Hvem ejer sandheden? Ikke Folketinget. Ikke ombudsmanden. Og heller ikke lederskribenten i denne avis. Men loven kan man da læse.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170117206.webp?t[strip]=true&t[quality]=70&accessToken=900968d19d7125df1f92406dabf6fe674370e289c17a708952c1692054b01571",
-          "publishedAt": "2026-12-20T10:09:59.000Z",
-          "titleEn": "Søren Pind: Freedom of speech, where the majority wishes to remain silent, is freedom to be had",
-          "summaryEn": "Who owns the truth? Not the People's Congress. Not the Ombudsman. And neither is the head writer of this paper. But you can read the law."
+          "title": "Statist måtte bremse optagelserne til »Sygeplejeskolen« i sidste sekund: »Det er simpelthen ikke sådan, det er«",
+          "link": "https://www.berlingske.dk/skaerm/statist-maatte-bremse-optagelserne-til-sygeplejeskolen-i-sidste-sekund-det-er-simpelthen-ikke-saadan-det-er?referrer=RSS",
+          "summary": "Rollen som Anna i »Sygeplejeskolen« var Molly Egelinds første store hovedrolle. I dag kan hun se tilbage på otte sæsoner – med en stejl læringskurve og nogle forbudte ord. Og så drømmer hun om at gøre noget helt andet i…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170041422.webp?t[strip]=true&t[quality]=70&accessToken=0a306b8b1b80ca8346475a1f143954435f178142126e9e3f4950b98c1ca95c10",
+          "publishedAt": "2026-12-20T19:41:46.000Z"
         },
         {
-          "title": "Verden over lyder rygterne, at AI er ved at knække internettet, men kryptografiens gudfar er bare irriteret: »Alle, der viderebringer det, er medskyldige«",
-          "link": "https://www.berlingske.dk/indland/verden-over-lyder-rygterne-at-ai-er-ved-at-knaekke-internettet-men-kryptografiens-gudfar-er-bare-irriteret-alle-der-viderebringer-det-er-medskyldige?referrer=RSS",
-          "summary": "Blandt andet NATO, NSA og Finanstilsynet advarer om, at kunstig intelligens truer fundamentet under vores digitale liv. Manden, der skrev kryptografiens bibel, affejer postyret, men i London og Aarhus er hans kolleger…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170077884.webp?t[strip]=true&t[quality]=70&accessToken=db5bed47cc8c398960b1dc93e84339220ff142f02679413d49b262b6d242130e",
-          "publishedAt": "2026-12-20T09:43:46.000Z",
-          "titleEn": "The world over is hearing rumors that AI is breaking the internet, but the godfather of cryptography is just annoyed:",
-          "summaryEn": "Among other things, NATO, the NSA and the IRS warn that artificial intelligence threatens the foundation of our digital lives. The man who wrote the bible of cryptography, he apologizes to the postman, but in London and Aarhus his colleagues..."
+          "title": "»Han var den der jyde, der kom til København og sprang ud i livet«. Nu er Karsten Bach pludselig død",
+          "link": "https://www.berlingske.dk/samfund/han-var-den-der-jyde-der-kom-til-koebenhavn-og-sprang-ud-i-livet-nu-er-karsten-bach-pludselig-doed?referrer=RSS",
+          "summary": "Modemanden Karsten Bach, der blandt andet klædte skuespillere og kongelige på, døde torsdag efter kort tids sygdom.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170257131.webp?t[strip]=true&t[quality]=70&accessToken=5f23e72b8cc72896a3bebc54107a2389628924f39ee89abf96c7e179d4116ed1",
+          "publishedAt": "2026-12-20T19:17:27.000Z"
         },
         {
-          "title": "Han misbrugte hendes børn. Hun slog ham ihjel. »Nogle gange skal man gøre, hvad folk ikke bryder sig om«",
-          "link": "https://www.berlingske.dk/internationalt/han-misbrugte-hendes-boern-hun-slog-ham-ihjel-nogle-gange-skal-man-goere-hvad-folk-ikke-bryder-sig-om?referrer=RSS",
-          "summary": "Han var kendt som blokkens bedstefar, og alle elskede ham. Det gjorde Sarah Sands også – ind til han angiveligt misbrugte hendes børn. Så reagerede hun. Hun tog en kniv og dræbte ham. Under sagen kom en mørk hemmelighed…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170182250.webp?t[strip]=true&t[quality]=70&accessToken=5224a401de4fa0db1588882fdf5b3306936eceaf87bdebe3fa353eb025363073",
-          "publishedAt": "2026-12-20T08:45:40.000Z",
-          "titleEn": "He abused her children. She killed him. Sometimes you have to do what people don't like.",
-          "summaryEn": "He was known as the grandfather of the block, and everyone loved him. That's what Sarah Sands did, too, until he allegedly abused her children. Then she reacted. She took a knife and killed him. During the case, a dark secret came up..."
+          "title": "Novo får kritik for kampagne om tjek af fædre i fodboldklubber",
+          "link": "https://www.berlingske.dk/danmark/novo-faar-kritik-for-kampagne-om-tjek-af-faedre-i-fodboldklubber?referrer=RSS",
+          "summary": "En lokal fodboldklub får 100 kroner af Novo, hver gang en forælder lader sig tjekke for en række sygdomme.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170262676.webp?t[strip]=true&t[quality]=70&accessToken=8aaf28359d6f97e2d924b58d1f8ce6a059a6d4284101d255d8a33f7588f325b4",
+          "publishedAt": "2026-12-20T19:16:52.000Z"
         },
         {
-          "title": "Test dig selv: Hvor meget ved du om danske tv-serier?",
-          "link": "https://www.berlingske.dk/skaerm/test-dig-selv-hvor-meget-ved-du-om-danske-tv-serier?referrer=RSS",
-          "summary": "Quiz: Har du fulgt med i de store dramaer, eller er du altid faldet i søvn på sofaen? Test din viden om danske tv-serier her.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169274262.webp?t[strip]=true&t[quality]=70&accessToken=c7629c42ceb512798d3e48475ddd59f4c4f5175fd792f6941aec025230101743",
-          "publishedAt": "2026-12-20T08:25:54.000Z",
-          "titleEn": "Test yourself: How much do you know about Danish TV series?",
-          "summaryEn": "Quiz: Have you been in the big dramas, or have you always fallen asleep on the couch? Test your knowledge of Danish TV series here."
+          "title": "Ung svømmer sætter dansk rekord for 30. gang",
+          "link": "https://www.berlingske.dk/sport/ung-svoemmer-saetter-dansk-rekord-for-30-gang?referrer=RSS",
+          "summary": "Robert E. Falborg Pedersen satte to danske rekorder ved kortbane-DM i Gladsaxe.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170262674.webp?t[strip]=true&t[quality]=70&accessToken=0b16393841174209d3cecfb527adac3bbdb5e89d3ab3a328f2124671c758758e",
+          "publishedAt": "2026-12-20T19:16:46.000Z"
         }
       ]
     }

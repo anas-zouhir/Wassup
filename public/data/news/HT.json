@@ -8,13 +8,19 @@
         "homepage": "https://lenouvelliste.com",
         "lang": "fr-HT"
       },
-      "fetchedAt": "2026-12-20T11:23:13.904Z",
+      "fetchedAt": "2026-12-20T21:02:20.891Z",
       "items": [
+        {
+          "title": "Austin Holmes confirmed as U.S. Ambassador to Haiti",
+          "link": "https://lenouvelliste.com/en/article/275106/austin-holmes-confirmed-as-u-s-ambassador-to-haiti",
+          "image": "https://media.lenouvelliste.com/articles/2026-09-15/35ab19e3-02dc-43c0-8883-21903608c2e5.jpeg",
+          "publishedAt": "2026-12-20T18:46:00.000Z"
+        },
         {
           "title": "Revisiting Le Nouvelliste and Overcoming Ruin",
           "link": "https://lenouvelliste.com/en/article/275105/revisiting-le-nouvelliste-and-overcoming-ruin",
           "image": "https://media.lenouvelliste.com/articles/2026-12-18/415744b9-da68-4a0a-a942-b8f7952ce9d4.jpg",
-          "publishedAt": "2026-12-18T05:06:45.000Z",
+          "publishedAt": "2026-12-18T14:11:18.000Z",
           "titleEn": "Revisiting The Novelist and Overcoming Ruin"
         },
         {
@@ -67,13 +73,6 @@
           "titleEn": "Alix Didier Fils-Aimé promises the necessary security conditions for elections in 2027"
         },
         {
-          "title": "A gang leader from the metropolitan area contacts the CNDDR...",
-          "link": "https://lenouvelliste.com/en/article/275061/a-gang-leader-from-the-metropolitan-area-contacts-the-cnddr",
-          "image": "https://media.lenouvelliste.com/articles/2026-12-17/842c9eb6-21fb-42da-b7ff-e1ab956a28f2.webp",
-          "publishedAt": "2026-12-17T15:59:43.000Z",
-          "titleEn": "A gang leader from the metropolitan area contacts the CNDDR..."
-        },
-        {
           "title": "What if Haiti planned the succession of its president to break out of transitions?",
           "link": "https://lenouvelliste.com/en/article/275069/what-if-haiti-planned-the-succession-of-its-president-to-break-out-of-transitions",
           "image": "https://media.lenouvelliste.com/articles/2025-01-15/PostRedacteurenchef2_3125.jpg",
@@ -89,8 +88,58 @@
         "homepage": "https://www.haitilibre.com",
         "lang": "fr-HT"
       },
-      "fetchedAt": "2026-12-20T11:23:13.972Z",
+      "fetchedAt": "2026-12-20T21:02:21.136Z",
       "items": [
+        {
+          "title": "Haïti - Actualité : Zapping",
+          "link": "https://www.haitilibre.com/article-49160-haiti-actualite-zapping.html",
+          "summary": "Au moins 11 drones kamikaze en 24h - LHF D1 : Victoire de Don Bosco FC [1-0] face à America FC - PNH : Nouveau Directeur Départemental du Centre - Scanners déployés à l'aéroport du Cap Haïtien - Programme Booster PME III…",
+          "image": "https://www.haitilibre.com/images-a/p-49160.jpg",
+          "publishedAt": "2026-12-20T14:49:12.000Z",
+          "titleEn": "Haiti - News: Zapping"
+        },
+        {
+          "title": "iciHaïti - Justice : Un membre du Gang de Village de Dieu passe aux aveux",
+          "link": "https://www.icihaiti.com/article-49159-icihaiti-justice-un-membre-du-gang-de-village-de-dieu-passe-aux-aveux.html",
+          "summary": "Suite a son arrestation le 20 octobre 2026 par la cellule anti-enlèvement de la Direction centrale de la Police judiciaire, Jean Junior Naissance, membre du gang de Village-de-Dieu, a avoué avoir reçu de l'argent de…",
+          "image": "https://www.haitilibre.com/images-a/p-49159.jpg",
+          "publishedAt": "2026-12-20T14:04:21.000Z"
+        },
+        {
+          "title": "Haïti - Floride : La Directrice de l'ONA plaide pour la mobilisation du capital humain de la diaspora",
+          "link": "https://www.haitilibre.com/article-49158-haiti-floride-la-directrice-de-l-ona-plaide-pour-la-mobilisation-du-capital-humain-de-la-diaspora.html",
+          "summary": "Vendredi 18 décembre 2026, à Plantation, en Floride, Lovely François, Directrice Générale de l'Office National d'assurance-Vieillesse ONA a pris part à la célébration du premier anniversaire de « Doing Community Haiti »",
+          "image": "https://www.haitilibre.com/images-a/p-49158.jpg",
+          "publishedAt": "2026-12-20T13:55:16.000Z"
+        },
+        {
+          "title": "iciHaïti - Nazon : Visite d'évaluation des travaux d'eau potable",
+          "link": "https://www.icihaiti.com/article-49157-icihaiti-nazon-visite-d-evaluation-des-travaux-d-eau-potable.html",
+          "summary": "Vendredi 18 décembre, l'Ingénieur Théophil Ostinvil, Directeur Général de la Direction Nationale de l'Eau Potable et de l'Assainissement (DINEPA), a effectué une visite d'évaluation des infrastructures et des travaux…",
+          "image": "https://www.haitilibre.com/images-a/p-49157.jpg",
+          "publishedAt": "2026-12-20T13:27:16.000Z"
+        },
+        {
+          "title": "Haïti - Social : Plus de 5,000 enfants, des milliers de sourires et des cadeaux (vidéo)",
+          "link": "https://www.haitilibre.com/article-49156-haiti-social-plus-de-5-000-enfants-des-milliers-de-sourires-et-des-cadeaux-video.html",
+          "summary": "Samedi 19 décembre, sous l'égide de la Primature en collaboration avec le Ministère de l'Éducation Nationale, a eu lieu une grande Fête de remise de Cadeaux organisée au Palais National, en présence de plus de 5,000…",
+          "image": "https://www.haitilibre.com/images-a/p-49156.jpg",
+          "publishedAt": "2026-12-20T13:16:47.000Z"
+        },
+        {
+          "title": "iciHaïti - Rep. Dom. : Expulsion de 8,343 haïtiens en une semaine",
+          "link": "https://www.icihaiti.com/article-49155-icihaiti-rep-dom-expulsion-de-8-343-haitiens-en-une-semaine.html",
+          "summary": "Au cours de la semaine allant du jeudi 10 au jeudi 17 décembre, la DGM a fait état de l'expulsion de 8,343 haïtiens en situation migratoire irrégulière, renvoyés dans leur pays d'origine via les postes-frontières…",
+          "image": "https://www.haitilibre.com/images-a/p-49155.jpg",
+          "publishedAt": "2026-12-20T13:05:42.000Z"
+        },
+        {
+          "title": "Haïti - USA : Les Haïtiens expulsés luttent pour survivre en Haïti",
+          "link": "https://www.haitilibre.com/article-49154-haiti-usa-les-haitiens-expulses-luttent-pour-survivre-en-haiti.html",
+          "summary": "« Les autorités américaines devraient cesser de renvoyer des personnes en Haïti [] elles sont confrontées à de graves risques pour leur vie et leur sécurité [] » a déclaré Nathalye Cotrino chercheuse senior à «Human…",
+          "image": "https://www.haitilibre.com/images-a/p-49154.jpg",
+          "publishedAt": "2026-12-20T12:54:24.000Z"
+        },
         {
           "title": "Haïti - Actualité : Zapping",
           "link": "https://www.haitilibre.com/article-49153-haiti-actualite-zapping.html",
@@ -117,69 +166,6 @@
           "publishedAt": "2026-12-19T14:14:10.000Z",
           "titleEn": "Haiti - Elections: the CEP retired",
           "summaryEn": "On Thursday 17 December, Sandra Paulemon, Minister of Planning, took part in the opening of the institutional pension of the CEP in the presence of Prime Minister, Fils-Aimé, Peterson Pierre-Louis, President of CEP,..."
-        },
-        {
-          "title": "iciHaïti - Solino : Accélération du processus de retour des familles et de reconstruction",
-          "link": "https://www.icihaiti.com/article-49150-icihaiti-solino-acceleration-du-processus-de-retour-des-familles-et-de-reconstruction.html",
-          "summary": "Dans le cadre du programme «Retour aux Quartiers - Solino», la Coordonnatrice, Pascale Oriol, accompagnée de Nicole Flora Boni Kouassi la Représentante spéciale adjointe du Secrétaire Général de l'ONU et Coordonnatrice…",
-          "image": "https://www.haitilibre.com/images-a/p-49150.jpg",
-          "publishedAt": "2026-12-19T13:53:12.000Z",
-          "titleEn": "HereHaiti - Solino: Accelerating the process of returning families and rebuilding",
-          "summaryEn": "In the framework of the 'Return to the Quarters' programme - Solino, the Coordinator, Pascale Oriol, accompanied by Nicole Flora Boni Kouassi, the Special Representative to the UN Secretary-General and Coordinator..."
-        },
-        {
-          "title": "Haïti - Voyages : La pénurie de carburant pour avions se poursuit ?",
-          "link": "https://www.haitilibre.com/article-49149-haiti-voyages-la-penurie-de-carburant-pour-avions-se-poursuit.html",
-          "summary": "Suite à l'annonce que le kérosène Jet A-1 est de nouveau disponible dans les deux principaux aéroports internationaux d'Haïti depuis le dimanche 13 décembre 2026 à 15h00, il semble y avoir une différence entre l'annonce…",
-          "image": "https://www.haitilibre.com/images-a/p-49149.jpg",
-          "publishedAt": "2026-12-19T13:41:08.000Z",
-          "titleEn": "Haiti - Travel: Is the shortage of fuel for airplanes continuing?",
-          "summaryEn": "Following the announcement that Jet A-1 kerosene is again available at Haiti's two main international airports from Sunday 13 December 2026 at 3pm, there appears to be a difference between the announcements..."
-        },
-        {
-          "title": "iciHaïti - Saint-Louis-du-Sud : Démantèlement d'un réseau de trafic de marijuana",
-          "link": "https://www.icihaiti.com/article-49148-icihaiti-saint-louis-du-sud-demantelement-d-un-reseau-de-trafic-de-marijuana.html",
-          "summary": "Le Service Départemental de la Police judiciaire, en collaboration avec l'Unité Départementale pour le Maintien de l'Ordre dans le Sud, a mené une opération à « Baie Dumesle », une localité de la commune de…",
-          "image": "https://www.haitilibre.com/images-a/p-49148.jpg",
-          "publishedAt": "2026-12-19T13:36:40.000Z",
-          "titleEn": "hereHaiti - South St. Louis: demolition of a marijuana trafficking network",
-          "summaryEn": "The Judicial Police Department, in collaboration with the Departmental Unit for Maintaining Order in the South, conducted an operation at  ⁇  Baie Dumesle  ⁇ , a town in the municipality of..."
-        },
-        {
-          "title": "Haïti - FLASH : Informations importantes pour une demande de résidence permanente au Chili",
-          "link": "https://www.haitilibre.com/article-49147-haiti-flash-informations-importantes-pour-une-demande-de-residence-permanente-au-chili.html",
-          "summary": "L'Ambassade d'Haïti au Chili informe les compatriotes concerné sur des points importants à prendre en compte pour faire une demande de résidence permanente au Chili",
-          "image": "https://www.haitilibre.com/images-a/p-49147.jpg",
-          "publishedAt": "2026-12-19T13:28:15.000Z",
-          "titleEn": "Haiti - FLASH: Important information for applying for permanent residence in Chile",
-          "summaryEn": "The Embassy of Haiti in Chile informs the concerned compatriots of important points to consider when applying for permanent residence in Chile"
-        },
-        {
-          "title": "Haïti - Actualité : Zapping",
-          "link": "https://www.haitilibre.com/article-49146-haiti-actualite-zapping.html",
-          "summary": "Salvador : 1 millions US$ pour les familles des 3 militaires tués - Le CEP change de DG - Violette AC : 7ème victoire - État d'urgence agricole déclaré - 171,000 citoyens sont retournés chez eux, dans leurs quartier -…",
-          "image": "https://www.haitilibre.com/images-a/p-49146.jpg",
-          "publishedAt": "2026-12-18T15:31:49.000Z",
-          "titleEn": "Haiti - News: Zapping",
-          "summaryEn": "Salvador: US$1 million for the families of the three soldiers killed - CEP changes Directorate-General - Violette AC: 7th victory - State of agricultural emergency declared - 171,000 citizens returned to their homes, in their neighbourhoods -..."
-        },
-        {
-          "title": "iciHaïti - Politique : Cérémonie officielle d'échange de vux de fin d'année",
-          "link": "https://www.icihaiti.com/article-49145-icihaiti-politique-ceremonie-officielle-d-echange-de-voeux-de-fin-d-annee.html",
-          "summary": "La cérémonie traditionnelle d'échange des vux de fin d'année s'est déroulée au Palais National. Le Premier Ministre, Fils-Aimé, a reçu les vux des membres des plus hautes institutions de la République et des…",
-          "image": "https://www.haitilibre.com/images-a/p-49145.jpg",
-          "publishedAt": "2026-12-18T14:29:09.000Z",
-          "titleEn": "HereHaiti - Politics: Official year-end wish exchange ceremony",
-          "summaryEn": "The traditional exchange of year-end wishes was held at the National Palace. The Prime Minister, Fils-Aimé, has received the wishes of members of the highest institutions of the Republic and of the..."
-        },
-        {
-          "title": "Haïti - Politique : 80 ans de luttes pour la défense des droits des travailleurs (Vidéo)",
-          "link": "https://www.haitilibre.com/article-49144-haiti-politique-80-ans-de-luttes-pour-la-defense-des-droits-des-travailleurs-video.html",
-          "summary": "Jeudi 17 décembre à l'hôtel Montana, le Premier Ministre Alix Didier Fils-Aimé, a procédé au lancement officiel de la célébration des 80 ans du mouvement syndical haïtien",
-          "image": "https://www.haitilibre.com/images-a/p-49144.jpg",
-          "publishedAt": "2026-12-18T13:59:04.000Z",
-          "titleEn": "Haiti - Politics: 80 years of struggles for workers' rights (Video)",
-          "summaryEn": "On Thursday 17 December at the Montana Hotel, Prime Minister Alix Didier Fils-Aimé officially launched the celebration of the 80th anniversary of the Haitian trade union movement"
         }
       ]
     },
@@ -190,7 +176,7 @@
         "homepage": "https://www.juno7.ht",
         "lang": "fr-HT"
       },
-      "fetchedAt": "2026-12-20T11:23:13.945Z",
+      "fetchedAt": "2026-12-20T21:02:21.032Z",
       "items": [
         {
           "title": "Haïti : Alix Didier Fils-Aimé offre des cadeaux à plus de 5 000 enfants au Palais national",
