@@ -3,72 +3,153 @@
   "outlets": [
     {
       "outlet": {
+        "id": "inquirer",
+        "name": "Philippine Daily Inquirer",
+        "homepage": "https://www.inquirer.net",
+        "lang": "en-PH"
+      },
+      "fetchedAt": "2026-12-21T13:49:19.099Z",
+      "items": [
+        {
+          "title": "Tawi-Tawi town seeks return of 7 Filipinos jailed in Sabah",
+          "link": "https://newsinfo.inquirer.net/2361326/tawi-tawi-town-seeks-return-of-7-filipinos-jailed-in-sabah",
+          "summary": "COTABATO CITY – Town officials in Turtle Islands, Tawi-Tawi sought the return Monday of seven Muslim-Filipinos, including two police officers, sentenced to 15 years in prison for violating Malaysian immigration and…",
+          "image": "https://newsinfo.inquirer.net/files/2021/06/map-tawi-tawi.jpg",
+          "publishedAt": "2026-12-21T20:43:23.000Z"
+        },
+        {
+          "title": "5 drug suspects nabbed, P169,00 shabu seized in Caraga",
+          "link": "https://newsinfo.inquirer.net/2361328/5-drug-suspects-nabbed-p16900-shabu-seized-in-caraga",
+          "summary": "SAN FRANCISCO, Agusan del Sur — Police arrested five suspected drug personalities and seized 24.91 grams of suspected shabu worth P169,388 in a series of anti-illegal drug operations across the Caraga region on Sunday.…",
+          "image": "https://newsinfo.inquirer.net/files/2022/09/CARAGA-REGION-MAP-09082022.jpeg",
+          "publishedAt": "2026-12-21T20:40:11.000Z"
+        },
+        {
+          "title": "LTO orders driver in viral San Juan road incident to explain",
+          "link": "https://newsinfo.inquirer.net/2361309/lto-orders-driver-in-viral-san-juan-road-incident-to-explain",
+          "summary": "MANILA, Philippines — The Land Transportation Office (LTO) has ordered a driver caught counterflowing and blocking a pedestrian lane along Aurora Boulevard in San Juan City to explain his actions and surrender his…",
+          "image": "https://newsinfo.inquirer.net/files/2022/09/FOR-FEAT-IMAGES.jpg",
+          "publishedAt": "2026-12-21T19:59:55.000Z"
+        },
+        {
+          "title": "LTFRB resolves 90% of show-cause orders issued in 2026",
+          "link": "https://newsinfo.inquirer.net/2361286/ltfrb-resolves-90-of-show-cause-orders-issued-in-2026",
+          "summary": "MANILA, Philippines — The Land Transportation Franchising and Regulatory Board (LTFRB) has resolved 1,245 of the 1,385 show-cause orders it issued from January to Dec. 15, 2026, leaving 140 cases pending. In a statement…",
+          "image": "https://newsinfo.inquirer.net/files/2025/09/1091534.jpeg",
+          "publishedAt": "2026-12-21T19:50:46.000Z"
+        },
+        {
+          "title": "Dole Caraga urges employers to release 13th month pay early",
+          "link": "https://newsinfo.inquirer.net/2361289/dole-caraga-urges-employers-to-release-13th-month-pay-early",
+          "summary": "SAN FRANCISCO, Agusan del Sur — The Department of Labor and Employment (Dole) Caraga has urged employers in the region not to wait until the December 24 deadline to release their employees’ 13th month pay, allowing…",
+          "image": "https://newsinfo.inquirer.net/files/2022/09/CARAGA-REGION-MAP-09082022.jpeg",
+          "publishedAt": "2026-12-21T19:39:22.000Z"
+        },
+        {
+          "title": "Lead paint rules face challenge from online imports",
+          "link": "https://newsinfo.inquirer.net/2361292/lead-paint-rules-face-challenge-from-online-imports",
+          "summary": "MANILA, Philippines — Thirteen years after the Philippines adopted regulations limiting lead in paint, the government is still working to prevent imported products containing the toxic chemical from entering the local…",
+          "image": "https://newsinfo.inquirer.net/files/2026/12/paint-stock-photo.png",
+          "publishedAt": "2026-12-21T19:28:49.000Z"
+        },
+        {
+          "title": "Upsilon alumni urge CIDG to base statements on verified evidence",
+          "link": "https://newsinfo.inquirer.net/2361270/upsilon-alumni-urge-cidg-to-base-statements-on-verified-evidence",
+          "summary": "MANILA, Philippines —The Upsilon Sigma Phi Alumni Association urged the Criminal Investigation and Detection Group (CIDG) to exercise restraint in making public statements about the investigation into the death of Nico…",
+          "image": "https://newsinfo.inquirer.net/files/2022/05/CIDG.png",
+          "publishedAt": "2026-12-21T19:16:01.000Z"
+        },
+        {
+          "title": "Shear line to bring rains, rough seas to parts of Luzon",
+          "link": "https://newsinfo.inquirer.net/2361274/shear-line-to-bring-rains-rough-seas-to-parts-of-luzon",
+          "summary": "MANILA, Philippines — The shear line is expected to bring scattered rains to parts of Northern and Central Luzon through Tuesday, while strong to gale-force winds will bring rough to very rough seas to several coastal…",
+          "image": "https://newsinfo.inquirer.net/files/2024/08/PAGASA-Weather-Update-Title-Card.jpg",
+          "publishedAt": "2026-12-21T19:14:31.000Z"
+        },
+        {
+          "title": "Manila Water recognized by DepEd Antipolo for education support",
+          "link": "https://newsinfo.inquirer.net/2361238/manila-water-recognized-by-deped-antipolo-for-education-support",
+          "summary": "MANILA, Philippines — Manila Water received recognition from the Department of Education (DepEd) City Schools Division Office of Antipolo for its continued support for education through its Salin-Antipolo program during…",
+          "image": "https://newsinfo.inquirer.net/files/2026/12/ManilaWater-DepEdAntipoloRecognition-21Dec2026.jpg",
+          "publishedAt": "2026-12-21T18:56:55.000Z"
+        },
+        {
+          "title": "BARMM chief hails Tito Sotto’s nomination as vice president",
+          "link": "https://newsinfo.inquirer.net/2361254/barmm-chief-hails-sottos-nomination-as-vice-president",
+          "summary": "COTABATO CITY — Bangsamoro Chief Minister Abdulraof Macacua hailed the nomination of Senator Vicente Sotto III as a replacement for ousted Vice President Sara Duterte. Macacua said the Bangsamoro government welcomed…",
+          "image": "https://newsinfo.inquirer.net/files/2026/12/vicente-tito-sotto-21dec26.jpg",
+          "publishedAt": "2026-12-21T18:55:02.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "philstar",
         "name": "The Philippine Star",
         "homepage": "https://www.philstar.com",
         "lang": "en-PH"
       },
-      "fetchedAt": "2026-12-20T21:02:45.125Z",
+      "fetchedAt": "2026-12-21T13:49:18.676Z",
       "items": [
         {
-          "title": "Lacson: Senate ready in case President Marcos impeached",
-          "link": "https://www.philstar.com/headlines/2026/12/21/2578178/lacson-senate-ready-case-president-marcos-impeached",
-          "summary": "Fresh off voting to remove Sara Duterte as vice president, Sen. Panfilo Lacson signaled yesterday that the Senate stands ready to put President Marcos on trial in case the House of Representatives transmits articles of…",
-          "publishedAt": "2026-12-20T16:00:00.000Z"
+          "title": "Sotto vows to revive, expand free bus rides as vice president",
+          "link": "https://www.philstar.com/headlines/2026/12/21/2578283/sotto-vows-revive-expand-free-bus-rides-vice-president",
+          "summary": "\"I do not need confidential funds.\"",
+          "publishedAt": "2026-12-21T08:43:00.000Z"
         },
         {
-          "title": "VP ouster spotlights importance of SALN – lead prosecutor",
-          "link": "https://www.philstar.com/headlines/2026/12/21/2578148/vp-ouster-spotlights-importance-saln-lead-prosecutor",
-          "summary": "When senators voted to convict former vice president Sara Duterte on charges of unexplained wealth, it sent a message to millions in the government workforce: no one is above the law.",
-          "publishedAt": "2026-12-20T16:00:00.000Z"
+          "title": "‘He can bring people together’: Senators back Sotto's nomination as next VP",
+          "link": "https://www.philstar.com/headlines/2026/12/21/2578277/he-can-bring-people-together-senators-back-sottos-nomination-next-vp",
+          "summary": "Among those who expressed support were Risa Hontiveros, Francis Pangilinan, Panfilo Lacson and Juan Miguel Zubiri.",
+          "publishedAt": "2026-12-21T08:33:00.000Z"
         },
         {
-          "title": "Philippines welcomes Japan’s adoption of national security, defense documents",
-          "link": "https://www.philstar.com/headlines/2026/12/21/2578153/philippines-welcomes-japans-adoption-national-security-defense-documents",
-          "summary": "The National Security Council (NSC) welcomed yesterday Japan’s adoption of its revised three national security and defense strategic documents, stressing that the strengthening of its defense capabilities is a timely…",
-          "publishedAt": "2026-12-20T16:00:00.000Z"
+          "title": "Sara Duterte to be arraigned in January on grave threats charges",
+          "link": "https://www.philstar.com/headlines/2026/12/21/2578282/sara-duterte-be-arraigned-january-grave-threats-charges",
+          "summary": "The former vice president faces three counts of grave threats stemming from her November 2024 online press briefing.",
+          "publishedAt": "2026-12-21T08:13:00.000Z"
         },
         {
-          "title": "DA expanded subsidized rice distribution in 2026",
-          "link": "https://www.philstar.com/headlines/2026/12/21/2578156/da-expanded-subsidized-rice-distribution-2026",
-          "summary": "The Department of Agriculture (DA) expanded subsidized rice distribution, government procurement of farm produce, and investments in storage and logistics in 2026 to help shield households from rising food costs while…",
-          "publishedAt": "2026-12-20T16:00:00.000Z"
+          "title": "Filipinos to elect 13 senators in 2028 with Sotto's vacancy",
+          "link": "https://www.philstar.com/headlines/2026/12/21/2578275/filipinos-elect-13-senators-2028-sottos-vacancy",
+          "summary": "Vicente Sotto III's nomination as vice president has implications for the 2028 elections.",
+          "publishedAt": "2026-12-21T07:23:00.000Z"
         },
         {
-          "title": "‘Senators on tight sked to scrutinize 2027 budget’",
-          "link": "https://www.philstar.com/headlines/2026/12/21/2578163/senators-tight-sked-scrutinize-2027-budget",
-          "summary": "Three days before the scheduled ratification of the proposed 2027 budget on Dec. 23, Sen. Panfilo Lacson said senators have yet to get a copy of the bicameral conference committee report, leaving them with little to no…",
-          "publishedAt": "2026-12-20T16:00:00.000Z"
+          "title": "No more tape on police guns this holiday season, says PNP chief",
+          "link": "https://www.philstar.com/headlines/2026/12/21/2578272/no-more-tape-police-guns-holiday-season-says-pnp-chief",
+          "summary": "The PNP will skip gun muzzle sealing this holiday season, with police commanders instead instructed to monitor their personnel's firearms.",
+          "publishedAt": "2026-12-21T07:00:00.000Z"
         },
         {
-          "title": "Pinoys most thankful for good health – SWS poll",
-          "link": "https://www.philstar.com/headlines/2026/12/21/2578164/pinoys-most-thankful-good-health-sws-poll",
-          "summary": "Ahead of the Yuletide season, most Filipinos are thankful for good health, a survey by Social Weather Stations (SWS) showed.",
-          "publishedAt": "2026-12-20T16:00:00.000Z"
+          "title": "After holiday outages, BSP tells banks to give customers another way to transact",
+          "link": "https://www.philstar.com/headlines/2026/12/21/2578269/after-holiday-outages-bsp-tells-banks-give-customers-another-way-transact",
+          "summary": "When a bank or e-wallet app goes down, providers should give customers another way to access their money.",
+          "publishedAt": "2026-12-21T06:23:00.000Z"
         },
         {
-          "title": "7 sent to prison over Malampaya",
-          "link": "https://www.philstar.com/headlines/2026/12/21/2578165/7-sent-prison-over-malampaya",
-          "summary": "Businesswoman Janet Lim Napoles’ seven co-accused are in prison after the Sandiganbayan found them guilty in the illegal disbursement of Malampaya funds totaling P900 million.",
-          "publishedAt": "2026-12-20T16:00:00.000Z"
+          "title": "Tito Sotto: From composer of EDSA anthem to Marcos' VP",
+          "link": "https://www.philstar.com/headlines/2026/12/21/2578266/tito-sotto-composer-edsa-anthem-marcos-vp",
+          "summary": "Sen. Tito Sotto III is a confirmation vote away from the highest office of his 38-year political career after President Ferdinand Marcos Jr. nominated him on Monday, December 21, to replace Sara Duterte as vice…",
+          "publishedAt": "2026-12-21T05:30:00.000Z"
         },
         {
-          "title": "Shear line, monsoon bring rains in Luzon",
-          "link": "https://www.philstar.com/headlines/2026/12/21/2578166/shear-line-monsoon-bring-rains-luzon",
-          "summary": "A shear line and the northeast monsoon will bring rains in parts of Luzon today, according to the Philippine Atmospheric, Geophysical and Astronomical Services Administration.",
-          "publishedAt": "2026-12-20T16:00:00.000Z"
+          "title": "At St. Peter's Simbang Gabi, Tagle calls for reflection amid Christmas rush",
+          "link": "https://www.philstar.com/headlines/2026/12/21/2578263/st-peters-simbang-gabi-tagle-calls-reflection-amid-christmas-rush",
+          "summary": "\"To what do we pay attention?\" Tagle asks Catholics attending Simbang Gabi at the Vatican.",
+          "publishedAt": "2026-12-21T04:07:00.000Z"
         },
         {
-          "title": "Economic recovery, better justice system eyed",
-          "link": "https://www.philstar.com/headlines/2026/12/21/2578167/economic-recovery-better-justice-system-eyed",
-          "summary": "Ombudsman Jesus Crispin Remulla said “economic recovery and a better justice system” are his wishes for Christmas.",
-          "publishedAt": "2026-12-20T16:00:00.000Z"
+          "title": "Razon, Trump talked business during Florida golf game, says PH ambassador",
+          "link": "https://www.philstar.com/business/2026/12/21/2578264/razon-trump-talked-business-during-florida-golf-game-says-ph-ambassador",
+          "summary": "Here's what the Philippines billionaire discussed with US President Donald Trump over golf",
+          "publishedAt": "2026-12-21T03:33:00.000Z"
         },
         {
-          "title": "‘Admit ex-Davao cop’s testimony in Duterte trial’",
-          "link": "https://www.philstar.com/headlines/2026/12/21/2578168/admit-ex-davao-cops-testimony-duterte-trial",
-          "summary": "The acting prosecutor of the International Criminal Court (ICC) has called out the defense team of Rodrigo Duterte over its assertions against one of the witnesses in the former president’s ongoing crimes against…",
-          "publishedAt": "2026-12-20T16:00:00.000Z"
+          "title": "Tito Sotto named vice president",
+          "link": "https://www.philstar.com/headlines/2026/12/21/2578254/tito-sotto-named-vice-president",
+          "summary": "President Ferdinand Marcos Jr. has appointed Sen. Vicente “Tito” Sotto III as vice president.",
+          "publishedAt": "2026-12-21T00:42:00.000Z"
         }
       ]
     },
@@ -79,77 +160,77 @@
         "homepage": "https://www.gmanetwork.com/news/",
         "lang": "en-PH"
       },
-      "fetchedAt": "2026-12-20T21:02:45.670Z",
+      "fetchedAt": "2026-12-21T13:49:20.047Z",
       "items": [
         {
-          "title": "US Senate bans sexual relations between members and staff",
-          "link": "https://www.gmanetwork.com/news/topstories/world/1013241/us-senate-bans-sexual-relations-between-members-and-staff/story/",
-          "summary": "Democratic Senator Adam Schiff of California called the change a \"long-overdue step towards addressing sexual misconduct in Congress.\"",
-          "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-20T095149Z_1257496719_RC2W9PAA7IEW_RTRMADP_3_USA-DEFENSE-CONGRESS_2026_12_21_02_03_24.jpg",
-          "publishedAt": "2026-12-20T18:26:38.000Z"
+          "title": "Robin Padilla shaves head as support to 7 Filipinos held in Sabah",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1013328/robin-padilla-shaves-head-as-support-to-7-filipinos-held-in-sabah/story/",
+          "summary": "Senator Robin Padilla on Monday shaved his head in front of the Malaysian Embassy to show support for the seven Filipinos who were apprehended off Sabah, Malaysia.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-21_at_9_2026_12_21_21_16_38.png",
+          "publishedAt": "2026-12-21T13:18:13.000Z"
         },
         {
-          "title": "Marcos, may VP nominee reveal sa Lunes, Disyembre 21, 2026, ayon sa source",
-          "link": "https://www.gmanetwork.com/news/balitambayan/balita/1013238/marcos-may-vp-nominee-reveal-sa-lunes-disyembre-21-2026-ayon-sa-source/story/",
-          "summary": "Ihahayag umano ni Pangulong Ferdinand Marcos Jr. sa Lunes, Disyembre 21, 2026, ang kaniyang napiling maging bagong bise presidente na ipapaapruba sa Kongreso, ayon sa isang source sa Malacañang.",
+          "title": "Kai Sotto, may injury sa kamay; posibleng 'di makapaglaro sa susunod na laban ng Gilas sa FIBA world cup",
+          "link": "https://www.gmanetwork.com/news/balitambayan/balita/1013326/kai-sotto-may-injury-sa-kamay-posibleng-di-makakapaglaro-sa-susunod-na-laban-ng-gilas-sa-fiba-wo/story/",
+          "summary": "Malamang na hindi makasasama si Kai Sotto sa mahalagang laban ng Gilas Pilipinas para sa huling window ng FIBA World Cup Asian Qualifiers dahil sa injury umano sa kaniyang kamay.",
+          "image": "https://images.gmanews.tv/webpics/2026/11/PHILIPPINES_SYRIA_KAI_SOTTO_2026_11_27_21_21_56_2.jpeg",
+          "publishedAt": "2026-12-21T13:00:13.000Z"
+        },
+        {
+          "title": "Andrew Mountbatten-Windsor tells court he feared 'hostile threat' from man",
+          "link": "https://www.gmanetwork.com/news/topstories/world/1013325/andrew-mountbatten-windsor-tells-court-he-feared-hostile-threat-from-man/story/",
+          "summary": "Andrew Mountbatten-Windsor said he believed he faced a \"hostile threat\" as he gave evidence at the trial of a man charged with using threatening or abusive behavior against him.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-21T105753Z_1795506052_RC29CPAF52JE_RTRMADP_3_BRITAIN-ROYALS-ANDREW_2026_12_21_20_43_47.jpg",
+          "publishedAt": "2026-12-21T12:51:28.000Z"
+        },
+        {
+          "title": "KSA: 1 Pinoy, nasawi sa pag-atake sa Jazan port nitong Linggo; naturang pag-atake, inako ng Houthi",
+          "link": "https://www.gmanetwork.com/news/balitambayan/pinoyabroad/1013324/ksa-1-pinoy-nasawi-sa-pag-atake-sa-jazan-port-nitong-linggo-naturang-pag-atake-inako-ng-houthi/story/",
+          "summary": "Kinumpirma ng Saudi Energy Ministry nitong Lunes na isang Pilipinong manggagawa ang nasawi at dalawang iba pa ang nasugatan sa pag-atakeng naganap sa Jazan port sa timog-kanlurang bahagi ng bansa, at malapit sa hangganan…",
+          "image": "https://images.gmanews.tv/webpics/2020/12/reeltime_2020_12_02_20_44_38.jpg",
+          "publishedAt": "2026-12-21T12:33:30.000Z"
+        },
+        {
+          "title": "Beijing calls Dalai Lama 'anti-China' after 'Dune' premiere pulled",
+          "link": "https://www.gmanetwork.com/news/topstories/world/1013321/beijing-calls-dalai-lama-anti-china-after-dune-premiere-pulled/story/",
+          "summary": "Beijing said the Dalai Lama has long engaged in \"anti-China separatist activities,\" after the 'Dune' premiere was cancelled over a monk-like costume inspired by Tibet's spiritual leader.",
+          "image": "https://images.gmanews.tv/webpics/2025/07/1_2025_07_02_12_46_13.jpeg",
+          "publishedAt": "2026-12-21T11:33:05.000Z"
+        },
+        {
+          "title": "Babaeng rider, nasawi matapos bumangga sa concrete barriers at mahulog mula sa tulay sa Cebu",
+          "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1013319/babaeng-rider-nasawi-matapos-bumangga-sa-concrete-barriers-at-mahulog-mula-sa-tulay-sa-cebu/story/",
+          "summary": "Isang babaeng rider ang nasawi matapos bumangga ang minamaneho niyang motorsiklo sa concrete barriers at nahulog siya mula sa tulay sa Cebu.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/Untitled7_2026_12_21_19_07_49.jpg",
+          "publishedAt": "2026-12-21T11:08:22.000Z"
+        },
+        {
+          "title": "Misis, napasigaw nang may makitang lalaki na papalapit sa kaniya; ang mister pala niyang seaman na nakabakasyon",
+          "link": "https://www.gmanetwork.com/news/balitambayan/umg/1013313/misis-napasigaw-nang-may-makita-lalaki-na-papalapit-sa-kaniya-ang-mister-pala-niyang-seaman-na-n/story/",
+          "summary": "Napasigaw at halos masipa ng isang ginang na nagpapahinga sa sala nang may makita siyang lalaki na papalapit sa kaniya. Ang lalaki, asawa pa niya pero bakit nga hindi niya nakilala? Alamin.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/Untitled8_2026_12_21_18_09_21.jpg",
+          "publishedAt": "2026-12-21T10:31:59.000Z"
+        },
+        {
+          "title": "PNP on heightened alert on CPP anniversary",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1013314/pnp-on-heightened-alert-on-cpp-anniversary/story/",
+          "summary": "The Philippine National Police (PNP) will be placed on heightened alert on December 26 in connection with the anniversary of the Communist Party of the Philippines (CPP).",
+          "image": "https://images.gmanews.tv/webpics/2018/12/000_NO22R_2018_12_12_19_35_02.jpg",
+          "publishedAt": "2026-12-21T10:24:26.000Z"
+        },
+        {
+          "title": "China's Liaoning carrier completes combat training mission in SCS, Sulu, Celebes Seas",
+          "link": "https://www.gmanetwork.com/news/topstories/world/1013310/china-s-liaoning-carrier-completes-combat-training-mission-in-scs-sulu-celebes-seas/story/",
+          "summary": "China's Liaoning aircraft carrier completed a record stretch of more than two months of far-sea combat training and returned to its home port in ​Qingdao,in eastern China, on Monday.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/AFP__20180425__14A9TX__v1__HighRes__ChinaJapanTaiwanMilitaryDiplomacy_2026_12_21_17_36_36.jpg",
+          "publishedAt": "2026-12-21T09:40:17.000Z"
+        },
+        {
+          "title": "Marcos 'under the weather,' says Gibo Teodoro; skips 91st AFP anniversary",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1013309/marcos-under-the-weather-says-gibo-teodoro-skips-91st-afp-anniversary/story/",
+          "summary": "President Ferdinand Marcos Jr. did not push through with attending the 91st anniversary of the Armed Forces of the Philippines at Camp Aguinaldo due to being unwell, Defense Secretary Gilberto Teodoro Jr. said Monday.",
           "image": "https://images.gmanews.tv/webpics/2026/12/Ferdinand_Marcos_Jr_2026_12_17_21_59_06.jpg",
-          "publishedAt": "2026-12-20T17:27:02.000Z"
-        },
-        {
-          "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
-          "link": "https://www.gmanetwork.com/news/topstories/world/1013237/two-oil-tankers-struck-by-drone-at-iraq-s-basra-ports-say-sources/story/",
-          "summary": "Two oil tankers were struck by a drone in the ship-to-ship loading area at Iraq's Basra ports, security and port sources said on Sunday.",
-          "image": "https://images.gmanews.tv/webpics/2016/09/iraqi-flag-large_2016_09_24_15_17_04.jpg",
-          "publishedAt": "2026-12-20T16:03:56.000Z"
-        },
-        {
-          "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
-          "link": "https://www.gmanetwork.com/news/topstories/world/1013235/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says/story/",
-          "summary": "New Ukrainian strikes on the strategic Crimean Bridge connecting Russia with the occupied Black Sea peninsula have \"completely halted\" transport, Kyiv said on Sunday.",
-          "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-19T180433Z_1801676764_RC2XAPA3NP8U_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-CRIMEA_2026_12_20_23_13_46.jpg",
-          "publishedAt": "2026-12-20T15:14:04.000Z"
-        },
-        {
-          "title": "No winners of major lotto games Sunday as Ultra Lotto jackpot reaches P769 million",
-          "link": "https://www.gmanetwork.com/news/topstories/nation/1013234/no-winners-of-major-lotto-games-sunday-as-ultra-lotto-jackpot-reaches-p769-million/story/",
-          "summary": "There were no winners of either of the two major lotto games played by the PCSO on Sunday night, December 20, 2026, as one of the jackpots went past three-fourths of P1 billion.",
-          "image": "https://images.gmanews.tv/webpics/2026/12/lotto_122026_2026_12_20_22_34_58.jpg",
-          "publishedAt": "2026-12-20T14:46:45.000Z"
-        },
-        {
-          "title": "Christmas rush hits Batangas Port; over 300 Batang Pinoy athletes stranded in Dumaguete",
-          "link": "https://www.gmanetwork.com/news/topstories/regions/1013233/istmas-rush-hits-batangas-port-over-300-batang-pinoy-athletes-stranded-in-dumaguete/story/",
-          "summary": "Several passengers flocked to Batangas Port ahead of the Christmas break, with long queues forming at ticketing booths and some trips already fully booked.",
-          "image": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-20_222137_2026_12_20_22_22_45.jpg",
-          "publishedAt": "2026-12-20T14:24:38.000Z"
-        },
-        {
-          "title": "Robin Padilla, Jay Tarriela trade words over 7 Filipinos jailed in Sabah",
-          "link": "https://www.gmanetwork.com/news/topstories/nation/1013232/robin-padilla-jay-tarriela-trade-words-over-7-filipinos-jailed-in-sabah/story/",
-          "summary": "Sen. Robinhood Padilla and Philippine Coast Guard (PCG) spokesperson Rear Admiral Jay Tarriela traded sharp remarks over the case of seven Filipinos, including two police officers and five Bangsamoro civilians, who were…",
-          "image": "https://images.gmanews.tv/webpics/2026/12/Robin_Jay_2026_12_20_22_10_03.jpg",
-          "publishedAt": "2026-12-20T14:12:10.000Z"
-        },
-        {
-          "title": "Hezbollah stages largest anti-government rally yet in Beirut",
-          "link": "https://www.gmanetwork.com/news/topstories/world/1013231/hezbollah-stages-largest-anti-government-rally-yet-in-beirut/story/",
-          "summary": "Hezbollah supporters flocked to Beirut on Sunday, filling the main squares near cabinet's headquarters in the largest anti-government rally yet organized by the Lebanese armed group.",
-          "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-20T134843Z_956172298_RC2PBPAMVF5Q_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH_2026_12_20_22_04_05.jpg",
-          "publishedAt": "2026-12-20T14:08:15.000Z"
-        },
-        {
-          "title": "Ombudsman okays graft raps vs. ex-NHA officials over P227.7M project",
-          "link": "https://www.gmanetwork.com/news/topstories/regions/1013220/ombudsman-okays-graft-raps-vs-ex-nha-officials-over-p227-7m-project/story/",
-          "summary": "The Office of the Ombudsman has approved the filing of graft charges against former National Housing Authority (NHA) officials and a contractor over the alleged irregular release of P227.7 million for a typhoon…",
-          "image": "https://images.gmanews.tv/webpics/2026/10/Ombudsman-3_2016_01_10_18_51_15_2026_10_25_13_30_57.jpg",
-          "publishedAt": "2026-12-20T12:31:05.000Z"
-        },
-        {
-          "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'",
-          "link": "https://www.gmanetwork.com/news/topstories/world/1013228/pope-welcomes-istmas-ceasefires-for-ukraine-urges-just-and-lasting-peace/story/",
-          "summary": "Pope Leo said on Sunday he hopes the ceasefire agreed by Russia and Ukraine for the Christmas and New Year holidays may lead to a permanent end to the nearly five-year war.",
-          "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-17T091353Z_1385403832_RC2V8PAVD2BB_RTRMADP_3_CHRISTMAS-SEASON-UKRAINE-ZAPORIZHZHIA_2026_12_20_20_21_26.jpg",
-          "publishedAt": "2026-12-20T12:24:10.000Z"
+          "publishedAt": "2026-12-21T09:27:29.000Z"
         }
       ]
     }
