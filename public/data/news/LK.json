@@ -3,143 +3,82 @@
   "outlets": [
     {
       "outlet": {
-        "id": "ada-derana",
-        "name": "Ada Derana",
-        "homepage": "https://www.adaderana.lk",
-        "lang": "en-LK"
-      },
-      "fetchedAt": "2026-12-20T21:02:28.626Z",
-      "items": [
-        {
-          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "link": "https://adaderana.lk/news/253661",
-          "publishedAt": "2026-12-20T16:37:40.000Z"
-        },
-        {
-          "title": "Veterans’ service does not end with retirement: Navy Commander",
-          "link": "https://adaderana.lk/news/253660",
-          "publishedAt": "2026-12-20T15:58:38.000Z"
-        },
-        {
-          "title": "Ukraine says fresh strikes on key Crimea bridge have completely halted rail traffic",
-          "link": "https://adaderana.lk/news/253659",
-          "publishedAt": "2026-12-20T15:26:57.000Z"
-        },
-        {
-          "title": "UNICEF delegation focuses on child nutrition and protection during Sri Lanka visit",
-          "link": "https://adaderana.lk/news/253658",
-          "publishedAt": "2026-12-20T15:07:24.000Z"
-        },
-        {
-          "title": "AIADMK questions invitation to President Dissanayake for India's Republic Day 2027 celebrations",
-          "link": "https://adaderana.lk/news/253656",
-          "publishedAt": "2026-12-20T14:38:51.000Z"
-        },
-        {
-          "title": "India refuse trophy from ACC Chief after beating Sri Lanka in U-19 Women Asia Cup final",
-          "link": "https://adaderana.lk/news/253657",
-          "publishedAt": "2026-12-20T14:58:20.000Z"
-        },
-        {
-          "title": "India crowned U19 Women's T20 Asia Cup Champions with 65-run victory over Sri Lanka",
-          "link": "https://adaderana.lk/news/253646",
-          "publishedAt": "2026-12-20T11:45:40.000Z"
-        },
-        {
-          "title": "India post 172/4 against Sri Lanka in U19 Women's T20 Asia Cup final",
-          "link": "https://adaderana.lk/news/253640",
-          "publishedAt": "2026-12-20T10:15:47.000Z"
-        },
-        {
-          "title": "Sri Lanka’s cricket success is built on local coaches, not foreign experts: Arjuna",
-          "link": "https://adaderana.lk/news/253639",
-          "publishedAt": "2026-12-20T10:05:38.000Z"
-        },
-        {
-          "title": "Sri Lanka elect to field after winning toss against India in U19 Women's T20 Asia Cup final",
-          "link": "https://adaderana.lk/news/253630",
-          "publishedAt": "2026-12-20T08:20:26.000Z"
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "daily-mirror-lk",
         "name": "Daily Mirror",
         "homepage": "https://www.dailymirror.lk",
         "lang": "en-LK"
       },
-      "fetchedAt": "2026-12-22T13:11:36.788Z",
+      "fetchedAt": "2026-12-22T22:43:07.233Z",
       "items": [
+        {
+          "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
+          "link": "https://www.dailymirror.lk/breaking-news/Spanish-Supreme-Court-upholds-ex-football-chief-Rubiales-‘kiss’-conviction/108-357927",
+          "summary": "Luis Rubiales was convicted of sexual assault for kissing Jenni Hermoso on the mouth without consent at 2023 World Cup.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_01217ba65f.jpg",
+          "publishedAt": "2026-12-23T01:32:00.000Z"
+        },
+        {
+          "title": "Six members of Maradona’s medical team guilty of contributing to his death",
+          "link": "https://www.dailymirror.lk/breaking-news/Six-members-of-Maradona’s-medical-team-guilty-of-contributing-to-his-death/108-357926",
+          "summary": "A court in Argentina has found six members of the medical team treating football legend Diego Maradona criminally responsible for his death in 2020.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_0952b88c12.jpg",
+          "publishedAt": "2026-12-23T01:21:00.000Z"
+        },
+        {
+          "title": "India overpower Sri Lanka to take 1-0 T20I lead",
+          "link": "https://www.dailymirror.lk/breaking-news/India-overpower-Sri-Lanka-to-take-1-0-T20I-lead/108-357925",
+          "summary": "Axar Patel claims career-best 4/26 before Abhishek Sharma and Ishan Kishan lead India’s five-wicket victory in Rajkot.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_b22c7cf1a2.jpg",
+          "publishedAt": "2026-12-22T22:19:00.000Z"
+        },
+        {
+          "title": "India appoints Arindam Bagchi as next High Commissioner to Sri Lanka",
+          "link": "https://www.dailymirror.lk/breaking-news/India-appoints-Arindam-Bagchi-as-next-High-Commissioner-to-Sri-Lanka/108-357924",
+          "summary": "India has appointed senior diplomat Arindam Bagchi as its next High Commissioner to Sri Lanka, the Indian Ministry of External Affairs announced on Tuesday (22).",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_8da4e4e959.jpg",
+          "publishedAt": "2026-12-22T21:55:00.000Z"
+        },
+        {
+          "title": "NSO submits first-quarter 2027 electricity tariff revision proposal to PUCSL",
+          "link": "https://www.dailymirror.lk/breaking-news/NSO-submits-first-quarter-2027-electricity-tariff-revision-proposal-to-PUCSL/108-357923",
+          "summary": "The National System Operator Company (NSO) has submitted its proposal for the electricity tariff revision for the first quarter of 2027 to the Public Utilities Commission of Sri Lanka (PUCSL).",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_10567958fc.jpg",
+          "publishedAt": "2026-12-22T21:20:00.000Z"
+        },
+        {
+          "title": "PM chairs talks on accelerating resettlement of Ditwah survivors",
+          "link": "https://www.dailymirror.lk/breaking-news/PM-chairs-talks-on-accelerating-resettlement-of-Ditwah-survivors/108-357922",
+          "summary": "Prime Minister Dr. Harini Amarasuriya chaired a meeting of the Rebuilding Sri Lanka Task Force at the Presidential Secretariat this afternoon to review measures for accelerating the resettlement of communities affected…",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_7cdaf2874f.jpg",
+          "publishedAt": "2026-12-22T20:37:00.000Z"
+        },
+        {
+          "title": "Chamath Palihapitiya slams Buffett’s $160bn inheritance plan",
+          "link": "https://www.dailymirror.lk/breaking-news/Chamath-Palihapitiya-slams-Buffett’s--160bn-inheritance-plan/108-357920",
+          "summary": "Venture capitalist Chamath Palihapitiya says Warren Buffett’s will fails the people closest to him. On the Dec. 18 episode of the ’’All-In’’ podcast, Palihapitiya, the Social Capital founder and former Facebook…",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_c782c862cc.jpg",
+          "publishedAt": "2026-12-22T19:30:00.000Z"
+        },
+        {
+          "title": "Father killed, three injured in hand grenade explosion in Kebithigollewa",
+          "link": "https://www.dailymirror.lk/breaking-news/Father-killed--three-injured-in-hand-grenade-explosion-in-Kebithigollewa/108-357919",
+          "summary": "A man was killed and three members of his family were injured following a hand grenade explosion in the Kebithigollewa area of Anuradhapura.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_cbf85b9a7e.jpg",
+          "publishedAt": "2026-12-22T18:53:00.000Z"
+        },
+        {
+          "title": "Litro attributes gas shortage to shipment delays, festive demand",
+          "link": "https://www.dailymirror.lk/breaking-news/Litro-attributes-gas-shortage-to-shipment-delays--festive-demand/108-357918",
+          "summary": "Litro Gas Lanka Ltd. has attributed the temporary liquefied petroleum gas (LPG) shortage in the local market to heightened festive-season demand and the delay of three scheduled shipments.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_2d681db156.jpg",
+          "publishedAt": "2026-12-22T18:38:00.000Z"
+        },
         {
           "title": "Bus crash in Maskeliya: Driver had used ICE, cannabis and alcohol",
           "link": "https://www.dailymirror.lk/breaking-news/Bus-crash-in-Maskeliya:-Driver-had-used-ICE--cannabis-and-alcohol/108-357917",
           "summary": "The driver of the private bus that veered off the road while travelling from Maskeliya to Hatton had been under the influence of drugs and alcohol at the time of the accident, investigations have revealed, Transport and…",
           "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_04c6fba7b5.jpg",
           "publishedAt": "2026-12-22T17:51:00.000Z"
-        },
-        {
-          "title": "CEA urges Sri Pada pilgrims to avoid polythene, plastic",
-          "link": "https://www.dailymirror.lk/breaking-news/CEA-urges-Sri-Pada-pilgrims-to-avoid-polythene--plastic/108-357916",
-          "summary": "The Central Environmental Authority (CEA) has urged devotees visiting Sri Pada during the upcoming pilgrimage season to refrain from bringing polythene and plastic items and avoid dumping waste in the environmentally…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_cda4a6820d.jpg",
-          "publishedAt": "2026-12-22T17:17:00.000Z"
-        },
-        {
-          "title": "Nalinda defends Deputy Defence Minister amid calls for resignation",
-          "link": "https://www.dailymirror.lk/breaking-news/Nalinda-defends-Deputy-Defence-Minister-amid-calls-for-resignation/108-357915",
-          "summary": "In response to calls by the Catholic Church for the resignation of Deputy Defence Minister Major General (Retd.) Aruna Jayasekara to ensure the independence of investigations into the 2019 Easter Sunday attacks, Cabinet…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_1157e19fbb.jpg",
-          "publishedAt": "2026-12-22T17:15:00.000Z"
-        },
-        {
-          "title": "NIA raids 13 locations in Tamil Nadu over suspected LTTE links",
-          "link": "https://www.dailymirror.lk/international/NIA-raids-13-locations-in-Tamil-Nadu-over-suspected-LTTE-links/107-357914",
-          "summary": "The National Investigation Agency (NIA) on Tuesday conducted searches at 13 locations across Tamil Nadu over suspected links with the banned Liberation Tigers of Tamil Eelam (LTTE) and alleged attempts to radicalise…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_36c1a80d5e.jpg",
-          "publishedAt": "2026-12-22T16:47:00.000Z"
-        },
-        {
-          "title": "Trump and Eisenkot to discuss Iran, Gaza and Syria in first face-to-face talks",
-          "link": "https://www.dailymirror.lk/international/Trump-and-Eisenkot-to-discuss-Iran--Gaza-and-Syria-in-first-face-to-face-talks/107-357913",
-          "summary": "New Israeli Prime Minister Gadi Eisenkot will meet for the first time with US President Donald Trump later on Tuesday on a mission to present himself as a trustworthy and accommodating ally after the tenure of Benjamin…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_919f3e4e89.jpg",
-          "publishedAt": "2026-12-22T16:36:00.000Z"
-        },
-        {
-          "title": "Army Lieutenant Colonel detained for 90 days over Easter Sunday attacks",
-          "link": "https://www.dailymirror.lk/breaking-news/Army-Lieutenant-Colonel-detained-for-90-days-over-Easter-Sunday-attacks/108-357912",
-          "summary": "The Minister of Defence has authorised the detention and interrogation of Army Lieutenant Colonel Dawood Anas Ahmed for 90 days over allegations linked to the Easter Sunday attacks.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_6d8f9dc065.jpg",
-          "publishedAt": "2026-12-22T16:14:00.000Z"
-        },
-        {
-          "title": "10-storey accommodation complex for Police Inspectors in Slave Island",
-          "link": "https://www.dailymirror.lk/breaking-news/10-storey-accommodation-complex-for-Police-Inspectors-in-Slave-Island/108-357911",
-          "summary": "Approval has been granted to revise and resume a suspended 2004 project to construct accommodation facilities for Inspector-grade police officers arriving in Colombo for official duties.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_136407e467.jpg",
-          "publishedAt": "2026-12-22T16:04:00.000Z"
-        },
-        {
-          "title": "Two corruption complaints filed with Bribery Commission against Deputy Minister, Health officials",
-          "link": "https://www.dailymirror.lk/breaking-news/Two-corruption-complaints-filed-with-Bribery-Commission-against-Deputy-Minister--Health-officials/108-357910",
-          "summary": "Two complaints alleging conflicts of interest and the alleged misuse of State property have been lodged with the Commission to Investigate Allegations of Bribery or Corruption against Deputy Minister of Digital Economy…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_57f555b741.jpg",
-          "publishedAt": "2026-12-22T15:53:00.000Z"
-        },
-        {
-          "title": "New road safety watchdog on the cards",
-          "link": "https://www.dailymirror.lk/breaking-news/New-road-safety-watchdog-on-the-cards/108-357909",
-          "summary": "The Cabinet of Ministers has approved the publication of two Bills aimed at establishing an independent National Transport Safety Commission with wider powers to address road safety issues in Sri Lanka.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_e728e216d4.jpg",
-          "publishedAt": "2026-12-22T15:38:00.000Z"
-        },
-        {
-          "title": "Cabinet approves $24 million Kolonnawa battery project",
-          "link": "https://www.dailymirror.lk/breaking-news/Cabinet-approves--24-million-Kolonnawa-battery-project/108-357907",
-          "summary": "The Cabinet of Ministers has approved the award of a contract worth US$23.96 million and Rs. 8.58 million, excluding VAT, to establish a 100 MW/100 MWh battery energy storage system at the Kolonnawa Electricity…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_814349535f.jpg",
-          "publishedAt": "2026-12-22T15:26:00.000Z"
         }
       ]
     },
@@ -150,77 +89,77 @@
         "homepage": "https://www.newswire.lk",
         "lang": "en-LK"
       },
-      "fetchedAt": "2026-12-22T13:11:36.463Z",
+      "fetchedAt": "2026-12-22T22:43:07.017Z",
       "items": [
         {
-          "title": "Frenchbee Takes Flight to Sri Lanka: Reviving Historic Ties and Opening New Horizons for Tourism",
-          "link": "https://www.newswire.lk/business/frenchbee-takes-flight-to-sri-lanka-reviving-historic-ties-and-opening-new-horizons-for-tourism/",
-          "summary": "The arrival of the French airline marks a new chapter in France–Sri Lanka air connectivity, bringing fresh opportunities for tourismContinue Reading The post Frenchbee Takes Flight to Sri Lanka: Reviving Historic Ties…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Frenchbee-Takes-3.jpg",
-          "publishedAt": "2026-12-22T13:02:08.000Z"
+          "title": "Indian parliamentary report reaffirms Katchatheevu belongs to Sri Lanka",
+          "link": "https://www.newswire.lk/2026/12/23/indian-parliamentary-report-reaffirms-katchatheevu-belongs-to-sri-lanka/",
+          "summary": "An Indian parliamentary report has reaffirmed that Katchatheevu Island falls within Sri Lanka’s maritime boundary under bilateral agreements signed betweenContinue Reading The post Indian parliamentary report reaffirms…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261223_000004_Editor-Lite.jpg",
+          "publishedAt": "2026-12-22T18:30:32.000Z"
         },
         {
-          "title": "Sri Lanka CERT warns of AI-generated festive scams",
-          "link": "https://www.newswire.lk/2026/12/22/sri-lanka-cert-warns-of-ai-generated-festive-scams/",
-          "summary": "Sri Lanka CERT has warned of rising festive-season online scams, including artificial intelligence-generated fake promotions, lottery wins and prize offers.Continue Reading The post Sri Lanka CERT warns of AI-generated…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2024/08/SLCERT.jpg",
-          "publishedAt": "2026-12-22T12:45:04.000Z"
+          "title": "Bus cleaner reportedly removed after viral video of Gautam Gambhir",
+          "link": "https://www.newswire.lk/2026/12/22/bus-cleaner-reportedly-removed-after-viral-video-of-gautam-gambhir/",
+          "summary": "A team bus cleaner has reportedly been removed from duty after a video showing India head coach Gautam Gambhir sleepingContinue Reading The post Bus cleaner reportedly removed after viral video of Gautam Gambhir appeared…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261222_234313_Editor-Lite.jpg",
+          "publishedAt": "2026-12-22T18:13:39.000Z"
         },
         {
-          "title": "LP gas shortage: Litro explains reason and provides shipment update",
-          "link": "https://www.newswire.lk/2026/12/22/lp-gas-shortage-litro-explains-reason-and-provides-shipment-update/",
-          "summary": "Temporary LPG shortages have hit the market after adverse weather forced GeoGas mother vessels away from the Maldives, delaying threeContinue Reading The post LP gas shortage: Litro explains reason and provides shipment…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/10/Litro-gas.jpg",
-          "publishedAt": "2026-12-22T12:34:09.000Z"
+          "title": "Maradona’s doctor sentenced to 10 years in prison over football legend’s death",
+          "link": "https://www.newswire.lk/2026/12/22/maradonas-doctor-sentenced-to-10-years-in-prison-over-football-legends-death/",
+          "summary": "An Argentine court has sentenced three members of Diego Maradona’s medical team to prison terms ranging from eight to 10Continue Reading The post Maradona’s doctor sentenced to 10 years in prison over football legend’s…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261222_221057_Chrome.jpg",
+          "publishedAt": "2026-12-22T16:41:33.000Z"
         },
         {
-          "title": "IDB overhauls scrap metal distribution process after criticism",
-          "link": "https://www.newswire.lk/2026/12/22/idb-overhauls-scrap-metal-distribution-process-after-criticism/",
-          "summary": "The Ministry of Industries and the Industrial Development Board have rejected social media claims about the board’s scrap metal distributionContinue Reading The post IDB overhauls scrap metal distribution process after…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000027194.jpg",
-          "publishedAt": "2026-12-22T12:04:52.000Z"
+          "title": "Arindam Bagchi appointed India’s new High Commissioner to Sri Lanka",
+          "link": "https://www.newswire.lk/2026/12/22/arindam-bagchi-appointed-indias-new-high-commissioner-to-sri-lanka/",
+          "summary": "India has appointed senior diplomat Arindam Bagchi as its next High Commissioner to Sri Lanka, the Indian Ministry of ExternalContinue Reading The post Arindam Bagchi appointed India’s new High Commissioner to Sri Lanka…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/jdb8g3ug_arindam-bagchi_625x300_03_August_23.jpg",
+          "publishedAt": "2026-12-22T15:46:24.000Z"
         },
         {
-          "title": "Frontline Socialist Party condemns US sanctions and threats against Cuba",
-          "link": "https://www.newswire.lk/2026/12/22/frontline-socialist-party-condemns-us-sanctions-and-threats-against-cuba/",
-          "summary": "The Frontline Socialist Party in Sri Lanka has condemned tightening US sanctions and alleged military threats against Cuba, calling forContinue Reading The post Frontline Socialist Party condemns US sanctions and threats…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/03/Frontline-Socialist-Party-FSP.jpg",
-          "publishedAt": "2026-12-22T11:55:10.000Z"
+          "title": "Strongest El Nino since 1950 set to peak in January, UN warns",
+          "link": "https://www.newswire.lk/2026/12/22/strongest-el-nino-since-1950-set-to-peak-in-january-un-warns/",
+          "summary": "The current El Niño, the strongest on record since 1950 is expected to peak in January before gradually weakening, theContinue Reading The post Strongest El Nino since 1950 set to peak in January, UN warns appeared first…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/10/El-Nino.jpg",
+          "publishedAt": "2026-12-22T15:42:23.000Z"
         },
         {
-          "title": "CAA launches islandwide raids ahead of festive travel season",
-          "link": "https://www.newswire.lk/2026/12/22/caa-launches-islandwide-raids-ahead-of-festive-travel-season/",
-          "summary": "The Consumer Affairs Authority (CAA) has launched islandwide raids targeting festive travellers, warning that overcharging for a bottle of drinkingContinue Reading The post CAA launches islandwide raids ahead of festive…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Images-96-1.jpg",
-          "publishedAt": "2026-12-22T11:48:49.000Z"
+          "title": "Sri Lanka Embassy marks Judge C.G. Weeramantry centenary in the Hague",
+          "link": "https://www.newswire.lk/2026/12/22/sri-lanka-embassy-marks-judge-c-g-weeramantry-centenary-in-the-hague/",
+          "summary": "Sri Lanka’s Embassy in the Netherlands and research centre Judicap have marked the 100th birth anniversary of the lateContinue Reading The post Sri Lanka Embassy marks Judge C.G. Weeramantry centenary in the Hague…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/img5-scaled.jpeg",
+          "publishedAt": "2026-12-22T14:56:52.000Z"
         },
         {
-          "title": "LTTE revival plot: Indian authorities raid 13 locations in Tamil Nadu",
-          "link": "https://www.newswire.lk/2026/12/22/ltte-revival-plot-indian-authorities-raid-13-locations-in-tamil-nadu/",
-          "summary": "India’s National Investigation Agency (NIA) conducted searches at 13 locations across 10 districts of Tamil Nadu on Tuesday (22) asContinue Reading The post LTTE revival plot: Indian authorities raid 13 locations in…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/img_1797931107652_501.webp",
-          "publishedAt": "2026-12-22T10:52:11.000Z"
+          "title": "SLBFE counters to close on December 26, BIA service to continue",
+          "link": "https://www.newswire.lk/2026/12/22/slbfe-counters-to-close-on-december-26-bia-service-to-continue/",
+          "summary": "Self registration counters at the Sri Lanka Bureau of Foreign Employment will close on December 26 for the Christmas period.Continue Reading The post SLBFE counters to close on December 26, BIA service to continue…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/images-2026-12-22T201032.495.jpg",
+          "publishedAt": "2026-12-22T14:42:38.000Z"
         },
         {
-          "title": "Sajith Premadasa visits Singapore’s Asian Civilisations Museum",
-          "link": "https://www.newswire.lk/2026/12/22/sajith-premadasa-visits-singapores-asian-civilisations-museum/",
-          "summary": "Opposition Leader Sajith Premadasa toured Singapore’s Asian Civilizations Museum and its special “Sacred Caves: Dunhuang, Buddhism, and the Silk Road”Continue Reading The post Sajith Premadasa visits Singapore’s Asian…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000027188.jpg",
-          "publishedAt": "2026-12-22T10:45:54.000Z"
+          "title": "Railway accidents killed 265 in Sri Lanka in 2025 : Transport Minister",
+          "link": "https://www.newswire.lk/2026/12/22/railway-accidents-killed-265-in-sri-lanka-in-2025-transport-minister/",
+          "summary": "Railway-related accidents in Sri Lanka killed 265 people and injured 194 others in 2025, Minister of Transport, Highways and UrbanContinue Reading The post Railway accidents killed 265 in Sri Lanka in 2025 : Transport…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Images-97.jpg",
+          "publishedAt": "2026-12-22T14:37:04.000Z"
         },
         {
-          "title": "Kandetiya Agro Products, Sri Lanka’s Largest Coconut Milk and Cream Exporter, Launches Its Consumer Brand, Yara",
-          "link": "https://www.newswire.lk/business/kandetiya-agro-products-sri-lankas-largest-coconut-milk-and-cream-exporter-launches-its-consumer-brand-yara/",
-          "summary": "Naturally good coconut products, free from added additives and preservatives, bringing the goodness of Ceylon coconut to everyday food experiences.Continue Reading The post Kandetiya Agro Products, Sri Lanka’s Largest…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-4.14.25-PM.jpeg",
-          "publishedAt": "2026-12-22T10:45:42.000Z"
+          "title": "Ditwah rent allowance extended until March 2027",
+          "link": "https://www.newswire.lk/2026/12/22/ditwah-rent-allowance-extended-until-march-2027/",
+          "summary": "Homeowners still renting after Cyclone Ditwah damaged their homes will continue receiving a Rs. 25,000 monthly house rental allowance untilContinue Reading The post Ditwah rent allowance extended until March 2027…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Images-94-1.jpg",
+          "publishedAt": "2026-12-22T13:47:23.000Z"
         },
         {
-          "title": "Sri Lanka to gazette Transport Safety Commission Bills",
-          "link": "https://www.newswire.lk/2026/12/22/sri-lanka-to-gazette-transport-safety-commission-bills/",
-          "summary": "Sri Lanka will gazette bills to replace the National Council for Road Safety with an independent National Transport Safety Commission.Continue Reading The post Sri Lanka to gazette Transport Safety Commission Bills…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Images-93-1.jpg",
-          "publishedAt": "2026-12-22T10:41:21.000Z"
+          "title": "Father killed, mother and two children injured in grenade explosion in Kebithigollewa",
+          "link": "https://www.newswire.lk/2026/12/22/father-killed-mother-and-two-children-injured-in-grenade-explosion-in-kebithigollewa/",
+          "summary": "A man died and three others were injured after a hand grenade exploded in Kebithigollewa, following a discovery by twoContinue Reading The post Father killed, mother and two children injured in grenade explosion in…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2025/01/hand-grenade.jpg",
+          "publishedAt": "2026-12-22T13:16:17.000Z"
         }
       ]
     }

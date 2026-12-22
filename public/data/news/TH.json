@@ -3,203 +3,82 @@
   "outlets": [
     {
       "outlet": {
-        "id": "thairath",
-        "name": "Thairath (ไทยรัฐ)",
-        "homepage": "https://www.thairath.co.th",
-        "lang": "th"
-      },
-      "fetchedAt": "2026-12-20T21:02:58.414Z",
-      "items": [
-        {
-          "title": "เซอร์เบียขอนานาชาติช่วยเหลือ สืบสวนเหตุโรงงานระเบิดคร่า 16 ศพ",
-          "link": "https://www.thairath.co.th/news/foreign/2979382",
-          "summary": "ทางการเซอร์เบียขอความช่วยเหลือจากนานาชาติ ให้เข้ามาช่วยสืบสวนหาสาเหตุของการระเบิดครั้งใหญ่ ที่โรงงานผลิตสารประกอบระเบิดเมื่อสัปดาห์ก่อน ซึ่งทำให้มีผู้เสียชีวิต 16 ศพ เจ็บอีกจำนวนมาก",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS3ghVTxhO1wsqA.jpg",
-          "publishedAt": "2026-12-20T20:05:21.000Z",
-          "titleEn": "Serbia is sending international aid to investigate the bombing of the plant. 16 bodies.",
-          "summaryEn": "Serbia has called for international assistance to investigate the massive explosion at a chemical plant last week that killed 16 people and injured dozens more."
-        },
-        {
-          "title": "ยูเครนอ้าง โจมตีสะพานไครเมียรอบใหม่ ทำรถไฟหยุดชะงักอย่างสิ้นเชิง",
-          "link": "https://www.thairath.co.th/news/foreign/2979379",
-          "summary": "กองทัพยูเครนอ้างว่า ส่งทั้งโดรนและมิสไซล์โจมตีสะพานไครเมียระลอกใหม่ จนทำให้การเดินรถไฟบนสะพานสายนี้ต้องหยุดชะงักอย่างสิ้นเชิง",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS3bwt0FLf0RvvI.jpg",
-          "publishedAt": "2026-12-20T18:41:13.000Z",
-          "titleEn": "Ukraine claimed to have attacked the newly-built Crimea bridge, completely halting the train.",
-          "summaryEn": "The Ukrainian military claims that both drones and missiles have launched a new attack on the Crimean bridge, causing the railway traffic on the bridge to completely halt."
-        },
-        {
-          "title": "ม็อบ 150,000 คน ประท้วงใหญ่ในเบรุต ต้านปลดอาวุธฮิซบอลเลาะห์",
-          "link": "https://www.thairath.co.th/news/foreign/2979377",
-          "summary": "ผู้สนับสนุนกลุ่มฮิซบอลเลาะห์กว่า 150,000 คน ออกมารวมตัวประท้วงในกรุงเบรุต ของเลบานอน เพื่อต่อต้านคำสั่งปลดอาวุธของรัฐบาล โดยกล่าวหารัฐบาลว่ามีอคติ และยอมจำนนต่อแรงกดดันจากต่างชาติ",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS3bw82Qc3BshDP.jpg",
-          "publishedAt": "2026-12-20T17:04:53.000Z",
-          "titleEn": "150,000 mobs are marching in Beirut against the disarmament of Hezbollah.",
-          "summaryEn": "More than 150,000 Hezbollah supporters have rallied in Beirut, Lebanon, to protest the government's disarmament order, accusing the government of acting and surrendering to foreign pressure."
-        },
-        {
-          "title": "นายกฯ อิสราเอลลั่น \"จะไม่ยอมจำนน\" หลังม็อบฝ่ายขวาประท้วงต้านรัฐบาล",
-          "link": "https://www.thairath.co.th/news/foreign/2979373",
-          "summary": "นายกรัฐมนตรีคนใหม่ของอิสราเอลประกาศว่า “จะไม่ยอมจำนน” หลังการชุมนุมของกลุ่มผู้ประท้วงฝ่ายขวาบานปลายกลายเป็นความรุนแรง ทำให้มีผู้ชุมนุมถูกจับกุมและตำรวจบาดเจ็บหลายสิบราย",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS3bxR6zFhs0DPO.jpg",
-          "publishedAt": "2026-12-20T16:02:55.000Z",
-          "titleEn": "Prime Minister Israel \"will not surrender\" after right-wing mobs protested against the government",
-          "summaryEn": "Israel's new prime minister has announced that he will not surrender after a rally of far-right protesters turned violent, resulting in protesters being arrested and dozens injured by police."
-        },
-        {
-          "title": "ถอดบทเรียนเหตุยิงตร.จราจรโคราช กำชับการตั้งจุดตรวจ คุมเข้มอาวุธปืน ป้องกันภัยก่อนเกิดเหตุ",
-          "link": "https://www.thairath.co.th/news/crime/2979372",
-          "summary": "“พล.ต.ท.นิธิธร” ถอดบทเรียนเหตุยิงตำรวจ สภ.นครราชสีมา กำชับการตั้งจุดตรวจจราจร ให้ตรวจเข้มอาวุธปืน ป้องกันภัยก่อนเกิดเหตุ ล่าสุดสกัดรถเมาฝ่าด่าน พกอาวุธปืน",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS3bxO5IachEOgP.jpg",
-          "publishedAt": "2026-12-20T15:15:07.000Z",
-          "titleEn": "Dismissed the shooting lessons, the Corragh traffic, the checkpoint disruption, gun control, pre-incident security.",
-          "summaryEn": "P.T.T. Nithron dropped the police shooting lesson."
-        },
-        {
-          "title": "อิหร่านสั่งแบนเกม GTA 6 เหตุเนื้อหามียาเสพติด เรื่องเพศ-สัมพันธ์ผิดจารีต",
-          "link": "https://www.thairath.co.th/news/foreign/2979371",
-          "summary": "ทางการอิหร่านสั่งแบนเกม GTA 6 เนื่องจากมีเนื้อหาเกี่ยวกับยาเสพติด เรื่องเพศ และความสัมพันธ์ที่ผิดจารีต ตามรอยประเทศอิหร่านที่สั่งแบนไปเมื่อต้นเดือนที่ผ่านมา",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS3bxcv9sZ3ZWAr.jpg",
-          "publishedAt": "2026-12-20T15:01:36.000Z",
-          "titleEn": "Iran ordered GTA 6 banned for drug and sexual misconduct.",
-          "summaryEn": "Iran banned GTA 6 for drug, sex, and sexual misconduct, following Iran's ban earlier this month."
-        },
-        {
-          "title": "จิตใจทำด้วยอะไร ชายวัย 21 แอบปีนหน้าต่างย่องข่มขืนยายวัย 92 นอนป่วยติดเตียง",
-          "link": "https://www.thairath.co.th/news/crime/2979369",
-          "summary": "ตำรวจตามรวบ ชายวัย 21 ปี หลังก่อเหตุปีนหน้าต่างข่มขืนยาย 92 ปี นอนป่วยติดเตียง ชาวบ้านผวา เหตุชุมชนมีทั้งเด็กและผู้สูงอายุอยู่บ้านตามลำพังจำนวนมาก",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS3bWYeZkUHMlHG.jpg",
-          "publishedAt": "2026-12-20T14:49:10.000Z",
-          "titleEn": "What's the mind doing, a 21-year-old man climbing a window of a 92 year-old grandmother's raped bedridden?",
-          "summaryEn": "Police are searching for a 21-year-old man who, after a 92 year-old rape window climb, fell asleep in bed."
-        },
-        {
-          "title": "“วัชระพล” ชู “ชลบุรีโมเดล” ลุยกำจัดปลาหมอคางดำ ทุก 2 เดือน ตั้งเป้าลดพื้นที่ระบาดภายในปี 2570",
-          "link": "https://www.thairath.co.th/news/politic/2979367",
-          "summary": "“วัชระพล” เปิดฉาก “ไล่ล่าปลาหมอคางดำ” พร้อมคิกออฟ “ชุดปฏิบัติการชะโด”ลุยกำจัด–สกัดแพร่พันธุ์เอเลียนสปีชีส์ทั่วประเทศ ชู“ชลบุรีโมเดล”ลุยปฏิบัติการทุก 2 เดือน ตั้งเป้าลดพื้นที่ระบาดภายในปี 70",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS3bW470fq6iC2m.jpg",
-          "publishedAt": "2026-12-20T14:36:24.000Z",
-          "titleEn": "The general washer shu, the shalburimodel, eliminates the black-tailed fish every two months, with the goal of reducing the area affected by 2570.",
-          "summaryEn": "The General Marshal launches the hunt for the Black-tailed Doctor with a kickoff. The operation's kit eliminates the spread of alien species nationwide."
-        },
-        {
-          "title": "ช่วยได้กว่า 100 ชีวิต เหยื่อ “ค่ายนรกเกาะถ่าน” ถูกขบวนการค้ามนุษย์ข้ามชาติ พาปล่อยทิ้งเกาะร้าง",
-          "link": "https://www.thairath.co.th/news/crime/2979364",
-          "summary": "เจ้าหน้าที่ช่วยได้กว่า 100 ชีวิต เหยื่อ “ค่ายนรกเกาะถ่าน” จ.กระบี่ ถูกขบวนการค้ามนุษย์ข้ามชาติ พาปล่อยทิ้งเกาะร้าง เบื้องต้นระบุตัวผู้ต้องสงสัยร่วมขบวนการได้แล้วอย่างน้อย 3 ราย",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS3bWzG10ZsvoYq.jpg",
-          "publishedAt": "2026-12-20T14:07:55.000Z",
-          "titleEn": "More than 100 lives have been saved, victims of the Coal Island fires, trafficking across the country, abandonment of the islands.",
-          "summaryEn": "Rescuers have rescued more than 100 victims of the Coal Island fires, trafficked across the country, abandoned the islands, and identified at least three suspects."
-        },
-        {
-          "title": "ตร.จ่อแจ้งข้อหา แม่ \"ท็อป นรากร\" พระเอกหมอลำดัง ขับรถตู้ชนสาวท้อง 2 เดือนเสียชีวิต",
-          "link": "https://www.thairath.co.th/news/crime/2979365",
-          "summary": "ตำรวจจ่อแจ้งข้อหา แม่ \"ท็อป นรากร\" พระเอกหมอลำชื่อดัง หลังขับรถตู้ชนสาวท้อง 2 เดือนเสียชีวิต ด้านสามีใจสลายเผยวาดฝันอนาคตด้วยกันไว้แล้ว",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O2xYS3bWw7mZgm3MFP.jpg",
-          "publishedAt": "2026-12-20T13:14:46.000Z",
-          "titleEn": "Dr. Joss filed charges against the mother of Top Nrager, a famous truck driver who crashed into a two-month-old pregnant girl.",
-          "summaryEn": "Police have filed a complaint against the mother of Top Nragor, a famous celebrity who died after driving a two-month-old truck into a broken home dreaming of a future together."
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "matichon",
         "name": "Matichon (มติชน)",
         "homepage": "https://www.matichon.co.th",
         "lang": "th"
       },
-      "fetchedAt": "2026-12-22T13:12:13.802Z",
+      "fetchedAt": "2026-12-22T22:43:35.741Z",
       "items": [
         {
-          "title": "ฟุตบอลหญิงไทย ยู17 ร่วมสาย เกาหลีเหนือ, ฟิลิปปินส์, เมียนมา ศึกชิงแชมป์เอเชีย ยู 17 รอบสุดท้าย ที่จีน",
-          "link": "https://www.matichon.co.th/sport/thai-sport/news_6022793",
-          "summary": "ฟุตบอลหญิงไทย ยู17 ร่วมสาย เกาหลีเหนือ, ฟิลิปปินส์, เมี […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1-276.jpg",
-          "publishedAt": "2026-12-22T13:00:10.000Z",
-          "titleEn": "U17 women's soccer in Thailand, North Korea, Philippines, Myanmar, the final round of the U17 Asian Cup in China",
-          "summaryEn": "The U17 women's national soccer team, North Korea, the Philippines, Malaysia, Malaysia, Thailand, Thailand, Malaysia and the United States have joined the squad."
+          "title": "หน้า 1 หนังสือพิมพ์มติชน วันนี้",
+          "link": "https://www.matichon.co.th/newspaper-cover/news_6023388",
+          "summary": "หน้า 1 หนังสือพิมพ์มติชน วันนี้ – เท้งฮึ่มฟ้องอีก […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/MCB012412LEK-scaled.jpg",
+          "publishedAt": "2026-12-22T22:30:54.000Z"
         },
         {
-          "title": "กองทัพไทย ขอประชาชนเชื่อมั่น สร้างรั้วชายแดนไทย-กัมพูชา ไม่เสียอธิปไตย",
-          "link": "https://www.matichon.co.th/politics/news_6023344",
-          "summary": "กองทัพไทย ขอประชาชนเชื่อมั่น สร้างรั้วชายแดนไทย-กัมพูชา […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/chuea1.jpg",
-          "publishedAt": "2026-12-22T12:58:46.000Z",
-          "titleEn": "The Thai military urges the people to build a Thai-Cambodian border fence without losing ethnicity.",
-          "summaryEn": "The Thai military urges the people to build a Thai-Cambodian border fence [...]"
+          "title": "ไตรมาส 3/70 ค่าเหยียบแผ่นดินมาแน่ เปิดโครงสร้างบริหารกองทุน เคลียร์ปมประกันภัยซ้ำซ้อน",
+          "link": "https://www.matichon.co.th/economy/news_6023483",
+          "summary": "ไตรมาส 3/70 ค่าเหยียบแผ่นดินมาแน่ เปิดโครงสร้างบริหารกอ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/mmdfldldkdeee-23122569.png",
+          "publishedAt": "2026-12-22T21:29:55.000Z"
         },
         {
-          "title": "จับตาเลือกตั้ง ก.ตร. เปิดประวัติ พล.ต.อ.ดร.ปิยะ อุทาโย ลงชิงเก้าอี้ ชูประสบการณ์บริหารงานบุคคล",
-          "link": "https://www.matichon.co.th/local/news_6023118",
-          "summary": "จับตาเลือกตั้ง ก.ตร. ‘พล.ต.อ.ดร.ปิยะ อุทาโย’ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/4854654654-1.jpg",
-          "publishedAt": "2026-12-22T12:51:03.000Z",
-          "titleEn": "Keep an eye on the election. P.T.O. Dr. Utaiyo takes his seat.",
-          "summaryEn": "Keep an eye on the election. General P.O. Dr. Pia, Utaiyo..."
+          "title": "ส.ยกน้ำหนักไทย ก้าวสู่ปีที่ 69 พร้อมยินดี 3 ผู้แทนสมาคมได้ร่วมงานสหพันธ์เอเชีย",
+          "link": "https://www.matichon.co.th/sport/thai-sport/news_6022720",
+          "summary": "ส.ยกน้ำหนักไทย ก้าวสู่ปีที่ 69 พร้อมยินดี 3 ผู้แทนสมาคม […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/S__180650042_0.jpg",
+          "publishedAt": "2026-12-22T19:02:50.000Z"
         },
         {
-          "title": "ทวี ยื่นอสส.ขอความเป็นธรรมคดีกมลศักดิ์ หลังสำนวนตร.ตัดตอน จ่อร้องสภาโลกสังเกตการณ์",
-          "link": "https://www.matichon.co.th/politics/news_6023348",
-          "summary": "ทวี ยื่นอสส.ขอความเป็นธรรมคดีกมลศักดิ์ หลังสำนวนตร.ตัดต […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/120-3.jpg",
-          "publishedAt": "2026-12-22T12:49:42.000Z",
-          "titleEn": "T.V. appealed to the U.S. Court of Appeals for the D.C. Circuit for summary judgment, after the Court of Appeal's subpoena to the World Court of Human Rights.",
-          "summaryEn": "The T.V. filed a petition for summary judgment following a subpoena."
+          "title": "AIS Sport Academy ผนึก พลังกาญจน์ จัด Power Dream ปลุกพลังฝัน ปั้นเยาวชน",
+          "link": "https://www.matichon.co.th/sport/footballlocal/news_6022731",
+          "summary": "AIS Sport Academy ผนึก พลังกาญจน์ จัด Power Dream ปลุกพ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/598636.jpg",
+          "publishedAt": "2026-12-22T17:00:16.000Z"
         },
         {
-          "title": "ภริยานายกฯ–ภริยาผู้นำเวียดนาม สลับสวมชุดประจำชาติ เดินแฟชั่นโชว์ผ้าไหมสองแผ่นดิน",
-          "link": "https://www.matichon.co.th/politics/news_6023316",
-          "summary": "สองแผ่นดิน สานสายใย ภริยานายกฯ – ภริยาผู้นำเวียดนาม ร่ว […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/516512.jpg",
-          "publishedAt": "2026-12-22T12:35:30.000Z",
-          "titleEn": "Vietnamese leader's wife, a national costume change, a fashion show, two lands of silk",
-          "summaryEn": "Two lands, two wives, two Vietnamese leaders, two Vietnames, one Vietnamese, one Vietnam..."
+          "title": "ศักดิ์ศรีทีมภูธร! กีฬาเทศบาลโคราช ส่งครบ 3 รุ่นลุย PMYC ประกาศพร้อมชนทีมใหญ่ กทม.",
+          "link": "https://www.matichon.co.th/sport/footballlocal/news_6022329",
+          "summary": "ศักดิ์ศรีทีมภูธร! กีฬาเทศบาลโคราช ส่งครบ 3 รุ่นลุย PMYC […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/6596.jpg",
+          "publishedAt": "2026-12-22T16:00:07.000Z"
         },
         {
-          "title": "กัน จอมพลัง-ทนายเพชร ฉะเดือด DSI ตั้งธงเอาผิด ปมเปิด QR Code-อายัดบัญชี",
-          "link": "https://www.matichon.co.th/local/news_6023297",
-          "summary": "กัน จอมพลัง-ทนายเพชร จอมพลัง DSI พยายามตั้งธงให้มีความผ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/dsii1.jpg",
-          "publishedAt": "2026-12-22T12:31:45.000Z",
-          "titleEn": "Gunn, the diamond-powered attorney, the DSI riot, the wrong flag, the open QR-code-account.",
-          "summaryEn": "The DSI tries to set up a flag for the [...]"
+          "title": "ลูกชายคลั่งคว้ามีดพร้า ปาดคอแม่ดับ ฟัน ยาย-ลุง-ตร. เจ็บ 3 ราย",
+          "link": "https://www.matichon.co.th/region/news_6023476",
+          "summary": "ลูกชายคลั่งคว้ามีดพร้า ปาดคอแม่ดับ ฟัน ยาย-ลุง-ตร. เจ็บ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/kah1-3.jpg",
+          "publishedAt": "2026-12-22T15:45:46.000Z"
         },
         {
-          "title": "ราศีใด ช่วงนี้ยังต้องเป็น ‘เดอะแบก’ รับภาระของผู้อื่น ปรึกษาใครไม่ได้ แต่พระราหูจะให้โชคเรื่องงาน",
-          "link": "https://www.matichon.co.th/lifestyle/horoscope-lifestyle/news_6021662",
-          "summary": "ดาวกับดวง ประจำวันพุธที่ 23 ธันวาคม 2569 ท่านผู้อ่านโปร […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/4.wed_-2.jpg",
-          "publishedAt": "2026-12-22T12:30:43.000Z",
-          "titleEn": "This time it must be the back of the pack. Take the burden of others. Don't teach anyone.",
-          "summaryEn": "With the Sun on Wednesday, December 23, 2569, readers of Pro [...]"
+          "title": "ส.มวยสากลฯ ลงตัวเลือก ธูปะเตมีย์ สังเวียนแข่งชิงแชมป์ประเทศไทยปี 70",
+          "link": "https://www.matichon.co.th/sport/thai-sport/news_6022837",
+          "summary": "ส.มวยสากลฯ ลงตัวเลือก ธูปะเตมีย์ สังเวียนแข่งชิงแชมป์ปร […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1-280.jpg",
+          "publishedAt": "2026-12-22T15:00:01.000Z"
         },
         {
-          "title": "สนค.แนะ 3 กลยุทธ์ ตัวเร่งเศรษฐกิจเทศกาล เปลี่ยนใช้จ่ายช่วงสั้นคริสต์มาส ให้เป็นรายได้ต่อเนื่อง",
-          "link": "https://www.matichon.co.th/economy/news_6023309",
-          "summary": "สนค. แนะ 3 กลยุทธ์ ตัวเร่งเศรษฐกิจเทศกาล สร้างโอกาสเปลี […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/541651.jpg",
-          "publishedAt": "2026-12-22T12:18:46.000Z",
-          "titleEn": "The three strategies that drive the holiday economy are to turn Christmas short spending into continuous income.",
-          "summaryEn": "No. Three strategies to boost the festival's economy, creating opportunities for [...]"
+          "title": "ททท. ผนึกกำลังภาครัฐจัดแฟชั่นโชว์ Woven Together สองแผ่นดิน สานสายใย ฉลอง 50 ปี มิตรภาพไทย-เวียดนาม",
+          "link": "https://www.matichon.co.th/local/news_6023450",
+          "summary": "ททท. ผนึกกำลังภาครัฐจัดแฟชั่นโชว์ Woven Together สองแผ่ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/44456564.jpg",
+          "publishedAt": "2026-12-22T14:58:26.000Z"
         },
         {
-          "title": "เตีย บันห์ อาลัยสูญเสียบิ๊กจิ๋ว ปัดตอบหลังเจอทักษิณ หวังสัมพันธ์ไทย-กัมพูชาดีขึ้นเรื่อยๆ",
-          "link": "https://www.matichon.co.th/politics/news_6023288",
-          "summary": "“เตีย บันห์” แสดงความเสียใจสุญเสีย “บิ๊กจิ๋ว” ไม่ตอบหลั […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/S__59744.jpg",
-          "publishedAt": "2026-12-22T12:12:48.000Z",
-          "titleEn": "Tea Bunh Ali lost a little boy, he returned with skills, hoping for a better Thai-Cambodian relationship.",
-          "summaryEn": "He said he was sorry, but he didn't answer."
+          "title": "ตม.อยุธยา สกัดจับไอซ์ 70 กก. ยัดถุงชาเขียว แฉเคยขนแรงงานเถื่อน ก่อนอัปเลเวลขนยาเที่ยวละ 2 แสน",
+          "link": "https://www.matichon.co.th/local/news_6023439",
+          "summary": "อาจารย์นพ สั่ง ตม. จับยาล็อตใหญ่ ยึดของกลาง “ไอซ์ 70 โล […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/152132-1.jpg",
+          "publishedAt": "2026-12-22T14:55:19.000Z"
         },
         {
-          "title": "สวนสยาม ร่วมฉลองปีใหม่ เสิร์ฟดีลเที่ยวสวนน้ำ-สวนสนุก ‘ไม่อั้น’ แพ็กคู่จ่ายคนละ 150 บาท",
-          "link": "https://www.matichon.co.th/economy/news_6023261",
-          "summary": "สวนสยาม จัดดีลเพื่อคนไทย ฉลองปีใหม่ เที่ยวสวนน้ำ-สวนสนุ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/4984694.jpg",
-          "publishedAt": "2026-12-22T12:10:36.000Z",
-          "titleEn": "New Year's Eve party at the park, Serfdale water park, amusement park, and a couple packs of 150 baht each.",
-          "summaryEn": "The park is a celebration of the new year, a water-park tour, a [...]"
+          "title": "เมืองไทยประกันชีวิต ผนึกกำลัง โมนี่อินชัวร์ โบรคเกอร์ เปิดมิติใหม่ประกันสุขภาพดิจิทัล เลือก ซื้อ จ่าย รับกรมธรรม์ จบที่ ShopeePay",
+          "link": "https://www.matichon.co.th/economy/news_6023437",
+          "summary": "เมืองไทยประกันชีวิต ผนึกกำลัง โมนี่อินชัวร์ โบรคเกอร์ เ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/14785.jpg",
+          "publishedAt": "2026-12-22T14:27:57.000Z"
         }
       ]
     },
@@ -210,8 +89,26 @@
         "homepage": "https://www.bangkokpost.com",
         "lang": "en-TH"
       },
-      "fetchedAt": "2026-12-22T13:12:15.403Z",
+      "fetchedAt": "2026-12-22T22:43:37.750Z",
       "items": [
+        {
+          "title": "Police target illegal arms trade",
+          "link": "https://www.bangkokpost.com/thailand/general/3377318/police-target-illegal-arms-trade",
+          "summary": "Police launched a nationwide crackdown on illegal firearms and ammunition ahead of the New Year holidays, arresting 1,637 suspects and seizing 1,339 firearms, 24,354 rounds of ammunition and one explosive device.",
+          "publishedAt": "2026-12-22T22:19:00.000Z"
+        },
+        {
+          "title": "Health co-pay bid draws fire",
+          "link": "https://www.bangkokpost.com/thailand/politics/3377101/health-copay-bid-draws-fire",
+          "summary": "The Pheu Thai Party has reaffirmed its opposition to introducing a co-payment system under Thailand's universal healthcare scheme.",
+          "publishedAt": "2026-12-22T22:04:00.000Z"
+        },
+        {
+          "title": "PM takes aim at Krabi trafficking",
+          "link": "https://www.bangkokpost.com/thailand/general/3377199/pm-takes-aim-at-krabi-trafficking",
+          "summary": "Prime Minister Anutin Charnvirakul has ordered a full-scale investigation into a suspected human trafficking network in Krabi, instructing authorities to trace financial transactions, identify all those involved and…",
+          "publishedAt": "2026-12-22T21:57:00.000Z"
+        },
         {
           "title": "Thailand charges man with recruiting fighters for Russia",
           "link": "https://www.bangkokpost.com/thailand/general/3376959/thailand-charges-man-with-recruiting-fighters-for-russia",
@@ -253,24 +150,6 @@
           "link": "https://www.bangkokpost.com/thailand/general/3376853/pedalling-governor-hosts-banquet-for-lowranking-cleaners",
           "summary": "\"You have taken good care of Udon Thani municipality for so long. Let the governor and his wife take care of you,\" the invitation card from Udon Thani governor Chaiwat Chuenkosum said.",
           "publishedAt": "2026-12-22T06:29:00.000Z"
-        },
-        {
-          "title": "Gunmen attack security posts, govt offices across far South",
-          "link": "https://www.bangkokpost.com/thailand/general/3376846/gunmen-attack-security-posts-govt-offices-across-far-south",
-          "summary": "Insurgent gunmen attacked police stations, military outposts and government offices across three southern border provinces overnight, injuring three security personnel, officials said on Tuesday morning.",
-          "publishedAt": "2026-12-22T05:11:00.000Z"
-        },
-        {
-          "title": "Court sets dates for Thaksin case",
-          "link": "https://www.bangkokpost.com/thailand/politics/3376559/court-sets-dates-for-thaksin-case",
-          "summary": "The Central Tax Court has scheduled witness hearings for June 15-16 next year in Thaksin Shinawatra's lawsuit against the Revenue Department.",
-          "publishedAt": "2026-12-21T23:05:00.000Z"
-        },
-        {
-          "title": "PM defends bid to consult top court",
-          "link": "https://www.bangkokpost.com/thailand/politics/3376539/pm-defends-bid-to-consult-top-court",
-          "summary": "The government should consult the Supreme Court to seek clarification and guidelines, while critics should avoid creating unnecessary public concern, Prime Minister Anutin Charnvirakul says.",
-          "publishedAt": "2026-12-21T22:59:00.000Z"
         }
       ]
     }
