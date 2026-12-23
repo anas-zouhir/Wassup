@@ -3,102 +3,163 @@
   "outlets": [
     {
       "outlet": {
+        "id": "thairath",
+        "name": "Thairath (ไทยรัฐ)",
+        "homepage": "https://www.thairath.co.th",
+        "lang": "th"
+      },
+      "fetchedAt": "2026-12-23T22:32:11.372Z",
+      "items": [
+        {
+          "title": "ชายออสเตรีย ถูกปรับเงิน 5,000 บาท เหตุนาฬิกาปลุกรบกวนเพื่อนบ้าน",
+          "link": "https://www.thairath.co.th/news/foreign/2980031",
+          "summary": "ชายชาวออสเตรียถูกสั่งปรับเงินกว่า 5,000 บาท หลังจากนาฬิกาปลุกของเขาส่งเสียงดังไม่หยุดในช่วงเช้าตรู่ และเสียงทะลุกำแพงอพาร์ตเมนต์จนเพื่อนบ้านทนไม่ไหว",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaOICjiXTa5QPw.jpg",
+          "publishedAt": "2026-12-23T22:22:51.000Z"
+        },
+        {
+          "title": "พายุใหญ่ถล่มสหรัฐฯ ทอร์นาโด-พายุหิมะมาครบ ป่วนเดินทางช่วงคริสต์มาส",
+          "link": "https://www.thairath.co.th/news/foreign/2980027",
+          "summary": "พายุขนาดใหญ่ที่แผ่อิทธิพลปกคลุมสหรัฐอเมริกา ทวีความรุนแรงขึ้น ส่งผลให้เกิดสภาพอากาศแปรปรวนรุนแรงตั้งแต่พายุทอร์นาโดจนถึงพายุหิมะ กระทบแผนการเดินทางช่วงคริสต์มาสอย่างหนัก",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaOgB8UhZ0wWnZ.jpg",
+          "publishedAt": "2026-12-23T21:23:23.000Z"
+        },
+        {
+          "title": "รัสเซียโจมตียูเครนดับแล้ว 14 ศพ ก่อนเริ่มหยุดยิงช่วงคริสต์มาส",
+          "link": "https://www.thairath.co.th/news/foreign/2980026",
+          "summary": "รัสเซียระดมโจมตียูเครนอย่างหนักก่อนที่การหยุดยิงช่วงคริสต์มาสจะเริ่มขึ้น โดยใช้ทั้งโดรนและขีปนาวุธ ทำให้มีผู้เสียชีวิตแล้ว 14 ศพ ชาวบ้านกว่า 400,000 ครัวเรือนไม่มีไฟฟ้าใช้",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaOf5WMiFwymUP.jpg",
+          "publishedAt": "2026-12-23T20:14:34.000Z"
+        },
+        {
+          "title": "มาห์มูด ฮาบีบี ชาวอเมริกันที่ถูกคุมขังในอัฟกานิสถาน เสียชีวิตแล้ว",
+          "link": "https://www.thairath.co.th/news/foreign/2980025",
+          "summary": "รัฐบาลสหรัฐฯ ยืนยันว่า นายมาห์มูด ฮาบีบี พลเมืองอเมริกันผู้ถูกคุมขังในอัฟกานิสถานนานกว่า 4 ปี เสียชีวิตแล้ว หลังรัฐบาลตาลีบันส่งตัวอย่างทางพันธุกรรมให้ตรวจสอบ",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaOf2jyRJ1nmYM.jpg",
+          "publishedAt": "2026-12-23T18:43:33.000Z"
+        },
+        {
+          "title": "เคนยาประกาศ ปลอดเชื้ออีโบลาแล้ว หลังไม่พบผู้ป่วยรายใหม่ 42 วัน",
+          "link": "https://www.thairath.co.th/news/foreign/2980024",
+          "summary": "ประเทศเคนยาประกาศปลอดเชื้ออีโบลาแล้ว หลังผ่านพ้นระยะเวลาเฝ้าระวัง 42 วัน โดยไม่พบผู้ป่วยรายใหม่เลย ตามรอยยูกันดากับไนจีเรีย ที่ประกาศไปก่อนหน้านี้",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaOfvG41VTk3Ed.jpg",
+          "publishedAt": "2026-12-23T17:25:53.000Z"
+        },
+        {
+          "title": "อินโดนีเซียแล้งหนัก พิษ “เอลนีโญ” อาจต้องนำเข้าข้าวในปี 2570",
+          "link": "https://www.thairath.co.th/news/foreign/2980021",
+          "summary": "อินโดนีเซียกำลังเผชิญภัยแล้งอย่างหนักจากผลกระทบของปรากฏการณ์เอลนีโญ จนทำให้นักวิเคราะห์หลายคนคาดว่า รัฐบาลอาจจำเป็นต้องนำเข้าข้าวในปี 2570 เพื่อให้เพียงพอต่อการบริโภค",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaOgJ1SNYFhgLv.jpg",
+          "publishedAt": "2026-12-23T16:24:20.000Z"
+        },
+        {
+          "title": "เครื่องบินขับไล่ฟินแลนด์ ยิงวัตถุต้องสงสัยคล้ายโดรนตกในน่านฟ้า",
+          "link": "https://www.thairath.co.th/news/foreign/2980017",
+          "summary": "เครื่องบินขับไล่ของฟินแลนด์ยิงวัตถุที่ต้องสงสัยว่าเป็นโดรน จนตกในภาคกลางของประเทศ โดยไม่มีการยืนยันแน่ชัดว่าวัตถุปริศนานี้เป็นของประเทศใดกันแน่",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaO2gB87q73uf8.jpg",
+          "publishedAt": "2026-12-23T15:30:07.000Z"
+        },
+        {
+          "title": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม.",
+          "link": "https://www.thairath.co.th/news/local/central/2980014",
+          "summary": "\"สำนักงานทรัพยากรน้ำแห่งชาติ\" ประกาศเฝ้าระวัง \"น้ำทะเลหนุนสูง\" ช่วง 24 - 29 ธ.ค. 69 เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม. เตรียมรับมือ ระดับน้ำเพิ่มสูงขึ้นจากระดับวิกฤต 0.10 – 0.40 เมตร",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaO2lNq6avi5KM.jpg",
+          "publishedAt": "2026-12-23T15:21:27.000Z"
+        },
+        {
+          "title": "สัตว์ปริศนา ออกอาละวาดครบุรี รอบ 3 ของปี กัดฉีกกระชากต้นกล้วยพังยับ",
+          "link": "https://www.thairath.co.th/news/local/2980011",
+          "summary": "สัตว์ปริศนา ออกอาละวาดครบุรี รอบ 3 ของปี กัดฉีกกระชาก ต้นกล้วยหอมทองพังยับกว่า 10 ต้น มูลค่าความเสียหายหลายพันบาท",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaO3AwEndY30cn.jpg",
+          "publishedAt": "2026-12-23T14:57:56.000Z"
+        },
+        {
+          "title": "“เจเศรษฐ์” สั่งรับมือหมอกควัน-ไฟป่าภาคเหนือ ลุยดับไฟ 9 จังหวัดพื้นที่เข้าถึงยาก",
+          "link": "https://www.thairath.co.th/news/politic/2980012",
+          "summary": "“เจเศรษฐ์” สั่ง ปภ. เตรียมรับมือไฟป่าและหมอกควันภาคเหนือต่อเนื่อง เดินหน้าตั้งฐานปฏิบัติการบิน จ.เชียงใหม่ ลุยดับไฟป่า 9 จังหวัดในพื้นที่เข้าถึงยาก",
+          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaO2vawHQM3Q4H.jpg",
+          "publishedAt": "2026-12-23T14:52:56.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "matichon",
         "name": "Matichon (มติชน)",
         "homepage": "https://www.matichon.co.th",
         "lang": "th"
       },
-      "fetchedAt": "2026-12-23T12:53:41.536Z",
+      "fetchedAt": "2026-12-23T22:32:11.644Z",
       "items": [
         {
-          "title": "กพช.สั่งทบทวนราคาก๊าซ ก่อนเคาะค่าไฟรายกลุ่ม รับทราบ ปตท.ช่วย 4,000 ล้าน ช่วยปชช.",
-          "link": "https://www.matichon.co.th/economy/news_6024765",
-          "summary": "กพช.สั่งทบทวนราคาก๊าซ ก่อนเคาะค่าไฟรายกลุ่ม รับทราบ ปตท […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/323275921523.jpeg",
-          "publishedAt": "2026-12-23T12:43:34.000Z",
-          "titleEn": "The CCP ordered gas prices to be reviewed before the group's electricity bills were issued.",
-          "summaryEn": "The government has ordered a review of gas prices before calculating the group's electricity bills."
+          "title": "หน้า 1 หนังสือพิมพ์มติชน วันนี้",
+          "link": "https://www.matichon.co.th/newspaper-cover/news_6024785",
+          "summary": "หน้า 1 หนังสือพิมพ์มติชน วันนี้ – กกต. ฟัน 77 คน- […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/MCB012512WOW-scaled.jpg",
+          "publishedAt": "2026-12-23T22:25:08.000Z"
         },
         {
-          "title": "บุกช่วยเด็ก 15 ถูกโมเดลลิ่งปลอม ลวงค้ากามย่านบุคคโล เร่งส่ง พม. ดูแล",
-          "link": "https://www.matichon.co.th/local/news_6024762",
-          "summary": "บุกช่วยเด็ก 15 ถูกโมเดลลิ่งปลอม ลวงค้ากามย่านบุคคโล เร่ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/book1-1.jpg",
-          "publishedAt": "2026-12-23T12:43:09.000Z",
-          "titleEn": "15 children were rescued by fake models, trafficked to the private sector. Take care of it.",
-          "summaryEn": "15 children were rescued by fake models, sex traffickers, [...]"
+          "title": "รุสตัม ยูนูซอฟ ดาวรุ่งไร้พ่ายท้าชนจอมบู๊เจ้าถิ่น ป้อมเพชร ป๋องสุพรรณ พีเค. ศึก ONE ลุมพินี 184",
+          "link": "https://www.matichon.co.th/sport/boxing/news_6024754",
+          "summary": "รุสตัม ยูนูซอฟ ดาวรุ่งไร้พ่ายท้าชนจอมบู๊เจ้าถิ่น ป้อมเพ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/punsong11.jpg",
+          "publishedAt": "2026-12-23T21:00:44.000Z"
         },
         {
-          "title": "ส.บอล ปลด ผอ.ฝ่ายพัฒาผู้ตัดสิน ตั้งเลขาธิการสมาคมฯ รักษาการ",
-          "link": "https://www.matichon.co.th/sport/footballlocal/news_6024761",
-          "summary": "ส.บอล ปลด ผอ.ฝ่ายพัฒาผู้ตัดสิน ตั้งเลขาธิการสมาคมฯ รักษ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/punsong12.jpg",
-          "publishedAt": "2026-12-23T12:32:16.000Z",
-          "titleEn": "Ball fired the judge's development director, appointed the association's secretary of security.",
-          "summaryEn": "S.Ball dismissed the Director of Judge Development, appointed the Association's Secretary to protect the [...]"
+          "title": "ดิบาล่าไม่ตอบข่าวลือย้ายกลับอาร์เจนตินา ขอเคารพสัญญาที่มีกับโรม่าก่อน",
+          "link": "https://www.matichon.co.th/sport/footballinter/news_6024782",
+          "summary": "ดิบาล่าไม่ตอบข่าวลือย้ายกลับอาร์เจนตินา ขอเคารพสัญญาที่ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/punsong1-21.jpg",
+          "publishedAt": "2026-12-23T18:56:46.000Z"
         },
         {
-          "title": "ปลัดยธ.ปัดตั้งธงเอาผิดกันจอมพลัง ถามกลับ ไม่ได้ความเป็นธรรมตรงไหน ย้ำใช้คิวอาร์โค้ดรับแจ้งเหตุ",
-          "link": "https://www.matichon.co.th/local/news_6024686",
-          "summary": "ปลัดยุติธรรม เผย ‘กัน จอมพลัง’ หาว่า DSI พย […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/8520153860-1.jpg",
-          "publishedAt": "2026-12-23T12:24:46.000Z",
-          "titleEn": "Release the flags, use the power, use the QR codes to alert.",
-          "summaryEn": "Let's face it, we've got to find out that the DSI is trying to..."
+          "title": "อัลคาราซตั้งเป้าต้องได้แชมป์เดวิสคัพ เหรียญทองโอลิมปิก",
+          "link": "https://www.matichon.co.th/sport/sport-inter/news_6024745",
+          "summary": "อัลคาราซตั้งเป้าต้องได้แชมป์เดวิสคัพ เหรียญทองโอลิมปิก […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/punsong10.jpg",
+          "publishedAt": "2026-12-23T17:00:23.000Z"
         },
         {
-          "title": "ครูหนุ่มรับผิด แชตสยิวนร.ประถมโรงเรียนดังนนทบุรี ผอ.ฮึ่มสั่งตั้งกรรมการสอบ",
-          "link": "https://www.matichon.co.th/region/news_6024741",
-          "summary": "ครูหนุ่มรับผิด แชตสยิวนร.ประถมโรงเรียนดังนนทบุรี ผอ.ฮึ่ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/knom1.jpg",
-          "publishedAt": "2026-12-23T12:20:07.000Z",
-          "titleEn": "The young teacher in charge, Chhattisgarh Junior Primary School, Nanking, presides over the exam board.",
-          "summaryEn": "The young teacher in charge, Chhattisgarh Junior Primary School, Nantucket."
+          "title": "มติกก.กองทุนสิทธิพลเมืองฯ เคาะดึงเงิน 3.5 แสน ให้ 5 ราย สู้คดีฮั้วส.ว.-ถูกนักการเมืองฟ้อง",
+          "link": "https://www.matichon.co.th/politics/news_6024862",
+          "summary": "มติ กก.กองทุนสิทธิพลเมืองฯ เคาะดึงเงิน 3.5 แสนบาท ให้ 5 […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/357507838_0.jpg",
+          "publishedAt": "2026-12-23T15:54:27.000Z"
         },
         {
-          "title": "อธิบดีกรมอุทยานฯ ลุยตรวจอุทยานตะรุเตา คุมเข้มพื้นที่ตั้งจุดสกัด สั่งสกัดกั้นขบวนการค้ามนุษย์",
-          "link": "https://www.matichon.co.th/local/news_6024732",
-          "summary": "อธิบดีกรมอุทยานฯ ลุยตรวจอุทยานตะรุเตา คุมเข้มพื้นที่ตั้ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/punsong8-1.jpg",
-          "publishedAt": "2026-12-23T11:56:24.000Z",
-          "titleEn": "Park commissioner Lou is inspecting the Taruta Park, closing the area for the locations, ordering human trafficking to be stopped.",
-          "summaryEn": "The park commissioner has inspected the Taruta Park, closing the area."
+          "title": "คนฟุตบอลร่วมยินดีมาดามแป้ง เปิดเมืองไทยประกันภัยฯ สาขาใหม่จันทบุรี",
+          "link": "https://www.matichon.co.th/sport/footballlocal/news_6024679",
+          "summary": "คนฟุตบอลร่วมยินดีมาดามแป้ง เปิดเมืองไทยประกันภัยฯ สาขาใ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/punsong6-3.jpg",
+          "publishedAt": "2026-12-23T15:30:33.000Z"
         },
         {
-          "title": "ฉก.ควบคุมมลพิษ ชุดที่ 1 ลุยตรวจ 2 โรงงานหลอมโลหะปราจีนบุรี พบกากตะกรันสะสมกว่า 2,300 ลบ.ม.",
-          "link": "https://www.matichon.co.th/local/quality-life/news_6024725",
-          "summary": "ฉก.ควบคุมมลพิษ ชุดที่ 1 ลุยตรวจ 2 โรงงานหลอมโลหะปราจีนบ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/punsong9.jpg",
-          "publishedAt": "2026-12-23T11:51:02.000Z",
-          "titleEn": "Pollution Control Unit One inspected two steel mills in Chennai and found more than 2,300 millimetres of corrosion.",
-          "summaryEn": "Pollution Control Unit 1 inspected two Chinese steel mills."
+          "title": "สตม. ผนึกกำลัง ทอท. ยกระดับการอำนวยความสะดวกช่วงคริสต์มาสและปีใหม่ 2570",
+          "link": "https://www.matichon.co.th/local/news_6024848",
+          "summary": "สตม. ผนึกกำลัง ทอท. ยกระดับการอำนวยความสะดวกช่วงคริสต์ม […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/145236-3.jpg",
+          "publishedAt": "2026-12-23T15:29:16.000Z"
         },
         {
-          "title": "นพ.รุ่งเรือง กิจผาติ เข้าหอเกียรติยศสมาคมเวชศาสตร์การจราจร รุ่นปฐมฤกษ์ 2569",
-          "link": "https://www.matichon.co.th/local/news_6024719",
-          "summary": "นพ.รุ่งเรือง กิจผาติ เข้าหอเกียรติยศสมาคมเวชศาสตร์การจร […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/punsong7-3.jpg",
-          "publishedAt": "2026-12-23T11:46:22.000Z",
-          "titleEn": "Mr. Rosh Hashanah is a member of the Hall of Honor of the Society of Traffic Engineers, Spring 2569",
-          "summaryEn": "Mr. Rosh Hashanah, the chief engineer, was inducted into the Hall of Honor of the Society of Civil Engineers."
+          "title": "สปีดโบ๊ตไม่จดทะเบียน จอดทิ้งหาดเมืองกระบี่ พร้อมคุมตัว 1 ราย เร่งสอบเชื่อมโยงค้ามนุษย์เกาะเตาถ่านหรือไม่",
+          "link": "https://www.matichon.co.th/region/news_6024847",
+          "summary": "พบสปีดโบ๊ตไม่จดทะเบียน จอดทิ้งหาดเมืองกระบี่ พร้อมคุมตั […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/4101457851-2.jpg",
+          "publishedAt": "2026-12-23T15:24:14.000Z"
         },
         {
-          "title": "กัน จอมพลัง ร้องผู้ตรวจฯ หวั่นโดนตั้งธงเล่นงาน ยันพิสูจน์ได้ทุกเส้นเงิน จี้หนุ่ม กรรชัย อย่าพาดพิงลูก",
-          "link": "https://www.matichon.co.th/local/news_6024690",
-          "summary": "‘กัน จอมพลัง’ ร้องผู้ตรวจการแผ่นดิน ลั่นไม่ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/222353_0.jpg",
-          "publishedAt": "2026-12-23T11:39:04.000Z",
-          "titleEn": "Geng Jime Power, the inspector, the flag-raising, the playing, the proof of everything, the young man, the king, don't shoot the ball.",
-          "summaryEn": "We're going to shut down the power grid, call the earthquake controllers."
+          "title": "ราศีใด ทำงานยากสำเร็จ ผู้ใหญ่พอใจ ได้รับการชมเชย-บำเหน็จรางวัล แถมยังได้โชคลาภจากคนในครอบครัว",
+          "link": "https://www.matichon.co.th/lifestyle/horoscope-lifestyle/news_6023224",
+          "summary": "ดาวกับดวง ประจำวันพฤหัสบดีที่ 24 ธันวาคม 2569 ท่านผู้อ่ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/5.thu_-3.jpg",
+          "publishedAt": "2026-12-23T15:00:08.000Z"
         },
         {
-          "title": "เปิดแผน ‘พิทักษ์สุราษฎร์ธานี’ ตรวจศูนย์กระจายพัสดุ3วันรวดยึดของเถื่อนกว่า2ล้านบาท",
-          "link": "https://www.matichon.co.th/region/news_6024687",
-          "summary": "ศุลกากรภาค 5 เปิดแผน พิทักษ์สุราษฎร์ธานี บุกตรวจศูนย์กร […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/S__7733346.jpg",
-          "publishedAt": "2026-12-23T11:30:25.000Z",
-          "titleEn": "Open a plan to protect the planet. Explore the three-day package distribution center.",
-          "summaryEn": "Commercial sector 5 has launched a plan to protect the Sunshine Coast."
+          "title": "เขตพื้นที่ฯ เด้งเข้ากรุ ครูหนุ่มแชตสยิวน.ร.ประถม บ้านพักเด็กนนท์ลุยเอาผิดอาญา",
+          "link": "https://www.matichon.co.th/region/news_6024838",
+          "summary": "บ้านพักเด็กแจ้งความเอาผิดครู สพฐ.สั่งย้ายช่วยราชการด่วน […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/7806087708-1.jpg",
+          "publishedAt": "2026-12-23T14:54:31.000Z"
         }
       ]
     },
@@ -109,8 +170,14 @@
         "homepage": "https://www.bangkokpost.com",
         "lang": "en-TH"
       },
-      "fetchedAt": "2026-12-23T12:53:43.790Z",
+      "fetchedAt": "2026-12-23T22:32:13.508Z",
       "items": [
+        {
+          "title": "Ombudsman pushes for Samui building demolitions",
+          "link": "https://www.bangkokpost.com/thailand/general/3377859/ombudsman-pushes-for-samui-building-demolitions",
+          "summary": "The Ombudsman has urged Surat Thani authorities to resolve a two-year delay in the appeals process that has stalled the enforcement of demolition orders against illegal hillside buildings on Koh Samui.",
+          "publishedAt": "2026-12-23T13:45:00.000Z"
+        },
         {
           "title": "PM Anutin to consider reopening border with Cambodia",
           "link": "https://www.bangkokpost.com/thailand/general/3377857/pm-anutin-to-consider-reopening-border-with-cambodia",
@@ -164,12 +231,6 @@
           "link": "https://www.bangkokpost.com/business/general/3377458/new-year-tourism-spending-to-hit-b204bn",
           "summary": "Tourism spending during the New Year holiday is expected to reach 20.4 billion baht, driven by at least five large countdown events nationwide, including a major celebration in Ayutthaya, according to the Tourism…",
           "publishedAt": "2026-12-22T23:22:00.000Z"
-        },
-        {
-          "title": "Screws tightened on buy now, pay later",
-          "link": "https://www.bangkokpost.com/business/general/3377465/screws-tightened-on-buy-now-pay-later",
-          "summary": "The government has tightened regulations on buy now, pay later (BNPL) services, requiring providers to obtain licences and capping the combined annual interest, penalties, service charges and fees at 28%.",
-          "publishedAt": "2026-12-22T23:16:00.000Z"
         }
       ]
     }

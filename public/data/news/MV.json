@@ -3,62 +3,123 @@
   "outlets": [
     {
       "outlet": {
+        "id": "sun-online",
+        "name": "Sun Online",
+        "homepage": "https://en.sun.mv",
+        "lang": "en-MV"
+      },
+      "fetchedAt": "2026-12-23T22:31:45.386Z",
+      "items": [
+        {
+          "title": "VTV and Mendhuru TV set for opening clash in Sun Siyam Media Cup",
+          "link": "https://see.mv/111564",
+          "publishedAt": "2026-12-23T19:52:26.000Z"
+        },
+        {
+          "title": "Overwhelming response as 900 register for Chinese naval hospital ship within a day",
+          "link": "https://see.mv/111563",
+          "publishedAt": "2026-12-23T19:10:10.000Z"
+        },
+        {
+          "title": "Applications open for IsDB master's and PhD scholarships for 2027–2028 academic year",
+          "link": "https://see.mv/111562",
+          "publishedAt": "2026-12-23T17:00:07.000Z"
+        },
+        {
+          "title": "Courts given noon deadline to record marriages, divorces",
+          "link": "https://see.mv/111561",
+          "publishedAt": "2026-12-23T16:41:28.000Z"
+        },
+        {
+          "title": "Ex-Chief Justice: Death penalty unlawful without judicial independence",
+          "link": "https://see.mv/111560",
+          "publishedAt": "2026-12-23T14:59:39.000Z"
+        },
+        {
+          "title": "Cabinet ministers claim Shaheem admitted not reading Real Estate Bill in full, former minister disputes allegation",
+          "link": "https://see.mv/111559",
+          "publishedAt": "2026-12-23T14:40:29.000Z"
+        },
+        {
+          "title": "Defamation law poses no threat to press freedom: President",
+          "link": "https://see.mv/111558",
+          "publishedAt": "2026-12-23T13:58:54.000Z"
+        },
+        {
+          "title": "Nepal Police return to Maldives seeking repeat of unbeaten 2024 CAVA triumph",
+          "link": "https://see.mv/111557",
+          "publishedAt": "2026-12-23T12:46:11.000Z"
+        },
+        {
+          "title": "President says decentralisation reforms will curb council spending, strengthen financial discipline",
+          "link": "https://see.mv/111556",
+          "publishedAt": "2026-12-23T12:33:43.000Z"
+        },
+        {
+          "title": "Dhiraagu urges shareholders to update tax residency status",
+          "link": "https://see.mv/111555",
+          "publishedAt": "2026-12-23T10:33:13.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "psm-news",
         "name": "PSM News",
         "homepage": "https://psmnews.mv",
         "lang": "dv"
       },
-      "fetchedAt": "2026-12-23T12:53:13.919Z",
+      "fetchedAt": "2026-12-23T22:31:46.264Z",
       "items": [
+        {
+          "title": "އަންނަ އަހަރުގެ ހުރިހާ ދުވަހެއްގައި ފެމިލީ ކޯޓުން ކައިވެނިކޮށްދެނީ",
+          "link": "https://psmnews.mv/195468",
+          "publishedAt": "2026-12-23T18:58:10.000Z"
+        },
+        {
+          "title": "ދިވެހިންގެ ސަގާފަތް ދިރުވޭނީ ޒުވާން ޖީލަށް ތާރީޚު އަންގައިދީގެން: ވަޒީރު ހީނާ",
+          "link": "https://psmnews.mv/195466",
+          "publishedAt": "2026-12-23T18:55:23.000Z"
+        },
+        {
+          "title": "އެނުއަލް ޕަބްލިކް ހެލްތު އެސެމްބްލީ ކާމިޔާބުކަމާއެކު ނިންމާލައިފި",
+          "link": "https://psmnews.mv/195464",
+          "publishedAt": "2026-12-23T17:33:56.000Z"
+        },
+        {
+          "title": "މަރެސްކާގެ ފުރިހަމަ އިތުބާރު ޑޮނަރޫމާއަށް",
+          "link": "https://psmnews.mv/195459",
+          "publishedAt": "2026-12-23T15:42:08.000Z"
+        },
+        {
+          "title": "ދުނިޔޭގެ ހަކަތައިގެ ބާޒާރަށް އެރި ލޮޅުން 25 އަހަރަށް ދެމިގެންދާނެ",
+          "link": "https://psmnews.mv/195457",
+          "publishedAt": "2026-12-23T15:01:46.000Z"
+        },
+        {
+          "title": "2029ގައި އެންބީއޭއަށް އިތުރު ޓީމެއް",
+          "link": "https://psmnews.mv/195456",
+          "publishedAt": "2026-12-23T15:41:11.000Z"
+        },
+        {
+          "title": "މޯލްޑިވްސް އައުޤާފް އިންވެސްޓްމަންޓުގެ އެމްޑީއަކަށް ނާޞިފް",
+          "link": "https://psmnews.mv/195455",
+          "publishedAt": "2026-12-23T13:57:55.000Z"
+        },
+        {
+          "title": "\"ދީނާއި ގައުމުގެ ސިޔާދަތަށް އުނިކަމެއް އަންނާނެ ކަމަކަށް ރައީސް ޖާގައެއް ނުދެއްވާނެ\"",
+          "link": "https://psmnews.mv/195454",
+          "publishedAt": "2026-12-23T17:34:28.000Z"
+        },
+        {
+          "title": "ރަޝިއާގެ މިސައިލް ހަމަލާތަކުގައި 14 މީހުން މަރުވެ ބޮޑެތި ގެއްލުންތަކެއް",
+          "link": "https://psmnews.mv/195453",
+          "publishedAt": "2026-12-23T13:45:32.000Z"
+        },
         {
           "title": "ސާފިން ސްޓޭޑިއަމްގެ މަސައްކަތުގެ %20 ނިމިއްޖެ",
           "link": "https://psmnews.mv/195452",
           "publishedAt": "2026-12-23T12:19:43.000Z"
-        },
-        {
-          "title": "މަރުގެ އަދަބާބެހޭ ބިލަށް އިސްލާމީ ފަތުވާދޭ އެންމެ މަތީ މަޖިލީހުގެ ހިޔާލު ހޯދި",
-          "link": "https://psmnews.mv/195450",
-          "publishedAt": "2026-12-23T11:04:24.000Z"
-        },
-        {
-          "title": "ޙިޒްބުﷲ ގެ މުޒާހަރާތައް ވަރުގަދަކޮށް މައި މަގުތައް ބަންދުކޮށްފި",
-          "link": "https://psmnews.mv/195447",
-          "publishedAt": "2026-12-23T11:04:43.000Z"
-        },
-        {
-          "title": "10 ބިދޭސީން ފާސްކޮށް 3 މީހުން އިމިގްރޭޝަންގެ ދަށަށް",
-          "link": "https://psmnews.mv/195446",
-          "publishedAt": "2026-12-23T11:15:18.000Z"
-        },
-        {
-          "title": "އާންމު ހިދުމަތްތައް ކުރިއެރުވުމަށް ޗައިނާއިން ރާއްޖެއަށް އަބަދުވެސް އެހީވާނެ: ސަފީރު",
-          "link": "https://psmnews.mv/195443",
-          "publishedAt": "2026-12-23T09:59:52.000Z"
-        },
-        {
-          "title": "ރާއްޖޭގައި އެންޑޮމީޓްރިއޮސިސް ފަރުވާގެ ފެންވަރު ރަނގަޅު ކުރަން މަޝްވަރާކޮށްފި",
-          "link": "https://psmnews.mv/195442",
-          "publishedAt": "2026-12-23T10:33:11.000Z"
-        },
-        {
-          "title": "ކާވާ ވިމެންސް ލީގުގައި ރާއްޖެއިން ވާދަކުރާނީ ޕޮލިސް ކުލަބް އެކަނި",
-          "link": "https://psmnews.mv/195441",
-          "publishedAt": "2026-12-23T10:16:41.000Z"
-        },
-        {
-          "title": "ރަސްމާލޭގައި އެހެންދީންތަކުގެ ދީނީ ޝިއާރު ފާޅެއް ނުކުރެވޭނެ، ވަޒަންވެރިއެއް ނުވެވޭނެ: ރައީސް",
-          "link": "https://psmnews.mv/195440",
-          "publishedAt": "2026-12-23T10:52:18.000Z"
-        },
-        {
-          "title": "އޮޑީގެ ކޯޗު ލޫސިއާނޯ މަގާމުން ވަކިވެއްޖެ",
-          "link": "https://psmnews.mv/195439",
-          "publishedAt": "2026-12-23T10:17:33.000Z"
-        },
-        {
-          "title": "މެލޭޝިއާއަށް އެތެރެވާ އެރަވައިލް ކާޑު ފުރުމުގައި ބަދަލުތަކެއް",
-          "link": "https://psmnews.mv/195438",
-          "publishedAt": "2026-12-23T10:04:06.000Z"
         }
       ]
     },
@@ -69,7 +130,7 @@
         "homepage": "https://atolltimes.mv",
         "lang": "en-MV"
       },
-      "fetchedAt": "2026-12-23T12:53:14.859Z",
+      "fetchedAt": "2026-12-23T22:31:46.151Z",
       "items": [
         {
           "title": "Zihan charged with encouraging terrorism over Facebook post",
