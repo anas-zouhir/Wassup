@@ -8,8 +8,35 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-22T22:42:48.014Z",
+      "fetchedAt": "2026-12-23T12:52:40.875Z",
       "items": [
+        {
+          "title": "Ingen opdaterede influenzatal op til juleaften",
+          "link": "https://www.dr.dk/nyheder/seneste/ingen-opdaterede-influenzatal-op-til-juleaften",
+          "publishedAt": "2026-12-23T12:05:13.000Z"
+        },
+        {
+          "title": "Uefa-præsident stiller spørgsmål til Rusland-boykot",
+          "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13093276#liveblog-embed",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/245gf3pc/20261008-164208-l_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-23T09:47:49.000Z"
+        },
+        {
+          "title": "Kenya er erklæret fri for ebola",
+          "link": "https://www.dr.dk/nyheder/seneste/kenya-er-erklaeret-fri-ebola",
+          "publishedAt": "2026-12-23T07:25:04.000Z"
+        },
+        {
+          "title": "35 minearbejdere er fanget i oversvømmet guldmine i Bolivia",
+          "link": "https://www.dr.dk/nyheder/seneste/35-minearbejdere-er-fanget-i-oversvoemmet-guldmine-i-bolivia",
+          "publishedAt": "2026-12-23T00:48:35.000Z"
+        },
+        {
+          "title": "Russiske missilangreb rammer boliger i Kyiv og dræber mindst én",
+          "link": "https://www.dr.dk/nyheder/seneste/russiske-missilangreb-rammer-boliger-i-kyiv-og-draeber-mindst-en",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/f0ldv3xw/20261222-205936-4.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-22T22:54:07.000Z"
+        },
         {
           "title": "Over 50 personer tiltalt for drab efter eksplosion i Beirut i 2020",
           "link": "https://www.dr.dk/nyheder/seneste/over-50-personer-tiltalt-drab-efter-eksplosion-i-beirut-i-2020",
@@ -39,38 +66,6 @@
           "link": "https://www.dr.dk/nyheder/seneste/unge-drenge-sigtet-have-produceret-syrebomber",
           "publishedAt": "2026-12-22T12:31:09.000Z",
           "titleEn": "Two young boys charged with producing acid bombs"
-        },
-        {
-          "title": "Tre mænd tilstår i Danmarks største lattergassag",
-          "link": "https://www.dr.dk/nyheder/seneste/tre-maend-tilstaar-i-danmarks-stoerste-lattergassag",
-          "publishedAt": "2026-12-22T12:27:53.000Z",
-          "titleEn": "Three men confess to Denmark's biggest laughing gas case"
-        },
-        {
-          "title": "Mangler du et juletræ? Så kan du hente et gratis i Kolding",
-          "link": "https://www.dr.dk/nyheder/seneste/mangler-du-et-juletrae-saa-kan-du-hente-et-gratis-i-kolding",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/oumgr1ip/kolding_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-22T10:56:04.000Z",
-          "titleEn": "Are you missing a Christmas tree? Then you can get a free one in Kolding."
-        },
-        {
-          "title": "To mænd tiltalt for seks drabsforsøg efter skud med panserværnsraket",
-          "link": "https://www.dr.dk/nyheder/seneste/maend-tiltalt-seks-drabsforsoeg-efter-skud-med-panservaernsraket",
-          "publishedAt": "2026-12-22T09:48:48.000Z",
-          "titleEn": "Two men charged with six counts of attempted murder after firing an anti-tank missile"
-        },
-        {
-          "title": "Mette-Marit er fraværende på den norske kongefamilies julefoto",
-          "link": "https://www.dr.dk/nyheder/seneste/mette-marit-er-fravaerende-paa-den-norske-kongefamilies-julefoto",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/uufpdpvf/20261222-095506-l_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-22T09:40:42.000Z",
-          "titleEn": "Mette-Marit is absent from the Norwegian royal family's Christmas photo"
-        },
-        {
-          "title": "Danske dopingsager får nyt uafhængigt system fra 2027",
-          "link": "https://www.dr.dk/nyheder/seneste/danske-dopingsager-faar-nyt-uafhaengigt-system-fra-2027",
-          "publishedAt": "2026-12-22T09:33:43.000Z",
-          "titleEn": "Danish doping cases will have a new independent system from 2027"
         }
       ]
     },
@@ -81,93 +76,74 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-22T22:42:47.864Z",
+      "fetchedAt": "2026-12-23T12:52:40.734Z",
       "items": [
         {
-          "title": "Suveræn dansker stjæler showet i kæmpe Lazio-triumf",
-          "link": "https://politiken.dk/sport/fodbold/art11111043/Suver%C3%A6n-dansker-stj%C3%A6ler-showet-i-k%C3%A6mpe-Lazio-triumf",
-          "summary": "Finalen i den italienske Super Cup blev afgjort af Gustav Isaksen, der med to scoringer sikrede Lazio trofæet.",
-          "image": "https://politiken.dk/incoming/img11111045.bgmhc/ORIGINALS/original_960/SOCCER-ITALY-INT-LAZ",
-          "publishedAt": "2026-12-22T22:14:19.000Z",
-          "titleEn": "Sovereign Danes steal the show in a giant Lazio triumph",
-          "summaryEn": "The final of the Italian Super Cup was decided by Gustav Isaksen, who with two goals secured the trophy for Lazio."
+          "title": "»Selv hvis man er vaccineret, er der ingen garantier«: Sådan får I en smittefri jul",
+          "link": "https://politiken.dk/danmark/sundhed/art11111155/%C2%BBSelv-hvis-man-er-vaccineret-er-der-ingen-garantier%C2%AB-S%C3%A5dan-f%C3%A5r-I-en-smittefri-jul",
+          "summary": "Smitten med influenza og covid-19 er vokset markant på det seneste. Skal du undgå en sygdomsramt jul, skal den gode hygiejne findes frem.",
+          "image": "https://politiken.dk/incoming/img11111254.7kb7bi/ORIGINALS/original_960/NET%20IRB_9791_copy",
+          "publishedAt": "2026-12-23T12:36:20.000Z"
         },
         {
-          "title": "Personlige oplysninger om 35.000 franske journalister lækket",
-          "link": "https://politiken.dk/kultur/medier/art11111039/Personlige-oplysninger-om-35.000-franske-journalister-l%C3%A6kket",
-          "summary": "Instans, der udsteder pressekort, melder, at dens database med oplysninger om journalister er blevet hacket.",
-          "publishedAt": "2026-12-22T21:31:22.000Z",
-          "titleEn": "Personal information of 35,000 French journalists leaked",
-          "summaryEn": "A press card issuing body reports that its database of journalists' information has been hacked."
+          "title": "Johnny Madsens søn frifindes for krav om millionerstatning til forlag",
+          "link": "https://politiken.dk/kultur/art11111550/Johnny-Madsens-s%C3%B8n-frifindes-for-krav-om-millionerstatning-til-forlag",
+          "summary": "Forlag taber søgsmål mod musikeren Johnny Madsens søn og skal betale sagens omkostninger på 162.500 kroner.",
+          "image": "https://politiken.dk/incoming/img11111581.2v4968/ORIGINALS/original_960/Rasmus%20Madsen",
+          "publishedAt": "2026-12-23T12:34:19.000Z"
         },
         {
-          "title": "Flere end 50 personer sigtet for mord efter eksplosion i Beirut",
-          "link": "https://politiken.dk/internationalt/art11111029/Flere-end-50-personer-sigtet-for-mord-efter-eksplosion-i-Beirut",
-          "image": "https://politiken.dk/incoming/img11111028.8mjr6p/ORIGINALS/original_960/FILES-LEBANON-BLAST",
-          "publishedAt": "2026-12-22T20:50:37.000Z",
-          "titleEn": "More than 50 people charged with murder after the explosion in Beirut"
+          "title": "De historier er den bedste følgesvend til alle, der føler sig fortabt midt i livet og hamsterhjulet",
+          "link": "https://politiken.dk/kultur/art11083311/De-historier-er-den-bedste-f%C3%B8lgesvend-til-alle-der-f%C3%B8ler-sig-fortabt-midt-i-livet-og-hamsterhjulet",
+          "summary": "»Først for nylig og pinligt sent er det sivet ind, at min ungdom én gang for alle er overstået«, skriver Benedicte Gui de Thurah Huang i dette essay. En række særlige spøgelseshistorier er blevet en uventet hjælp i den…",
+          "publishedAt": "2026-12-23T11:26:52.000Z"
         },
         {
-          "title": "Trump udpeger ny kommunikationschef",
-          "link": "https://politiken.dk/internationalt/art11111008/Trump-udpeger-ny-kommunikationschef",
-          "summary": "Jarrod Agen bliver kommunikationschef efter Steven Cheung, som meldte sin opsigelse tidligere i december.",
-          "image": "https://politiken.dk/incoming/img11111021.83vmjs/ORIGINALS/original_960/FILES-US-POLITICS-MEDIA-COMMUNICATIONS",
-          "publishedAt": "2026-12-22T20:44:25.000Z",
-          "titleEn": "Trump appoints new communications director",
-          "summaryEn": "Jarrod Agen will become communications director after Steven Cheung, who announced his resignation earlier this December."
+          "title": "Tunesisk mand fængslet for voldtægt i Danmark i 2018",
+          "link": "https://politiken.dk/danmark/art11111438/Tunesisk-mand-f%C3%A6ngslet-for-voldt%C3%A6gt-i-Danmark-i-2018",
+          "summary": "Der er begrundet mistanke mod tuneser, der fængsles for at have voldtaget en kvinde i Albertslund som 17-årig.",
+          "publishedAt": "2026-12-23T11:26:23.000Z"
         },
         {
-          "title": "Hollywoods vidunderbarn kan noget, næsten ingen andre kan",
-          "link": "https://politiken.dk/kultur/film_og_tv/filmanmeldelser/art11063600/Hollywoods-vidunderbarn-kan-noget-n%C3%A6sten-ingen-andre-kan",
-          "summary": "David Fincher og Quentin Tarantinos fortsættelse af ’Once Upon a Time in Hollywood’ er ikke nogen vigtig film, men den er voldsomt fængslende.",
-          "image": "https://politiken.dk/incoming/img11099715.7mb0ph/ORIGINALS/original_960/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828",
-          "publishedAt": "2026-12-22T20:17:47.000Z",
-          "titleEn": "The wonder child of Hollywood can do something almost no one else can.",
-          "summaryEn": "David Fincher and Quentin Tarantino's sequel to Once Upon a Time in Hollywood is not a big movie, but it's incredibly captivating."
+          "title": "Israels regeringsleder bad om hjælp. Trump ville hellere tale om sin balsal",
+          "link": "https://politiken.dk/internationalt/art11109762/Israels-regeringsleder-bad-om-hj%C3%A6lp.-Trump-ville-hellere-tale-om-sin-balsal",
+          "summary": "Israels regeringsleder lærer på den hårde måde, hvor uforudsigelig Trump er. For Eisenkot er forholdet til USA lige så nødvendigt, som det er belastende, skriver Jacob Fuglsang i denne analyse.",
+          "image": "https://politiken.dk/incoming/img11111138.gd6nq7/ORIGINALS/original_960/Comp%201_3",
+          "publishedAt": "2026-12-23T11:03:01.000Z"
         },
         {
-          "title": "Borgmester ser muligheder efter enorme fyringsrunder: »Andres udfordring skal være vores løsning«",
-          "link": "https://politiken.dk/danmark/art11088258/%C2%BBAndres-udfordring-skal-v%C3%A6re-vores-l%C3%B8sning%C2%AB",
-          "summary": "Gennem adskillige år har Frederikshavn Kommune arbejdet aktivt på at få udenlandske arbejdere og deres familier til at bosætte sig i området. Det sker med hjælp fra rumænske Costel Boghiu. Nu går kommunen skridtet videre…",
-          "image": "https://politiken.dk/incoming/img11097132.8rroi2/ORIGINALS/original_960/Rum%C3%A6nske%20arbejdere%20p%C3%A5%20skibsv%C3%A6rft%20i%20Skagen",
-          "publishedAt": "2026-12-22T20:17:43.000Z",
-          "titleEn": "Mayor sees opportunities after huge firing rounds:",
-          "summaryEn": "For several years, the Municipality of Frederikshavn has been actively working to get foreign workers and their families to settle in the area. This is done with the help of the Romanian Costel Boghiu. Now the municipality is moving on..."
+          "title": "Nyt hackerangreb rammer Føtex og Bilka: Både kunder og medarbejderes oplysninger lækket",
+          "link": "https://politiken.dk/danmark/art11111277/Nyt-hackerangreb-rammer-F%C3%B8tex-og-Bilka-B%C3%A5de-kunder-og-medarbejderes-oplysninger-l%C3%A6kket",
+          "summary": "Salling Group har været udsat for hackerangreb. Det påvirker ikke butikker, som opererer normalt, lyder det.",
+          "image": "https://politiken.dk/incoming/img11111389.n4hsza/ORIGINALS/original_960/F%C3%B8tex%20indf%C3%B8rer%20sorte%20stjerner%20som%20afm%C3%A6rkning%20af%20europ%C3%A6iske%20varer",
+          "publishedAt": "2026-12-23T10:39:14.000Z"
         },
         {
-          "title": "16.000 biler tilbagekaldes på grund af livsfarlig fejl",
-          "link": "https://politiken.dk/danmark/art11110989/16.000-biler-tilbagekaldes-p%C3%A5-grund-af-livsfarlig-fejl",
-          "summary": "Fejl i airbaggen kan slynge metaldele ind i kabinen. Omkring 16.000 VW-biler i Danmark er omfattet.",
-          "image": "https://politiken.dk/incoming/img11110991.cwa0xu/ORIGINALS/original_960/FILES-GERMANY-AUTOMOBILE-VOLKSWAGEN",
-          "publishedAt": "2026-12-22T19:47:03.000Z",
-          "titleEn": "16,000 vehicles recalled due to life-threatening errors",
-          "summaryEn": "A flaw in the airbag could lead to metal parts entering the cabin. Approximately 16,000 VW vehicles in Denmark are covered."
+          "title": "Næsten 2.000 kilometer oppe i Sverige venter et overrumplende og fascinerende ingenmandsland",
+          "link": "https://politiken.dk/rejser/art10855103/N%C3%A6sten-2.000-kilometer-oppe-i-Sverige-venter-et-overrumplende-og-fascinerende-ingenmandsland",
+          "summary": "Mød fire personer, der hver især repræsenterer et øde og anderledes stykke af Sverige.",
+          "publishedAt": "2026-12-23T10:07:16.000Z"
         },
         {
-          "title": "Teatret lovede bod og bedring. Det afspejler sig ikke i ny trivsels--måling",
-          "link": "https://politiken.dk/kultur/art11074363/Teatret-lovede-bod-og-bedring.-Det-afspejler-sig-ikke-i-ny-trivsels-m%C3%A5ling",
-          "summary": "Det er ikke blevet lettere at være balletdanser på Det Kongelige Teater, siden en undersøgelse i 2023 afslørede et ifølge teaterchefen »ikke acceptabelt« arbejdsmiljø. Teatret har et stort ansvar, lyder det nu fra Kasper…",
-          "image": "https://politiken.dk/migration_catalog/article5644170.ece/ORIGINALS/original_960/kul_NYGiselle.jpg",
-          "publishedAt": "2026-12-22T19:05:17.000Z",
-          "titleEn": "The theater promised healing. It's not reflected in the new measure of well-being",
-          "summaryEn": "It hasn't been easier to be a ballet dancer at the Royal Theatre since a study in 2023 revealed an unacceptable working environment, according to the theatre's director. The theater has a great responsibility, Kasper says now..."
+          "title": "Arnold Schwarzenegger: »Man siger, at man aldrig skal møde sine helte. Dem, der siger det, har aldrig mødt Clint«",
+          "link": "https://politiken.dk/kultur/film_og_tv/art11111069/Arnold-Schwarzenegger-%C2%BBMan-siger-at-man-aldrig-skal-m%C3%B8de-sine-helte.-Dem-der-siger-det-har-aldrig-m%C3%B8dt-Clint%C2%AB",
+          "summary": "Morgan Freeman, Steven Spielberg og flere andre sørger over tabet af skuespiller og instruktør Clint Eastwood.",
+          "image": "https://politiken.dk/incoming/img11111319.x763vg/ORIGINALS/original_960/PEOPLE-CLINT%20EASTWOOD",
+          "publishedAt": "2026-12-23T10:02:15.000Z"
         },
         {
-          "title": "Årets bedste udenlandske serie: Hun er fantastisk. En åbenbaring!",
-          "link": "https://politiken.dk/kultur/film_og_tv/art11054437/Hun-er-fantastisk.-En-%C3%A5benbaring",
-          "summary": "Politikens tv-anmeldere har voteret. Her er deres liste over årets ti bedste udenlandske tv-serier (samt den dårligste). En svensk serie topper listen.",
-          "publishedAt": "2026-12-22T17:58:11.000Z",
-          "titleEn": "The best foreign series of the year: she's amazing. It's a revelation!",
-          "summaryEn": "The politicians on TV have voted. Here is their list of the ten best foreign television series of the year (and the worst). A Swedish series tops the list."
+          "title": "»Jeg er en af de der kedeligt ærlige typer, som bare siger, hvis jeg ikke kan lide noget«",
+          "link": "https://politiken.dk/danmark/art11054219/%C2%BBJeg-er-en-af-de-der-kedeligt-%C3%A6rlige-typer-som-bare-siger-hvis-jeg-ikke-kan-lide-noget%C2%AB",
+          "summary": "Forfatter og foredragsholder Sanne Søndergaard synes selv, hun er ret god til at give gaver. Derfor sved det lidt, da hun gav sin veninde nogle helt forkerte vinglas – og selv fik en gave, der sad helt i skabet.",
+          "image": "https://politiken.dk/incoming/img11059121.etbu4y/ORIGINALS/original_960/Interview%20med%20Sanne%20S%C3%B8ndergaard",
+          "publishedAt": "2026-12-23T09:09:03.000Z"
         },
         {
-          "title": "Hver dag vokser frygten sig større: »Jeg tvivler på, at USA mener os det godt. Marco Rubio er som en farlig haj«",
-          "link": "https://politiken.dk/internationalt/art11108275/%C2%BBJeg-tvivler-p%C3%A5-at-USA-mener-os-det-godt.-Marco-Rubio-er-som-en-farlig-haj%C2%AB",
-          "summary": "I lyset af amerikanske mediers meldinger om en måske snarlig invasion af Cuba, yderligere sanktioner og tilbud om eksil i Tyrkiet til landets ledelse, ruster cubanerne sig til endnu mere drama.",
-          "image": "https://politiken.dk/incoming/img11109665.5hc8kl/ORIGINALS/original_960/CUBA-TRANSPORT-FEATURE",
-          "publishedAt": "2026-12-22T17:58:04.000Z",
-          "titleEn": "Every day the fear grows greater: I doubt that the United States thinks well of us. Marco Rubio is like a dangerous shark.",
-          "summaryEn": "In light of reports in the US media about a possible soon-to-be invasion of Cuba, further sanctions and offers of exile in Turkey to the country's leadership, the Cubans are preparing for even more drama."
+          "title": "Han nægtede at åbne døren for den gnavne, gamle mand",
+          "link": "https://politiken.dk/navne/art9293833/Han-n%C3%A6gtede-at-%C3%A5bne-d%C3%B8ren-for-den-gnavne-gamle-mand",
+          "summary": "Clint Eastwood, filmstjernen, der beskrev amerikansk maskulinitet både som skuespiller og instruktør gennem 70 år og var aktiv til det sidste, er død i en alder af 96.",
+          "image": "https://politiken.dk/incoming/img11111180.2q0ol1/ORIGINALS/original_960/GOOD%20THE%20BAD%20AND%20THE%20UGLY%20THE%201966%20directed%20by%20SERGIO%20LEONE.CLINT%20EASTWOOD",
+          "publishedAt": "2026-12-23T08:45:53.000Z"
         }
       ]
     },
@@ -178,96 +154,74 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-22T22:42:48.293Z",
+      "fetchedAt": "2026-12-23T12:52:40.957Z",
       "items": [
         {
-          "title": "Medie: Droner lader til at have antændt eksplosioner i Serbien",
-          "link": "https://www.berlingske.dk/internationalt/medie-droner-lader-til-at-have-antaendt-eksplosioner-i-serbien?referrer=RSS",
-          "summary": "Kraftige eksplosioner på en sprængstoffabrik i serbiske Barič har indtil videre kostet mindst 20 livet.",
-          "publishedAt": "2026-12-22T22:28:47.000Z",
-          "titleEn": "Drones appear to have ignited explosions in Serbia",
-          "summaryEn": "So far, at least 20 people have been killed in explosive explosions at an explosive plant in Barič, Serbia."
+          "title": "Mand fængslet for skud mod lejlighed i Korskærparken",
+          "link": "https://www.berlingske.dk/indland/mand-faengslet-for-skud-mod-lejlighed-i-korskaerparken?referrer=RSS",
+          "summary": "En mand er blevet udleveret fra Tyskland i sag om skud i Fredericia. Han er onsdag blevet fængslet i 15 dage.",
+          "publishedAt": "2026-12-23T12:33:50.000Z"
         },
         {
-          "title": "Personlige oplysninger om 35.000 franske journalister lækket",
-          "link": "https://www.berlingske.dk/internationalt/personlige-oplysninger-om-35000-franske-journalister-laekket?referrer=RSS",
-          "summary": "Instans, der udsteder pressekort, melder, at dens database med oplysninger om journalister er blevet hacket.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170503528.webp?t[strip]=true&t[quality]=70&accessToken=684e15307cd73b09b6ff2520eb1c739137bb8c465629593b10b5b8a92cfd5086",
-          "publishedAt": "2026-12-22T22:17:50.000Z",
-          "titleEn": "Personal information of 35,000 French journalists leaked",
-          "summaryEn": "A press card issuing body reports that its database of journalists' information has been hacked."
+          "title": "Johnny Madsens søn frifindes for krav om millionerstatning til forlag",
+          "link": "https://www.berlingske.dk/indland/johnny-madsens-soen-frifindes-for-krav-om-millionerstatning-til-forlag?referrer=RSS",
+          "summary": "Forlag taber søgsmål mod musikeren Johnny Madsens søn og skal betale sagens omkostninger på 162.500 kroner.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170558450.webp?t[strip]=true&t[quality]=70&accessToken=237b99601de58c822d1691d3b1ab08e4e5de8e6f8d89cae55a9c6003c479e9d6",
+          "publishedAt": "2026-12-23T12:26:51.000Z"
         },
         {
-          "title": "Suveræn Isaksen stjæler showet i Lazios Super Cup-triumf",
-          "link": "https://www.berlingske.dk/sport/suveraen-isaksen-stjaeler-showet-i-lazios-super-cup-triumf?referrer=RSS",
-          "summary": "Finalen i den italienske Super Cup blev afgjort af Gustav Isaksen, der med to scoringer sikrede Lazio trofæet.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170503568.webp?t[strip]=true&t[quality]=70&accessToken=eea9b7c4d2446e0c63772704ad2d102fb2b38191d01d6c24e885e13e24ce2045",
-          "publishedAt": "2026-12-22T22:07:48.000Z",
-          "titleEn": "Sovereign Isaksen steals the show in Lazio's Super Cup triumph",
-          "summaryEn": "The final of the Italian Super Cup was decided by Gustav Isaksen, who with two goals secured the trophy for Lazio."
+          "title": "Tunesisk mand fængslet for voldtægt i Danmark i 2018",
+          "link": "https://www.berlingske.dk/indland/tunesisk-mand-faengslet-for-voldtaegt-i-danmark-i-2018?referrer=RSS",
+          "summary": "Der er begrundet mistanke mod tuneser, der fængsles for at have voldtaget en kvinde i Albertslund som 17-årig.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170549223.webp?t[strip]=true&t[quality]=70&accessToken=6a331482378db2f2ae440806721c43ab6ba36b428f3cdd923d873db3219ee1e5",
+          "publishedAt": "2026-12-23T12:12:49.000Z"
         },
         {
-          "title": "SpaceX opnår historisk landing som led i ambition om genanvendelighed",
-          "link": "https://www.berlingske.dk/internationalt/spacex-opnaar-historisk-landing-som-led-i-ambition-om-genanvendelighed?referrer=RSS",
-          "summary": "Tirsdagens indfangning af begge trin af en raket markerer en afgørende milepæl i rumhistorien.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170502950.webp?t[strip]=true&t[quality]=70&accessToken=f315141c7a60343bab6bfc778142ab21eb572ff7633a1752c2fa5a6287d3e7f8",
-          "publishedAt": "2026-12-22T21:07:47.000Z",
-          "titleEn": "SpaceX achieves historic landing as part of its recyclability ambition",
-          "summaryEn": "Tuesday's capture of both stages of a rocket marks a milestone in space history."
+          "title": "I måneder var Kristian Thorup lagt på is. Og så mistede han sin bedste ven gennem 27 år på en eftermiddag",
+          "link": "https://www.berlingske.dk/eksistens/i-maaneder-var-kristian-thorup-lagt-paa-is-og-saa-mistede-han-sin-bedste-ven-gennem-27-aar-paa-en-eftermiddag?referrer=RSS",
+          "summary": "Hvad gør man, når ens bedste ven, siden man var seks år gammel, pludselig ikke vil være venner længere? Det svære spørgsmål blev forfatter Kristian Thorup konfronteret med, da hans ven en dag sagde, at det var tid til at…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/166469838.webp?t[strip]=true&t[quality]=70&accessToken=b1d505ae093367571282085a7ed71233b294186a568783194b43216ad6f9514d",
+          "publishedAt": "2026-12-23T12:06:08.000Z"
         },
         {
-          "title": "Mere end 100 lygtepæle i træ fjernes i Dragør efter uheld",
-          "link": "https://www.berlingske.dk/danmark/mere-end-100-lygtepaele-i-trae-fjernes-i-dragoer-efter-uheld?referrer=RSS",
-          "summary": "TV 2 Kosmopol har tidligere fortalt om lygtepæle, der er endt i en have og er væltet i en storm.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170502670.webp?t[strip]=true&t[quality]=70&accessToken=a3ac79cc127e48e3f23e49995147e2e63b30d91efb93450198d5f49a8775a3d1",
-          "publishedAt": "2026-12-22T20:27:46.000Z",
-          "titleEn": "More than 100 wooden lamps removed in Dragør after an accident",
-          "summaryEn": "TV 2 Kosmopol has previously told of a lighthouse that ended up in a garden and was knocked down in a storm."
+          "title": "Spanien slutter sig til boykot af Eurovision med israelsk deltagelse",
+          "link": "https://www.berlingske.dk/internationalt/spanien-slutter-sig-til-boykot-af-eurovision-med-israelsk-deltagelse?referrer=RSS",
+          "summary": "Flere lande har meldt fra til det internationale melodigrandprix i 2027 grundet Israels deltagelse.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170553150.webp?t[strip]=true&t[quality]=70&accessToken=551e13e54f3d7e6bcebf5d67f549bdd4ef55d7098045468ee45195a3125a9a24",
+          "publishedAt": "2026-12-23T11:55:45.000Z"
         },
         {
-          "title": "Direktør i energiråd bliver ny kommunikationschef i Det Hvide Hus",
-          "link": "https://www.berlingske.dk/internationalt/direktoer-i-energiraad-bliver-ny-kommunikationschef-i-det-hvide-hus?referrer=RSS",
-          "summary": "Jarrod Agen bliver kommunikationschef efter Steven Cheung, som meldte sin opsigelse tidligere i december.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170502819.webp?t[strip]=true&t[quality]=70&accessToken=87bf82194a45f9c8a255c654430e60ec8b00345105cc1c35c8a282e8da4f4010",
-          "publishedAt": "2026-12-22T20:19:54.000Z",
-          "titleEn": "Director of the Energy Council becomes new White House communications director",
-          "summaryEn": "Jarrod Agen will become communications director after Steven Cheung, who announced his resignation earlier this December."
+          "title": "Finlands militær har nedskudt en formodet drone",
+          "link": "https://www.berlingske.dk/internationalt/finlands-militaer-har-nedskudt-en-formodet-drone?referrer=RSS",
+          "summary": "Finlands militær har onsdag åbnet ild mod et luftfartøj, som \"efter alt at dømme\" var ubemandet, skriver Yle.",
+          "publishedAt": "2026-12-23T11:51:47.000Z"
         },
         {
-          "title": "Jeanette Nordahls 2026 startede med en »kærlighedsfest« - der ramte hende lige i nakken: »Jeg havde det, som om jeg selv havde savet grenen over«",
-          "link": "https://www.berlingske.dk/skaerm/jeanette-nordahls-2026-startede-med-en-kaerlighedsfest-der-ramte-hende-lige-i-nakkenjeg-havde-det-som-om-jeg-selv-havde-savet-grenen-over?referrer=RSS",
-          "summary": "Talent2026: Jeanette Nordahl vadede i succes, da 2026 startede. Men da telefonen holdt op med at ringe, ramte tomheden. Nu gør succesen hende klogere på, hvad hun vil – og ikke længere vil acceptere.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170276871.webp?t[strip]=true&t[quality]=70&accessToken=238e5d21d6f78120116285a42b9bb81f8bac14b20659dfeeaeb665e86d4203e6",
-          "publishedAt": "2026-12-22T20:16:28.000Z",
-          "titleEn": "Jeanette Nordahl's 2026 started with a love feast that hit her right in the neck.",
-          "summaryEn": "Talent2026: Jeanette Nordahl wagered successfully when 2026 started. But when the phone stopped ringing, the void hit. Now success makes her smarter about what she wants and no longer accepts."
+          "title": "Hemmelige møder i Pentagon og topfolk i Mar-a-Lago: En mission i Cuba kan snart blive en realitet",
+          "link": "https://www.berlingske.dk/internationalt/hemmelige-moeder-i-pentagon-og-topfolk-i-mar-a-lago-en-mission-i-cuba-kan-snart-blive-en-realitet?referrer=RSS",
+          "summary": "Rygterne om en amerikansk mission i Cuba tager til. Flere medier løfter nu sløret for nogle de detaljer, der diskuteres i toppen af den amerikanske regering.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170537541.webp?t[strip]=true&t[quality]=70&accessToken=08176ba51cda0f784464d7c1db2b1e4edfe883bc498b2f26e4f7ac3a4c24e399",
+          "publishedAt": "2026-12-23T11:45:27.000Z"
         },
         {
-          "title": "Julen er indbrudstyvenes højtid. Her er eksperternes råd til at holde tyven væk",
-          "link": "https://www.berlingske.dk/indland/julen-er-indbrudstyvenes-hoejtid-her-er-eksperternes-raad-til-at-holde-tyven-vaek?referrer=RSS",
-          "summary": "Eksperterne deler deres råd til, hvordan du undgår at få en grim overraskelse i julegave.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170471410.webp?t[strip]=true&t[quality]=70&accessToken=7763c3918d4ce845f01ecba2a84cd29494dbe1df92f16759c91a7405f832ccee",
-          "publishedAt": "2026-12-22T20:16:06.000Z",
-          "titleEn": "Christmas is the feast of thieves. Here's the expert advice to keep the thief away.",
-          "summaryEn": "The experts share their advice on how to avoid a nasty surprise in Christmas gifts."
+          "title": "Op mod 175.000 medarbejdere i Salling Group er omfattet af hackerangreb",
+          "link": "https://www.berlingske.dk/business/op-mod-175000-medarbejdere-i-salling-group-er-omfattet-af-hackerangreb?referrer=RSS",
+          "summary": "Personfølsomme oplysninger om et stort antal medarbejdere i Danmark, Tyskland og Polen er blevet hacket.",
+          "publishedAt": "2026-12-23T10:50:49.000Z"
         },
         {
-          "title": "Danske Volkswagen-biler tilbagekaldes efter livsfarlig airbagfejl",
-          "link": "https://www.berlingske.dk/danmark/danske-volkswagen-biler-tilbagekaldes-efter-livsfarlig-airbagfejl?referrer=RSS",
-          "summary": "Fejl i airbag kan slynge metaldele ind i kabinen. Omkring 16.000 VW-biler i Danmark er omfattet, skriver JP.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170502513.webp?t[strip]=true&t[quality]=70&accessToken=bdb7a3eb3132d1a586b86a18ff90a5a8117648d27e717bb086a5d1f88f01d48e",
-          "publishedAt": "2026-12-22T20:05:52.000Z",
-          "titleEn": "Danish Volkswagen cars recalled after life-threatening airbag failure",
-          "summaryEn": "Airbag failure can cause metal parts to enter the cabin. Around 16,000 VW vehicles in Denmark are covered, writes JP."
+          "title": "Giften lå klar i en konvolut, og nu raser omstridt kandidat: »Det kan ende helt galt«",
+          "link": "https://www.berlingske.dk/internationalt/giften-laa-klar-i-en-konvolut-og-nu-raser-omstridt-kandidat-det-kan-ende-helt-galt?referrer=RSS",
+          "summary": "La France insoumise fik intet at vide om terrortrussel efter anholdelser. Det er næppe tilfældigt, lyder den grove anklage fra venstrepartiets kontroversielle præsidentkandidat, der møder forståelse fra en helt uventet…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170363376.webp?t[strip]=true&t[quality]=70&accessToken=8be8852a2a03932a42d38b3165a4d87e27ac2c9911d99c29c64617017ca23a32",
+          "publishedAt": "2026-12-23T10:42:06.000Z"
         },
         {
-          "title": "Først kaldte Mohammad Rona dem et »rædselsregime« – nu kommer Taleban til Birkerød, og Danmark er »nødt til« at tale med dem",
-          "link": "https://www.berlingske.dk/politik/foerst-kaldte-mohammad-rona-dem-et-raedselsregime--nu-kommer-taleban-til-birkeroed-og-danmark-er-noedt-til-at-tale-med-dem?referrer=RSS",
-          "summary": "Moderaternes politiske ordfører kastede sig personligt ind i kampen for, at Danmark ikke skulle indlede et samarbejde med Taleban om tvangshjemsendelser af afghanere. Men nu har piben fået en anden lyd.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170454187.webp?t[strip]=true&t[quality]=70&accessToken=ff357060d347312b67c765991d1e85f477a5e1a194e523ff3fa86a3ea4245b7f",
-          "publishedAt": "2026-12-22T20:02:41.000Z",
-          "titleEn": "First Mohammad Rona called them a \"reign of terror\" now the Taliban are coming to Birkerød, and Denmark needs to talk to them.",
-          "summaryEn": "The political rapporteur of the Moderators personally joined the struggle for Denmark not to cooperate with the Taliban on the forced dispatches of Afghans. But now the pipe's got a different sound."
+          "title": "Hun kalder dem »samtalesyndere«: De fleste kender typen, som kun venter på selv at få ordet",
+          "link": "https://www.berlingske.dk/vores-liv/hun-kalder-dem-samtalesyndere-de-fleste-kender-typen-som-kun-venter-paa-selv-at-faa-ordet?referrer=RSS",
+          "summary": "Nogle drejer samtalen over på sig selv. Andre »mansplainer« eller afbryder. Men med få greb kan vi tale bedre sammen, mener coach Maria Mellergaard. Særligt to ting afgør, om man er en god lytter.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170044137.webp?t[strip]=true&t[quality]=70&accessToken=3a6a3be553846cbb845b86a688669751b19d7b11af451749d343c2d774d05759",
+          "publishedAt": "2026-12-23T10:22:47.000Z"
         }
       ]
     }
