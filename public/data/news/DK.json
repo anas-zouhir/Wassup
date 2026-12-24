@@ -8,8 +8,28 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-23T22:31:21.193Z",
+      "fetchedAt": "2026-12-24T12:57:01.366Z",
       "items": [
+        {
+          "title": "Domstol forbyder salg af Metas 'smarte' briller",
+          "link": "https://www.dr.dk/nyheder/seneste/domstol-forbyder-salg-af-metas-smarte-briller",
+          "publishedAt": "2026-12-24T11:59:59.000Z"
+        },
+        {
+          "title": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
+          "link": "https://www.dr.dk/nyheder/seneste/27-draebt-i-mistaenkt-selvmordsangreb-i-pakistan",
+          "publishedAt": "2026-12-24T11:51:54.000Z"
+        },
+        {
+          "title": "Saunaer ved havnebad i Aarhus i brand torsdag morgen",
+          "link": "https://www.dr.dk/nyheder/seneste/saunaer-ved-havnebad-i-aarhus-i-brand-torsdag-morgen",
+          "publishedAt": "2026-12-24T11:49:47.000Z"
+        },
+        {
+          "title": "Strømafbrydelser flere steder i hovedstadsområdet",
+          "link": "https://www.dr.dk/nyheder/seneste/stroemafbrydelser-flere-steder-i-hovedstadsomraadet",
+          "publishedAt": "2026-12-24T09:09:31.000Z"
+        },
         {
           "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
           "link": "https://www.dr.dk/nyheder/seneste/fn-s-generalforsamling-udpeger-midlertidig-afloeser-guterres",
@@ -46,30 +66,6 @@
           "link": "https://www.dr.dk/nyheder/seneste/frankrig-rykker-praesidentvalg-undgaa-1-maj-uro",
           "publishedAt": "2026-12-23T16:53:30.000Z",
           "titleEn": "France holds presidential elections to avoid May 1st riots"
-        },
-        {
-          "title": "Unge mænd stoppet med 73 kilo nytårskrudt i bilen",
-          "link": "https://www.dr.dk/nyheder/seneste/unge-maend-stoppet-med-73-kilo-nytaarskrudt-i-bilen",
-          "publishedAt": "2026-12-23T15:28:27.000Z",
-          "titleEn": "Young men stopped with 75 pounds of New Year's Eve scrap in their car"
-        },
-        {
-          "title": "Offentligt toilet sprængt i småstykker",
-          "link": "https://www.dr.dk/nyheder/seneste/offentligt-toilet-spraengt-i-smaastykker",
-          "publishedAt": "2026-12-23T15:21:09.000Z",
-          "titleEn": "Public toilet shattered to pieces"
-        },
-        {
-          "title": "Region Sjælland får ventetiden ned på flere områder",
-          "link": "https://www.dr.dk/nyheder/seneste/region-sjaelland-faar-ventetiden-ned-paa-flere-omraader",
-          "publishedAt": "2026-12-23T14:15:17.000Z",
-          "titleEn": "Region Zealand reducing waiting times in several areas"
-        },
-        {
-          "title": "Nordmand idømt fire års fængsel i Rusland",
-          "link": "https://www.dr.dk/nyheder/seneste/nordmand-idoemt-fire-aars-faengsel-i-rusland",
-          "publishedAt": "2026-12-23T14:07:05.000Z",
-          "titleEn": "Northerner sentenced to four years in prison in Russia"
         }
       ]
     },
@@ -80,97 +76,76 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-23T22:31:21.870Z",
+      "fetchedAt": "2026-12-24T12:57:02.184Z",
       "items": [
         {
-          "title": "Astrofysiker: Det kan ikke udelukkes, at julestjernen var en ufo",
-          "link": "https://politiken.dk/viden/viden/art11106089/Det-kan-ikke-udelukkes-at-julestjernen-var-en-ufo",
-          "summary": "Hvad viste sig på himlen over Betlehem julenat? Var det en komet, en døende stjerne eller et mirakel? Det har astrofysikken forsøgt at finde svar på.",
-          "image": "https://politiken.dk/incoming/img11109783.yxylo9/ORIGINALS/original_960/Comp%201_3",
-          "publishedAt": "2026-12-23T21:09:48.000Z",
-          "titleEn": "Astrophysicist: It cannot be ruled out that the Christmas Star was a UFO",
-          "summaryEn": "What appeared in the heavens above Bethlehem on Christmas Eve? Was it a comet, a dying star, or a miracle? Astrophysics has tried to answer that question."
+          "title": "Hollandsk domstol forbyder Meta at sælge smartbriller i landet",
+          "link": "https://politiken.dk/internationalt/art11112358/Hollandsk-domstol-forbyder-Meta-at-s%C3%A6lge-smartbriller-i-landet",
+          "summary": "Smartbriller udgør en uacceptabel trussel mod privatlivets fred, og de må derfor ikke sælges, mener domstol.",
+          "image": "https://politiken.dk/incoming/img11112363.cvpkj4/ORIGINALS/original_960/FILE%20PHOTO%20Meta%20Connect%20event%20at%20the%20companys%20headquarters%20in%20Menlo%20Park%20California",
+          "publishedAt": "2026-12-24T12:48:21.000Z"
         },
         {
-          "title": "»Det håb er nok slukket nu«: Russiske angreb med mange ofre sår tvivl om Trumps aftale med Putin",
-          "link": "https://politiken.dk/internationalt/art11112076/Russiske-angreb-med-mange-ofre-s%C3%A5r-tvivl-om-Trumps-aftale-med-Putin",
-          "summary": "Lige op til våbenhvilen er Ukraine blevet massivt angrebet af Rusland. Det afspejler ikke nogen større vilje til fred, mener ekspert.",
-          "image": "https://politiken.dk/incoming/img11112178.al18ph/ORIGINALS/original_960/Aftermath%20of%20a%20Russian%20drone%20attack%20in%20kyiv",
-          "publishedAt": "2026-12-23T21:00:54.000Z",
-          "titleEn": "⁇ The hope is probably gone now ⁇ : Russian attacks with many casualties cast doubt on Trump's deal with Putin",
-          "summaryEn": "Right up to the ceasefire, Ukraine has been under massive Russian attack. This does not reflect a greater desire for peace, says the expert."
+          "title": "Spotify undersøger problemer på musiktjenesten juleaftensdag",
+          "link": "https://politiken.dk/kultur/art11112359/Spotify-unders%C3%B8ger-problemer-p%C3%A5-musiktjenesten-juleaftensdag",
+          "summary": "Brugere beretter om problemer med Spotify. Musiktjenesten undersøger dem.",
+          "image": "https://politiken.dk/incoming/img11112361.urmh28/ORIGINALS/original_960/SPOTIFY-LAYOFFS",
+          "publishedAt": "2026-12-24T12:39:57.000Z"
         },
         {
-          "title": "Næsten alle kender ham, men de færreste vil genkende ham på gaden. Alligevel tror han ikke, han bare kan erstattes",
-          "link": "https://politiken.dk/kultur/art11071592/N%C3%A6sten-alle-kender-ham-men-de-f%C3%A6rreste-vil-genkende-ham-p%C3%A5-gaden.-Alligevel-tror-han-ikke-han-bare-kan-erstattes",
-          "summary": "Kunstig intelligens kan nu lave menneskelignende stemmer og erstatte skuespillerne, når tegnefilm skal oversættes til et andet sprog. Lars Thiesgaard tror bare ikke, at ai kan det allervigtigste.",
-          "image": "https://politiken.dk/incoming/img11108191.2jcl38/ORIGINALS/original_960/Lars%20Thiesgaard",
-          "publishedAt": "2026-12-23T20:06:28.000Z",
-          "titleEn": "Almost everyone knows him, but few will recognize him on the street. Still, he doesn't think he can just be replaced.",
-          "summaryEn": "Artificial intelligence can now create human-like voices and replace actors when cartoons are to be translated into another language. Lars Thiesgaard just doesn't think he knows the most important thing."
+          "title": "»Indbrudstyvene vil meget gerne arbejde i mørke«: Her er politiets råd til at holde tyvene ude",
+          "link": "https://politiken.dk/danmark/art11112255/Her-er-politiets-r%C3%A5d-til-at-holde-tyvene-ude",
+          "summary": "Allerede før juledagene er antallet af indbrud i danske hjem højere end hele sidste år. Julen plejer at være højtid for indbrud – men du kan selv gøre noget, lyder det fra politiet.",
+          "image": "https://politiken.dk/incoming/img11112259.99dtkz/ORIGINALS/original_960/Danmark%20har%20EU%20rekord%20i%20indbrud",
+          "publishedAt": "2026-12-24T12:37:03.000Z"
         },
         {
-          "title": "For nylig rakte jeg ud til min tætte veninde. Hendes svar gjorde mig jaloux",
-          "link": "https://politiken.dk/ibyen/brevkasse/art11100801/For-nylig-rakte-jeg-ud-til-min-t%C3%A6tte-veninde.-Hendes-svar-gjorde-mig-jaloux",
-          "summary": "Ibyens brevkasse giver ugentlige råd til byens hjerter. Denne uge er forfatter Ulrikke Bak gæsteredaktør til et spørgsmål om vennejalousi.",
-          "image": "https://politiken.dk/incoming/img11107842.28sela/ORIGINALS/original_960/Veninden",
-          "publishedAt": "2026-12-23T19:15:31.000Z",
-          "titleEn": "Recently, I reached out to my close friend. Her answer made me jealous.",
-          "summaryEn": "Ivy's mailbox provides weekly advice to the heart of the city. This week author Ulrikke Bak is guest editor for a question about friendship."
+          "title": "De har hentet gratis gaver og julepynt og reddet 1,2 tons mad fra skraldespanden",
+          "link": "https://politiken.dk/danmark/art11111297/De-har-hentet-gratis-gaver-og-julepynt-og-reddet-12-tons-mad-fra-skraldespanden",
+          "summary": "I Byhaven i København blev der juleaftensdag delt gratis mad ud. Nu bliver det, der skulle være endt i skraldespanden, i stedet en del af juleaften.",
+          "publishedAt": "2026-12-24T12:08:04.000Z"
         },
         {
-          "title": "Muslimsk debattør kalder Tesfaye modig: »Han opløser modsætningen mellem at være dansk og muslim«",
-          "link": "https://politiken.dk/danmark/art11109758/%C2%BBHan-opl%C3%B8ser-mods%C3%A6tningen-mellem-at-v%C3%A6re-dansk-og-muslim%C2%AB",
-          "summary": "To debattører hilser det velkommen, at Mattias Tesfaye (S) vil anerkende danske muslimer som en del af samfundet. Men de vil gerne se konkret handling. Og begge har blikket rettet mod deres børn.",
-          "image": "https://politiken.dk/incoming/img11110308.p37eio/ORIGINALS/original_960/Tanwir%20Ahmad",
-          "publishedAt": "2026-12-23T19:01:20.000Z",
-          "titleEn": "Muslim debater calls Tesfaye brave: he solves the contradiction between being Danish and Muslim",
-          "summaryEn": "Two debaters welcome the recognition by Mattias Tesfaye (S) of Danish Muslims as part of society. But they want to see concrete action. And both of them have their eyes on their children."
+          "title": "Jeg har altid sagt, at alle kan lære at synge. Men passer det?",
+          "link": "https://politiken.dk/kultur/art11086406/Jeg-har-altid-sagt-at-alle-kan-l%C3%A6re-at-synge.-Men-passer-det",
+          "summary": "Politikens Alma Kjær Agergaard har sunget, siden hun gik med ble. Og altid været overbevist om, at alle kan lære at synge. Men passer det egentlig? Og er der håb for alle dem, der går rundt om træet med svedige…",
+          "image": "https://politiken.dk/incoming/img11103502.1hhhby/ORIGINALS/original_960/Mariah%20Carey%20koncert",
+          "publishedAt": "2026-12-24T11:34:49.000Z"
         },
         {
-          "title": "Kanye West fejrer brylluppet næsten fire år efter vielsen",
-          "link": "https://politiken.dk/kultur/art11112167/Kanye-West-fejrer-brylluppet-n%C3%A6sten-fire-%C3%A5r-efter-vielsen",
-          "summary": "Kanye West har holdt bryllup med sin hustru og arkitekt, men afviser, at de blevet gift igen.",
-          "image": "https://politiken.dk/incoming/img11112172.xlrggl/ORIGINALS/original_960/AWARDS-GRAMMYS",
-          "publishedAt": "2026-12-23T18:33:41.000Z",
-          "titleEn": "Kanye West celebrates his wedding almost four years after the wedding",
-          "summaryEn": "Kanye West has been married to his wife and architect, but denies they've remarried."
+          "title": "Længere rejsetid og aflysninger mellem København og Odense",
+          "link": "https://politiken.dk/danmark/art11112325/L%C3%A6ngere-rejsetid-og-aflysninger-mellem-K%C3%B8benhavn-og-Odense",
+          "summary": "Banedanmark skal fjerne træer ved jernbanen mellem Sorø og Slagelse torsdag. Det skaber forstyrrelser.",
+          "image": "https://politiken.dk/incoming/img11112329.bv04y2/ORIGINALS/original_960/DSB%20har%20%C3%A5rets%20travleste%20rejsedag%20p%C3%A5%20skinnerne",
+          "publishedAt": "2026-12-24T11:09:59.000Z"
         },
         {
-          "title": "Det må være den tids svar på at sniffe coke på en stripklub",
-          "link": "https://politiken.dk/kultur/scene/art11054140/Det-m%C3%A5-v%C3%A6re-den-tids-svar-p%C3%A5-at-sniffe-coke-p%C3%A5-en-stripklub",
-          "summary": "Vi tænker ofte på Emma Gad som en kvindelig pioner. Men skurken i hendes mest populære teaterstykke var faktisk en feminist, skriver Victor Skov Jeppesen i dette essay.",
-          "image": "https://politiken.dk/incoming/img11075624.havn9q/ORIGINALS/original_960/ke002791_3928x5976",
-          "publishedAt": "2026-12-23T17:58:37.000Z",
-          "titleEn": "Must be the answer to that time of sniffing coke at a strip club.",
-          "summaryEn": "We often think of Emma Gad as a pioneer woman. But the villain in her most popular play was actually a feminist, writes Victor Skov Jeppesen in this essay."
+          "title": "Medier: Tomasson overtager midlertidigt cheftrænerjob i Norwich",
+          "link": "https://politiken.dk/sport/fodbold/art11112320/Medier-Tomasson-overtager-midlertidigt-cheftr%C3%A6nerjob-i-Norwich",
+          "summary": "Når Norwich ifølge medier ansætter Jon Dahl Tomasson, kommer han til at stå i spidsen for flere danskere.",
+          "image": "https://politiken.dk/incoming/img11112324.aspdo/ORIGINALS/original_960/FILES-FBL-WC-2026-EUR-SWE",
+          "publishedAt": "2026-12-24T10:58:04.000Z"
         },
         {
-          "title": "Afhoppet Google-ingeniør kommer med en skarp advarsel",
-          "link": "https://politiken.dk/internationalt/art11111099/Afhoppet-Google-ingeni%C3%B8r-kommer-med-en-skarp-advarsel",
-          "summary": "Google-afhopper advarer om en fjern dommedag, hvor vi er ved at miste den sporbarhed, som gør fejl og bedrag til at opdage i kunstig intelligens.",
-          "image": "https://politiken.dk/incoming/img11111702.n76sxn/ORIGINALS/original_960/AI%20RESEARCHER%20EXIT%202",
-          "publishedAt": "2026-12-23T17:19:36.000Z",
-          "titleEn": "The hopeless Google engineer comes with a sharp warning",
-          "summaryEn": "Google's pop-ups warn of a distant doomsday where we're losing traceability, which makes mistakes and deceit to artificial intelligence detection."
+          "title": "Saunaer ved havnebad i Aarhus i brand torsdag morgen",
+          "link": "https://politiken.dk/danmark/art11112294/Saunaer-ved-havnebad-i-Aarhus-i-brand-torsdag-morgen",
+          "summary": "Ingen er kommet til skade i brand i Havnebadet i Aarhus’ saunaer. Brandvæsnet fik hurtigt slukket branden.",
+          "image": "https://politiken.dk/incoming/img11112296.grto2g/ORIGINALS/original_960/Ny%20vinterbadeforening%20i%20Havnebadet",
+          "publishedAt": "2026-12-24T10:34:41.000Z"
         },
         {
-          "title": "Mange danskere frygter konflikt i julen. Men terapeuten har et råd til at undgå det",
-          "link": "https://politiken.dk/danmark/art11101219/Mange-danskere-frygter-konflikt-i-julen.-Men-terapeuten-har-et-r%C3%A5d-til-at-undg%C3%A5-det",
-          "summary": "Jul betyder for nogle mødet med svære relationer. Det kan hjælpe at forberede sig på de situationer, der typisk udløser konflikterne, siger familieterapeut.",
-          "image": "https://politiken.dk/incoming/img11103550.ddfy6b/ORIGINALS/original_960/Min%20f%C3%B8rste%20jul",
-          "publishedAt": "2026-12-23T16:02:13.000Z",
-          "titleEn": "Many Danes fear conflict at Christmas. But the therapist has advice on how to avoid it.",
-          "summaryEn": "For some, Christmas is a meeting with difficult relationships. It can help prepare for situations that typically trigger conflict, says family therapist."
+          "title": "Familien Cristian fra Rumænien har købt hus i Skagen: »Jeg tror ikke, vi vender tilbage«",
+          "link": "https://politiken.dk/danmark/art11097128/%C2%BBJeg-tror-ikke-vi-vender-tilbage%C2%AB",
+          "summary": "Frederikshavn Kommune hjælper udenlandske familier til at bosætte sig, fordi der mangler arbejdskraft og skattekroner. Efter at have taget tilløb gennem flere år har familien Cristian fra Rumænien købt eget hus i Skagen.",
+          "image": "https://politiken.dk/incoming/img11097140.5dqu0m/ORIGINALS/original_960/Rum%C3%A6nske%20arbejdere%20p%C3%A5%20skibsv%C3%A6rft%20i%20Skagen",
+          "publishedAt": "2026-12-24T10:24:08.000Z"
         },
         {
-          "title": "Han har 28 sønner og 30 døtre: »Nogle gange går mine børn sultne i seng, men jeg stoler på, at Gud tager sig af dem«",
-          "link": "https://politiken.dk/internationalt/art11089856/%C2%BBNogle-gange-g%C3%A5r-mine-b%C3%B8rn-sultne-i-seng-men-jeg-stoler-p%C3%A5-at-Gud-tager-sig-af-dem%C2%AB",
-          "summary": "Abdul Sadiq, en 59-årig mand fra provinsen Uruzgan i Afghanistan, har en ganske usædvanlig stor familie, men selv om han har økonomiske problemer, fortryder han ingenting.",
-          "image": "https://politiken.dk/incoming/img11089927.l3hvny/ORIGINALS/original_960/img-6179mov-j5w8er",
-          "publishedAt": "2026-12-23T16:02:09.000Z",
-          "titleEn": "He has 28 sons and 30 daughters: \"Sometimes my children go to bed hungry, but I trust that God will take care of them\"",
-          "summaryEn": "Abdul Sadiq, a 59-year-old man from the province of Uruzgan in Afghanistan, has an unusually large family, but despite having financial problems, he has no regrets."
+          "title": "Rusland anklager Ukraine for brud på julevåbenhvile",
+          "link": "https://politiken.dk/internationalt/art11112282/Rusland-anklager-Ukraine-for-brud-p%C3%A5-julev%C3%A5benhvile",
+          "summary": "Rusland beskylder Ukraine for 346 brud på våbenhvile. Mulige konsekvenser for våbenhvilen fremgår ikke.",
+          "image": "https://politiken.dk/incoming/img11112283.q203ww/ORIGINALS/original_960/RUSSIA-PUTIN",
+          "publishedAt": "2026-12-24T09:36:14.000Z"
         }
       ]
     },
@@ -181,94 +156,74 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-23T22:31:21.392Z",
+      "fetchedAt": "2026-12-24T12:57:01.558Z",
       "items": [
         {
-          "title": "Fransk skiløber tager slalomsejr i traditionsrig dyst",
-          "link": "https://www.berlingske.dk/sport/fransk-skiloeber-tager-slalomsejr-i-traditionsrig-dyst?referrer=RSS",
-          "summary": "Ingen kunne følge med franske Paco Rassat, som onsdag vandt slalomløbet i italienske Madonna di Campiglio.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170600949.webp?t[strip]=true&t[quality]=70&accessToken=034392a2604b27e5acd22c585cc022c3f65e35eeea8cd1a9f77461ebe07b7928",
-          "publishedAt": "2026-12-23T21:43:49.000Z",
-          "titleEn": "French skiers take slalom victory in a traditional competition",
-          "summaryEn": "No one could keep up with Frenchman Paco Rassat, who won the slalom race in Italy's Madonna di Campiglio on Wednesday."
+          "title": "Spotify havde problemer på musiktjenesten juleaftensdag",
+          "link": "https://www.berlingske.dk/danmark/spotify-havde-problemer-paa-musiktjenesten-juleaftensdag?referrer=RSS",
+          "summary": "Brugere berettede om problemer med Spotify. Musiktjenesten har løst dem og takker for tålmodigheden.",
+          "publishedAt": "2026-12-24T12:43:46.000Z"
         },
         {
-          "title": "Julen begynder med våbenhvile i Ukraine og Rusland",
-          "link": "https://www.berlingske.dk/internationalt/julen-begynder-med-vaabenhvile-i-ukraine-og-rusland?referrer=RSS",
-          "summary": "En våbenhvile mellem Ukraine og Rusland er trådt i kraft i anledning af julen. Våbenhvilen varer 48 timer.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170600584.webp?t[strip]=true&t[quality]=70&accessToken=c0fa9bd4849e5ea1fb01692b756abcb917046ef8df60072204b7d852d4e5153b",
-          "publishedAt": "2026-12-23T21:27:46.000Z",
-          "titleEn": "Christmas begins with a ceasefire in Ukraine and Russia",
-          "summaryEn": "A ceasefire between Ukraine and Russia has entered into force on the occasion of Christmas. The ceasefire will last for 48 hours."
+          "title": "Står »sund økonomi« øverst på din ønskeliste? Rådgiver afslører fem genveje",
+          "link": "https://www.berlingske.dk/dine-penge/staar-sund-oekonomi-oeverst-paa-din-oenskeliste-raadgiver-afsloerer-fem-genveje?referrer=RSS",
+          "summary": "Vil du have en sundere økonomi i 2027, har Danske Banks privatøkonomiske rådgiver fem pengevaner, som du nemt kan tage til dig. Dem afslører hun i seneste episode af podcasten »Bliv rigere«.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170497369.webp?t[strip]=true&t[quality]=70&accessToken=d21f1241f105de0df136ed017eb57ba4b7ae31cfeb10741ac4ac97b4758d74bb",
+          "publishedAt": "2026-12-24T12:41:53.000Z"
         },
         {
-          "title": "Når man ser på tallene for ikkevestlige indvandreres beskæftigelse, forstår man godt, hvorfor skattetrykket er så højt i Danmark",
-          "link": "https://www.berlingske.dk/laesere/naar-man-ser-paa-tallene-for-ikkevestlige-indvandreres-beskaeftigelse-forstaar-man-godt-hvorfor-skattetrykket-er-saa-hoejt-i-danmark?referrer=RSS",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/169987894.webp?t[strip]=true&t[quality]=70&accessToken=5ebdbbe882713e692ec4345610de5b7a65ec14217f389aec03988b0608938b96",
-          "publishedAt": "2026-12-23T20:48:01.000Z",
-          "titleEn": "When you look at the employment figures of non-Western immigrants, you can understand why tax pressure is so high in Denmark."
+          "title": "Officielt: Tomasson bliver cheftræner i Norwich resten af sæsonen",
+          "link": "https://www.berlingske.dk/sport/officielt-tomasson-bliver-cheftraener-i-norwich-resten-af-saesonen?referrer=RSS",
+          "summary": "Jon Dahl Tomasson skal stå i spidsen for flere danske spillere i Norwich som cheftræner resten af sæsonen.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170605839.webp?t[strip]=true&t[quality]=70&accessToken=f7737d42c3315a93072f6727e321601faf5ebf59a6046cd30af9441faba4fe97",
+          "publishedAt": "2026-12-24T12:36:47.000Z"
         },
         {
-          "title": "Kineserne siger nej til Vestens luksussymboler – det skaber store problemer for Louis Vuitton",
-          "link": "https://www.berlingske.dk/business/kineserne-siger-nej-til-vestens-luksussymboler--det-skaber-store-problemer-for-louis-vuitton?referrer=RSS",
-          "summary": "Louis Vuitton taber terræn i Kina, som ellers har været et godt marked for den verdensomspændende designerkæde. Flere forklaringer er i spil, og blandt andet et mærkværdigt søgsmål mod en kinesisk tekæde bliver nævnt.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170582795.webp?t[strip]=true&t[quality]=70&accessToken=aa684185e045bbc2a087b6b3a4991ef9ba27cb14e6d770821f48c341683b781c",
-          "publishedAt": "2026-12-23T20:30:01.000Z",
-          "titleEn": "The Chinese are saying no to Western luxury symbols, which is causing big problems for Louis Vuitton.",
-          "summaryEn": "Louis Vuitton is losing ground in China, which has otherwise been a good market for the worldwide designer chain. Several explanations are at stake, including a curious lawsuit against a Chinese chain."
+          "title": "Hollandsk domstol forbyder Meta at sælge smartbriller i landet",
+          "link": "https://www.berlingske.dk/internationalt/hollandsk-domstol-forbyder-meta-at-saelge-smartbriller-i-landet?referrer=RSS",
+          "summary": "Smartbriller udgør en uacceptabel trussel mod privatlivets fred, og de må derfor ikke sælges, mener domstol.",
+          "publishedAt": "2026-12-24T12:29:46.000Z"
         },
         {
-          "title": "Norsk statsborger idømt fire års fængsel i Rusland",
-          "link": "https://www.berlingske.dk/internationalt/norsk-statsborger-idoemt-fire-aars-faengsel-i-rusland?referrer=RSS",
-          "summary": "Odd Rune Berg blev anholdt i Rusland, efter at en toldbetjent tidligere havde fundet 12 patroner i hans bil.",
-          "publishedAt": "2026-12-23T20:27:50.000Z",
-          "titleEn": "Norwegian citizen sentenced to four years in prison in Russia",
-          "summaryEn": "Odd Rune Berg was arrested in Russia after a customs officer earlier found 12 cartridges in his car."
+          "title": "Singapore rejser sigtelse mod selskab bag Nvidia-skandale",
+          "link": "https://www.berlingske.dk/internationalt/singapore-rejser-sigtelse-mod-selskab-bag-nvidia-skandale?referrer=RSS",
+          "summary": "Singapore rejser som det første land sigtelse mod Megaspeed efter en paragraf, der bruges i sager om hvidvask.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170606559.webp?t[strip]=true&t[quality]=70&accessToken=61cc52562d8e7521b50d9b0a61c955cface041842cdc58c58650c775dc97b282",
+          "publishedAt": "2026-12-24T12:13:46.000Z"
         },
         {
-          "title": "Ældre herre er alvorligt tilskadekommen efter påkørsel i Odense",
-          "link": "https://www.berlingske.dk/indland/aeldre-herre-er-alvorligt-tilskadekommen-efter-paakoersel-i-odense?referrer=RSS",
-          "summary": "Fyns Politi melder om en alvorlig færdselsulykke mellem en 87-årig fodgænger og en bil onsdag aften.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170599895.webp?t[strip]=true&t[quality]=70&accessToken=5b7364bca6e688b669bbc2c75305e887fdeeb3ef1c0b68453d04b14d3e1c6ef1",
-          "publishedAt": "2026-12-23T20:27:46.000Z",
-          "titleEn": "Elderly gentlemen are seriously injured after driving in Odense",
-          "summaryEn": "Police report a serious car accident between an 87-year-old pedestrian and a car Wednesday night."
+          "title": "Tech-boss advarer mod akut situation: AI er nu »klogere end mennesker på flere vigtige områder«",
+          "link": "https://www.berlingske.dk/business/tech-boss-advarer-mod-akut-situation-aier-nu-klogere-end-mennesker-paa-flere-vigtige-omraader?referrer=RSS",
+          "summary": "OpenAIs topchef blæser i advarselshornet og kalder situationen et »kritisk tidspunkt« for AI. Nu opfordrer han den amerikanske regering til at gribe ind.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170604272.webp?t[strip]=true&t[quality]=70&accessToken=dfcff8834f2b1fb085d5c4474ceea2adea44c749af7a16c7cef25d036b393444",
+          "publishedAt": "2026-12-24T12:05:43.000Z"
         },
         {
-          "title": "»Og det skete i de dage …« Ja-ja, men hvad skete der så? Her er de bedste bøger om jul",
-          "link": "https://www.berlingske.dk/litteratur/og-det-skete-i-de-dage--ja-ja-men-hvad-skete-der-saa-her-er-de-bedste-boeger-om-jul?referrer=RSS",
-          "summary": "Julen er ikke kun gaver og hygge. Den er også familieopgør, ensomhed, pinlige øjeblikke og overspændte nerver. Berlingskes litteraturredaktør har fundet syv romaner, der viser julens mange sindsstemninger. Find den bog,…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/137829597.webp?t[strip]=true&t[quality]=70&accessToken=74a9c42ec3ea0275e7fb67d92abe27d0be74a6ecff4c8c50b5fd438f2dde9d17",
-          "publishedAt": "2026-12-23T20:13:18.000Z",
-          "titleEn": "And it happened in those days... Yeah, yeah, but what happened then? Here are the best Christmas books.",
-          "summaryEn": "Christmas isn't just presents and fun. It's also family strife, loneliness, embarrassing moments and tense nerves. The literary editor of Berlingske has found seven novels that show the many moods of Christmas. Find that book..."
+          "title": "Slovenien dropper næste års Eurovision på grund af økonomi",
+          "link": "https://www.berlingske.dk/internationalt/slovenien-dropper-naeste-aars-eurovision-paa-grund-af-oekonomi?referrer=RSS",
+          "summary": "Flere lande boykotter Eurovision på grund af Israel. For Slovenien og Tjekkiet skyldes fraværet økonomi.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170606495.webp?t[strip]=true&t[quality]=70&accessToken=1d43927cce2ce890456f77b8c5ae0341772b4f15ec6f54e7437f68965c07f7e4",
+          "publishedAt": "2026-12-24T12:01:46.000Z"
         },
         {
-          "title": "Bakken Bears holder jul med endnu en europæisk sejr",
-          "link": "https://www.berlingske.dk/sport/bakken-bears-holder-jul-med-endnu-en-europaeisk-sejr?referrer=RSS",
-          "summary": "For fjerde gang i træk vandt Bakken Bears en kamp i Fiba Europe Cup og tog dermed førstepladsen i gruppen.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170599653.webp?t[strip]=true&t[quality]=70&accessToken=5c65f0b28f8dee63cf5302525b4a543f954b74562ccdb434239f66023327b65d",
-          "publishedAt": "2026-12-23T20:04:46.000Z",
-          "titleEn": "The Hill Bears celebrate Christmas with another European victory",
-          "summaryEn": "For the fourth time in a row, the Bakken Bears won a match in the Fiba Europe Cup and thus took first place in the group."
+          "title": "Træfældninger gav forsinkelser mellem Odense og København",
+          "link": "https://www.berlingske.dk/indland/traefaeldninger-gav-forsinkelser-mellem-odense-og-koebenhavn?referrer=RSS",
+          "summary": "Banedanmark fjernede træer ved jernbanen mellem Sorø og Slagelse torsdag. Det skabte forstyrrelser.",
+          "publishedAt": "2026-12-24T11:48:46.000Z"
         },
         {
-          "title": "Trumps drøm om Grønland blev løst – alt andet er stadigvæk kaosramt",
-          "link": "https://www.berlingske.dk/internationalt/trumps-droem-om-groenland-blev-loest--alt-andet-er-stadigvaek-kaosramt?referrer=RSS",
-          "summary": "2026 startede med en sejr til Trump, men endte med at gøre ham til en »halt and«. Midt i det hele fik vi Iran-krigen, men vi fik løst balladen om Grønland. Krigen i Ukraine fortsætter, og den rammer Europa hårdt.…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170559019.webp?t[strip]=true&t[quality]=70&accessToken=017d0b6cb42e2ba19faa0ae27478d071f8e4198b5d7b66f0032dce1348d8e779",
-          "publishedAt": "2026-12-23T19:53:33.000Z",
-          "titleEn": "Trump's Greenland dream was solved. Everything else is still in chaos.",
-          "summaryEn": "2026 started with a victory for Trump, but ended up making him a halt. In the middle of it all, we got the Iran war, but we got the Greenland scandal solved. The war in Ukraine continues, and it's hitting Europe hard."
+          "title": "Rusland beskylder Ukraine for brud på våbenhvile",
+          "link": "https://www.berlingske.dk/internationalt/rusland-beskylder-ukraine-for-brud-paa-vaabenhvile?referrer=RSS",
+          "summary": "Rusland beskylder Ukraine for brud på våbenhvile, men ser samtidig mindsket intensitet ved frontlinjen.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170604757.webp?t[strip]=true&t[quality]=70&accessToken=73800467531c5e69ad58eb9ae57f5324b23ece462a04cdcd4b5b774b73ebd93a",
+          "publishedAt": "2026-12-24T11:41:46.000Z"
         },
         {
-          "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
-          "link": "https://www.berlingske.dk/internationalt/tidligere-centralbankchef-skal-forsoege-at-danne-regering-i-serbien?referrer=RSS",
-          "summary": "To måneder efter valget - og to uger efter enorm eksplosion - får Dejan Soskic til opgave at danne regering.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170599440.webp?t[strip]=true&t[quality]=70&accessToken=972ee0cab769753d67d025513fea792603cf59af30e79560733ac3f5d3d9f86d",
-          "publishedAt": "2026-12-23T19:39:46.000Z",
-          "titleEn": "Former central bank governor to try to form government in Serbia",
-          "summaryEn": "Two months after the election - and two weeks after the huge explosion - Dejan Soskic is tasked with forming a government."
+          "title": "Landsholdskomet har ingen forventninger: Sygt meget konkurrence",
+          "link": "https://www.berlingske.dk/sport/landsholdskomet-har-ingen-forventninger-sygt-meget-konkurrence?referrer=RSS",
+          "summary": "Cecilie Fløe er Danmarks dyrest handlede spiller og en profil for landsholdet, men tager intet for givet.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170606237.webp?t[strip]=true&t[quality]=70&accessToken=7f8da8b121c300347a2c223720d3b576573ef93e4873e839d1ea4ab79174f73a",
+          "publishedAt": "2026-12-24T11:31:50.000Z"
         }
       ]
     }
