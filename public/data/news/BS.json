@@ -3,84 +3,37 @@
   "outlets": [
     {
       "outlet": {
-        "id": "tribune242",
-        "name": "The Tribune",
-        "homepage": "https://www.tribune242.com",
-        "lang": "en-BS"
-      },
-      "fetchedAt": "2026-12-22T13:10:55.754Z",
-      "items": [
-        {
-          "title": "12212026 EDITION",
-          "link": "https://tribune242.com/news/2026/dec/21/12212026-edition/",
-          "summary": "Monday, December 12th, 2026",
-          "publishedAt": "2026-12-21T23:00:00.000Z"
-        },
-        {
-          "title": "Davis: 'I am on the wall and I'm not coming down'",
-          "link": "https://tribune242.com/news/2026/dec/21/house-erupts-as-davis-defends-governments-priorities-amid-corruption-controversy/",
-          "summary": "PRIME Minister Philip “Brave” Davis today declared to Parliament he was “on the wall” and was not coming down amid mounting pressure and speculation about resignations over allegations of drug trafficking and corruption.",
-          "publishedAt": "2026-12-21T17:17:00.000Z"
-        },
-        {
-          "title": "Lamar Taylor and Team Intercontinental finish 4th at London Aquatics Centre",
-          "link": "https://tribune242.com/news/2026/dec/21/lamar-taylor-and-team-intercontinental-finish-4th-at-london-aquatics-centre/",
-          "summary": "LAMAR Taylor turned in some credible performances in his individual and relay events to lead Team Intercontinental to a fourth-place finish at the International Swimming League's All-Star Match at the London Aquatics…",
-          "publishedAt": "2026-12-21T16:09:00.000Z"
-        },
-        {
-          "title": "Bahamians steal the show",
-          "link": "https://tribune242.com/news/2026/dec/21/bahamians-steal-the-show/",
-          "summary": "BAHAMIAN national team softball player Thela Stevens and baseball player Dalaan Adderley brought both championships home after winning their respective divisions at the ninth edition of the Don’t Blink Home Run Derby in…",
-          "publishedAt": "2026-12-21T16:07:00.000Z"
-        },
-        {
-          "title": "Bahamas cannot afford the bill when crime pays",
-          "link": "https://tribune242.com/news/2026/dec/21/bahamas-cannot-afford-the-bill-when-crime-pays/",
-          "summary": "While crime pays, the question remains: Who ultimately bears the cost? When criminal proceeds enter legitimate commerce, businesses and financial institutions, taxpayers and the entire country may be forced to pay for…",
-          "publishedAt": "2026-12-21T15:11:00.000Z"
-        },
-        {
-          "title": "‘All winds in our favour’: Resorts target record ‘27",
-          "link": "https://tribune242.com/news/2026/dec/21/all-winds-in-our-favour-resorts-target-record-27/",
-          "summary": "MAJOR Bahamian resorts are enjoying 5-7 percent growth in average daily room (ADRs) rates and yields, a senior hotelier has revealed, adding: “All winds have been in favour of The Bahamas.”",
-          "publishedAt": "2026-12-21T15:09:00.000Z"
-        },
-        {
-          "title": "Sanctioned attorney acting for Treasurer in $26m deal",
-          "link": "https://tribune242.com/news/2026/dec/21/sanctioned-attorney-acting-for-treasurer-in-26m-deal/",
-          "summary": "A BAHAMIAN attorney now sanctioned by both this nation and the US was representing the Treasurer and Department of Inland Revenue (DIR) in a potential $26m deal involving the former Ginn project just months ago.",
-          "publishedAt": "2026-12-21T15:07:00.000Z"
-        },
-        {
-          "title": "Opposition: $20m affordable housing project set to ‘tell a damning story’",
-          "link": "https://tribune242.com/news/2026/dec/21/opposition-20m-affordable-housing-project-set-to-tell-a-damning-story/",
-          "summary": "THE OPPOSITION yesterday demanded full disclosure over how the Government’s flagship $20m affordable housing project was awarded to a contractor controlled by an accused drug trafficker, asserting: “This will tell a…",
-          "publishedAt": "2026-12-21T15:03:00.000Z"
-        },
-        {
-          "title": "Op-Ed • John Delaney, KC, former Attorney General",
-          "link": "https://tribune242.com/news/2026/dec/21/op-ed-john-delaney-kc-former-attorney-general/",
-          "summary": "US authorities allege that a major international drug trafficking network used The Bahamas as a key transit point for cocaine from Colombia and Venezuela, bound for the United States.",
-          "publishedAt": "2026-12-21T14:36:00.000Z"
-        },
-        {
-          "title": "America’s cocaine habit: why The Bahamas cannot win this fight alone",
-          "link": "https://tribune242.com/news/2026/dec/21/americas-cocaine-habit-why-the-bahamas-cannot-win-this-fight-alone/",
-          "summary": "GOVERNMENTS spend billions intercepting cocaine shipments, arresting traffickers and destroying laboratories, yet production and seizures keep hitting records.",
-          "publishedAt": "2026-12-21T14:30:00.000Z"
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "our-news-bs",
         "name": "Our News",
         "homepage": "https://ournews.bs",
         "lang": "en-BS"
       },
-      "fetchedAt": "2026-12-24T12:56:44.150Z",
+      "fetchedAt": "2026-12-24T22:27:05.037Z",
       "items": [
+        {
+          "title": "Attorney Asks To Withdraw From Jonathan Eric “Player” Gardiner Case",
+          "link": "https://ournews.bs/attorney-asks-to-withdraw-from-jonathan-eric-player-gardiner-case/",
+          "summary": "UNITED STATES - A potential setback in the U.S. drug trafficking case against Jonathan Eric \"Player\" Gardiner.",
+          "publishedAt": "2026-12-24T21:25:57.000Z"
+        },
+        {
+          "title": "Opposition Senators Continue Calls For Resignations",
+          "link": "https://ournews.bs/opposition-senators-continue-calls-for-resignations/",
+          "summary": "NASSAU, THE BAHAMAS - It's just days before Christmas, but the opposition is keeping the pressure on the Davis Administration, renewing its calls for resignations.",
+          "publishedAt": "2026-12-24T13:52:30.000Z"
+        },
+        {
+          "title": "BECAWU Sounds Alarm Over Christmas Pay Issues",
+          "link": "https://ournews.bs/becawu-sounds-alarm-over-christmas-pay-issues/",
+          "summary": "NASSAU, THE BAHAMAS - Christmas is just two days away, but some public servants are still waiting to be paid in full.",
+          "publishedAt": "2026-12-24T13:51:19.000Z"
+        },
+        {
+          "title": "BPSU President: “Ninety Nine And A Half Won’t Do”",
+          "link": "https://ournews.bs/bpsu-president-ninety-nine-and-a-half-wont-do/",
+          "summary": "NASSAU, THE BAHAMAS - A promised payday, but not everyone is seeing the money.",
+          "publishedAt": "2026-12-24T13:47:21.000Z"
+        },
         {
           "title": "Clint Eastwood, Tough-Guy Movie Star And Oscar-Winning Director, Dies At 96",
           "link": "https://ournews.bs/clint-eastwood-tough-guy-movie-star-and-oscar-winning-director-dies-at-96/",
@@ -116,30 +69,6 @@
           "link": "https://ournews.bs/protest-ends-questions-of-trust-and-accountability-remain/",
           "summary": "NASSAU, BAHAMAS - Following Monday's demonstration in Rawson Square, Bahamians are weighing in on the growing call for accountability, and whether those in power are truly listening.",
           "publishedAt": "2026-12-24T00:48:50.000Z"
-        },
-        {
-          "title": "Downtown Businesses Brace for Junkanoo Disruptions",
-          "link": "https://ournews.bs/downtown-businesses-brace-for-junkanoo-disruptions/",
-          "summary": "NASSAU, BAHAMAS - While thousands of Bahamians are preparing to celebrate one of the country's most cherished cultural traditions, some downtown business owners are bracing for disruptions during the busy holiday…",
-          "publishedAt": "2026-12-24T00:48:32.000Z"
-        },
-        {
-          "title": "Returning Bay Street to Normalcy After Junkanoo Parades",
-          "link": "https://ournews.bs/returning-bay-street-to-normalcy-after-junkanoo-parades/",
-          "summary": "NASSAU, BAHAMAS - When the music stops and the last Junkanoo group leaves Bay Street, another major undertaking begins — cleaning up after the country's biggest cultural celebration.",
-          "publishedAt": "2026-12-24T00:48:28.000Z"
-        },
-        {
-          "title": "Royal Beach Club Celebrates a Year of Growth and Local Partnerships",
-          "link": "https://ournews.bs/royal-beach-club-celebrates-a-year-of-growth-and-local-partnerships/",
-          "summary": "Royal Caribbean International celebrating a major milestone today — one year since opening its Royal Beach Club on Paradise Island.",
-          "publishedAt": "2026-12-24T00:48:00.000Z"
-        },
-        {
-          "title": "Munroe and Major Crowned Baldacci Open National Champions",
-          "link": "https://ournews.bs/munroe-and-major-crowned-baldacci-open-national-champions/",
-          "summary": "NASSAU, BAHAMAS - Addyson Munroe and Michael Major Jr. are the 2026 Giorgio Baldacci Open Nationals champions, following the conclusion of the Bahamas Lawn Tennis Association's national tournament.",
-          "publishedAt": "2026-12-24T00:47:49.000Z"
         }
       ]
     }

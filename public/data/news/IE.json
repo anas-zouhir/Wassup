@@ -8,21 +8,28 @@
         "homepage": "https://www.rte.ie/news/",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-24T12:57:14.629Z",
+      "fetchedAt": "2026-12-24T22:27:30.551Z",
       "items": [
         {
-          "title": "Zelensky in call to extend Christmas truce for two weeks",
-          "link": "https://www.rte.ie/news/ukraine/2026/1224/1603975-ukraine-russia/",
-          "summary": "Ukrainian President Volodymyr Zelensky has called to extend a Christmas truce for a full two weeks, as a fragile deal to pause hostilities with Russia for 48 hours appeared to be holding.",
-          "image": "https://www.rte.ie/images/002591cd-800.jpg",
-          "publishedAt": "2026-12-24T02:33:40.000Z"
+          "title": "Man charged in connection with Waterford investigation",
+          "link": "https://www.rte.ie/news/ireland/2026/1224/1603978-waterford-arson-investigation/",
+          "summary": "A 27-year-old man been charged in connection with the investigation into the deaths of five members of the English family in an arson attack at their home in Waterford two months ago.",
+          "image": "https://www.rte.ie/images/0025921e-800.jpg",
+          "publishedAt": "2026-12-24T06:34:49.000Z"
         },
         {
-          "title": "Man due in court over Waterford arson investigation",
-          "link": "https://www.rte.ie/news/ireland/2026/1224/1603978-waterford-arson-investigation/",
-          "summary": "A 27-year-old man is due in court after he was charged in connection with an arson attack in Waterford city in which five family members were killed.",
-          "image": "https://www.rte.ie/images/0025298e-800.jpg",
-          "publishedAt": "2026-12-24T06:34:49.000Z"
+          "title": "'Dig deep' - musicians on Christmas busk without Hansard",
+          "link": "https://www.rte.ie/news/dublin/2026/1224/1603961-christmas-eve-busk/",
+          "summary": "Hundreds of people gathered on South King Street outside the Gaiety Theatre for the Dublin Simon Community's Christmas Eve busk.",
+          "image": "https://www.rte.ie/images/00259245-800.jpg",
+          "publishedAt": "2026-12-24T00:01:00.000Z"
+        },
+        {
+          "title": "Ukraine, Russia say truce holding despite violations",
+          "link": "https://www.rte.ie/news/ukraine/2026/1224/1603975-ukraine-russia/",
+          "summary": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported, but each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire.",
+          "image": "https://www.rte.ie/images/00259242-800.jpg",
+          "publishedAt": "2026-12-24T02:33:40.000Z"
         },
         {
           "title": "Driver detected at 102km/h in 60km/h zone in Dublin",
@@ -32,23 +39,9 @@
           "publishedAt": "2026-12-24T09:46:08.000Z"
         },
         {
-          "title": "OpenAI resumes use of model whose agents planned wedding",
-          "link": "https://www.rte.ie/news/2026/1224/1603981-openai-wedding/",
-          "summary": "OpenAI has said it would adopt tighter ⁠conditions in resuming internal use of an experimental AI model that built a virtual world for a group wedding after employee instructions contributed to the model's pursuit of its…",
-          "image": "https://www.rte.ie/images/00258d54-800.jpg",
-          "publishedAt": "2026-12-24T07:12:47.000Z"
-        },
-        {
-          "title": "Countdown is over as Santa's sleigh is on its way",
-          "link": "https://www.rte.ie/news/ireland/2026/1224/1604003-santa-christmas-eve/",
-          "summary": "The countdown is finally over and Santa Claus has begun the biggest delivery operation in the world.",
-          "image": "https://www.rte.ie/images/00156974-800.jpg",
-          "publishedAt": "2026-12-24T11:37:32.000Z"
-        },
-        {
           "title": "Dutch court orders Meta to halt sales of smart glasses",
           "link": "https://www.rte.ie/news/2026/1224/1603985-meta-dutch-ban/",
-          "summary": "A Dutch court ruled that the glasses posed an unacceptable threat to privacy by enabling widespread covert filming. Meta said it fundamentally disagreed with the order and would appeal.",
+          "summary": "A Dutch court on Thursday has ordered an immediate ban on the sale in the Netherlands of Meta glasses, saying use of the glasses with an in-built camera can lead to \"large-scale and structural\" privacy breaches.",
           "image": "https://www.rte.ie/images/00253a01-800.jpg",
           "publishedAt": "2026-12-24T07:43:50.000Z"
         },
@@ -60,25 +53,32 @@
           "publishedAt": "2026-12-24T06:50:29.000Z"
         },
         {
-          "title": "Man arrested as cannabis worth €1.6m seized in Dublin",
-          "link": "https://www.rte.ie/news/2026/1224/1604002-dublin-drug-seizure/",
-          "summary": "A man in his 40s has been arrested after €1.6 million worth of cannabis was seized in Dublin yesterday.",
-          "image": "https://www.rte.ie/images/002591f8-800.jpg",
-          "publishedAt": "2026-12-24T11:03:53.000Z"
+          "title": "Nursery retailer Tony Kealys hit by customer data theft",
+          "link": "https://www.rte.ie/news/business/2026/1224/1604005-tony-kealys-data-breach/",
+          "summary": "Tony Kealys, a major pram and nursery retailer, said its customers' data was stolen in a data breach incident targeting a third-party provider Yotpo.",
+          "image": "https://www.rte.ie/images/00259220-800.jpg",
+          "publishedAt": "2026-12-24T11:52:25.000Z"
         },
         {
-          "title": "Annual Christmas Eve busk set to remember Glen Hansard",
-          "link": "https://www.rte.ie/news/ireland/2026/1224/1603961-christmas-eve-busk/",
-          "summary": "The 16th annual Dublin Simon Christmas Eve busk will pay tribute to one of its founding fathers, Glen Hansard, after his death earlier this year.",
-          "image": "https://www.rte.ie/images/002591ab-800.jpg",
-          "publishedAt": "2026-12-24T00:01:00.000Z"
+          "title": "Countdown is over as Santa's sleigh is on its way",
+          "link": "https://www.rte.ie/news/ireland/2026/1224/1604003-santa-christmas-eve/",
+          "summary": "The countdown is finally over and Santa Claus is undertaking the biggest delivery operation in the world.",
+          "image": "https://www.rte.ie/images/0025923f-800.jpg",
+          "publishedAt": "2026-12-24T11:37:32.000Z"
         },
         {
-          "title": "Christmas Eve supermoon lights up night sky",
-          "link": "https://www.rte.ie/news/2026/1223/1603963-supermoon-ireland/",
-          "summary": "The brightest and biggest supermoon of the year lit up the night sky in the early hours of Christmas Eve.",
-          "image": "https://www.rte.ie/images/002591ce-800.jpg",
-          "publishedAt": "2026-12-23T20:32:23.000Z"
+          "title": "OpenAI resumes use of model whose agents planned wedding",
+          "link": "https://www.rte.ie/news/2026/1224/1603981-openai-wedding/",
+          "summary": "OpenAI has said it would adopt tighter ⁠conditions in resuming internal use of an experimental AI model that built a virtual world for a group wedding after employee instructions contributed to the model's pursuit of its…",
+          "image": "https://www.rte.ie/images/00258d54-800.jpg",
+          "publishedAt": "2026-12-24T07:12:47.000Z"
+        },
+        {
+          "title": "Photo agency ceases trading after 32 years in business",
+          "link": "https://www.rte.ie/news/business/2026/1224/1604001-rollingnews-closure/",
+          "summary": "A \"sea change\" in the media and new technology has seen the Photocall Picture Agency, trading as Photocall Ireland and RollingNews.ie, close its doors after 32 years.",
+          "image": "https://www.rte.ie/images/002591f9-800.jpg",
+          "publishedAt": "2026-12-24T11:06:24.000Z"
         }
       ]
     },
@@ -89,14 +89,63 @@
         "homepage": "https://www.irishtimes.com",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-24T12:57:14.965Z",
+      "fetchedAt": "2026-12-24T22:27:30.317Z",
       "items": [
         {
-          "title": "Man arrested after estimated €1.6m of cannabis seized in Co Dublin",
-          "link": "https://www.irishtimes.com/crime-law/2026/12/24/man-arrested-after-estimated-16m-of-cannabis-seized-in-co-dublin/",
+          "title": "‘He’s here with us’ – memories of Glen Hansard add poignancy to the Christmas busk",
+          "link": "https://www.irishtimes.com/ireland/dublin/2026/12/24/hes-here-with-us-memories-of-glen-hansard-add-poignancy-to-the-christmas-busk/",
+          "summary": "Hozier, Dermot Kennedy and Imelda May among the artists performing at the annual event in Dublin",
+          "image": "https://www.irishtimes.com/resizer/v2/4T3TALMR2BC7JOFORHQT7TKJCE.JPG?auth=23e05101916eee2220686ec0ca1d3a2588fad0e5335e37537b6b8b45982e9c75&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-24T19:39:19.000Z"
+        },
+        {
+          "title": "PJ Gallagher remembered at RNLI Christmas Eve ceremony in Dún Laoghaire",
+          "link": "https://www.irishtimes.com/ireland/dublin/2026/12/24/pj-gallagher-remembered-at-rnli-christmas-eve-ceremony-in-dun-laoghaire/",
+          "summary": "Event marked ‘terrible tragedy’ of drowning of 15 RNLI crew in rescue wreck 131 years ago",
+          "image": "https://www.irishtimes.com/resizer/v2/7BBP2ITL5BE5HNCL4VLF5HTUAM.jpeg?auth=62b810617b1484c427a2dbb192af60c13e19371d52e2b325ebb00d8d1ad86d8f&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-24T16:30:46.000Z"
+        },
+        {
+          "title": "Man charged after estimated €1.6m of cannabis seized in Co Dublin",
+          "link": "https://www.irishtimes.com/crime-law/2026/12/24/man-charged-after-estimated-16m-of-cannabis-seized-in-co-dublin/",
           "summary": "Some 120kg of drugs found after van searched on the Naas Road at Rathcoole",
           "image": "https://www.irishtimes.com/resizer/v2/WN4P2AT4XBC3FLD6A3TP2Q662I.JPG?auth=79f95202595747cc5a3c5cca5c86aadac8b674627a822e6aa6f47e183ca28c26&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-24T11:30:07.000Z"
+          "publishedAt": "2026-12-24T15:16:48.000Z"
+        },
+        {
+          "title": "‘Rejected by Ireland when most needed’: Gazan student awaits appeal of visa refusal",
+          "link": "https://www.irishtimes.com/ireland/2026/12/30/rejected-by-ireland-when-most-needed-gazan-student-awaits-appeal-of-visa-refusal/",
+          "summary": "Gaza student waiting",
+          "image": "https://www.irishtimes.com/resizer/v2/PT4LNXQQDRF57DDCR7WX3CUCZM.jpg?auth=1613fd0a12bb4d8ed65de50dcc0431c15095e5e379d81dd5520bd3f65c273e7b&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-24T14:42:52.000Z"
+        },
+        {
+          "title": "Releasing gas from our electricity supply is critical for cost and climate",
+          "link": "https://www.irishtimes.com/environment/2026/12/24/releasing-gas-from-our-electricity-supply-is-critical-for-cost-and-climate/",
+          "summary": "High dependence on burning gas to generate power is the main reason bills are so high",
+          "image": "https://www.irishtimes.com/resizer/v2/7FQPGVMAMNBWDMDF6XGRGQGPYI.JPG?auth=41572a21e49ece9adffe051f5cb85350b56519db119e93c0dd7bd4e2f7f3ac0b&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-24T14:35:00.000Z"
+        },
+        {
+          "title": "Man remanded in custody in connection with fatal Waterford arson attack",
+          "link": "https://www.irishtimes.com/crime-law/2026/12/24/man-remanded-in-custody-in-connection-with-fatal-waterford-arson-attack/",
+          "summary": "Brandon Morrissey of Lisduggan, Waterford, was remanded in custody at a special sitting of Kilkenny District Court on Christmas Eve",
+          "image": "https://www.irishtimes.com/resizer/v2/PBG3PJYBLZFLVGLVGOBJCJTXFM.jpg?auth=c527e5c47b7ccca5f5e46e181eb63ab6aa1179ba1f164e007f57cc88575f0a47&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-24T13:51:11.000Z"
+        },
+        {
+          "title": "Santa tracker 2026 live: Watch his progress as he delivers Christmas presents across the globe",
+          "link": "https://www.irishtimes.com/ireland/2026/12/24/santa-tracker-live-2026-watch-his-progress-as-he-delivers-christmas-presents-across-globe/",
+          "summary": "Jolly visitor from North Pole has ‘permission to enter Irish airspace’ on December 24th",
+          "image": "https://www.irishtimes.com/resizer/v2/O5QE4FEEZJFN3NXMDU7FQZINTA.jpg?auth=3dccb4bc6f9784c6dc0d80b12067e8f6613124b5defc597bbd04cf5d69e1241e&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-24T13:18:47.000Z"
+        },
+        {
+          "title": "Return visit to Turkey’s wild ducks reveals a story of seemingly inexorable decline",
+          "link": "https://www.irishtimes.com/environment/2026/12/24/return-visit-to-turkeys-wild-ducks-reveals-a-story-of-seemingly-inexorable-decline/",
+          "summary": "Recording population decline in species felt personal after a return visit 30 years on revealed the worsening plight of a little wild duck",
+          "image": "https://www.irishtimes.com/resizer/v2/FGBKYNKEJVGUTKCVPKWLLWBHVU.jpg?auth=db9a7f074640abb9205bff8109da7ce96dce5b24349d1a838f6376b6fe067dc8&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-24T12:58:00.000Z"
         },
         {
           "title": "Man who describes himself as a ‘hell of a father’ consents to mother’s barring order application",
@@ -111,55 +160,6 @@
           "summary": "More than 950 drivers caught speeding during road safety operation on Wednesday",
           "image": "https://www.irishtimes.com/resizer/v2/CNKWNV2BJV45CPULI7KPTFURMI.jpg?auth=9863a45a94e6df9d69d1d11cdec998e8a226e4d78389dc51c35bfb209385d2dc&smart=true&width=630&height=350",
           "publishedAt": "2026-12-24T10:12:57.000Z"
-        },
-        {
-          "title": "Man (80s) dies after being struck by car in Co Longford",
-          "link": "https://www.irishtimes.com/ireland/2026/12/24/man-80s-dies-after-being-struck-by-car-in-co-longford/",
-          "summary": "Gardaí appealing for witnesses to fatal incident on Wednesday evening",
-          "image": "https://www.irishtimes.com/resizer/v2/RAGT6LRNOJATLMRHMPMXP3EBYI.JPG?auth=cc5cc6639e6904926e0b0ee65e0cef2430e11086d8c4778eb459870b03c557e9&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-24T09:35:04.000Z"
-        },
-        {
-          "title": "Church services",
-          "link": "https://www.irishtimes.com/ireland/social-affairs/2026/12/24/church-services/",
-          "summary": "Week beginning Saturday, December 26th, 2026",
-          "image": "https://www.irishtimes.com/resizer/v2/IN7OZZ6E2NGO5KX2KLF2SIQGJU.png?auth=d4b9e121d137a9aeef92fc18438df403b5c177f6a3855de62a93ccfae6ccb05d&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-24T06:00:01.000Z"
-        },
-        {
-          "title": "‘You never know who you’re going to get’: The magic of midnight Christmas Eve services",
-          "link": "https://www.irishtimes.com/ireland/social-affairs/2026/12/24/you-never-know-who-youre-going-to-get-the-magic-of-midnight-christmas-eve-services/",
-          "summary": "Dublin’s Christ Church Cathedral creates another link with the past with a Neapolitan crib ‘in the 18th century style’",
-          "image": "https://www.irishtimes.com/resizer/v2/65M3RFKBCVGBNJCBXRQ3R6R5HE.JPG?auth=1862a33ae4bdffb9ee66a0079c2fab8c08c64c4f87da1deeba003d40ca5eeb5d&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-24T06:00:00.000Z"
-        },
-        {
-          "title": "Head of the Irish Christian Brothers: the religious order is ‘dying’",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/24/head-of-the-irish-christian-brothers-the-religious-order-is-dying/",
-          "summary": "David Gibson argues the congregation’s controversial legal strategy in child sex abuse claims is designed to limit legal costs",
-          "image": "https://www.irishtimes.com/resizer/v2/GUH3XYZKYBBUFN2PGM5U4SS4S4.jpg?auth=11c7fe9f141916898fb3bef0ff1e664a264fc3fa7a85c5b43f7c9e553eec3c85&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-24T06:00:00.000Z"
-        },
-        {
-          "title": "‘A very bad idea’: Grass to gas will come at high price for land use and public purse",
-          "link": "https://www.irishtimes.com/environment/2026/12/24/grass-to-gas-goal-will-come-at-a-high-price-for-land-use-and-public-purse/",
-          "summary": "Biomethane produced from anything other than organic waste raises serious sustainability questions",
-          "image": "https://www.irishtimes.com/resizer/v2/GDPYB7BKKNA7ZPPKFDNPDFU6ZQ.jpg?auth=6e4bebc96139db4d58259db0ce3c09ecf403f6471e163f3cbb3c44f93bde1c8f&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-24T06:00:00.000Z"
-        },
-        {
-          "title": "‘Dinosaurs didn’t last forever’: Head of Christian Brothers in Ireland says order nearing its end",
-          "link": "https://www.irishtimes.com/ireland/social-affairs/2026/12/24/the-dinosaurs-didnt-last-forever-head-of-christian-brothers-in-ireland-says-order-is-dying/",
-          "summary": "Brother David Gibson says congregation’s criticised legal strategy in abuse cases is aimed at cutting fees",
-          "image": "https://www.irishtimes.com/resizer/v2/GUH3XYZKYBBUFN2PGM5U4SS4S4.jpg?auth=11c7fe9f141916898fb3bef0ff1e664a264fc3fa7a85c5b43f7c9e553eec3c85&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-24T06:00:00.000Z"
-        },
-        {
-          "title": "Rising vet bills linked to ‘surge in cruelty’ seen by NSPCA inspectors",
-          "link": "https://www.irishtimes.com/ireland/2026/12/24/rising-vet-bills-linked-to-surge-in-cruelty-seen-by-nspca-inspectors/",
-          "summary": "Number of calls linked to cruelty and ill-treatment rise 30% this year",
-          "image": "https://www.irishtimes.com/resizer/v2/5BTFH73BYRDT5GWNJDXRB5KGEA.jpg?auth=7f2b1e392eaf423029c445881826e0f22a77c1a99d17ce7e8adabc279d4eccda&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-24T06:00:00.000Z"
         }
       ]
     },
@@ -170,71 +170,71 @@
         "homepage": "https://www.independent.ie",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-24T12:57:15.085Z",
+      "fetchedAt": "2026-12-24T22:27:30.811Z",
       "items": [
         {
-          "title": "Ukraine-Russia war latest: Trump warns Putin and Zelensky to stick to Christmas ceasefire ahead of holiday",
-          "link": "https://www.independent.ie/world-news/ukraine-russia-war-latest-trump-warns-putin-and-zelensky-to-stick-to-christmas-ceasefire-ahead-of-holiday/a/166719220.html",
-          "summary": "Zelensky calls for two week Christmas ceasefire after Trump warns both sides to stick to truce",
-          "image": "https://prod-img.independent.ie/public/incoming/1fwq1z-trump-red-tie.jpg/alternates/BASE_SIXTEEN_NINE/trump%20red%20tie.jpg",
-          "publishedAt": "2026-12-24T12:42:00.000Z"
+          "title": "‘Pain and sadness’ as Glen Hansard remembered at Christmas Eve busk event",
+          "link": "https://www.independent.ie/county/dublin/pain-and-sadness-as-glen-hansard-remembered-at-christmas-eve-busk-event/a/166735991.html",
+          "summary": "The Oscar-winning Irish musician and activist died in a motorcycle crash in Dublin in July",
+          "image": "https://prod-img.independent.ie/public/incoming/y8uoh6-393.jpeg/alternates/BASE_SIXTEEN_NINE/393.jpeg",
+          "publishedAt": "2026-12-24T20:40:00.000Z"
         },
         {
-          "title": "‘Care worker saved my mother’s life’ – BBC presenter Stephen Nolan describes finding mum unresponsive at home",
-          "link": "https://www.independent.ie/irish-news/care-worker-saved-my-mothers-life-bbc-presenter-stephen-nolan-describes-finding-mum-unresponsive-at-home/a/166725462.html",
-          "summary": "Nolan praises hospital staff after mother’s medical emergency",
-          "image": "https://prod-img.belfasttelegraph.co.uk/public/incoming/lut8ls-bt-kscott-341-2026.jpg/alternates/BASE_SIXTEEN_NINE/bt_kscott_341_2026.jpg",
-          "publishedAt": "2026-12-24T12:34:42.000Z"
+          "title": "Gardaí seize cash, machetes and imitation firearm in major crackdown",
+          "link": "https://www.independent.ie/irish-news/gardai-seize-cash-machetes-and-imitation-firearm-in-major-crackdown/a/166733833.html",
+          "summary": "Gardaí searched seven properties across three Co Limerick towns as part of an investigation into an organised crime group",
+          "image": "https://prod-img.crimeworld.com/public/incoming/h4wpus-pearse-street-garda-station-file-image/alternates/BASE_SIXTEEN_NINE/Pearse%20Street%20Garda%20Station%20file%20image",
+          "publishedAt": "2026-12-24T18:20:00.000Z"
         },
         {
-          "title": "Turkey dinner, a video call and hours locked in his cell: What Jeffrey Donaldson’s first Christmas in prison will look like",
-          "link": "https://www.independent.ie/irish-news/crime/turkey-dinner-a-video-call-and-hours-locked-in-his-cell-what-jeffrey-donaldsons-first-christmas-in-prison-will-look-like/a/166725036.html",
-          "image": "https://prod-img.belfasttelegraph.co.uk/public/incoming/bt0ub0-sir-jeffrey-donaldson-court-case/alternates/BASE_SIXTEEN_NINE/Sir%20Jeffrey%20Donaldson%20court%20case",
-          "publishedAt": "2026-12-24T12:13:53.000Z"
+          "title": "Sligo driver’s driving ban put off until ‘the weather gets better’",
+          "link": "https://www.independent.ie/county/sligo/sligo-drivers-driving-ban-put-off-until-the-weather-gets-better/a/166118854.html",
+          "image": "https://prod-img.independent.ie/public/incoming/fkngfs-file-photo-the-go.jpg/alternates/BASE_SIXTEEN_NINE/File%20Photo%20The%20Go.jpg",
+          "publishedAt": "2026-12-24T17:00:00.000Z"
         },
         {
-          "title": "Liverpool to appoint new technical director from Real Betis",
-          "link": "https://www.independent.ie/sport/soccer/premier-league/liverpool-to-appoint-new-technical-director-from-real-betis/a/166724693.html",
-          "image": "https://prod-img.independent.ie/public/incoming/op8xkz-gettyimages-2287584924.jpg/alternates/BASE_SIXTEEN_NINE/GettyImages_2287584924.jpg",
-          "publishedAt": "2026-12-24T12:03:03.000Z"
+          "title": "‘I like playing in there’ – Celtic’s Alex Oxlade-Chamberlain on his deeper midfield role in Callum McGregor’s absence",
+          "link": "https://www.independent.ie/sport/soccer/i-like-playing-in-there-celtics-alex-oxlade-chamberlain-on-his-deeper-midfield-role-in-callum-mcgregors-absence/a/166733952.html",
+          "image": "https://prod-img.belfasttelegraph.co.uk/public/incoming/fmjkag-alex-oxlade-chamberlain-file-photo/alternates/BASE_SIXTEEN_NINE/Alex%20Oxlade-Chamberlain%20file%20photo",
+          "publishedAt": "2026-12-24T16:50:26.000Z"
         },
         {
-          "title": "From biscuit tins to Christmas Mass - Roscommon woman captures 70 uniquely Irish festive traditions",
-          "link": "https://www.independent.ie/county/roscommon/from-biscuit-tins-to-christmas-mass-roscommon-woman-captures-70-uniquely-irish-festive-traditions/a/166666959.html",
-          "summary": "Athleague woman Laura O’Brien releases ‘Ah Sure, It’s Christmas! – 70 Things We Irish Do at Christmas’",
-          "image": "https://prod-img.independent.ie/public/incoming/zd9wug-rg-laura-obrien.jpg/alternates/BASE_SIXTEEN_NINE/RG%20-%20Laura%20OBrien.jpg",
-          "publishedAt": "2026-12-24T12:00:00.000Z"
+          "title": "At least 27 mourners killed as suicide bomber detonates device at funeral",
+          "link": "https://www.independent.ie/world-news/at-least-27-mourners-killed-as-suicide-bomber-detonates-device-at-funeral/a/166734149.html",
+          "summary": "The attack happened in the village of Qambar Khel in north-western Pakistan on Thursday",
+          "image": "https://prod-img.independent.ie/public/world-news/jk986u-pakistan-bombing/alternates/BASE_SIXTEEN_NINE/Pakistan%20Bombing",
+          "publishedAt": "2026-12-24T16:45:00.000Z"
         },
         {
-          "title": "Donegal consultant who returned home after three years in Australia encourages others abroad to follow suit",
-          "link": "https://www.independent.ie/county/donegal/donegal-consultant-who-returned-home-after-three-years-in-australia-encourages-others-abroad-to-follow-suit/a/166619537.html",
-          "image": "https://prod-img.independent.ie/public/incoming/ccm9g-dr.-bill-anderson.jpg/alternates/BASE_SIXTEEN_NINE/Dr.%20Bill%20Anderson.jpg",
-          "publishedAt": "2026-12-24T12:00:00.000Z"
+          "title": "Residents of Wexford hospital and nursing home thrilled with delivery of Christmas presents",
+          "link": "https://www.independent.ie/county/wexford/residents-of-wexford-hospital-and-nursing-home-thrilled-with-delivery-of-christmas-presents/a/166693512.html",
+          "image": "https://prod-img.independent.ie/public/incoming/7qnedc-cp-ey-wx.jpg/alternates/BASE_SIXTEEN_NINE/CP%20Ey%20Wx.jpg",
+          "publishedAt": "2026-12-24T16:40:00.000Z"
         },
         {
-          "title": "‘It would be nice to have somebody drop in’ - pensioner facing Christmas alone",
-          "link": "https://www.independent.ie/irish-news/it-would-be-nice-to-have-somebody-drop-in-pensioner-facing-christmas-alone/a/166724390.html",
-          "image": "https://prod-img.independent.ie/public/incoming/x0sf9l-929cb633-f12b-.jpg/alternates/BASE_SIXTEEN_NINE/929cb633-f12b-.jpg",
-          "publishedAt": "2026-12-24T11:59:54.000Z"
+          "title": "Ireland’s largest independent baby equipment retailer and Law Society latest to be hit in separate customer data breaches",
+          "link": "https://www.independent.ie/irish-news/irelands-largest-independent-baby-equipment-retailer-and-law-society-latest-to-be-hit-in-separate-customer-data-breaches/a/166731960.html",
+          "summary": "Customer names, telephone numbers and order information were among the data accessed by an unauthorised third party",
+          "image": "https://prod-img.belfasttelegraph.co.uk/public/news/uk/ajlhq0-hacker-with-malware-code-in-computer-screen.-cybersecurity-privacy-or-cyber-attack.-programmer-or-fraud-criminal-writing-virus-software./alternates/BASE_SIXTEEN_NINE/Hacker%20with%20malware%20code%20in%20computer%20screen.%20Cybersecurity%20privacy%20or%20cyber%20attack.%20Programmer%20or%20fraud%20criminal%20writing%20virus%20software.",
+          "publishedAt": "2026-12-24T16:30:00.000Z"
         },
         {
-          "title": "Old wounds reopened as Wexford’s Cribgate row spills into County Hall — ‘nobody said it was offensive, you created that narrative’",
-          "link": "https://www.independent.ie/county/wexford/old-wounds-reopened-as-wexfords-cribgate-row-spills-into-county-hall-nobody-said-it-was-offensive-you-created-that-narrative/a/166478913.html",
-          "image": "https://prod-img.independent.ie/public/incoming/vjb1x3-file88w9vtab87c1dziekjz4/alternates/BASE_SIXTEEN_NINE/file88w9vtab87c1dziekjz4",
-          "publishedAt": "2026-12-24T11:40:00.000Z"
+          "title": "Cyberattack on e-planning service makes Louth councillor ‘mad as hell’ over lack of information",
+          "link": "https://www.independent.ie/county/louth/cyberattack-on-e-planning-service-makes-louth-councillor-mad-as-hell-over-lack-of-information/a/166624122.html",
+          "image": "https://prod-img.independent.ie/public/incoming/1aysw5-louth-county-council-are-the-planning-authority/alternates/BASE_SIXTEEN_NINE/Louth%20County%20Council%20are%20the%20planning%20authority",
+          "publishedAt": "2026-12-24T16:00:00.000Z"
         },
         {
-          "title": "Gorey and Arklow Methodist minister urges people to embrace hope this Christmas",
-          "link": "https://www.independent.ie/county/wexford/gorey-and-arklow-methodist-minister-urges-people-to-embrace-hope-this-christmas/a/165678300.html",
-          "summary": "Reverend Fadzi Jongoro says the birth of Jesus offers a message of comfort and reassurance to those facing grief, exhaustion and uncertainty during the festive season",
-          "image": "https://prod-img.independent.ie/public/incoming/2m1qpr-gg-361a5600.jpg/alternates/BASE_SIXTEEN_NINE/GG%20361A5600.jpg",
-          "publishedAt": "2026-12-24T11:40:00.000Z"
+          "title": "‘I’ll always be grateful’ – Richarlison says farewell to Tottenham fans after £10m Trabzonspor deal agreed",
+          "link": "https://www.independent.ie/sport/soccer/premier-league/ill-always-be-grateful-richarlison-says-farewell-to-tottenham-fans-after-10m-trabzonspor-deal-agreed/a/166588829.html",
+          "image": "https://prod-img.belfasttelegraph.co.uk/public/sport/football/premier-league/te7lvm-1685de9e-bf52-4abb-a2d1-cd0b285575e3-mhie-beltel-online-urn-newsml-pressassociation-io-4d19ff70-cc27-43fc-9496-b51eaebf58a2-featureimage.jpg/alternates/BASE_SIXTEEN_NINE/1685de9e-bf52-4abb-a2d1-cd0b285575e3_mhie-beltel-online_urn_newsml_pressassociation_io_4d19ff70-cc27-43fc-9496-b51eaebf58a2-featureimage.jpg",
+          "publishedAt": "2026-12-24T16:00:00.000Z"
         },
         {
-          "title": "Man in his 40s arrested after suspected cannabis worth €1.68m seized",
-          "link": "https://www.independent.ie/irish-news/crime/man-in-his-40s-arrested-after-suspected-cannabis-worth-1.68m-seized/a/166722784.html",
-          "image": "https://prod-img.independent.ie/public/incoming/e3q6o0-rathcooleseizue.jpg/alternates/BASE_SIXTEEN_NINE/RathcooleSeizue.jpg",
-          "publishedAt": "2026-12-24T11:30:00.000Z"
+          "title": "Louth and Meath shops to offer free tea and coffee to frontline workers on Christmas Day",
+          "link": "https://www.independent.ie/county/louth/louth-and-meath-shops-to-offer-free-tea-and-coffee-to-frontline-workers-on-christmas-day/a/166569369.html",
+          "image": "https://prod-img.independent.ie/public/incoming/7ubdde-blackbull6.jpg/alternates/BASE_SIXTEEN_NINE/BlackBull6.jpg",
+          "publishedAt": "2026-12-24T16:00:00.000Z"
         }
       ]
     }

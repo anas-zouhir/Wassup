@@ -8,28 +8,35 @@
         "homepage": "https://www.bbc.co.uk/news",
         "lang": "en-GB"
       },
-      "fetchedAt": "2026-12-24T12:57:06.436Z",
+      "fetchedAt": "2026-12-24T22:27:22.598Z",
       "items": [
         {
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
           "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+          "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
-          "publishedAt": "2026-12-24T12:14:10.000Z"
+          "publishedAt": "2026-12-24T17:14:35.000Z"
         },
         {
-          "title": "Drone restrictions introduced at over 150 UK defence sites",
-          "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-          "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg",
-          "publishedAt": "2026-12-24T09:11:03.000Z"
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+          "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+          "publishedAt": "2026-12-24T20:56:02.000Z"
         },
         {
-          "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
-          "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
-          "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8a4/live/e4b13260-ff84-11f1-9fa0-6d7365de9e4a.jpg",
-          "publishedAt": "2026-12-24T12:08:05.000Z"
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+          "publishedAt": "2026-12-24T21:22:33.000Z"
+        },
+        {
+          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+          "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+          "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+          "publishedAt": "2026-12-24T20:54:43.000Z"
         },
         {
           "title": "Who died in 2026? Notable deaths of the year",
@@ -39,46 +46,39 @@
           "publishedAt": "2026-12-24T00:09:06.000Z"
         },
         {
+          "title": "Exceptionally mild Christmas puts century-old record at risk",
+          "link": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo?at_medium=RSS&at_campaign=rss",
+          "summary": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cc/live/884b8690-ff9f-11f1-857b-116d6e26972c.jpg",
+          "publishedAt": "2026-12-24T13:22:02.000Z"
+        },
+        {
+          "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+          "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+          "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/141a/live/de226390-ffc2-11f1-b462-6bbda1ac84cb.jpg",
+          "publishedAt": "2026-12-24T17:33:06.000Z"
+        },
+        {
+          "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+          "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+          "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8a4/live/e4b13260-ff84-11f1-9fa0-6d7365de9e4a.jpg",
+          "publishedAt": "2026-12-24T12:08:05.000Z"
+        },
+        {
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+          "publishedAt": "2026-12-24T15:31:12.000Z"
+        },
+        {
           "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
           "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
           "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
           "publishedAt": "2026-12-24T12:52:12.000Z"
-        },
-        {
-          "title": "Why the King's Christmas message is coming from Highgrove this year",
-          "link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
-          "summary": "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ef/live/92d17210-ff12-11f1-857b-116d6e26972c.jpg",
-          "publishedAt": "2026-12-23T22:00:01.000Z"
-        },
-        {
-          "title": "Australian mainland set for first white Christmas in 20 years",
-          "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-          "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aebd/live/38fb0cf0-ff8b-11f1-83aa-1be806eb3ef7.png",
-          "publishedAt": "2026-12-24T11:29:05.000Z"
-        },
-        {
-          "title": "Medal thieves are scum of the earth, MP Carns says",
-          "link": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
-          "summary": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/737e/live/427c0090-ff77-11f1-b462-6bbda1ac84cb.jpg",
-          "publishedAt": "2026-12-24T12:32:28.000Z"
-        },
-        {
-          "title": "One in four Church of England senior bishop posts vacant at Christmas",
-          "link": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss",
-          "summary": "The Church is facing accusations that the appointment system is gridlocked by political differences.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d04/live/80fd2c70-fed9-11f1-839e-310ed0f73c2d.jpg",
-          "publishedAt": "2026-12-24T06:00:04.000Z"
-        },
-        {
-          "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
-          "link": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
-          "summary": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55af/live/785b7a30-ff7a-11f1-8061-f1fe7bbd3e63.png",
-          "publishedAt": "2026-12-24T09:11:00.000Z"
         }
       ]
     },
@@ -89,7 +89,7 @@
         "homepage": "https://news.sky.com",
         "lang": "en-GB"
       },
-      "fetchedAt": "2026-12-24T12:57:06.473Z",
+      "fetchedAt": "2026-12-24T22:27:22.864Z",
       "items": [
         {
           "title": "Former defence secretary says he was summoned to appear in a Russian court today on terrorism charges",
@@ -99,11 +99,25 @@
           "publishedAt": "2026-12-24T07:18:00.000Z"
         },
         {
-          "title": "Flu and COVID rates falling but much higher than Christmas last year",
-          "link": "https://news.sky.com/story/flu-and-covid-rates-falling-but-much-higher-than-christmas-last-year-13627174",
-          "summary": "The number of cases of flu and COVID-19 are falling across the UK but remain much higher than at the same time last year.",
-          "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nhs-flu_7429312.jpg?20261210022311",
-          "publishedAt": "2026-12-24T10:09:00.000Z"
+          "title": "Thousands gather to mark Christmas Eve in Bethlehem",
+          "link": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
+          "summary": "Thousands of people are gathering in Bethlehem for Christmas Eve celebrations, lifting spirits in the birthplace of Christ after years of war and conflict in the region.",
+          "image": "https://e3.365dm.com/26/12/1920x1080/skynews-bethlehem-west-bank_7441062.jpg?20261224161235",
+          "publishedAt": "2026-12-24T15:13:00.000Z"
+        },
+        {
+          "title": "Murder arrest after boy, 17, found stabbed",
+          "link": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314",
+          "summary": "A 19-year-old man has been arrested on suspicion of murder after the death of a 17-year-old boy in south-east London.",
+          "image": "https://e3.365dm.com/26/12/1920x1080/skynews-police-london_7441078.jpg?20261224165731",
+          "publishedAt": "2026-12-24T16:44:00.000Z"
+        },
+        {
+          "title": "Traffic hotspots revealed - as more than 20 million cars hit the road on Christmas Eve",
+          "link": "https://news.sky.com/story/holiday-traffic-congestion-hotspots-revealed-as-22-million-cars-hit-the-road-on-christmas-eve-13627266",
+          "summary": "Motorists have been warned to expect major traffic congestion in city centres and retail parks as millions travel in the lead up to Christmas Day.",
+          "image": "https://e3.365dm.com/26/12/1920x1080/skynews-traffic-christmas-eve_7441032.jpg?20261224143716",
+          "publishedAt": "2026-12-24T14:13:00.000Z"
         },
         {
           "title": "'Anti-drone zones' declared for more than 150 UK defence sites",
@@ -146,20 +160,6 @@
           "summary": "The mother of Henry Nowak's murderer has been refused permission to challenge her deportation order.",
           "image": "https://e3.365dm.com/26/07/1920x1080/skynews-kiran-kaur-henry-nowak_7306010.jpg?20260724184814",
           "publishedAt": "2026-12-23T15:59:00.000Z"
-        },
-        {
-          "title": "Hollywood stars - and Trump - pay tribute to Clint Eastwood after his death",
-          "link": "https://news.sky.com/story/hollywood-stars-and-trump-pay-tribute-to-clint-eastwood-after-his-death-13626938",
-          "summary": "Tributes have been paid to US actor and director Clint Eastwood after his death at the age of 96.",
-          "image": "https://e3.365dm.com/26/12/1920x1080/skynews-clint-eastwood-hollywood_7440191.jpg?20261223014433",
-          "publishedAt": "2026-12-23T01:41:00.000Z"
-        },
-        {
-          "title": "Police hunting seventh suspect in Joanne Young case issue direct appeal for help",
-          "link": "https://news.sky.com/story/police-hunting-seventh-suspect-in-joanne-young-case-issue-direct-appeal-for-help-13626951",
-          "summary": "Police investigating the Joanne Young case have issued a fresh appeal for help as the hunt for a seventh suspect continues.",
-          "image": "https://e3.365dm.com/26/12/1920x1080/skynews-wiltshire-police-sexual-offences_7440594.jpg?20261223145114",
-          "publishedAt": "2026-12-23T06:21:00.000Z"
         }
       ]
     }

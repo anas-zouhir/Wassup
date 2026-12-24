@@ -8,16 +8,72 @@
         "homepage": "https://www.srf.ch/news",
         "lang": "de-CH"
       },
-      "fetchedAt": "2026-12-24T12:56:49.345Z",
+      "fetchedAt": "2026-12-24T22:27:07.903Z",
       "items": [
         {
-          "title": "Krieg in der Ukraine – Im Westen der Ukraine brummt das Leben",
-          "link": "https://www.srf.ch/news/international/krieg-in-der-ukraine-im-westen-der-ukraine-brummt-das-leben",
-          "summary": "Auf der Flucht vor Raketen und Drohnen suchen viele Ukrainer Sicherheit im Westen des Landes. Nicht ohne Folgen.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/10b152.webp",
-          "publishedAt": "2026-12-24T12:52:57.000Z",
-          "titleEn": "War in Ukraine  ⁇  Life in western Ukraine is booming",
-          "summaryEn": "Many Ukrainians fleeing missiles and drones seek safety in the west of the country. Not without consequences."
+          "title": "Mitternachtsmesse in Rom – Papst Leo XIV. feiert an Heiligabend Christmette im Petersdom",
+          "link": "https://www.srf.ch/news/international/mitternachtsmesse-in-rom-papst-leo-xiv-feiert-an-heiligabend-christmette-im-petersdom",
+          "summary": "Für Papst Leo die ist es das zweite Weihnachtsfest im Papstamt. Zuvor begrüsste er die Menschen auf dem Petersplatz.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/cb346b.webp",
+          "publishedAt": "2026-12-24T21:29:58.000Z"
+        },
+        {
+          "title": "Weihnachten an der Front – Die Christen im Südlibanon dürfen bleiben – ihre Nachbarn nicht",
+          "link": "https://www.srf.ch/news/international/nahost/weihnachten-an-der-front-die-christen-im-suedlibanon-duerfen-bleiben-ihre-nachbarn-nicht",
+          "summary": "Die christliche Kleinstadt im Süden des Libanon ist vom Krieg weitgehend verschont geblieben. Doch das hat einen Preis.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/fb9921.webp",
+          "publishedAt": "2026-12-24T19:22:35.000Z"
+        },
+        {
+          "title": "Endspurt an Heiligabend – Verhaltenes Weihnachtsgeschäft trotz Last-Minute-Einkäufen",
+          "link": "https://www.srf.ch/news/schweiz/endspurt-an-heiligabend-verhaltenes-weihnachtsgeschaeft-trotz-last-minute-einkaeufen",
+          "summary": "Das Weihnachtsgeschäft verlief verhalten. Einkäufe in letzter Minute sorgten an Heiligabend dennoch für Betrieb.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/1c3da8.webp",
+          "publishedAt": "2026-12-24T19:19:56.000Z"
+        },
+        {
+          "title": "Kurioser Christbaumschmuck – Wenn die Bratwurst neben dem Senf am Christbaum hängt",
+          "link": "https://www.srf.ch/news/schweiz/kurioser-christbaumschmuck-wenn-die-bratwurst-neben-dem-senf-am-christbaum-haengt",
+          "summary": "In einer St. Galler Galerie gibt es über 5000 Motive für den Christbaum. Selbst menschliche Organe sind gefragt.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/cd18b0.webp",
+          "publishedAt": "2026-12-24T17:46:34.000Z"
+        },
+        {
+          "title": "Streit um Smart Glasses – Heimliches Filmen: Gericht nimmt Meta in die Verantwortung",
+          "link": "https://www.srf.ch/news/wirtschaft/streit-um-smart-glasses-heimliches-filmen-gericht-nimmt-meta-in-die-verantwortung",
+          "summary": "Verantwortlich ist nicht nur, wer heimlich filmt, sondern auch Meta. Das sagt ein Gericht in Amsterdam.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/c1bcaa.webp",
+          "publishedAt": "2026-12-24T18:38:42.000Z"
+        },
+        {
+          "title": "Weihnachtsessen in Europa – Diese Gerichte werden bei unseren europäischen Nachbarn serviert",
+          "link": "https://www.srf.ch/radio-srf-1/weihnachtsessen-in-europa-diese-gerichte-werden-bei-unseren-europaeischen-nachbarn-serviert",
+          "summary": "Quer durch Europa gibt es viele fleischlose Traditionen, für Beilagen, Vorspeisen und sogar für ein Festessen.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/4ca95e.webp",
+          "publishedAt": "2026-12-24T13:04:59.000Z",
+          "titleEn": "Christmas food in Europe  ⁇  These dishes are served at our European neighbors",
+          "summaryEn": "Across Europe, there are many meatless traditions, for side dishes, for appetizers, and even for a feast."
+        },
+        {
+          "title": "Feiern trotz Krieg – Bethlehem empfängt lateinischen Patriarchen an Weihnachten",
+          "link": "https://www.srf.ch/news/international/feiern-trotz-krieg-bethlehem-empfaengt-lateinischen-patriarchen-an-weihnachten",
+          "summary": "Die Weihnachtsfeierlichkeiten in Bethlehem stehen im Schatten der katastrophalen Lage im Gazastreifen.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/359423a.webp",
+          "publishedAt": "2026-12-24T19:26:25.000Z"
+        },
+        {
+          "title": "Das Fest hinter Gittern – Auf 7.8 Quadratmetern: So feiert man Weihnachten in Haft",
+          "link": "https://www.srf.ch/radio-srf-1/das-fest-hinter-gittern-auf-7-8-quadratmetern-so-feiert-man-weihnachten-in-haft",
+          "summary": "Weihnachten bedeutet für viele Zeit mit der Familie, gutes Essen und Geschenke. Doch wie ist das Fest im Gefängnis?",
+          "image": "https://www.srf.ch/static/cms/images//320ws/ff30a7.webp",
+          "publishedAt": "2026-12-24T09:03:47.000Z"
+        },
+        {
+          "title": "Volle Spitalnotfallstationen – Wann muss ich über die Festtage auf den Notfall und wann nicht?",
+          "link": "https://www.srf.ch/news/schweiz/volle-spitalnotfallstationen-wann-muss-ich-ueber-die-festtage-auf-den-notfall-und-wann-nicht",
+          "summary": "Die Notfallstationen der Spitäler haben personell aufgerüstet. Trotzdem kann es zu langen Wartezeiten kommen.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/19d8b4.webp",
+          "publishedAt": "2026-12-24T13:43:26.000Z"
         },
         {
           "title": "Das Geschäft mit dem Glitzer – Weihnachtswunder im Warenhaus: Der Zauber muss sich rechnen",
@@ -27,78 +83,6 @@
           "publishedAt": "2026-12-24T10:38:19.000Z",
           "titleEn": "The Glitzer Shop  ⁇  Christmas Miracles in the department store: The spell must be expected",
           "summaryEn": "Four nights to move half a mile of girland. There's so much work to be done in the Christmas spell."
-        },
-        {
-          "title": "Smart Glasses – Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
-          "link": "https://www.srf.ch/news/wirtschaft/smart-glasses-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden",
-          "summary": "Laut Gericht hat Meta keine ausreichenden Vorkehrungen getroffen, um die Privatsphäre anderer Menschen zu schützen.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/9a9ae3.webp",
-          "publishedAt": "2026-12-24T12:47:33.000Z",
-          "titleEn": "Smart Glasses  ⁇  Court bans the sale of artificial intelligence glasses in the Netherlands",
-          "summaryEn": "According to the court, Meta has not taken sufficient measures to protect the privacy of other people."
-        },
-        {
-          "title": "Bergluft, Kultur, Familie – So verbringen die Bundesrätinnen und Bundesräte Weihnachten",
-          "link": "https://www.srf.ch/news/schweiz/bergluft-kultur-familie-so-verbringen-die-bundesraetinnen-und-bundesraete-weihnachten",
-          "summary": "Auch die Mitglieder der Landesregierung nutzen das ausklingende Jahr und die Festtage zum Durchschnaufen.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/908efb.webp",
-          "publishedAt": "2026-12-24T08:59:45.000Z",
-          "titleEn": "Mountain air, culture, family  ⁇  This is how the Federal Councillors spend Christmas",
-          "summaryEn": "Members of the provincial government also take advantage of the new year and the public holidays."
-        },
-        {
-          "title": "Noch kein Kreislauf – Weshalb Plastikverpackungen kaum rezykliert werden können",
-          "link": "https://www.srf.ch/wissen/nachhaltigkeit/noch-kein-kreislauf-weshalb-plastikverpackungen-kaum-rezykliert-werden-koennen",
-          "summary": "Die technischen Lösungen fürs Recycling sind erst in Ansätzen parat. Der Bund nimmt jetzt die Hersteller in die Pflicht.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/858de5.webp",
-          "publishedAt": "2026-12-24T10:32:14.000Z",
-          "titleEn": "No circulation yet  ⁇  Why plastic packaging can hardly be recycled",
-          "summaryEn": "Technical solutions for recycling are only in the early stages. The Federation is now taking responsibility for the manufacturers."
-        },
-        {
-          "title": "Weihnachtsessen in Europa – Diese Gerichte werden bei unseren europäischen Nachbarn serviert",
-          "link": "https://www.srf.ch/radio-srf-1/weihnachtsessen-in-europa-diese-gerichte-werden-bei-unseren-europaeischen-nachbarn-serviert",
-          "summary": "Quer durch Europa gibt es viele fleischlose Traditionen, für Beilagen, Vorspeisen und sogar für ein Festessen.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/4ca95e.webp",
-          "publishedAt": "2026-12-24T12:31:31.000Z",
-          "titleEn": "Christmas food in Europe  ⁇  These dishes are served at our European neighbors",
-          "summaryEn": "Across Europe, there are many meatless traditions, for side dishes, for appetizers, and even for a feast."
-        },
-        {
-          "title": "Erdogan-Rivale – Verfahren gegen Imamoglu: Ihm drohen bis zu sieben Jahre Haft",
-          "link": "https://www.srf.ch/news/international/erdogan-rivale-verfahren-gegen-imamoglu-ihm-drohen-bis-zu-sieben-jahre-haft",
-          "summary": "Gegen Erdogans wichtigsten politischen und bereits inhaftierten Rivalen Imamoglu beginnt ein neuer Prozess.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/78bb86d.webp",
-          "publishedAt": "2026-12-24T12:41:09.000Z",
-          "titleEn": "Erdogan-rival  ⁇  trial against Imamoglu: He faces up to seven years in prison",
-          "summaryEn": "A new trial is underway against Erdoğan's most important political rival and already imprisoned Imamoglu."
-        },
-        {
-          "title": "Kulturnews in Kurzform – Beyoncés «leere» Holzboxen waren doch nicht leer",
-          "link": "https://www.srf.ch/kultur/gesellschaft-religion/kulturnews-in-kurzform-beyonces-leere-holzboxen-waren-doch-nicht-leer",
-          "summary": "Die Sängerin verkaufte limitierte, vermeintlich leere Holzkisten. Nun zeigt sich: Die Boxen sind reichlich gefüllt.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/02f3688.webp",
-          "publishedAt": "2026-12-24T09:49:10.000Z",
-          "titleEn": "Culture news in short Beyoncé empty wooden boxes were not empty",
-          "summaryEn": "The singer sold limited, supposedly empty wooden boxes. It turns out the boxes are full."
-        },
-        {
-          "title": "9. FCB-Coach unter Degen weg – 89 Tage im Amt: Jokanovic steht für den ex aequo Minusrekord",
-          "link": "https://www.srf.ch/sport/fussball/super-league/9-fcb-coach-unter-degen-weg-89-tage-im-amt-jokanovic-steht-fuer-den-ex-aequo-minusrekord",
-          "summary": "Der Verschleiss an Trainern am Rheinknie bleibt enorm: Die Blitz-Trennung vom Serben ist nur die Spitze des Eisbergs.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/0a7224.webp",
-          "publishedAt": "2026-12-24T10:58:43.000Z",
-          "titleEn": "9th FCB coach under Degen weg  ⁇  89 days in office: Jokanovic stands for the ex aequo minus record",
-          "summaryEn": "The decline in trainers at the Rhine knee remains enormous: lightning separation from the Serb is only the tip of the iceberg."
-        },
-        {
-          "title": "Das Geschäft mit Weihnachten – Wie viel verdient Andrew Bond mit «Zimetschtern»?",
-          "link": "https://www.srf.ch/radio-srf-3/musik/das-geschaeft-mit-weihnachten-wie-viel-verdient-andrew-bond-mit-zimetschtern",
-          "summary": "In zehn Minuten geschrieben, für 125 Franken produziert, seit 28 Jahren ein Hit: der «Zimetschtern». Eine Goldgrube?",
-          "image": "https://www.srf.ch/static/cms/images//320ws/6e66f80.webp",
-          "publishedAt": "2026-12-24T06:32:56.000Z",
-          "titleEn": "How much does Andrew Bond make on Christmas?",
-          "summaryEn": "Written in ten minutes, produced for 125 francs, a hit for 28 years: the \"Zimetschtern\". A gold mine?"
         }
       ]
     },
@@ -109,8 +93,39 @@
         "homepage": "https://www.nzz.ch",
         "lang": "de-CH"
       },
-      "fetchedAt": "2026-12-24T12:56:49.675Z",
+      "fetchedAt": "2026-12-24T22:27:07.755Z",
       "items": [
+        {
+          "title": "Am Osthang der Anden: Schlammlawine reisst in Peru mindestens 64 Personen in den Tod",
+          "link": "https://www.nzz.ch/panorama/am-osthang-der-anden-schlammlawine-reisst-in-peru-mindestens-54-personen-in-den-tod-ld.10099833",
+          "summary": "In den peruanischen Anden hat ein Erdrutsch Häuser zerstört und auf einer Autobahn mehrere Fahrzeuge unter Schutt und Schlamm begraben. Viele Personen gelten noch als vermisst.",
+          "image": "https://img-msp-prod.nzz.ch/2026/12/23/033bdee3-26a9-43af-b6c0-cc84b8509357.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2617,2617,x1018,y0",
+          "publishedAt": "2026-12-24T19:53:56.000Z"
+        },
+        {
+          "title": "In den USA werden an Heiligabend Überschwemmungen und Sturm befürchtet",
+          "link": "https://www.nzz.ch/panorama/kurz-vor-weihnachten-wintersturm-gefaehrdet-reiseverkehr-in-den-usa-ld.10100224",
+          "summary": "Tausende Flüge sind bereits ausgefallen oder verspätet. Am reisestärksten Tag der Weihnachtszeit zog der Wintersturm Richtung Osten der Vereinigten Staaten.",
+          "image": "https://img-msp-prod.nzz.ch/2026/12/23/8e166259-e728-47da-a08f-d0707a4c7b3e.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2942,2942,x735,y0",
+          "publishedAt": "2026-12-24T19:37:49.000Z",
+          "titleEn": "Floods and storms are feared on Christmas Eve in the United States",
+          "summaryEn": "Thousands of flights have already failed or been delayed. On the busiest day of the Christmas season, the winter storm moved eastward across the United States."
+        },
+        {
+          "title": "ERKLÄRT - Waffenruhen im Ukraine-Krieg: Was von den Feuerpausen über die Festtage zu erwarten ist",
+          "link": "https://www.nzz.ch/international/waffenruhen-im-ukraine-krieg-was-von-den-feuerpausen-ueber-die-festtage-zu-erwarten-ist-ld.10101095",
+          "summary": "Moskau und Kiew haben sich auf drei Waffenruhen über Weihnachten und Neujahr geeinigt. Die erste Feuerpause hält mehrheitlich, doch beide Seiten drohen bei Verstössen mit Vergeltung.",
+          "image": "https://img-msp-prod.nzz.ch/2026/12/24/8616684c-d5cb-4259-8979-cc564ede46af.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5332,5332,x1658,y0",
+          "publishedAt": "2026-12-24T19:21:28.000Z",
+          "titleEn": "EXPLANATION - Ceasefire in the Ukrainian war: What to expect from ceasefires on holidays"
+        },
+        {
+          "title": "MELDUNGEN WIRTSCHAFT - Gericht verbietet Meta-Brillen in den Niederlanden",
+          "link": "https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736",
+          "summary": "Die neuesten Meldungen aus der Wirtschaft.",
+          "image": "https://img-msp-prod.nzz.ch/2026/12/23/d7fbfb48-71b0-4b3b-b857-10775afbe993.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2500,2500,x509,y0",
+          "publishedAt": "2026-12-24T15:00:10.000Z"
+        },
         {
           "title": "Bei einem Selbstmordanschlag in Pakistan werden mindestens 27 Personen getötet",
           "link": "https://www.nzz.ch/panorama/bei-einem-selbstmordanschlag-in-pakistan-sterben-mindestens-17-menschen-ld.10101169",
@@ -123,11 +138,10 @@
         {
           "title": "Schlechtes Signal für die Schweizer Uhrenindustrie: Maurice Lacroix wird für 17 Millionen in die Türkei verkauft",
           "link": "https://www.nzz.ch/wirtschaft/schlechtes-signal-fuer-die-schweizer-uhrenindustrie-maurice-lacroix-wird-fuer-17-millionen-in-die-tuerkei-verkauft-ld.10100649",
-          "summary": "Elf Jahre lang suchte der Zürcher Handelskonzern DKSH einen Käufer für Maurice Lacroix. Der neue Eigentümer sagt, der Erhalt des Swiss-Made-Images habe «oberste Priorität».",
+          "summary": "Elf Jahre lang suchte der Zürcher Handelskonzern DKSH einen Käufer für Maurice Lacroix. Der neue Eigentümer sagt, der Erhalt des Swiss-made-Images habe «oberste Priorität».",
           "image": "https://img-msp-prod.nzz.ch/2026/11/12/c7f43a07-2909-4430-93df-ec8803b9280a.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1313,1313,x401,y0",
           "publishedAt": "2026-12-24T10:54:07.000Z",
-          "titleEn": "Bad sign for the Swiss watch industry: Maurice Lacroix is sold to Turkey for 17 million",
-          "summaryEn": "For eleven years, the Zurich-based trade group DKSH was looking for a buyer for Maurice Lacroix. The new owner says preserving the Swiss-made image is a top priority."
+          "titleEn": "Bad sign for the Swiss watch industry: Maurice Lacroix is sold to Turkey for 17 million"
         },
         {
           "title": "LIVE-TICKER - Krieg in der Ukraine: Europäische Regierungschefs und Spitzenvertreter fordern Ausdehnung der Waffenruhe",
@@ -135,26 +149,8 @@
           "summary": "Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick.",
           "image": "https://img-msp-prod.nzz.ch/2026/12/17/309817d4-051d-4c3f-9695-3fe1f9de8fdf.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4000,4000,x759,y0",
           "publishedAt": "2026-12-24T09:44:36.000Z",
-          "summaryEn": "For almost five years, Russia has been at war with Ukraine. The most important developments in the overview.",
-          "titleEn": "LIVE-TICKER - War in Ukraine: European heads of government and top representatives call for an extension of the ceasefire"
-        },
-        {
-          "title": "ERKLÄRT - Waffenruhen im Ukraine-Krieg: Was von den Feuerpausen über die Festtage zu erwarten ist",
-          "link": "https://www.nzz.ch/international/waffenruhen-im-ukraine-krieg-was-von-den-feuerpausen-ueber-die-festtage-zu-erwarten-ist-ld.10101095",
-          "summary": "Moskau und Kiew haben sich auf drei Waffenruhen über Weihnachten und Neujahr geeinigt. Doch beide Seiten drohen bei Verstössen mit Vergeltung. Die wichtigsten Fragen und Antworten.",
-          "image": "https://img-msp-prod.nzz.ch/2026/12/24/8616684c-d5cb-4259-8979-cc564ede46af.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5332,5332,x1658,y0",
-          "publishedAt": "2026-12-24T09:44:01.000Z",
-          "titleEn": "EXPLANATION - Ceasefire in the Ukrainian war: What to expect from ceasefires on holidays",
-          "summaryEn": "Moscow and Kiev have agreed on three truces for Christmas and New Year. But both sides threaten retaliation for violations. The most important questions and answers."
-        },
-        {
-          "title": "In den USA werden an Heiligabend Überschwemmungen und Sturm befürchtet",
-          "link": "https://www.nzz.ch/panorama/kurz-vor-weihnachten-wintersturm-gefaehrdet-reiseverkehr-in-den-usa-ld.10100224",
-          "summary": "Tausende Flüge sind bereits ausgefallen oder verspätet. Am reisestärksten Tag der Weihnachtszeit zog der Wintersturm Richtung Osten der Vereinigten Staaten.",
-          "image": "https://img-msp-prod.nzz.ch/2026/12/23/8e166259-e728-47da-a08f-d0707a4c7b3e.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2942,2942,x735,y0",
-          "publishedAt": "2026-12-24T09:39:48.000Z",
-          "titleEn": "Floods and storms are feared on Christmas Eve in the United States",
-          "summaryEn": "Thousands of flights have already failed or been delayed. On the busiest day of the Christmas season, the winter storm moved eastward across the United States."
+          "titleEn": "LIVE-TICKER - War in Ukraine: European heads of government and top representatives call for an extension of the ceasefire",
+          "summaryEn": "For almost five years, Russia has been at war with Ukraine. The most important developments in the overview."
         },
         {
           "title": "MELDUNGEN ZÜRICH - Klub Warehouse kehrt zurück +++ Das neue Gymi am linken Zürichseeufer kostet fast 170 Millionen Franken",
@@ -182,24 +178,6 @@
           "publishedAt": "2026-12-24T08:53:54.000Z",
           "titleEn": "In Bolivia, 26 trapped miners are rescued from a gold mine",
           "summaryEn": "After heavy rains, several rivers have crossed the shores of Bolivia. Several people died."
-        },
-        {
-          "title": "Nach Regierungswechsel: EU überweist Milliarden nach Ungarn",
-          "link": "https://www.nzz.ch/international/nach-regierungswechsel-eu-ueberweist-milliarden-nach-ungarn-ld.10101066",
-          "summary": "Weil Ungarn sich unter Viktor Orban nicht um EU-Grundwerte scherte, zahlte Brüssel Gelder nicht aus. Nach einem Kurswechsel in Budapest fliessen nun erneut Milliarden.",
-          "image": "https://img-msp-prod.nzz.ch/2026/11/10/e8b46251-0a13-4c1a-be79-0cc68f5c7c79.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2881,2881,x760,y0",
-          "publishedAt": "2026-12-24T08:18:35.000Z",
-          "titleEn": "After a change of government: EU transfers billions to Hungary",
-          "summaryEn": "Because Hungary did not care about EU values under Viktor Orban, Brussels did not pay money. After a change of course in Budapest, billions are flowing again."
-        },
-        {
-          "title": "BILDSTRECKE - Ein Supermond verzaubert die Weihnachten auf der ganzen Welt",
-          "link": "https://www.nzz.ch/panorama/ein-supermond-verzaubert-die-weihnachten-auf-der-ganzen-welt-ld.10101061",
-          "summary": "In der Nacht auf Heiligabend war am Himmel ein besonderes Schauspiel zu sehen: Der letzte Vollmond des Jahres war zugleich der erdnächste und damit der grösste Supermond des Jahres 2026.",
-          "image": "https://img-msp-prod.nzz.ch/2026/12/23/c868f5e7-f625-4070-a3fa-be0e364715c9.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3107,3107,x777,y0",
-          "publishedAt": "2026-12-24T08:14:24.000Z",
-          "titleEn": "A supermoon enchanting Christmas around the world",
-          "summaryEn": "On Christmas Eve, a special spectacle was seen in the sky: the last full moon of the year was also the closest to Earth and thus the largest supermoon of 2026."
         }
       ]
     },
@@ -210,97 +188,77 @@
         "homepage": "https://www.rts.ch/info/",
         "lang": "fr-CH"
       },
-      "fetchedAt": "2026-12-24T12:56:49.990Z",
+      "fetchedAt": "2026-12-24T22:27:08.306Z",
       "items": [
         {
-          "title": "Le Hezbollah annonce suspendre ses manifestations pour Noël",
-          "link": "https://www.rts.ch/info/monde/2026/article/liban-le-hezbollah-suspend-ses-manifestations-pour-noel-29458494.html?rts_source=rss_t",
-          "summary": "Le Hezbollah a annoncé jeudi la suspension des manifestations pour Noël, après plus de trois semaines de mobilisation contre la décision du gouvernement libanais de le désarmer.",
-          "image": "https://img.rts.ch/articles/2026/image/2561f788-29458509.image?w=320&h=180",
-          "publishedAt": "2026-12-24T12:46:44.000Z",
-          "titleEn": "Hezbollah announces to suspend its Christmas protests",
-          "summaryEn": "Hezbollah on Thursday announced the suspension of the Christmas protests, after more than three weeks of mobilization against the Lebanese government's decision to disarm it."
+          "title": "Donald Trump décidera dans les prochaines semaines d'une éventuelle attaque contre Cuba",
+          "link": "https://www.rts.ch/info/monde/2026/article/cuba-donald-trump-tranchera-sous-peu-sur-une-eventuelle-attaque-29458846.html?rts_source=rss_t",
+          "summary": "Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des Etats-Unis contre Cuba, au moment où les tensions entre Washington et La Havane se sont…",
+          "image": "https://img.rts.ch/articles/2026/image/0fb695ef-29458845.image?w=320&h=180",
+          "publishedAt": "2026-12-24T21:31:37.000Z"
         },
         {
-          "title": "Une Super Lune, plus grande et plus brillante, illuminera le ciel à Noël",
-          "link": "https://www.rts.ch/info/sciences-tech/2026/article/super-lune-2026-ce-qu-il-faut-savoir-sur-la-lune-de-noel-29458449.html?rts_source=rss_t",
-          "summary": "Le ciel nous offre un beau cadeau de Noël cette année. Une Super Lune pourra être admirée dès la tombée de la nuit. Elle s'annonce plus grande, plus haute et plus brillante que d'habitude.",
-          "image": "https://img.rts.ch/articles/2026/image/9e6d5859-29458485.image?w=320&h=180",
-          "publishedAt": "2026-12-24T12:42:16.000Z",
-          "titleEn": "A larger and brighter Super Moon will illuminate the sky at Christmas",
-          "summaryEn": "The sky is giving us a beautiful Christmas present this year. A Super Moon can be admired as soon as night falls. She claims to be bigger, taller and brighter than usual."
+          "title": "Après l'explosion d'une usine en Serbie, un vaste élan de solidarité s'organise",
+          "link": "https://www.rts.ch/info/monde/2026/article/explosion-en-serbie-un-vaste-elan-de-solidarite-s-organise-29458733.html?rts_source=rss_t",
+          "summary": "Dix jours après l'explosion d'une usine de fabrication d'explosifs à Barić, en Serbie, les habitants s'organisent pour remettre en état leurs maisons. Parmi eux, un couple de Genevois parti dans l'urgence pour sauver sa…",
+          "image": "https://img.rts.ch/articles/2026/image/a07b7b29-29458837.image?w=320&h=180",
+          "publishedAt": "2026-12-24T21:05:01.000Z"
         },
         {
-          "title": "Le mémorial provisoire en hommage aux victimes de l'incendie de Crans-Montana est achevé",
-          "link": "https://www.rts.ch/info/regions/valais/2026/article/crans-montana-le-memorial-provisoire-de-l-incendie-acheve-29458538.html?rts_source=rss_t",
-          "summary": "A Crans-Montana, le mémorial provisoire de l'incendie est désormais accessible. La structure en bois située devant le Constellation affiche les noms et les photos des victimes. La plupart des familles soutiennent ce…",
-          "image": "https://img.rts.ch/medias/2026/image/f828796b-29458629.image?w=320&h=180",
-          "publishedAt": "2026-12-24T12:35:13.000Z",
-          "titleEn": "The temporary memorial to the victims of the Crans-Montana fire is completed.",
-          "summaryEn": "In Crans-Montana, the temporary memorial to the fire is now accessible. The wooden structure in front of the constellation shows the names and photos of the victims. Most families support this..."
+          "title": "Au Yémen, les Houthis prennent un sommet stratégique et resserrent l'étau sur Taëz",
+          "link": "https://www.rts.ch/info/monde/2026/article/yemen-les-houthis-s-emparent-d-un-sommet-et-menacent-taez-29458775.html?rts_source=rss_t",
+          "summary": "Les Houthis ont pris le contrôle du plus haut sommet surplombant Taëz (ouest du Yémen), selon des sources gouvernementales yéménites et des médias houthis interrogés jeudi par l'AFP. Ils resserrent l'étau autour de cette…",
+          "image": "https://img.rts.ch/articles/2026/image/cd95ab54-29458771.image?w=320&h=180",
+          "publishedAt": "2026-12-24T19:40:08.000Z"
         },
         {
-          "title": "Trois jouets en bois de la marque HEROS rappelés pour un risque d'étouffement",
-          "link": "https://www.rts.ch/info/sante/2026/article/jouets-heros-3-modeles-rappeles-pour-un-risque-d-etouffement-29458565.html?rts_source=rss_t",
-          "summary": "L'Office fédéral de la sécurité alimentaire et des affaires vétérinaires recommande de ne pas utiliser ces produits, dont de petites pièces peuvent se détacher et être avalées par les enfants.",
-          "image": "https://img.rts.ch/articles/2026/image/9112e766-29458586.image?w=320&h=180",
-          "publishedAt": "2026-12-24T11:49:05.000Z",
-          "titleEn": "Three HEROS brand wooden toys recalled for choking hazard",
-          "summaryEn": "The Federal Office for Food Safety and Veterinary Affairs recommends not using these products, of which small parts may detach and be swallowed by children."
+          "title": "Neige, vent et pluies torrentielles: le ciel se déchaîne sur les Américains avant Noël",
+          "link": "https://www.rts.ch/info/monde/2026/article/etats-unis-une-tempete-hivernale-paralyse-les-transports-29458368.html?rts_source=rss_t",
+          "summary": "Les intempéries accompagnées de vents violents continuaient de perturber les transports jeudi aux États-Unis. Le pays est coupé en deux avec de fortes chutes de neige dans le nord-ouest et les grandes plaines du Midwest…",
+          "image": "https://img.rts.ch/articles/2026/image/cedfc159-29458841.image?w=320&h=180",
+          "publishedAt": "2026-12-24T18:32:00.000Z"
         },
         {
-          "title": "La justice antimafia saisit les millions angolais de Jean-Claude Bastos en Sicile",
-          "link": "https://www.rts.ch/info/monde/2026/article/jean-claude-bastos-l-antimafia-saisit-ses-millions-en-sicile-29457736.html?rts_source=rss_t",
-          "summary": "La justice antimafia de Palerme a saisi un resort de luxe, des oliveraies et plusieurs millions d'euros dans le village natal de Matteo Messina Denaro, le dernier grand parrain de la mafia sicilienne. Elle soupçonne le…",
-          "image": "https://img.rts.ch/articles/2026/image/112dccf2-29457809.image?w=320&h=180",
-          "publishedAt": "2026-12-24T11:45:56.000Z",
-          "titleEn": "Antimafia justice seizes millions of Angolans from Jean-Claude Bastos in Sicily",
-          "summaryEn": "The Palermo anti-mafia court seized a luxury resort, olive groves and several million euros in the hometown of Matteo Messina Denaro, the last great patron of the Sicilian mafia. She suspects the..."
+          "title": "Au Centre Valais romand, les candidats Christophe Darbellay et Carole Melly-Basili font la chasse aux adhérents",
+          "link": "https://www.rts.ch/info/regions/valais/2026/article/conseil-des-etats-2027-la-chasse-aux-membres-fait-rage-au-centre-29458692.html?rts_source=rss_t",
+          "summary": "Les membres du Centre du Valais romand choisiront le 24 mars leur candidat à la succession de Marianne Maret au Conseil des Etats. Pour espérer l'emporter, Christophe Darbellay et Carole Melly-Basili ont cherché à…",
+          "image": "https://img.rts.ch/articles/2026/image/ee69326e-29458723.image?w=320&h=180",
+          "publishedAt": "2026-12-24T18:27:00.000Z"
         },
         {
-          "title": "Groupe E Greenwatt rejoint Alpiq dans le parc éolien jurassien du Peuchapatte",
-          "link": "https://www.rts.ch/info/regions/jura/2026/article/jura-groupe-e-acquiert-entre-au-capital-du-parc-eolien-du-peuchapatte-29458567.html?rts_source=rss_t",
-          "summary": "Groupe E Greenwatt acquiert une participation de 20% dans le parc éolien du Peuchapatte (JU), dont Alpiq, jusqu'ici seul propriétaire, garde 80%. Les deux entités veulent affirmer, via ce partenariat, leur engagement en…",
-          "image": "https://img.rts.ch/articles/2026/image/cf88667b-29458575.image?w=320&h=180",
-          "publishedAt": "2026-12-24T11:42:25.000Z",
-          "titleEn": "Group E Greenwatt joins Alpiq at the Peuchapatte Jurassian wind farm",
-          "summaryEn": "Group E Greenwatt acquires a 20% stake in the Peuchapatte wind farm (JU), 80% of which is held by Alpiq, the sole owner. Both entities wish to reaffirm through this partnership their commitment to..."
+          "title": "Près de 600'000 personnes se sont rendues au Marché de Noël de Montreux",
+          "link": "https://www.rts.ch/info/regions/vaud/2026/article/marche-de-noel-de-montreux-pres-de-600-000-visiteurs-29458669.html?rts_source=rss_t",
+          "summary": "Les festivités de Riviera Noël ont attiré 635'000 personnes en 2026, dont 570'000 rien qu'au Marché de Noël de Montreux. La manifestation a séduit un large public grâce à ses animations régionales, ont indiqué les…",
+          "image": "https://img.rts.ch/articles/2026/image/49714f17-29458678.image?w=320&h=180",
+          "publishedAt": "2026-12-24T16:25:05.000Z"
         },
         {
-          "title": "Du \"matériel défectueux\" à l'origine de la panne informatique aux HUG",
-          "link": "https://www.rts.ch/info/regions/geneve/2026/article/hug-du-materiel-defectueux-a-l-origine-de-la-panne-29458550.html?rts_source=rss_t",
-          "summary": "Du \"matériel défectueux\" est à l'origine de la panne informatique qui a touché les Hôpitaux universitaires de Genève (HUG) en début de semaine. Malgré tout, l'établissement assure qu'il aurait pu tenir \"plusieurs jours,…",
-          "image": "https://img.rts.ch/articles/2026/image/43766e88-29458554.image?w=320&h=180",
-          "publishedAt": "2026-12-24T11:08:16.000Z",
-          "titleEn": "The 'defective material' causing the computer failure of HUGs",
-          "summaryEn": "\"Flawed equipment\" is the cause of the computer failure that struck the Geneva University Hospitals (HUG) earlier this week. However, the institute says it could have lasted \"several days..."
+          "title": "Le trafic CFF entre Lausanne et Genève a été perturbé en raison d'un dégât à la voie",
+          "link": "https://www.rts.ch/info/regions/vaud/2026/article/trafic-cff-perturbe-entre-lausanne-geneve-et-st-maurice-29458714.html?rts_source=rss_t",
+          "summary": "Le trafic ferroviaire sur la ligne Lausanne - Genève a été restreint plusieurs heures jeudi entre Renens et Morges en raison d'un dégât à la voie. Des retards et des suppressions ont été constatées.",
+          "image": "https://img.rts.ch/articles/2026/image/af59171f-29458717.image?w=320&h=180",
+          "publishedAt": "2026-12-24T15:49:01.000Z"
         },
         {
-          "title": "Noël derrière les barreaux, l'autre peine des familles de détenus",
-          "link": "https://www.rts.ch/info/societe/2026/article/noel-en-prison-l-epreuve-des-proches-de-detenus-en-suisse-29458432.html?rts_source=rss_t",
-          "summary": "Plus de 7000 personnes sont en prison en Suisse et leurs proches affrontent des fêtes souvent difficiles. À Genève, Sven (prénom d'emprunt) raconte son troisième Noël sans son frère, incarcéré.",
-          "image": "https://img.rts.ch/articles/2026/image/8271115d-29458173.image?w=320&h=180",
-          "publishedAt": "2026-12-24T10:56:32.000Z",
-          "titleEn": "Christmas behind bars, the other punishment of prisoners' families",
-          "summaryEn": "More than 7,000 people are in prison in Switzerland and their relatives often face difficult holidays. In Geneva, Sven (a nickname) recalls his third Christmas without his brother, who was imprisoned."
+          "title": "À Genève, la yourte des Bains des Pâquis réchauffe la fin de l'année avec ses spectacles",
+          "link": "https://www.rts.ch/info/culture/spectacles/2026/article/bains-des-paquis-des-spectacles-sous-la-yourte-a-geneve-29457844.html?rts_source=rss_t",
+          "summary": "Chaque année, la yourte des Bains des Pâquis propose de nombreuses activités culturelles, tout au long du mois de décembre. Nichée au milieu de quatre platanes, ce petit espace chauffé programme encore trois soirées.…",
+          "image": "https://img.rts.ch/info/culture/spectacles/2026/image/15c37174-29457873.image?w=320&h=180",
+          "publishedAt": "2026-12-24T15:04:02.000Z"
         },
         {
-          "title": "Moscou accuse Kiev de violer la trêve de 48 heures pour Noël",
-          "link": "https://www.rts.ch/info/monde/2026/article/guerre-en-ukraine-moscou-accuse-kiev-de-violer-la-treve-de-noel-29458508.html?rts_source=rss_t",
-          "summary": "Une trêve Noël entre la Russie et l'Ukraine est entrée en vigueur mercredi soir. Moscou a accusé jeudi Kiev de violer ce cessez-le-feu, tandis que Kiev et les Européens ont appelé à le prolonger jusqu'à janvier. Le…",
-          "image": "https://img.rts.ch/articles/2026/image/de8d5c07-29458521.image?w=320&h=180",
-          "publishedAt": "2026-12-24T10:45:47.000Z",
-          "titleEn": "Moscow accuses Kiev of violating the 48-hour truce for Christmas",
-          "summaryEn": "A Christmas truce between Russia and Ukraine came into force on Wednesday evening. Moscow on Thursday accused Kiev of violating the ceasefire, while Kiev and the Europeans called for it to be extended until January. The..."
+          "title": "Noël s'ouvre à Bethléem, où les touristes étrangers se font plus rares",
+          "link": "https://www.rts.ch/info/monde/2026/article/bethleem-noel-s-ouvre-avec-peu-de-touristes-etrangers-29458657.html?rts_source=rss_t",
+          "summary": "Bethléem a donné jeudi le coup d'envoi des célébrations de Noël dans l'espoir de jours meilleurs, après des années de guerre au Moyen-Orient qui ont fait fuir les touristes de la ville, célébrée comme étant le lieu de…",
+          "image": "https://img.rts.ch/articles/2026/image/ed612f6f-29458660.image?w=320&h=180",
+          "publishedAt": "2026-12-24T13:59:17.000Z"
         },
         {
-          "title": "Emeline Gigaud: \"Tant que je n'ai pas goûté un plat, je ne pense pas au vin\"",
-          "link": "https://www.rts.ch/info/suisse/2026/article/emeline-gigaud-meilleure-sommeliere-de-suisse-ses-conseils-29458486.html?rts_source=rss_t",
-          "summary": "Le Guide Michelin a sacré cette année Emeline Gigaud meilleure sommelière de Suisse. La Française, qui dirige le restaurant Arakel à Genève, explique dans La Matinale sa méthode pour choisir un vin: se fier à son palais……",
-          "image": "https://img.rts.ch/articles/2026/image/929948a2-29457988.image?w=320&h=180",
-          "publishedAt": "2026-12-24T09:51:35.000Z",
-          "titleEn": "Emeline Gigaud: \"Until I have tasted a dish, I don't think about wine\"",
-          "summaryEn": "This year, the Michelin Guide named Emeline Gigaud the best sommelier in Switzerland. The Frenchwoman, who runs the Arakel restaurant in Geneva, explains in La Matinale her method of choosing a wine: relying on her palate......"
+          "title": "Puces Nvidia détournées vers la Chine: la firme Megaspeed bientôt inculpée à Singapour",
+          "link": "https://www.rts.ch/info/monde/2026/article/puces-nvidia-detournees-vers-la-chine-la-firme-megaspeed-bientot-inculpee-a-singapour-29458594.html?rts_source=rss_t",
+          "summary": "Megaspeed sera inculpée lundi par un tribunal de Singapour, selon des documents judiciaires publiés jeudi. La firme technologique singapourienne se trouve au centre d'allégations selon lesquelles des puces avancées…",
+          "image": "https://img.rts.ch/articles/2026/image/f1f86e84-29458597.image?w=320&h=180",
+          "publishedAt": "2026-12-24T13:01:55.000Z"
         }
       ]
     }
