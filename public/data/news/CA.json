@@ -8,15 +8,8 @@
         "homepage": "https://www.theglobeandmail.com",
         "lang": "en-CA"
       },
-      "fetchedAt": "2026-12-24T22:27:05.764Z",
+      "fetchedAt": "2026-12-25T12:49:23.595Z",
       "items": [
-        {
-          "title": "Christmas Eve brings heavy rain to Southern Ontario as snow hampers travel on B.C. highways",
-          "link": "https://www.theglobeandmail.com/canada/article-southern-ontario-bc-weather-travel/",
-          "summary": "Toronto’s Pearson airport is asking travellers to check their flight status and allow extra time to get to the airport",
-          "image": "https://www.theglobeandmail.com/resizer/v2/WSFO3FMQORBXXOPK2E75LVDRL4.JPG?auth=2f02f5158aca61e8e187630cfb50fe646c0ca7870dd8367b579f96a77824a1c6&smart=true&width=4028&height=2685",
-          "publishedAt": "2026-12-24T16:35:38.000Z"
-        },
         {
           "title": "How a prestigious Ontario university treats repeated high school courses, online credits",
           "link": "https://www.theglobeandmail.com/canada/article-university-of-waterloo-repeated-courses-online-credits-high-school/",
@@ -25,11 +18,25 @@
           "publishedAt": "2026-12-24T10:00:00.000Z"
         },
         {
-          "title": "B.C. clinic offers free cancer scans amid dispute with provincial agency over capacity",
-          "link": "https://www.theglobeandmail.com/canada/british-columbia/article-initio-medical-group-bc-cancer-free-scans/",
-          "summary": "Initio Medical Group founder says BC Cancer was referring too few patients, while others waited needlessly or paid out of pocket",
-          "image": "https://www.theglobeandmail.com/resizer/v2/4UWWHVNGWRHDPIYZQQCRVXQPFI.JPG?auth=b2f9839cc7649d3c65877d12e146c32085e67795140afe4071354abb678b5dff&smart=true&width=6844&height=4563",
-          "publishedAt": "2026-12-24T02:03:47.000Z"
+          "title": "Ontario Education Minister vows to hold private schools accountable after foreign-ownership revelations",
+          "link": "https://www.theglobeandmail.com/canada/article-ontario-education-minister-calandra-private-schools-foreign-ownership/",
+          "summary": "Calandra under fire after Globe investigation finds schools are being sold to buyers in China and India",
+          "image": "https://www.theglobeandmail.com/resizer/v2/IX43NFPYPFGTFHLGNBXQRPKREU.JPG?auth=d093a10a4ed6d2b0ee9bd3cb30dc8c9686b2d76fab44b40b0ae78b0964f1cc4d&smart=true&width=6192&height=4128",
+          "publishedAt": "2026-12-23T11:00:00.000Z"
+        },
+        {
+          "title": "B.C.’s top court rejects revival of ‘faint hope’ parole for first-degree murder",
+          "link": "https://www.theglobeandmail.com/canada/article-bc-court-of-appeal-rejects-faint-hope-parole-first-degree-murder/",
+          "summary": "Major constitutional ruling overturns 2025 judgment from lower court that 25-year minimum violated Charter",
+          "image": "https://www.theglobeandmail.com/resizer/v2/GCFB6BQ43JBUDO4DLBDZTA3KYU.jpg?auth=78d3798f472d8b16e66b662f5edac2ccc6d6dd6c4675e07f56350b18a455d45c&smart=true&width=6500&height=4333",
+          "publishedAt": "2026-12-23T17:54:28.000Z"
+        },
+        {
+          "title": "Victims of Alberta cyberattack won’t be notified until the new year, province says",
+          "link": "https://www.theglobeandmail.com/canada/alberta/article-alberta-cyberattack-update-victims-new-year/",
+          "summary": "Roughly 100 online government systems ‘temporarily and deliberately’ taken offline as province recovers",
+          "image": "https://www.theglobeandmail.com/resizer/v2/F35MGKC3ZZBRBCRDIJ7BNLHITQ.JPG?auth=5d90a78a0f9df7b42c406bc294bfa761d91ad54592dd823c361ec9552dad31c4&smart=true&width=4000&height=2667",
+          "publishedAt": "2026-12-23T22:19:39.000Z"
         },
         {
           "title": "Emergency Management Minister urges the public to prepare for disruptions",
@@ -37,6 +44,27 @@
           "summary": "Canadians need to be ready for natural disasters and cyberattacks, Eleanor Olszewski says",
           "image": "https://www.theglobeandmail.com/resizer/v2/AOPSKQIP4JHYFOAZUFRQ5ZBMEA.JPG?auth=57226c29b860621bd60d6dd09848fefd50dcf9aaad0e2e28de51936b53779a3e&smart=true&width=6000&height=4500",
           "publishedAt": "2026-12-24T10:03:25.000Z"
+        },
+        {
+          "title": "Ontario adds temporary coverage for menopause cream",
+          "link": "https://www.theglobeandmail.com/canada/article-ontario-adds-temporary-coverage-estragyn-menopause-cream/",
+          "summary": "The province will cover Estragyn vaginal cream beginning on Dec. 30 after the previous one it covered was discontinued",
+          "image": "https://www.theglobeandmail.com/resizer/v2/WK6PBFOMXZDWZHIPOCNPZOA3CA.jpg?auth=15a1a22d82dbce73d86cd433f609941f07c04942fe2c61dcc38253b4bda28eb0&smart=true&width=4099&height=2726",
+          "publishedAt": "2026-12-24T22:42:03.000Z"
+        },
+        {
+          "title": "Christmas Eve brings heavy rain to Southern Ontario as snow hampers travel on B.C. highways",
+          "link": "https://www.theglobeandmail.com/canada/article-southern-ontario-bc-weather-travel/",
+          "summary": "Toronto’s Pearson airport is asking travellers to check their flight status and allow extra time to get to the airport",
+          "image": "https://www.theglobeandmail.com/resizer/v2/WSFO3FMQORBXXOPK2E75LVDRL4.JPG?auth=2f02f5158aca61e8e187630cfb50fe646c0ca7870dd8367b579f96a77824a1c6&smart=true&width=4028&height=2685",
+          "publishedAt": "2026-12-24T16:35:38.000Z"
+        },
+        {
+          "title": "B.C. clinic offers free cancer scans amid dispute with provincial agency over capacity",
+          "link": "https://www.theglobeandmail.com/canada/british-columbia/article-initio-medical-group-bc-cancer-free-scans/",
+          "summary": "Initio Medical Group founder says BC Cancer was referring too few patients, while others waited needlessly or paid out of pocket",
+          "image": "https://www.theglobeandmail.com/resizer/v2/4UWWHVNGWRHDPIYZQQCRVXQPFI.JPG?auth=b2f9839cc7649d3c65877d12e146c32085e67795140afe4071354abb678b5dff&smart=true&width=6844&height=4563",
+          "publishedAt": "2026-12-24T02:03:47.000Z"
         },
         {
           "title": "Canadian Astronaut Joshua Kutryk completes third spacewalk",
@@ -51,33 +79,6 @@
           "summary": "Prime Minister says kindness grows when Canadians are kind, and unity grows when they are united",
           "image": "https://www.theglobeandmail.com/resizer/v2/TKTI7NI5GJHX7NSVW6EC44PY5I.jpg?auth=da3ef1cdace36ea52a522633e89e1295b37ea605651233be3fcff52a4a874101&smart=true&width=7088&height=4941",
           "publishedAt": "2026-12-24T17:43:20.000Z"
-        },
-        {
-          "title": "Bank of Canada says cash demand is above normal",
-          "link": "https://www.theglobeandmail.com/canada/article-bank-of-canada-cash-demand-jump-amid-cyberattack-warnings/",
-          "image": "https://www.theglobeandmail.com/resizer/v2/4JETQOJJAZBIZLNFNPVDKBA73I.jpg?auth=b9b5cfdffcaff09cda80d23d5d3e2af7431ae26ce8f71aa6bd4f963ee951e4e5&smart=true&width=5000&height=3333",
-          "publishedAt": "2026-12-24T17:38:35.000Z"
-        },
-        {
-          "title": "Bank of Canada says there’s enough cash to go around as demand jumps amid warnings of cyberattacks",
-          "link": "https://www.theglobeandmail.com/canada/article-bank-of-canada-cash-demand-increase-cyberattack-warning/",
-          "summary": "Federal government has encouraged Canadians to keep a small amount of cash on hand after a wave of cyberattacks",
-          "image": "https://www.theglobeandmail.com/resizer/v2/OK3ZV3GEHBBKNCYBIK4PDQYZDU.jpg?auth=4a2bbd4affa46b6632da45ab7f36a99f2a1c652264a034ee2080be2b3146a054&smart=true&width=4516&height=3197",
-          "publishedAt": "2026-12-24T18:44:50.000Z"
-        },
-        {
-          "title": "Several premiers call out the IIHF over absence of maple leaf on jerseys at world juniors",
-          "link": "https://www.theglobeandmail.com/sports/hockey/article-maple-leaf-absence-hockey-world-juniors-jersey-premiers/",
-          "summary": "Generic garb comes after a dispute between the IIHF and Hockey Canada over competing apparel contracts and commercial rights",
-          "image": "https://www.theglobeandmail.com/resizer/v2/L4YJZH2HLJHS7OGWUTSPKMNQF4.JPG?auth=64292c965c72a673095020b3385efb240e3c684b7e4a5d78ec0baaeab619d643&smart=true&width=4000&height=2977",
-          "publishedAt": "2026-12-24T15:20:48.000Z"
-        },
-        {
-          "title": "‘Stronger together’: Carney issues Christmas message",
-          "link": "https://www.theglobeandmail.com/canada/video-stronger-together-carney-issues-christmas-message/",
-          "summary": "In his annual Christmas message to the nation, Prime Minister Mark Carney says Canadians live their values 'every single day' and the holidays offer an opportunity to 'remember what matters most.'",
-          "image": "https://www.theglobeandmail.com/resizer/v2/https%3A%2F%2Fd3d444jn19227z.cloudfront.net%2F12-24-2026%2Ft_95cf0aa3841e4f21958d6d356bcc6ccb_name_83122dbfbf497cdab7edafde918443ba1d47be6ef283ef86b5aca9c14d3c923f.jpg?auth=a04387a1514ed832462cc89aff3e90da2e88b344c31d4e5c8e0cb2f7d7dc3483&smart=true&width=1920&height=1080",
-          "publishedAt": "2026-12-24T17:42:36.000Z"
         }
       ]
     },
@@ -88,77 +89,77 @@
         "homepage": "https://www.ctvnews.ca",
         "lang": "en-CA"
       },
-      "fetchedAt": "2026-12-24T22:27:05.949Z",
+      "fetchedAt": "2026-12-25T12:49:23.928Z",
       "items": [
         {
-          "title": "Nearly 50,000 addresses in Quebec without power on Christmas Eve",
+          "title": "Savannah Guthrie shares emotional Christmas Eve tribute to missing mother Nancy",
+          "link": "https://www.ctvnews.ca/world/article/savannah-guthrie-shares-emotional-christmas-eve-tribute-to-missing-mother-nancy/",
+          "summary": "In a short post on Instagram on Christmas Eve, Savannah Guthrie paid tribute to her missing mother, Nancy, while asking those responsible for her disappearance earlier this year to “Bring her home.”",
+          "image": "https://www.ctvnews.ca/resizer/v2/RUP3ZQQSLLXETZH6AXZLBN5WDA.jpg?auth=7b5820f5a0478c5d70d625ee33d3cbd66f3c17b7903049f74d4e8ab487e36b9d&smart=true&width=1400&height=933",
+          "publishedAt": "2026-12-25T16:42:35.000Z"
+        },
+        {
+          "title": "Expensive homes for sale in rural Alberta",
+          "link": "https://www.ctvnews.ca/edmonton/article/expensive-homes-for-sale-in-rural-alberta/",
+          "summary": "While cabins, cottages and lakefront homes might make you think of summer, cozy fires by the frozen lake or surrounded by trees can be just as nice, and that’s something these homes can offer.",
+          "image": "https://www.ctvnews.ca/resizer/v2/BWURCHANHVH5LCEOIJYYWEBCXU.jpg?auth=7ad64c3d4c79f087851b612271c77e601c538fcd5f5fb952cb8c079c8fcebc83&smart=true&width=1024&height=682",
+          "publishedAt": "2026-12-25T16:30:00.000Z"
+        },
+        {
+          "title": "Sixers’ LeBron James moves to save Nike deal with basketball league exit",
+          "link": "https://www.ctvnews.ca/sports/article/sixers-lebron-james-moves-to-save-nike-deal-with-basketball-league-exit/",
+          "summary": "LeBron James said on Wednesday he would sell his stake in the Futures Basketball League to preserve his partnership with Nike, insisting “nothing is changing” between him and the sportswear giant, after reports it had…",
+          "image": "https://www.ctvnews.ca/resizer/v2/T3NZ7MRNCFHVZCKB2OBDSZHIV4.jpg?auth=58475df5af688f60f6db35d6a8bf232b0ae905a2679957358168cc00f48e776b&smart=true&width=1378&height=775",
+          "publishedAt": "2026-12-25T16:24:34.000Z"
+        },
+        {
+          "title": "The Alberta ghost town that comes back to life every Christmas",
+          "link": "https://www.ctvnews.ca/lifestyle/article/the-alberta-ghost-town-that-comes-back-to-life-every-christmas/",
+          "summary": "On a windswept stretch of southern Alberta prairie, a little white church glows against the dark winter sky. Once a year, the sound of Christmas carols spills from its walls as visiting families breathe life back into a…",
+          "image": "https://www.ctvnews.ca/resizer/v2/QF3R5DO36JCRFBWH2FWU6K3PPY.jpg?auth=15a961bba921c9e89de9d66b00d2c7d24d99addee65648bc74cebdc7edcad871&smart=true&width=1920&height=1080",
+          "publishedAt": "2026-12-25T14:00:00.000Z"
+        },
+        {
+          "title": "Thousands in Quebec without power on Christmas Eve",
           "link": "https://www.ctvnews.ca/montreal/article/nearly-50000-quebecers-without-power-on-christmas-eve/",
-          "summary": "Strong winds and heavy rain have caused several power outages across Quebec, impacting nearly 50,000 addresses as of Thursday afternoon.",
+          "summary": "Strong winds and heavy rain caused several power outages across Quebec on Thursday, impacting thousands of residents.",
           "image": "https://www.ctvnews.ca/resizer/v2/QW3TNVSLFRFHND4EXPLZ6T3DDA.JPG?auth=1de3f9a92aa2c269ef7a54b92737d676b03951b3810f51e524589a23864fafc5&smart=true&width=7462&height=4850",
-          "publishedAt": "2026-12-25T01:39:41.000Z"
+          "publishedAt": "2026-12-25T04:09:54.000Z"
         },
         {
-          "title": "Sliding into Christmas with opening day updates from ski resorts across Simcoe County",
-          "link": "https://www.ctvnews.ca/barrie/article/sliding-into-christmas-with-opening-day-updates-from-ski-resorts-across-simcoe-county/",
-          "summary": "It seems to be a Christmas miracle as it looks like most of the ski resorts in our region will finally be opening shortly after Christmas.",
-          "image": "https://www.ctvnews.ca/resizer/v2/4MRQLANPRFHP7BQBBNTCNBZ3OI.jpg?auth=5b05bdbc9a80f198f466ad85045b74d012c2a79875870a9f2f24d763f3fca785&smart=true&width=5472&height=3648",
-          "publishedAt": "2026-12-25T02:16:39.000Z"
+          "title": "Finnish president says downed object was likely a Russian cruise missile",
+          "link": "https://www.ctvnews.ca/world/russia-ukraine-war/article/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
+          "summary": "Finnish President Alexander Stubb said Friday that the object shot down in his country’s airspace was “highly likely” a Russian cruise missile carrying explosives.",
+          "image": "https://www.ctvnews.ca/resizer/v2/IQX46PBKWTWO3QNDZAHVNACXO4.jpg?auth=a2cacc63552f38933358240d5f144cbe27adab4fead95d2552161405652e0cb5&smart=true&width=1400&height=934",
+          "publishedAt": "2026-12-25T16:05:33.000Z"
         },
         {
-          "title": "Here’s what’s open on Christmas Day, and a brief list of holiday break activities",
-          "link": "https://www.ctvnews.ca/edmonton/article/heres-whats-open-on-christmas-day-and-a-brief-list-of-holiday-break-activities/",
-          "summary": "Merry Christmas to those who celebrate.",
-          "image": "https://www.ctvnews.ca/resizer/v2/3FGHKGKRYZH27DQCEP5RGC5WKU.jpeg?auth=3745e9a1471188d25fcdefc98f6e457a102ca3a577f1f1af7f8ad5a56a7e9d8b&smart=true&width=1920&height=1080",
-          "publishedAt": "2026-12-25T02:14:50.000Z"
+          "title": "Trump says he will sign a bill curbing China’s access to advanced U.S. computing chips",
+          "link": "https://www.ctvnews.ca/business/article/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+          "summary": "U.S. President Donald Trump on Thursday said that he will sign sweeping legislation that would further restrict China’s access to powerful computing chips but will also use presidential discretion as allowed by the bill…",
+          "image": "https://www.ctvnews.ca/resizer/v2/GF2M6IFZ4EKI4G2LLGDFCYA2EU.jpg?auth=06211100cd585139f7f8924c36f5f47774657274555f98b06d90475ff3b63169&smart=true&width=1400&height=933",
+          "publishedAt": "2026-12-25T15:58:40.000Z"
         },
         {
-          "title": "Hundreds of Calgarians volunteer to deliver the Magic of Christmas to 900 families",
-          "link": "https://www.ctvnews.ca/calgary/article/hundreds-of-calgarians-volunteer-to-deliver-the-magic-of-christmas-to-900-families/",
-          "summary": "Hundreds and hundreds of Calgarians are spending their Christmas Eve making sure many deserving families get to have a merry Christmas.",
-          "image": "https://www.ctvnews.ca/resizer/v2/MPVJUKYWFZB6HJXROR3WR7QGJM.jpeg?auth=f8f0b57a6f7968eb2eb04a770c82b0878a186d92aadb7e1287abb603349bb356&smart=true&width=1920&height=1080",
-          "publishedAt": "2026-12-25T02:09:31.000Z"
+          "title": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
+          "link": "https://www.ctvnews.ca/world/article/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/",
+          "summary": "Pope Leo XIV warned the faithful against putting economic interests ahead of human dignity in a Christmas Day homily Friday that highlighted the increasingly urgent challenges posed by artificial intelligence.",
+          "image": "https://www.ctvnews.ca/resizer/v2/FVSIUHPNA6IQDUZQWEJO2M6GAM.jpg?auth=c99554fd1f023072c352254d41c854a1c53dbe887d6a67752a83bff2004c0cea&smart=true&width=1400&height=933",
+          "publishedAt": "2026-12-25T15:49:50.000Z"
         },
         {
-          "title": "OPP respond to 2 shootings at same Hawkesbury home this month",
-          "link": "https://www.ctvnews.ca/ottawa/article/opp-respond-to-2-shootings-at-same-hawkesbury-home-this-month/",
-          "summary": "Ontario Provincial Police are investigating two separate shooting incidents in Hawkesbury.",
-          "image": "https://www.ctvnews.ca/resizer/v2/ID2747NFZREP5AW2WSEYEY7UCE.jpeg?auth=a0a7cf77cfdceac4fab495d9992e639119e77fd184940b8cde916afa2f85c2ee&smart=true&width=1763&height=992",
-          "publishedAt": "2026-12-25T02:07:35.000Z"
+          "title": "U.K. royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
+          "link": "https://www.ctvnews.ca/canada/royal-family/article/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
+          "summary": "King Charles III and other members of the Royal Family are set to attend a festive church service at his countryside estate on Friday, before the broadcast of his annual Christmas Day speech.",
+          "image": "https://www.ctvnews.ca/resizer/v2/MVOVTLE5D4VXCUCZFOIKT2IDII.jpg?auth=dfd647514f41add6c9026308b70d6a758e7cc6bb5fe18a2d78e19a49632198d7&smart=true&width=1400&height=933",
+          "publishedAt": "2026-12-25T15:45:02.000Z"
         },
         {
-          "title": "Ontario adds vaginal cream to drug plan after Pfizer discontinues product in Canada",
-          "link": "https://www.ctvnews.ca/health/article/ontario-adds-vaginal-cream-to-drug-plan-after-pfizer-discontinues-product-in-canada/",
-          "summary": "Ontario says it will temporarily extend drug coverage to a hormone-replacement vaginal cream after the previous one it covered was discontinued.",
-          "image": "https://www.ctvnews.ca/resizer/v2/NIO6AQ4T47JUB3PQWR2EXB5URA.jpg?auth=431796cca447870e56f75e4d6b058d8a7aebe52c36bf55484779fbf668e51c63&smart=true&width=1400&height=999",
-          "publishedAt": "2026-12-25T02:05:57.000Z"
-        },
-        {
-          "title": "High winds knock over hydro poles Christmas Eve",
-          "link": "https://www.ctvnews.ca/northern-ontario/article/high-winds-knock-over-hydro-poles-christmas-eve/",
-          "summary": "Wind gusts up to 80 km/h caused some power outages in northeastern Ontario on Thursday, knocking over hydro polices.",
-          "image": "https://www.ctvnews.ca/resizer/v2/STUSYRO47VA2RITXNKD4UDR7JI.jpg?auth=b7896567efde916e7d8ffd7e03b82a95b94a5dbe162f09b902b859b4cc7ce8fc&smart=true&width=1351&height=760",
-          "publishedAt": "2026-12-24T23:42:39.000Z"
-        },
-        {
-          "title": "Dramatic change in the weather ahead in Sudbury, Sault, North Bay",
-          "link": "https://www.ctvnews.ca/northern-ontario/article/dramatic-change-in-the-weather-ahead-in-sudbury-sault-north-bay/",
-          "summary": "Heavy rain Christmas Eve will turn to snow and ice later today in areas in and around Greater Sudbury, Sault Ste. Marie and North Bay.",
-          "image": "https://www.ctvnews.ca/resizer/v2/RY3YL75ETFBLPCZLZ2WKHRCZNM.JPG?auth=669ac98112803a9f7c181726d6302b9520a80a5369383a470da16145580297d0&smart=true&width=3000&height=2026",
-          "publishedAt": "2026-12-24T18:15:04.000Z"
-        },
-        {
-          "title": "Meet the neighbours behind Orléans’ famous Taffy Lane light displays",
-          "link": "https://www.ctvnews.ca/ottawa/article/meet-the-neighbours-behind-orleans-famous-taffy-lane-light-displays/",
-          "summary": "Every December, one residential street in Orléans glows with thousands of holiday lights, transforming into one of Ottawa’s most famous Christmas destinations.",
-          "image": "https://www.ctvnews.ca/resizer/v2/N5VFFSKVP5CPHNDLNAMA3UCMNY.jpg?auth=47d35c7250d28ca4804e05fed2ef3dbc35ac20124b6534077c009eddbfff11c4&smart=true&width=897&height=504",
-          "publishedAt": "2026-12-25T02:00:00.000Z"
-        },
-        {
-          "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
-          "link": "https://www.ctvnews.ca/world/article/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/",
-          "summary": "Pope Leo on Thursday lamented the “tangled threads” of world affairs as he compared current geopolitical tensions to those at the height of the Cold War in the 1960s, and urged people in a Christmas Eve sermon to serve…",
-          "image": "https://www.ctvnews.ca/resizer/v2/EGRLOTZWRBHKFGDFPDDWSRHOIA.jpg?auth=4a1519ec1d1d320b2e7225f8207a890ff589191a2dc4e60c69e0d439803ce04a&smart=true&width=3482&height=2321",
-          "publishedAt": "2026-12-25T01:57:53.000Z"
+          "title": "‘Everyone can be a hero for animals in need’: Toronto holiday ad campaign pairs pets with first responders",
+          "link": "https://www.ctvnews.ca/toronto/article/everyone-can-be-a-hero-for-animals-in-need-toronto-holiday-ad-campaign-pairs-pets-with-first-responders/",
+          "summary": "You don’t need to wear a uniform to be a hero is the message behind an adorable new holiday advertising campaign put on by the City of Toronto.",
+          "image": "https://www.ctvnews.ca/resizer/v2/QREB2O443VGLBMVF5YPZBG3R3Y.jpg?auth=0d030b90e565aa9392eafaf62e739d47748c100c6c7e0f03992e62166512b5e1&smart=true&width=1920&height=1080",
+          "publishedAt": "2026-12-25T15:17:53.000Z"
         }
       ]
     },
@@ -169,43 +170,49 @@
         "homepage": "https://ici.radio-canada.ca/info",
         "lang": "fr-CA"
       },
-      "fetchedAt": "2026-12-24T22:27:06.285Z",
+      "fetchedAt": "2026-12-25T12:49:24.135Z",
       "items": [
         {
-          "title": "Des succursales de banques canadiennes ont manqué de billets cette semaine",
-          "link": "https://ici.radio-canada.ca/article/info/2309491/banques-canadiennes-argent-comptant-retraits-cyberattaque",
-          "summary": "La Banque du Canada affirme toutefois avoir suffisamment d’argent comptant pour répondre à la demande.",
-          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/argent-comptant-guichet.jpg",
-          "publishedAt": "2026-12-24T18:55:30.000Z",
-          "titleEn": "Canadian bank branches run out of banknotes this week",
-          "summaryEn": "However, the Bank of Canada claims to have sufficient cash to meet the demand."
+          "title": "Météo : plus de 28 000 adresses privées de courant en ce matin de Noël",
+          "link": "https://ici.radio-canada.ca/article/info/2309550/meteo-pannes-pluie-neige-noel",
+          "summary": "Un système météo provoquant de la neige, de la pluie et du vent se déplace au Québec.",
+          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/transit/16x9/photo-generique-nuit-camion-pannes-hydro-quebec-10-octobre-logo-hydro-quebec-62273.jpg",
+          "publishedAt": "2026-12-25T12:12:30.000Z"
         },
         {
-          "title": "Cuba : Trump décidera dans les « prochaines semaines » d’une éventuelle action militaire",
-          "link": "https://ici.radio-canada.ca/article/info/2309511/trump-decidera-eventuelle-action-militaire-contre-cuba",
-          "summary": "Le président cubain Miguel Díaz-Canel a promis « l'enfer sur terre » à tout agresseur éventuel.",
-          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-91589.png",
-          "publishedAt": "2026-12-24T21:18:13.000Z",
-          "titleEn": "Cuba: Trump will decide in the next few weeks on possible military action",
-          "summaryEn": "Cuban President Miguel Díaz-Canel has promised  ⁇  hell on earth  ⁇  to any potential aggressor."
+          "title": "Les hauts et les bas de l’olympisme en 2026",
+          "link": "https://ici.radio-canada.ca/article/info/2301655/bilan-2026-hauts-bas-olympisme",
+          "summary": "Des Jeux de Milan-Cortina au sous-financement des athlètes canadiens, l'année a été fertile en événements.",
+          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/klaebo-50-km-ski-de-fond.jpg",
+          "publishedAt": "2026-12-25T09:00:00.000Z"
         },
         {
-          "title": "Le plongeur de Noël et la découverte de la plus vieille épave du Québec",
-          "link": "https://ici.radio-canada.ca/article/info/2309225/elizabeth-and-mary-baie-trinite",
-          "summary": "Le 24 décembre 1994, Marc Tremblay découvrait l'épave d’un navire qui allait marquer Baie-Trinité.",
-          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marc-tremblay-centre-national-naufrages-baie-trinite.jpg",
-          "publishedAt": "2026-12-24T10:00:00.000Z",
-          "titleEn": "The Christmas diver and the discovery of Quebec's oldest wreck",
-          "summaryEn": "On 24 December 1994, Marc Tremblay discovered the wreck of a ship bound for Trinity Bay."
+          "title": "Robert Charlebois, toujours aussi passionné",
+          "link": "https://ici.radio-canada.ca/article/info/2309374/robert-charlebois-toujours-aussi-passionne-entrevue",
+          "summary": "Patrice Roy a rencontré Robert Charlebois lors d’une journée grise, dans son chalet des Laurentides",
+          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/robert-charlebois-entrevue-patrice-roy-7855.png",
+          "publishedAt": "2026-12-25T09:00:00.000Z"
         },
         {
-          "title": "Pas de miracle de Noël pour les skieurs au Québec",
-          "link": "https://ici.radio-canada.ca/article/info/2309445/station-ski-fermetures-noel-quebec",
-          "summary": "Une poignée seulement des 72 stations de la province sont ouvertes en ce 24 décembre.",
-          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/station-ski-stoneham-ouverture.jpeg",
-          "publishedAt": "2026-12-24T22:04:04.000Z",
-          "titleEn": "No Christmas miracle for skiers in Quebec",
-          "summaryEn": "Only a handful of the province's 72 stations are open on 24 December."
+          "title": "Maire le jour, Père Noël pendant les Fêtes",
+          "link": "https://ici.radio-canada.ca/article/info/2309124/marc-dupuis-maire-mattice",
+          "summary": "Depuis 25 ans, Marc Dupuis incarne le père Noël tout en étant maire de Mattice-Val-Côté depuis 2018.",
+          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/marc-dupuis-maire-pere-noel.jpg",
+          "publishedAt": "2026-12-25T10:00:00.000Z"
+        },
+        {
+          "title": "L’Hôtel Rocher-Blanc, lieu mythique du Bas-du-Fleuve",
+          "link": "https://ici.radio-canada.ca/article/info/recit/18104/auberge-jeunesse-temple-rimouski-archives",
+          "summary": "Cet hôtel, rasé par les flammes en 1979, a été le témoin de plusieurs époques fascinantes.",
+          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hotel-rocher-blanc-archives-rimouski-histoire-conducteur.jpg",
+          "publishedAt": "2026-12-25T09:00:00.000Z"
+        },
+        {
+          "title": "Rétro 2026 : quiz techno et jeux vidéo",
+          "link": "https://ici.radio-canada.ca/article/info/2308496/retro-2026-actualite-quiz-techno-jeux-video",
+          "summary": "Entre scandales, percées en IA et lancements très attendus, l’année a filé à toute vitesse. Avez-vous suivi?",
+          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/retro-2026-techno-jeux-video.png",
+          "publishedAt": "2026-12-22T20:28:53.000Z"
         },
         {
           "title": "Ouvert ou fermé pendant les congés de Noël?",
@@ -217,49 +224,28 @@
           "summaryEn": "Overview of shops open or closed on 24, 25 and 26 December."
         },
         {
-          "title": "Ukraine : le cessez-le-feu tient bon malgré les violations signalées",
-          "link": "https://ici.radio-canada.ca/article/info/2309430/cessez-le-feu-noel-en-place-russie-ukraine",
-          "summary": "Cette trêve de 48 heures est la première de trois prévus ces deux prochaines semaines.",
-          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/ukraine-guerre-cessez-le-feu-noel.jpg",
-          "publishedAt": "2026-12-24T19:38:32.000Z",
-          "titleEn": "Ukraine: ceasefire holds despite reported violations",
-          "summaryEn": "This 48-hour truce is the first of three planned over the next two weeks."
+          "title": "Le pape espère que « la paix de Noël » se répandra sur toute la Terre",
+          "link": "https://ici.radio-canada.ca/article/info/2309545/pape-leon-paix-noel-messe",
+          "summary": "En Ukraine, Noël a été marqué par une trêve temporaire fragile entre Moscou et Kiev.",
+          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/topix-christmas-bestof-horizontal-essential-pope.jpg",
+          "publishedAt": "2026-12-25T02:38:00.000Z"
         },
         {
-          "title": "Le Canadien Kutryk dans l’espace pour réparer en urgence un système de refroidissement",
-          "link": "https://ici.radio-canada.ca/article/info/2309436/astronaute-canadien-joshua-kutryk-sortie-espace-ssi",
-          "summary": "Il s'agit de résoudre un problème de refroidissement sur la Station spatiale internationale (ISS).",
-          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/joshua-jutryk-sortie.png",
-          "publishedAt": "2026-12-24T22:10:04.000Z",
-          "titleEn": "Canadian Kutryk in space to urgently repair a cooling system",
-          "summaryEn": "This is about solving a cooling problem on the International Space Station (ISS)."
+          "title": "Cuba : Trump décidera dans les « prochaines semaines » d’une éventuelle action militaire",
+          "link": "https://ici.radio-canada.ca/article/info/2309511/trump-decidera-eventuelle-action-militaire-contre-cuba",
+          "summary": "Le président américain semble écarter la perspective d'une intervention contre l'île avant la fin de l'année.",
+          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/cuba-91589.png",
+          "publishedAt": "2026-12-25T03:38:22.000Z",
+          "titleEn": "Cuba: Trump will decide in the next few weeks on possible military action"
         },
         {
-          "title": "Rétro 2026 : quiz actualité insolite",
-          "link": "https://ici.radio-canada.ca/article/info/2308504/retro-2026-actualite-quiz-actualite-insolite",
-          "summary": "Nous avons eu notre lot de nouvelles étonnantes cette année. Revisitez le côté le plus surprenant de 2026.",
-          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/imagerie/16x9/kangourous-voie-lactee.png",
-          "publishedAt": "2026-12-22T20:31:18.000Z",
-          "titleEn": "Retro 2026: unusual news quiz",
-          "summaryEn": "We've had our share of amazing news this year. Take a look at the most surprising side of 2026."
-        },
-        {
-          "title": "En Alberta, une année politique riche en rebondissements",
-          "link": "https://ici.radio-canada.ca/article/info/2308031/bilan-politique-annee-2026-alberta",
-          "summary": "Référendum, ententes avec Ottawa, tensions avec les municipalités… Le bilan de l'année politique albertaine.",
-          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/danielle-smith-mark-carney-77838.jpg",
-          "publishedAt": "2026-12-24T14:20:16.000Z",
-          "titleEn": "In Alberta, a political year of upheaval",
-          "summaryEn": "Referendum, agreements with Ottawa, tensions with the municipalities... the record of the Alberta political year."
-        },
-        {
-          "title": "Une année d’ascension et d’acclimatation pour le Canadien",
-          "link": "https://ici.radio-canada.ca/article/sports/2308017/hockey-bilan-2026-saison-canadien-montreal",
-          "summary": "Un brin victime de son propre succès, le CH est attendu de pied ferme par ceux qui veulent freiner sa montée.",
-          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/sports/16x9/ch.jpg",
-          "publishedAt": "2026-12-24T09:00:00.000Z",
-          "titleEn": "A year of ascension and acclimatization for Canadians",
-          "summaryEn": "A victim of its own success, the CH is expected firmly by those who want to curb its rise."
+          "title": "Des succursales de banques canadiennes ont manqué de billets cette semaine",
+          "link": "https://ici.radio-canada.ca/article/info/2309491/banques-canadiennes-argent-comptant-retraits-cyberattaque",
+          "summary": "La Banque du Canada affirme toutefois avoir suffisamment d’argent comptant pour répondre à la demande.",
+          "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/argent-comptant-guichet.jpg",
+          "publishedAt": "2026-12-24T18:55:30.000Z",
+          "titleEn": "Canadian bank branches run out of banknotes this week",
+          "summaryEn": "However, the Bank of Canada claims to have sufficient cash to meet the demand."
         }
       ]
     }
