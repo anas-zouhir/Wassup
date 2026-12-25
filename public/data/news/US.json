@@ -8,43 +8,8 @@
         "homepage": "https://www.nytimes.com",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-25T12:50:42.005Z",
+      "fetchedAt": "2026-12-25T22:26:20.395Z",
       "items": [
-        {
-          "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
-          "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
-          "summary": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.",
-          "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25in-russia-new-cpzh/25in-russia-new-cpzh-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-25T05:01:28.000Z"
-        },
-        {
-          "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
-          "link": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
-          "summary": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
-          "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00biz-companies-drones-bfqg/00biz-companies-drones-bfqg-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-25T10:00:54.000Z"
-        },
-        {
-          "title": "In the South, Lawmakers of Both Parties Target Hated Taxes on Groceries",
-          "link": "https://www.nytimes.com/2026/12/25/us/tennessee-alabama-mississippi-georgia-grocery-taxes.html",
-          "summary": "Residents in these states say taxes on groceries hurt. Now, eager for policy wins on affordability, both Republicans and Democrats are ready to get rid of them.",
-          "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00nat-grocery-tax-vthk/00nat-grocery-tax-vthk-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-25T10:00:17.000Z"
-        },
-        {
-          "title": "Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run",
-          "link": "https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html",
-          "summary": "Groups with names like Draft Beshear and Run Ro! are urging potential Democratic presidential candidates to enter the race. Why anyone needs this is up for debate.",
-          "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00pol-draft-2028-02-zjvp/00pol-draft-2028-02-zjvp-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-24T10:01:36.000Z"
-        },
-        {
-          "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-          "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-          "summary": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-          "image": "https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-25T10:01:22.000Z"
-        },
         {
           "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
           "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
@@ -53,32 +18,67 @@
           "publishedAt": "2026-12-25T05:01:20.000Z"
         },
         {
+          "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+          "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+          "summary": "After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.",
+          "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-25T20:18:49.000Z"
+        },
+        {
+          "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+          "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+          "summary": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
+          "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-25T19:21:28.000Z"
+        },
+        {
+          "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+          "summary": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+          "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X-v2.jpg",
+          "publishedAt": "2026-12-25T17:47:16.000Z"
+        },
+        {
+          "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+          "summary": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.",
+          "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25in-russia-new-cpzh/25in-russia-new-cpzh-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-25T05:01:28.000Z"
+        },
+        {
+          "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+          "link": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+          "summary": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+          "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25biz-multigen-housing-cvlb/25biz-multigen-housing-cvlb-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-25T21:05:57.000Z"
+        },
+        {
+          "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+          "link": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+          "summary": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
+          "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X-v2.jpg",
+          "publishedAt": "2026-12-25T15:34:32.000Z"
+        },
+        {
+          "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+          "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+          "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+          "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-Qatar-LNG-ghfv/00biz-Qatar-LNG-ghfv-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-25T10:00:50.000Z"
+        },
+        {
           "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
           "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
           "summary": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
           "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-25T11:54:42.000Z"
+          "publishedAt": "2026-12-25T15:50:06.000Z"
         },
         {
-          "title": "The Priest Who Became a D.J.",
-          "link": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
-          "summary": "On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.",
-          "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-Portugal-DJ-01-fpgw/00int-Portugal-DJ-01-fpgw-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-25T10:00:11.000Z"
-        },
-        {
-          "title": "At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future",
-          "link": "https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html",
-          "summary": "Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.",
-          "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23cli-surfing-stillpromo-mvgz/23cli-surfing-stillpromo-mvgz-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-23T10:02:34.000Z"
-        },
-        {
-          "title": "Clint Eastwood’s Parallel Career as a Real Estate Developer",
-          "link": "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html",
-          "summary": "Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.",
-          "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25re-eastwood-realestate-wzbl/25re-eastwood-realestate-wzbl-mediumSquareAt3X.jpg",
-          "publishedAt": "2026-12-24T23:31:38.000Z"
+          "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+          "summary": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
+          "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-uk-king-message-tlkh/25int-uk-king-message-tlkh-mediumSquareAt3X.jpg",
+          "publishedAt": "2026-12-25T19:26:08.000Z"
         }
       ]
     },
@@ -89,8 +89,26 @@
         "homepage": "https://www.npr.org",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-25T12:50:42.135Z",
+      "fetchedAt": "2026-12-25T22:26:20.519Z",
       "items": [
+        {
+          "title": "Faith leaders warn AI personhood would harm society",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+          "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+          "publishedAt": "2026-12-25T22:23:20.000Z"
+        },
+        {
+          "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+          "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
+          "publishedAt": "2026-12-25T18:50:32.000Z"
+        },
+        {
+          "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+          "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+          "publishedAt": "2026-12-25T17:33:44.000Z"
+        },
         {
           "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
           "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
@@ -122,34 +140,16 @@
           "publishedAt": "2026-12-25T09:47:36.000Z"
         },
         {
+          "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
+          "summary": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique dishes highlighting…",
+          "publishedAt": "2026-12-25T09:47:07.000Z"
+        },
+        {
           "title": "Woman recalls how she became an organ donor for a child",
           "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
           "summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
           "publishedAt": "2026-12-25T09:46:32.000Z"
-        },
-        {
-          "title": "California encourages Colorado River states to follow its lead",
-          "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
-          "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
-          "publishedAt": "2026-12-25T05:01:00.000Z"
-        },
-        {
-          "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-          "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-          "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-          "publishedAt": "2026-12-24T21:27:24.000Z"
-        },
-        {
-          "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-          "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-          "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
-          "publishedAt": "2026-12-24T19:39:49.000Z"
-        },
-        {
-          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-          "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
-          "publishedAt": "2026-12-24T14:40:34.000Z"
         }
       ]
     },
@@ -160,24 +160,24 @@
         "homepage": "https://www.washingtonpost.com",
         "lang": "en-US"
       },
-      "fetchedAt": "2026-12-25T12:50:52.385Z",
+      "fetchedAt": "2026-12-25T22:26:29.607Z",
       "items": [
         {
-          "title": "DOJ wants Texas voters’ personal information",
-          "link": "https://www.washingtonpost.com/nation/2026/12/25/doj-wants-texas-voters-personal-information/",
-          "summary": "DOJ wants Texas voters’ personal information over timing of 500,000 registration applications sent just before the midterms.",
+          "title": "The Christmas truce: When the Western Front broke out in soccer",
+          "link": "https://www.washingtonpost.com/nation/2026/12/25/christmas-truce-when-western-front-broke-out-soccer/",
+          "summary": "For a few hours, British and German soldiers sang carols, exchanged tobacco and chocolate and allegedly enjoyed a kickabout.",
           "publishedAt": "2026-12-25T11:00:00.000Z"
         },
         {
-          "title": "A horror writer used to kill off his characters. Now they get Christmas miracles.",
+          "title": "He used to write horror films. Then his ‘Hot Frosty’ idea flipped his scripts.",
           "link": "https://www.washingtonpost.com/nation/2026/12/24/how-hot-frosty-writer-went-horror-films-hallmark-holiday-movies/",
           "summary": "Russell Hainline said the switch to writing holiday love stories, including his breakout hit “Hot Frosty,” changed his outlook on life.",
           "publishedAt": "2026-12-25T11:00:00.000Z"
         },
         {
-          "title": "The Christmas truce: When the Western Front broke out in soccer",
-          "link": "https://www.washingtonpost.com/nation/2026/12/25/christmas-truce-when-western-front-broke-out-soccer/",
-          "summary": "For a few hours, British and German soldiers sang carols, exchanged tobacco and chocolate and allegedly enjoyed a kickabout.",
+          "title": "DOJ wants Texas voters’ personal information",
+          "link": "https://www.washingtonpost.com/nation/2026/12/25/doj-wants-texas-voters-personal-information/",
+          "summary": "Attorneys are seeking the information as part of an inquiry into whether the state illegally disenfranchised voters.",
           "publishedAt": "2026-12-25T11:00:00.000Z"
         },
         {
