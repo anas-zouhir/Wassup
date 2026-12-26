@@ -3,62 +3,123 @@
   "outlets": [
     {
       "outlet": {
+        "id": "sun-online",
+        "name": "Sun Online",
+        "homepage": "https://en.sun.mv",
+        "lang": "en-MV"
+      },
+      "fetchedAt": "2026-12-26T21:20:58.637Z",
+      "items": [
+        {
+          "title": "Police arrest sixth suspect in R. Atoll futsal violence as investigation continues",
+          "link": "https://see.mv/111641",
+          "publishedAt": "2026-12-26T19:15:07.000Z"
+        },
+        {
+          "title": "Maldives Police Club avenges Nepal defeat to secure CAVA Women's League semifinal berth",
+          "link": "https://see.mv/111640",
+          "publishedAt": "2026-12-26T18:27:39.000Z"
+        },
+        {
+          "title": "MMBC accepts 62 media grant applications, opens window for complaints",
+          "link": "https://see.mv/111639",
+          "publishedAt": "2026-12-26T17:48:39.000Z"
+        },
+        {
+          "title": "Hulhumale' highway exit lane reopens after temporary closure for roadworks",
+          "link": "https://see.mv/111638",
+          "publishedAt": "2026-12-26T17:32:10.000Z"
+        },
+        {
+          "title": "Four Laamu assault suspects freed as police intelligence report lacks supporting evidence",
+          "link": "https://see.mv/111637",
+          "publishedAt": "2026-12-26T17:06:41.000Z"
+        },
+        {
+          "title": "Friends in hard times, Partners for safer waters",
+          "link": "https://see.mv/111636",
+          "publishedAt": "2026-12-26T16:38:42.000Z"
+        },
+        {
+          "title": "Over 700 unite in Fehendhoo as three Baa Atoll islands celebrate National Unity Day",
+          "link": "https://see.mv/111635",
+          "publishedAt": "2026-12-26T16:22:18.000Z"
+        },
+        {
+          "title": "Two-day New Year festival in Hulhumale' to kick off Visit Maldives Year 2027",
+          "link": "https://see.mv/111634",
+          "publishedAt": "2026-12-26T14:54:49.000Z"
+        },
+        {
+          "title": "Government confirms no change to resort festivities or tourism policy",
+          "link": "https://see.mv/111633",
+          "publishedAt": "2026-12-26T13:59:42.000Z"
+        },
+        {
+          "title": "Unbeaten Quanysh sweep Bishkek to top Pool A, set up CAVA semifinal clash with Sanhareeb",
+          "link": "https://see.mv/111632",
+          "publishedAt": "2026-12-26T13:30:59.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "psm-news",
         "name": "PSM News",
         "homepage": "https://psmnews.mv",
         "lang": "dv"
       },
-      "fetchedAt": "2026-12-26T12:07:17.111Z",
+      "fetchedAt": "2026-12-26T21:20:59.058Z",
       "items": [
         {
-          "title": "ކާބޯތަކެތީގެ ސިޔާސަތު: ނިޒާމު ހަރުދަނާވެ ޤާނޫނު ފުރިހަމައަށް ތަންފީޒްވުމަށް މަގެއް",
-          "link": "https://psmnews.mv/195627",
-          "publishedAt": "2026-12-26T11:51:29.000Z"
+          "title": "ފަހަތުން އަރައި ނޭޕާލް ޕޮލިސް ބަލިކޮށް ޕޮލިސް ކުލަބް ސެމީއަށް",
+          "link": "https://psmnews.mv/195655",
+          "publishedAt": "2026-12-26T19:27:09.000Z"
         },
         {
-          "title": "\"ރިސޯޓުތަކުގައި ކުރިއަށްދާ އެއްވެސް ހަރަކާތެއް ހުއްޓާލާފައެއް ނުވޭ\"",
-          "link": "https://psmnews.mv/195626",
-          "publishedAt": "2026-12-26T12:05:43.000Z"
+          "title": "މިފްކޯގެ މަސް ފިހާރައެއް ގދ.ތިނަދޫގައި ހުޅުވައިފި",
+          "link": "https://psmnews.mv/195647",
+          "publishedAt": "2026-12-26T17:07:54.000Z"
         },
         {
-          "title": "އެއްބައިވަންތަކަމަކީ ދާއިމަށް އޮންނަންޖެހޭ ކަމެއް: ރައީސް މައުމޫން",
-          "link": "https://psmnews.mv/195624",
-          "publishedAt": "2026-12-26T12:01:35.000Z"
+          "title": "ކަޠާއިބު ޙިޒްބުﷲގެ އިންޒާރުތަކާ ގުޅިގެން ޢިރާޤުން ސަލާމަތީ ފިޔަވަޅުތައް ވަރުގަދަކޮށްފި",
+          "link": "https://psmnews.mv/195645",
+          "publishedAt": "2026-12-26T17:42:50.000Z"
         },
         {
-          "title": "ރިސޯޓުތަކުގައި ހަރަކާތްތައް ބޭއްވުމުގެ ސިޔާސަތައް ބަދަލެއް ނާދޭ",
-          "link": "https://psmnews.mv/195621",
-          "publishedAt": "2026-12-26T11:43:04.000Z"
+          "title": "ޝައިޚް ޙަސީނާ ހޯމަދުވަހު އެނބުރި ބަންގްލަދޭޝަށް ވަޑައިގަންނަވަނީ",
+          "link": "https://psmnews.mv/195642",
+          "publishedAt": "2026-12-26T17:04:23.000Z"
         },
         {
-          "title": "ވަގުތީ ސުލްހައަށްފަހު ރަޝިއާއިން ޔޫކްރެއިނަށް ވަރުގަދަ ހަމަލާތަކެއް",
-          "link": "https://psmnews.mv/195619",
-          "publishedAt": "2026-12-26T11:23:08.000Z"
+          "title": "އެންބީއޭގެ ތާރީހުގައި ދެބަފައިން ކުޅުނު ފުރަތަމަ މެޗު",
+          "link": "https://psmnews.mv/195638",
+          "publishedAt": "2026-12-26T15:05:43.000Z"
         },
         {
-          "title": "އައު އަހަރަށް މަރުޙަބާ ކިޔުމަށް ހުޅުމާލޭގައި ފެސްޓިވަލެއް",
-          "link": "https://psmnews.mv/195617",
-          "publishedAt": "2026-12-26T10:59:25.000Z"
+          "title": "އިއްޒުއްދީން މަގުގައި ތާރުއެޅުމުގެ މަސައްކަތް ފަށައިފި",
+          "link": "https://psmnews.mv/195637",
+          "publishedAt": "2026-12-26T15:13:08.000Z"
         },
         {
-          "title": "މަތިވެރީ ހޭންޑްބޯޅަ ކޯޓުގެ މަސައްކަތް ޖަނަވަރީ މަހަށް ނިންމަނީ",
-          "link": "https://psmnews.mv/195614",
-          "publishedAt": "2026-12-26T11:10:08.000Z"
+          "title": "ދިއްދޫ އަތުން އުނދަގޫ މޮޅެއް ހޯދައި، ވިކްޓްރީއަށް 6 ޕޮއިންޓްގެ ލީޑެއް",
+          "link": "https://psmnews.mv/195635",
+          "publishedAt": "2026-12-26T14:18:46.000Z"
         },
         {
-          "title": "ޖަނަވަރީން ފެށިގެން ޤައިދީންނަށް ދޭ އުޖޫރަ ބޮޑުވާނެ",
-          "link": "https://psmnews.mv/195613",
-          "publishedAt": "2026-12-26T08:10:34.000Z"
+          "title": "މުނިފޫހިފިލުވުމުގެ ހަރަކާތްތަކާއެކު ފިޔަވަތި ފަން ޑޭ ކުރިއަށްގެންގޮސްފި",
+          "link": "https://psmnews.mv/195633",
+          "publishedAt": "2026-12-26T13:23:06.000Z"
         },
         {
-          "title": "ދެކުނު ކޮރެއާގެ ކަސްޓަމްސް ނިޒާމަށް ސައިބަރ ހަމަލާއެއް",
-          "link": "https://psmnews.mv/195612",
-          "publishedAt": "2026-12-26T10:54:20.000Z"
+          "title": "ކޮންގޯގައި އިބޯލާ ޖެހި މަރުވި މީހުންގެ އަދަދު 7،000 އަށްވުރެ މައްޗަށް",
+          "link": "https://psmnews.mv/195632",
+          "publishedAt": "2026-12-26T15:31:46.000Z"
         },
         {
-          "title": "ކިއުބާ ކައިރިން އެމެރިކާގެ މަނަވަރެއް ފެނި، ބިރު ބޮޑުވެއްޖެ",
-          "link": "https://psmnews.mv/195611",
-          "publishedAt": "2026-12-26T08:29:46.000Z"
+          "title": "ނައިޖީރިއާގެ ހަނގުރާމަވެރިން ހަމަލާދީ ޗޭޑުގެ ސިފައިންގެ 56 މީހުން މަރާލައިފި",
+          "link": "https://psmnews.mv/195631",
+          "publishedAt": "2026-12-26T14:41:10.000Z"
         }
       ]
     },
@@ -69,8 +130,22 @@
         "homepage": "https://atolltimes.mv",
         "lang": "en-MV"
       },
-      "fetchedAt": "2026-12-26T12:07:16.735Z",
+      "fetchedAt": "2026-12-26T21:20:59.320Z",
       "items": [
+        {
+          "title": "Australia urges Maldives to maintain moratorium on executions",
+          "link": "https://atolltimes.mv/post/news/18078",
+          "summary": "Australia’s statement follows similar calls from Amnesty International Maldives and a joint statement issued by the EU and 19 countries.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/26/d37e8f8b-5a07-4f50-8ccf-f46323ed3328.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-26T15:09:00.000Z"
+        },
+        {
+          "title": "Govt rules out changes to policy amid Christmas controversy",
+          "link": "https://atolltimes.mv/post/news/18077",
+          "summary": "It noted that the Ministry of Islamic Affairs was conducting an internal review into the circumstances surrounding the issuance of the circular.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/26/fd2a0e4b-8b39-4fb5-9556-d8969aae4a5a.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-26T15:07:43.000Z"
+        },
         {
           "title": "Tourism ministry confirms festive can continue at resorts",
           "link": "https://atolltimes.mv/post/news/18076",
@@ -126,20 +201,6 @@
           "summary": "The demolition followed a prison audit that found some of the cells unsuitable for human habitation.",
           "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/25/f62a143a-8af3-410d-9643-594e816b1271.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
           "publishedAt": "2026-12-25T12:50:49.000Z"
-        },
-        {
-          "title": "Maldives opens first dedicated prison clinic in Hulhumalé",
-          "link": "https://atolltimes.mv/post/news/18068",
-          "summary": "Established to provide primary and specialist healthcare to prisoners, the clinic has six beds for inpatient treatment.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/25/238f5c60-44c6-4acc-b389-5ab198049c81.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-25T12:49:25.000Z"
-        },
-        {
-          "title": "DIP raises MVR 101 million for RCC's Blue Marina project",
-          "link": "https://atolltimes.mv/post/business/18067",
-          "summary": "The issuance is one of the largest by a privately owned company through the Viyana Portal.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/25/113fcaf8-d877-491e-8a8f-56024d3e54c1.jpg?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-25T09:54:36.000Z"
         }
       ]
     }
