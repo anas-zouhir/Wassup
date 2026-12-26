@@ -3,203 +3,82 @@
   "outlets": [
     {
       "outlet": {
-        "id": "thairath",
-        "name": "Thairath (ไทยรัฐ)",
-        "homepage": "https://www.thairath.co.th",
-        "lang": "th"
-      },
-      "fetchedAt": "2026-12-23T22:32:11.372Z",
-      "items": [
-        {
-          "title": "ชายออสเตรีย ถูกปรับเงิน 5,000 บาท เหตุนาฬิกาปลุกรบกวนเพื่อนบ้าน",
-          "link": "https://www.thairath.co.th/news/foreign/2980031",
-          "summary": "ชายชาวออสเตรียถูกสั่งปรับเงินกว่า 5,000 บาท หลังจากนาฬิกาปลุกของเขาส่งเสียงดังไม่หยุดในช่วงเช้าตรู่ และเสียงทะลุกำแพงอพาร์ตเมนต์จนเพื่อนบ้านทนไม่ไหว",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaOICjiXTa5QPw.jpg",
-          "publishedAt": "2026-12-23T22:22:51.000Z",
-          "titleEn": "An Austrian man was fined 5,000 baht for disturbing a neighbor's alarm clock.",
-          "summaryEn": "An Austrian man was ordered to pay a fine of more than 5,000 baht after his alarm clock sounded non-stop in the early hours of the morning and the apartment walls were blown up so loud that his neighbors could not stand it."
-        },
-        {
-          "title": "พายุใหญ่ถล่มสหรัฐฯ ทอร์นาโด-พายุหิมะมาครบ ป่วนเดินทางช่วงคริสต์มาส",
-          "link": "https://www.thairath.co.th/news/foreign/2980027",
-          "summary": "พายุขนาดใหญ่ที่แผ่อิทธิพลปกคลุมสหรัฐอเมริกา ทวีความรุนแรงขึ้น ส่งผลให้เกิดสภาพอากาศแปรปรวนรุนแรงตั้งแต่พายุทอร์นาโดจนถึงพายุหิมะ กระทบแผนการเดินทางช่วงคริสต์มาสอย่างหนัก",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaOgB8UhZ0wWnZ.jpg",
-          "publishedAt": "2026-12-23T21:23:23.000Z",
-          "titleEn": "A major storm hit the U.S., tornadoes, snow, and Christmas rush.",
-          "summaryEn": "A massive storm that has been affecting the United States has been intensifying, causing severe weather changes from tornadoes to blizzards, severely affecting travel plans for Christmas."
-        },
-        {
-          "title": "รัสเซียโจมตียูเครนดับแล้ว 14 ศพ ก่อนเริ่มหยุดยิงช่วงคริสต์มาส",
-          "link": "https://www.thairath.co.th/news/foreign/2980026",
-          "summary": "รัสเซียระดมโจมตียูเครนอย่างหนักก่อนที่การหยุดยิงช่วงคริสต์มาสจะเริ่มขึ้น โดยใช้ทั้งโดรนและขีปนาวุธ ทำให้มีผู้เสียชีวิตแล้ว 14 ศพ ชาวบ้านกว่า 400,000 ครัวเรือนไม่มีไฟฟ้าใช้",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaOf5WMiFwymUP.jpg",
-          "publishedAt": "2026-12-23T20:14:34.000Z",
-          "titleEn": "The Russians have already attacked Ukraine, killing 14 bodies before the cease-fire on Christmas.",
-          "summaryEn": "Russia has heavily attacked Ukraine before the start of the Christmas truce, using both drones and rocket-propelled grenades, killing 14 people, leaving more than 400,000 households without power."
-        },
-        {
-          "title": "มาห์มูด ฮาบีบี ชาวอเมริกันที่ถูกคุมขังในอัฟกานิสถาน เสียชีวิตแล้ว",
-          "link": "https://www.thairath.co.th/news/foreign/2980025",
-          "summary": "รัฐบาลสหรัฐฯ ยืนยันว่า นายมาห์มูด ฮาบีบี พลเมืองอเมริกันผู้ถูกคุมขังในอัฟกานิสถานนานกว่า 4 ปี เสียชีวิตแล้ว หลังรัฐบาลตาลีบันส่งตัวอย่างทางพันธุกรรมให้ตรวจสอบ",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaOf2jyRJ1nmYM.jpg",
-          "publishedAt": "2026-12-23T18:43:33.000Z",
-          "titleEn": "Mahmoud Habibi, an American prisoner in Afghanistan, has died.",
-          "summaryEn": "The U.S. government has confirmed that Mahmoud Habibi, an American citizen who was held in Afghanistan for more than four years, has died after the Taliban sent a genetic sample for testing."
-        },
-        {
-          "title": "เคนยาประกาศ ปลอดเชื้ออีโบลาแล้ว หลังไม่พบผู้ป่วยรายใหม่ 42 วัน",
-          "link": "https://www.thairath.co.th/news/foreign/2980024",
-          "summary": "ประเทศเคนยาประกาศปลอดเชื้ออีโบลาแล้ว หลังผ่านพ้นระยะเวลาเฝ้าระวัง 42 วัน โดยไม่พบผู้ป่วยรายใหม่เลย ตามรอยยูกันดากับไนจีเรีย ที่ประกาศไปก่อนหน้านี้",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaOfvG41VTk3Ed.jpg",
-          "publishedAt": "2026-12-23T17:25:53.000Z",
-          "titleEn": "Kenya has declared Ebola free after 42 days of no new cases.",
-          "summaryEn": "Kenya has declared Ebola free after a 42-day surveillance period, with no new cases reported, following the previously announced link with Nigeria."
-        },
-        {
-          "title": "อินโดนีเซียแล้งหนัก พิษ “เอลนีโญ” อาจต้องนำเข้าข้าวในปี 2570",
-          "link": "https://www.thairath.co.th/news/foreign/2980021",
-          "summary": "อินโดนีเซียกำลังเผชิญภัยแล้งอย่างหนักจากผลกระทบของปรากฏการณ์เอลนีโญ จนทำให้นักวิเคราะห์หลายคนคาดว่า รัฐบาลอาจจำเป็นต้องนำเข้าข้าวในปี 2570 เพื่อให้เพียงพอต่อการบริโภค",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaOgJ1SNYFhgLv.jpg",
-          "publishedAt": "2026-12-23T16:24:20.000Z",
-          "titleEn": "Indonesia is heavily contaminated with El Niño, which could be imported in 2570.",
-          "summaryEn": "Indonesia is suffering so badly from the effects of the El Niño phenomenon that many analysts estimate that the government may need to import rice by 2570 to provide enough for consumption."
-        },
-        {
-          "title": "เครื่องบินขับไล่ฟินแลนด์ ยิงวัตถุต้องสงสัยคล้ายโดรนตกในน่านฟ้า",
-          "link": "https://www.thairath.co.th/news/foreign/2980017",
-          "summary": "เครื่องบินขับไล่ของฟินแลนด์ยิงวัตถุที่ต้องสงสัยว่าเป็นโดรน จนตกในภาคกลางของประเทศ โดยไม่มีการยืนยันแน่ชัดว่าวัตถุปริศนานี้เป็นของประเทศใดกันแน่",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaO2gB87q73uf8.jpg",
-          "publishedAt": "2026-12-23T15:30:07.000Z",
-          "titleEn": "A Finnish jet fired suspicious objects like drones into the sky.",
-          "summaryEn": "A Finnish drone shot down a suspected drone in the central part of the country, with no confirmation of which country the object belonged to."
-        },
-        {
-          "title": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม.",
-          "link": "https://www.thairath.co.th/news/local/central/2980014",
-          "summary": "\"สำนักงานทรัพยากรน้ำแห่งชาติ\" ประกาศเฝ้าระวัง \"น้ำทะเลหนุนสูง\" ช่วง 24 - 29 ธ.ค. 69 เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม. เตรียมรับมือ ระดับน้ำเพิ่มสูงขึ้นจากระดับวิกฤต 0.10 – 0.40 เมตร",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaO2lNq6avi5KM.jpg",
-          "publishedAt": "2026-12-23T15:21:27.000Z",
-          "titleEn": "24 to 29 C.E. Beware of \"high tide\" warnings, alert to the risky riverfront areas of six states-Gatam.",
-          "summaryEn": "The National Water Resources Administration has issued a high-pressure sea water alert for the period 24-29 C.E. 69 warnings for the six-state riverside hazard areas. Prepare to respond. Water levels rise from a critical level of 0.10 to 0.40 meters."
-        },
-        {
-          "title": "สัตว์ปริศนา ออกอาละวาดครบุรี รอบ 3 ของปี กัดฉีกกระชากต้นกล้วยพังยับ",
-          "link": "https://www.thairath.co.th/news/local/2980011",
-          "summary": "สัตว์ปริศนา ออกอาละวาดครบุรี รอบ 3 ของปี กัดฉีกกระชาก ต้นกล้วยหอมทองพังยับกว่า 10 ต้น มูลค่าความเสียหายหลายพันบาท",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaO3AwEndY30cn.jpg",
-          "publishedAt": "2026-12-23T14:57:56.000Z",
-          "titleEn": "The mystery creature takes out the personality of the three year old, cuts off the banana trunk and breaks it.",
-          "summaryEn": "The mystery creature has been drawing characters three times a year, cutting down the bark of more than 10 deciduous golden banana trees, costing thousands of pounds in damage."
-        },
-        {
-          "title": "“เจเศรษฐ์” สั่งรับมือหมอกควัน-ไฟป่าภาคเหนือ ลุยดับไฟ 9 จังหวัดพื้นที่เข้าถึงยาก",
-          "link": "https://www.thairath.co.th/news/politic/2980012",
-          "summary": "“เจเศรษฐ์” สั่ง ปภ. เตรียมรับมือไฟป่าและหมอกควันภาคเหนือต่อเนื่อง เดินหน้าตั้งฐานปฏิบัติการบิน จ.เชียงใหม่ ลุยดับไฟป่า 9 จังหวัดในพื้นที่เข้าถึงยาก",
-          "image": "https://static.thairath.co.th/media/CiHZjUdJ5HPNXJ92O20TRaO2vawHQM3Q4H.jpg",
-          "publishedAt": "2026-12-23T14:52:56.000Z",
-          "titleEn": "Ordered to handle the northern forest fires, extinguish the fires. Nine provinces are hard to reach.",
-          "summaryEn": "The poor man, commander. Prepare to deal with the continuing northern fires and fogs advance to establish a flight operations base in Chennai to extinguish the fires of nine provinces in hard-to-reach areas"
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "matichon",
         "name": "Matichon (มติชน)",
         "homepage": "https://www.matichon.co.th",
         "lang": "th"
       },
-      "fetchedAt": "2026-12-25T22:26:14.592Z",
+      "fetchedAt": "2026-12-26T12:07:35.051Z",
       "items": [
         {
-          "title": "LHAT ชนะ KWAK 3-1 ซิวแชมป์ FC Pro All-Star 2026",
-          "link": "https://www.matichon.co.th/sport/thai-sport/news_6027317",
-          "summary": "LHAT ชนะ KWAK 3-1 ซิวแชมป์ FC Pro All-Star 2026 ส่งท้าย […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/63.jpg",
-          "publishedAt": "2026-12-25T21:00:42.000Z",
-          "titleEn": "LHAT won the KWAK 3-1 SEC championship and the 2026 FC Pro All-Star.",
-          "summaryEn": "LHAT won the KWAK 3-1 FC Pro All-Star Series in 2026 to finish [...]"
+          "title": "รพ.เวียงแหง ออกแถลงการณ์ปมคลินิกอัลตราซาวด์ส่อปิดตัว เร่งสอบข้อเท็จจริง เตือนเผยข้อมูลเท็จเจอคดี",
+          "link": "https://www.matichon.co.th/region/news_6028071",
+          "summary": "รพ.เวียงแหง ออกแถลงการณ์ปมคลินิกอัลตราซาวด์ส่อปิดตัว เร […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1200.1-53.png",
+          "publishedAt": "2026-12-26T11:38:15.000Z"
         },
         {
-          "title": "ทีมนักตบหนุ่ม นครราชสีมา 3เอ็ม ฟิล์ม วีซี เก็บชัย 6 นัดรวด รั้งจ่าฝูง วอลเลย์บอลไทยแลนด์ ลีก 2027",
-          "link": "https://www.matichon.co.th/sport/thai-sport/news_6027296",
-          "summary": "ทีมนักตบหนุ่ม นครราชสีมา 3เอ็ม ฟิล์ม วีซี เก็บชัย 6 นัด […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/5963344.jpg",
-          "publishedAt": "2026-12-25T19:00:13.000Z",
-          "titleEn": "The Croatian youth cricket team came in 3M Film VC, winning six rounds, placing second in the 2027 Thai Volleyball League.",
-          "summaryEn": "The Croatian youth cricket team came in 3M Film VC, winning six [...]"
+          "title": "ตม.สมุทรสาคร รวบหนุ่มจีน อ้างเป็นตำรวจ หลอกตรวจทรัพย์สินหญิงสูงวัยสูญเงินหลายล้าน",
+          "link": "https://www.matichon.co.th/local/crime/news_6028070",
+          "summary": "“นพศิลป์” สั่งเข้มกวาดล้างอาชญากรรมรับปีใหม่! ตม.สมุทรส […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/ljkljk11-wed.jpg",
+          "publishedAt": "2026-12-26T11:32:24.000Z"
         },
         {
-          "title": "CEG เผยผลงานปี 69 ตามเป้า กางยุทธศาสตร์ 4 ปี รุกลงทุนโรงไฟฟ้าพลังงานหมุนเวียน ปักธง IPP-SPP-VSPP",
-          "link": "https://www.matichon.co.th/economy/news_6027422",
-          "summary": "CEG เผยผลงานปี 69 ตามเป้า กางยุทธศาสตร์ 4 ปี รุกลงทุนโร […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/756.png",
-          "publishedAt": "2026-12-25T17:44:38.000Z",
-          "titleEn": "The CEG presented the results of the year 69 under the four-year strategic goal of investing in rotary power plants, the IPP-SPP-VSPP flag.",
-          "summaryEn": "The CEG presents the results of the year 69 under the four-year strategic objective of the R&D [...]"
+          "title": "ราฟินญ่ายกโลเปซทำตัวเองเซอร์ไพรส์ที่สุดซีซั่นนี้",
+          "link": "https://www.matichon.co.th/sport/footballinter/footballintereuro/news_6028089",
+          "summary": "ราฟินญ่ายกโลเปซทำตัวเองเซอร์ไพรส์ที่สุดซีซั่นนี้ ราฟินญ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/2026-12-12T192402Z_398202601_UP1EMCC1HW1NU_RTRMADP_3_.jpg",
+          "publishedAt": "2026-12-26T11:32:10.000Z"
         },
         {
-          "title": "ทัพขนไก่ไทย ร่วมสายญี่ปุ่น-ยูเออี-เมียนมา ศึกแบดมินตันทีมผสมเอเชีย 2027",
-          "link": "https://www.matichon.co.th/sport/news_6026754",
-          "summary": "ทัพขนไก่ไทย ร่วมสายญี่ปุ่น-ยูเออี-เมียนมา ศึกแบดมินตันท […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/261225_1.jpg",
-          "publishedAt": "2026-12-25T17:01:54.000Z",
-          "titleEn": "Thai chicken troops joined the Japan-UAE-Myanmar battle of badminton Asian Mixed Team 2027.",
-          "summaryEn": "The Thai Poultry Corps joined the Japan-UAE-Menian line at the Battle of Badminton [...]"
+          "title": "ภูเก็ตรำลึก 22 ปีสึนามิหาดป่าตอง ย้ำไม่ลืมความสูญเสีย พร้อมรับมือภัยพิบัติ",
+          "link": "https://www.matichon.co.th/uncategorized/news_6028030",
+          "summary": "ภูเก็ตรำลึก 22 ปีสึนามิหาดป่าตอง ย้ำไม่ลืมความสูญเสีย พ […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1200.1-150.jpg",
+          "publishedAt": "2026-12-26T11:11:14.000Z"
         },
         {
-          "title": "ทส.เร่งขับเคลื่อน เครือข่ายภาคเหนือล่าง สร้างภูมิคุ้มกันรับมือวิกฤตสภาพภูมิอากาศ",
-          "link": "https://www.matichon.co.th/local/news_6027410",
-          "summary": "สุชาติ มอบที่ปรึกษาฯ ดาริกา ลงพื้นที่อุตรดิตถ์ รับฟังข้ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/2-2-3.jpg",
-          "publishedAt": "2026-12-25T15:38:02.000Z",
-          "titleEn": "The U.S. is accelerating the northern network down, building a climate crisis defense.",
-          "summaryEn": "Health, counselor, Dr. Darika, to the maternity ward, to hear the..."
+          "title": "อช.แก่งกระจาน สำรวจแม่น้ำเพชรบุรี พบจระเข้น้ำจืดกลาง ‘สุชาติ’ สั่งติดกล้องเก็บข้อมูล-วางแผนอนุรักษ์",
+          "link": "https://www.matichon.co.th/local/news_6028028",
+          "summary": "สุชาติ ปลื้ม! อุทยานฯแก่งกระจาน​ บูรณาการร่วมภาคีอนุรัก […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/ljkljk10-wed.jpg",
+          "publishedAt": "2026-12-26T11:11:02.000Z"
         },
         {
-          "title": "ณพลเดช ชื่นชมประธานศาลอุทธรณ์ ยึดหลักนิติธรรมเปิดทางประชาชนตรวจสอบองค์กรอิสระ",
-          "link": "https://www.matichon.co.th/politics/news_6027411",
-          "summary": "‘ณพลเดช’ ชื่นชมประธานศาลอุทธรณ์ ยึดหลักนิติ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/a25-10.jpg",
-          "publishedAt": "2026-12-25T15:27:43.000Z",
-          "titleEn": "At Palladium, the President of the Court of Appeals applauds the publicly open ethics of monitoring the independent organizations.",
-          "summaryEn": "Mr. Desh congratulates the President of the Court of Appeals for upholding the principle of [...]"
+          "title": "ฉีกทุกกฎเฉลิมฉลอง ‘เดอะสแตนดาร์ด แบงค็อก มหานคร’ เสิร์ฟสุขปีใหม่ ชมพลุจากร้านอาหารสูงที่สุดในไทย",
+          "link": "https://www.matichon.co.th/lifestyle/food-travel/news_6028015",
+          "summary": "ฉีกทุกกฎการเฉลิมฉลอง ‘เดอะสแตนดาร์ด แบงค็อก มหานค […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/The-Standard1200.jpg",
+          "publishedAt": "2026-12-26T10:57:57.000Z"
         },
         {
-          "title": "กรมสมเด็จพระเทพรัตนราชสุดาฯ พระราชทานเค้ก แก่สำนักงานเขตปทุมวัน โอกาสเถลิงศกใหม่ 2570",
-          "link": "https://www.matichon.co.th/royal/news_6027402",
-          "summary": "กรมสมเด็จพระเทพรัตนราชสุดาฯ พระราชทานเค้ก แก่สำนักงานเข […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/151-1.jpg",
-          "publishedAt": "2026-12-25T15:09:47.000Z",
-          "titleEn": "His Majesty's Cathedral presents a cake to the County Clerk's Office for the occasion of the new Ash Wednesday, 2570.",
-          "summaryEn": "His Majesty's Cathedral presents a cake to his office."
+          "title": "‘วัส ติงสมิตร’ ผ่าคดี ‘กัน จอมพลัง’ ชี้ 4 ทางออกหลังวืดประกัน ย้ำไม่ให้ประกันไม่ได้แปลว่ามีความผิด",
+          "link": "https://www.matichon.co.th/local/crime/news_6028003",
+          "summary": "‘วัส ติงสมิตร’ ผ่าคดี ‘กัน จอมพลัง\b […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1200.1-149.jpg",
+          "publishedAt": "2026-12-26T10:45:17.000Z"
         },
         {
-          "title": "ราศีใด ดวงจะได้เลื่อนขั้นเลื่อนตำแหน่งสูงขึ้นอย่างปุบปับ จะมีลาภเป็นทรัพย์สินก้อนใหญ่ในอีกไม่นานนัก",
-          "link": "https://www.matichon.co.th/lifestyle/horoscope-lifestyle/news_6025812",
-          "summary": "ราศีใด ดวงจะได้เลื่อนขั้นเลื่อนตำแหน่งสูงขึ้นอย่างปุบปั […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/7.sat_-3.jpg",
-          "publishedAt": "2026-12-25T15:09:35.000Z",
-          "titleEn": "Any time a star moves up a steep ladder, it's going to be a huge fortune in no time.",
-          "summaryEn": "What race will the star move up and up like a puppy?"
+          "title": "กทม. จ่อชงร่างแก้ไข ‘ข้อบัญญัติฯหมา-แมว’ เปิดประชาพิจารณ์ รอบ 2 ต้นปีหน้า",
+          "link": "https://www.matichon.co.th/local/news_6027992",
+          "summary": "กทม. ย้ำ ฝังชิป หมา-แมว ปลอดภัยไร้ผลข้างเคียง จัดเต็มบร […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/56342432.jpg",
+          "publishedAt": "2026-12-26T10:41:14.000Z"
         },
         {
-          "title": "เปิดโบนัสศึก R81 เสี่ยแบงค์ RWS เตรียมเงินรางวัลกว่า 6 ล้าน พร้อมแจกนักชกส่งท้ายปี",
-          "link": "https://www.matichon.co.th/sport/boxing/news_6026923",
-          "summary": "เปิดโบนัสศึก R81 เสี่ยแบงค์ RWS เตรียมเงินรางวัลกว่า 6 […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/261225_2_0.jpg",
-          "publishedAt": "2026-12-25T15:02:38.000Z",
-          "titleEn": "Open the R81 tournament bonus, RWS Bank, set up over $6 million in prize money with a year-end jackpot.",
-          "summaryEn": "Open the R81 tournament bonus, the RWS Bank has prepared more than six [...]"
+          "title": "โปรดเกล้าฯ เรียกคืนเครื่องราชอิสริยาภรณ์ 2 อดีตข้าราชการ ทำผิดวินัยร้ายแรง-ถูกลงโทษไล่ออก",
+          "link": "https://www.matichon.co.th/politics/news_6027946",
+          "summary": "โปรดเกล้าฯ เรียกคืนเครื่องราชอิสริยาภรณ์ 2 อดีตข้าราชกา […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1200_0-5.png",
+          "publishedAt": "2026-12-26T10:31:59.000Z"
         },
         {
-          "title": "เปิดเบื้องหลัง ยาโออิ ดึง My Melody สร้างประสบการณ์ ดึงลูกค้าใหม่ ตั้งเป้า Traffic โต 10%",
-          "link": "https://www.matichon.co.th/lifestyle/food-travel/news_6027388",
-          "summary": "เมื่อความน่ารักกลายเป็นกลยุทธ์! ‘Yayoi and My Melody’ เ […]",
-          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/526354.jpg",
-          "publishedAt": "2026-12-25T14:58:18.000Z",
-          "titleEn": "Open behind Yaoi, pull my melody, create an experience, pull new customers, target 10% of traffic.",
-          "summaryEn": "When sweetness becomes a strategy! \"Yayoi and My Melody\""
+          "title": "ครั้งแรก! รฟท. นำรถไฟจากญี่ปุ่น KIHA 183 วิ่งบริการจริงช่วงปีใหม่ 2570 เส้นทาง กทม.-พิษณุโลก",
+          "link": "https://www.matichon.co.th/local/news_6027980",
+          "summary": "ครั้งแรก! รฟท. นำรถไฟจากญี่ปุ่น KIHA 183 วิ่งบริการจริง […]",
+          "image": "https://www.matichon.co.th/wp-content/uploads/2026/12/1-340.jpg",
+          "publishedAt": "2026-12-26T10:27:59.000Z"
         }
       ]
     },
@@ -210,67 +89,67 @@
         "homepage": "https://www.bangkokpost.com",
         "lang": "en-TH"
       },
-      "fetchedAt": "2026-12-25T22:26:16.586Z",
+      "fetchedAt": "2026-12-26T12:07:37.175Z",
       "items": [
         {
-          "title": "Police unravel 'Gun' foundation money trail",
-          "link": "https://www.bangkokpost.com/thailand/general/3378756/police-unravel-gun-foundation-money-trail",
-          "summary": "Police are tracing about 490 million baht that passed through the Gun Jompalang Chuay Su Foundation amid allegations it was used to launder proceeds from online gambling and other illicit activities.",
-          "publishedAt": "2026-12-25T21:46:00.000Z"
+          "title": "New Year exodus starts early",
+          "link": "https://www.bangkokpost.com/thailand/general/3378842/new-year-exodus-starts-early",
+          "summary": "Many people have already begun travelling from Bangkok to the provinces ahead of the New Year holiday, with traffic expected to pick up in the coming days.",
+          "publishedAt": "2026-12-26T09:15:00.000Z"
         },
         {
-          "title": "PM outlines politics-led southern security policy",
-          "link": "https://www.bangkokpost.com/thailand/general/3378556/pm-outlines-politicsled-southern-security-policy",
-          "summary": "Prime Minister Anutin Charnvirakul says that political direction should set the tone for an integrated security strategy in Thailand’s restive southern border provinces.",
-          "publishedAt": "2026-12-25T09:29:00.000Z"
+          "title": "Construction tycoon declared incapacitated",
+          "link": "https://www.bangkokpost.com/thailand/general/3378832/construction-tycoon-declared-incapacitated",
+          "summary": "A court has declared former Italian-Thai Development (ITD) president Premchai Karnasuta legally incapacitated after an acute brain haemorrhage left him unable to communicate or care for himself.",
+          "publishedAt": "2026-12-26T08:20:00.000Z"
         },
         {
-          "title": "Your horoscope for 2027",
-          "link": "https://www.bangkokpost.com/life/social-and-lifestyle/3378557/your-horoscope-for-2027",
-          "summary": "As per our little tradition, Guru By Bangkok Post presents what the next 12 months may bring you as foretold by our long-time (and scarily accurate) fortune teller.",
-          "publishedAt": "2026-12-25T08:33:00.000Z"
+          "title": "Price controls top public’s wish list, survey finds",
+          "link": "https://www.bangkokpost.com/thailand/general/3378829/price-controls-top-publics-wish-list-survey-finds",
+          "summary": "Controlling the prices of consumer goods has emerged as the most pressing demand among Thai people for 2027, narrowly ahead of cuts in fuel and electricity costs, reflecting persistent concerns over household expenses…",
+          "publishedAt": "2026-12-26T06:05:00.000Z"
         },
         {
-          "title": "Tiger sightings prompt cancellation of Lampang trail running event",
-          "link": "https://www.bangkokpost.com/thailand/general/3378547/tiger-sightings-prompt-cancellation-of-lampang-trail-running-event",
-          "summary": "The Lampang100 trail running event, scheduled to take place from Jan 22-24 in Chaeson National Park in the northern province, has been cancelled following the discovery of tiger tracks in the area, raising safety…",
-          "publishedAt": "2026-12-25T07:52:00.000Z"
+          "title": "China, Thailand and Cambodia to discuss path to peace",
+          "link": "https://www.bangkokpost.com/thailand/general/3378826/china-thailand-and-cambodia-to-discuss-path-to-peace",
+          "summary": "Leaders of China, Thailand and Cambodia will discuss ways to restore a durable peace along the Thai-Cambodian border next week, according to Prime Minister Anutin Charnvirakul.",
+          "publishedAt": "2026-12-26T05:26:00.000Z"
         },
         {
-          "title": "The Mall Korat to shut shop next month",
-          "link": "https://www.bangkokpost.com/business/general/3378548/the-mall-korat-to-shut-shop-next-month",
-          "summary": "NAKHON RATCHASIMA - The Mall Korat will close its doors next month after attempts to stay on in the northeastern province failed to break the land leasing deadlock.",
-          "publishedAt": "2026-12-25T07:43:00.000Z"
+          "title": "A Christmas wish for lasting change",
+          "link": "https://www.bangkokpost.com/opinion/opinion/3378818/a-christmas-wish-for-lasting-change",
+          "summary": "Christmas has as many meanings as it does people who celebrate it, but a personal favourite may be that it is an annual opportunity to indulge in the kind of hopefulness that would usually be written off as naïve or…",
+          "publishedAt": "2026-12-26T04:45:00.000Z"
         },
         {
-          "title": "Century-old beachfront palace to close to visitors indefinitely",
-          "link": "https://www.bangkokpost.com/thailand/general/3378543/centuryold-beachfront-palace-to-close-to-visitors-indefinitely",
-          "summary": "The 102-year-old beachfront summer palace Mrigadayavan in Phetchaburi province will be close indefinitely on Saturday due to deterioration and lack of repair funds, according to an announcement.",
-          "publishedAt": "2026-12-25T07:07:00.000Z"
+          "title": "No juice no more: Khao Kheow’s hippo pair become proud parents",
+          "link": "https://www.bangkokpost.com/video/thailand/3378824/no-juice-no-more-khao-kheows-hippo-pair-become-proud-parents",
+          "summary": "A match made in the zoo. After a high-profile marriage between hippos Moo Tun and Moo Manao at Khao Kheow Open Zoo, their journey as a pair has culminated in the heartwarming arrival of a new member, little Chasoo.",
+          "publishedAt": "2026-12-26T04:26:00.000Z"
         },
         {
-          "title": "Bangkok suffers highest smog level as harmful dust blankets half of Thailand",
-          "link": "https://www.bangkokpost.com/thailand/general/3378527/bangkok-suffers-highest-smog-level-as-harmful-dust-blankets-half-of-thailand",
-          "summary": "Unsafe PM2.5 levels were the highest in Bangkok and adjacent Pathum Thani province as harmful smog covered half of Thailand on Friday morning.",
-          "publishedAt": "2026-12-25T05:02:00.000Z"
+          "title": "Fighting digital dangers",
+          "link": "https://www.bangkokpost.com/life/social-and-lifestyle/3378798/fighting-digital-dangers",
+          "summary": "Young students performed cartwheels and splits onstage, their hands waved posters and pompoms and a cover dance contest was in full swing on a recent morning at Tonkaewphadungpittayalai School in Chiang Mai. Different…",
+          "publishedAt": "2026-12-25T23:54:00.000Z"
         },
         {
-          "title": "China stresses safety for tourists visiting Phuket, Phangnga",
-          "link": "https://www.bangkokpost.com/business/general/3378510/china-stresses-safety-for-tourists-visiting-phuket-phangnga",
-          "summary": "PHUKET - China has emphasised safety for Chinese vacationers who pick the resort island and neighbouring Phangnga as their destination in Thailand.",
-          "publishedAt": "2026-12-25T04:13:00.000Z"
+          "title": "Rise and fall of 'Guntouch'",
+          "link": "https://www.bangkokpost.com/thailand/general/3378750/rise-and-fall-of-guntouch",
+          "summary": "Guntouch Pongpaiboonwet rose to national prominence helping vulnerable people but now faces three criminal charges over alleged financial misconduct involving his Gun Jompalang Chuay Su Foundation.",
+          "publishedAt": "2026-12-25T23:29:00.000Z"
         },
         {
-          "title": "Suvarnabhumi Airport gives away 2,000 teddy bears for Christmas and New Year",
-          "link": "https://www.bangkokpost.com/thailand/general/3378500/suvarnabhumi-airport-gives-away-2000-teddy-bears-for-christmas-and-new-year",
-          "summary": "Suvarnabhumi International Airport is spreading festive cheer by giving away 2,000 white teddy bears to arriving international passengers as part of its Christmas and New Year celebrations.",
-          "publishedAt": "2026-12-25T02:39:00.000Z"
+          "title": "Highlighting Japan's role in the Thai economy",
+          "link": "https://www.bangkokpost.com/business/motoring/3378771/highlighting-japans-role-in-the-thai-economy",
+          "summary": "A major headline this year involved a report claiming Japanese companies were planning to relocate their production facilities out of Thailand.",
+          "publishedAt": "2026-12-25T23:25:00.000Z"
         },
         {
-          "title": "Anutin vows probe into human trafficking links",
-          "link": "https://www.bangkokpost.com/thailand/general/3378368/anutin-vows-probe-into-human-trafficking-links",
-          "summary": "Prime Minister Anutin Charnvirakul on Thursday pledged to expedite the repatriation of Bangladeshi nationals and Rohingya migrants found in Krabi, while vowing to investigate possible links between state officials and a…",
-          "publishedAt": "2026-12-25T00:39:00.000Z"
+          "title": "Job creation in deep South a top priority",
+          "link": "https://www.bangkokpost.com/thailand/general/3378711/job-creation-in-deep-south-a-top-priority",
+          "summary": "The government is stepping up efforts to create jobs and attract investment in the deep South, with a plan to offer two billion baht in low-interest loans to local businesses, Deputy Prime Minister and Foreign Minister…",
+          "publishedAt": "2026-12-25T22:35:00.000Z"
         }
       ]
     }

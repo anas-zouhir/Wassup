@@ -3,74 +3,55 @@
   "outlets": [
     {
       "outlet": {
-        "id": "ada-derana",
-        "name": "Ada Derana",
-        "homepage": "https://www.adaderana.lk",
-        "lang": "en-LK"
-      },
-      "fetchedAt": "2026-12-23T22:31:38.603Z",
-      "items": [
-        {
-          "title": "Three-wheeler driver injured in shooting in Kalubowila",
-          "link": "https://adaderana.lk/news/253833",
-          "publishedAt": "2026-12-23T17:42:31.000Z"
-        },
-        {
-          "title": "Special traffic plan in Colombo for Christmas and New Year celebrations; parking restrictions announced",
-          "link": "https://adaderana.lk/news/253831",
-          "publishedAt": "2026-12-23T16:46:39.000Z"
-        },
-        {
-          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-          "link": "https://adaderana.lk/news/253830",
-          "publishedAt": "2026-12-23T15:57:42.000Z"
-        },
-        {
-          "title": "Sri Lanka's Dr. Anil Jasinghe among four candidates vying for WHO regional leadership bid",
-          "link": "https://adaderana.lk/news/253829",
-          "publishedAt": "2026-12-23T14:08:51.000Z"
-        },
-        {
-          "title": "LAUGFS Gas assures sufficient gas supplies until end of January 2027",
-          "link": "https://adaderana.lk/news/253828",
-          "publishedAt": "2026-12-23T13:45:32.000Z"
-        },
-        {
-          "title": "Root, Robinson make it rare double for England in ICC men’s test player rankings",
-          "link": "https://adaderana.lk/news/253826",
-          "publishedAt": "2026-12-23T13:06:14.000Z"
-        },
-        {
-          "title": "Spain's top court upholds Rubiales' conviction over World Cup kiss of Jenni Hermoso",
-          "link": "https://adaderana.lk/news/253811",
-          "publishedAt": "2026-12-23T07:23:10.000Z"
-        },
-        {
-          "title": "NBA approves new franchise in Las Vegas",
-          "link": "https://adaderana.lk/news/253795",
-          "publishedAt": "2026-12-23T02:29:07.000Z"
-        },
-        {
-          "title": "Abhishek Sharma, Ishan Kishan power India to five-wicket victory over Sri Lanka in Rajkot",
-          "link": "https://adaderana.lk/news/253780",
-          "publishedAt": "2026-12-22T16:42:49.000Z"
-        },
-        {
-          "title": "Kamindu Mendis' blazing 58 lifts Sri Lanka to 168 against India in Rajkot T20I",
-          "link": "https://adaderana.lk/news/253774",
-          "publishedAt": "2026-12-22T15:04:18.000Z"
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "daily-mirror-lk",
         "name": "Daily Mirror",
         "homepage": "https://www.dailymirror.lk",
         "lang": "en-LK"
       },
-      "fetchedAt": "2026-12-25T22:25:46.858Z",
+      "fetchedAt": "2026-12-26T12:07:09.793Z",
       "items": [
+        {
+          "title": "Mano Ganesan confident India-Sri Lanka bridge will become reality one day",
+          "link": "https://www.dailymirror.lk/breaking-news/Mano-Ganesan-confident-India-Sri-Lanka-bridge-will-become-reality-one-day/108-358058",
+          "summary": "Tamil Progressive Alliance (TPA) Leader and MP Mano Ganesan has expressed confidence that a bridge connecting Rameswaram in India and Talaimannar in Sri Lanka will become a reality one day, saying a time will come when…",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_8d883f9557.jpg",
+          "publishedAt": "2026-12-26T17:05:00.000Z"
+        },
+        {
+          "title": "Maldives Ministry reviews circular issued without approval",
+          "link": "https://www.dailymirror.lk/breaking-news/Maldives-Ministry-reviews-circular-issued-without-approval/108-358057",
+          "summary": "The Maldives Ministry of Islamic Affairs and Endowments has launched an internal review after acknowledging that a circular issued on December 21 was released without following the required approval and consultation…",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_9aca5ed38a.jpg",
+          "publishedAt": "2026-12-26T13:29:00.000Z"
+        },
+        {
+          "title": "Kowsalya Narenthiran fails to attend Ethics Committee meeting for 2nd time",
+          "link": "https://www.dailymirror.lk/breaking-news/Kowsalya-Narenthiran-fails-to-attend-Ethics-Committee-meeting-for-2nd-time/108-358056",
+          "summary": "MP Kowsalya Narenthiran has informed the Parliamentary Committee on Ethics and Privileges that she will be unable to attend its meeting scheduled for December 29, citing an urgent commitment.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_8a3bf3f54b.jpeg",
+          "publishedAt": "2026-12-26T13:18:00.000Z"
+        },
+        {
+          "title": "German social media influencer Younes Zarou visits Sri Lanka",
+          "link": "https://www.dailymirror.lk/breaking-news/German-social-media-influencer-Younes-Zarou-visits-Sri-Lanka/108-358055",
+          "summary": "Popular German social media influencer Younes Zarou is currently visiting Sri Lanka, where he has been creating content and interacting with members of the public.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_28e59613d8.jpeg",
+          "publishedAt": "2026-12-26T12:40:00.000Z"
+        },
+        {
+          "title": "The Queen of the Sea: the morning the tsunami caught Train No. 50",
+          "link": "https://www.dailymirror.lk/breaking-news/The-Queen-of-the-Sea:-the-morning-the-tsunami-caught-Train-No--50/108-358054",
+          "summary": "Twenty-two years ago, the tsunami caught a packed train at Peraliya. Step through that morning, scene by scene, in this interactive story.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_027dbc7957.jpg",
+          "publishedAt": "2026-12-26T10:48:00.000Z"
+        },
+        {
+          "title": "Agarkar backs three India changes for final T20I",
+          "link": "https://www.dailymirror.lk/breaking-news/Agarkar-backs-three-India-changes-for-final-T20I/108-358053",
+          "summary": "Siraj, Gurnoor and Shahbaz tipped for opportunities as India look to complete a 3-0 sweep against Sri Lanka",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_142a0928f0.jpg",
+          "publishedAt": "2026-12-26T05:02:00.000Z"
+        },
         {
           "title": "Sri Lanka, Rwanda sign two MoUs as Vijitha Herath concludes African visit",
           "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka--Rwanda-sign-two-MoUs-as-Vijitha-Herath-concludes-African-visit/108-358052",
@@ -98,48 +79,6 @@
           "summary": "Two AI firms claim proofs of million-dollar math problems; most of us risk falling behind on AI—and what to watch in 2027. The AI Brief, Issue 2.",
           "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_3e12ad0e4d.jpg",
           "publishedAt": "2026-12-25T16:03:00.000Z"
-        },
-        {
-          "title": "Toyota recalls 146,000 hybrids over engine failure risk",
-          "link": "https://www.dailymirror.lk/international/Toyota-recalls-146-000-hybrids-over-engine-failure-risk/107-358046",
-          "summary": "Toyota has recalled 411 vehicles in Australia over a manufacturing defect that could pose a fire risk, while more than 146,000 hybrid vehicles have also been recalled in the United States over engine-related defects.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_afcafe34e4.jpg",
-          "publishedAt": "2026-12-25T15:58:00.000Z"
-        },
-        {
-          "title": "Landslide warnings issued for vulnerable areas in three districts",
-          "link": "https://www.dailymirror.lk/breaking-news/Landslide-warnings-issued-for-vulnerable-areas-in-three-districts/108-358045",
-          "summary": "The National Building Research Institute (NBRI) has issued landslide warnings for vulnerable areas across three districts, with the advisories remaining in effect until 12.00 p.m. tomorrow (26).",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_6f634b21d1.jpg",
-          "publishedAt": "2026-12-25T14:28:00.000Z"
-        },
-        {
-          "title": "Cancer patients wait months as costly treatment machines remain idle",
-          "link": "https://www.dailymirror.lk/breaking-news/Cancer-patients-wait-months-as-costly-treatment-machines-remain-idle/108-358044",
-          "summary": "Cancer patients are facing months-long waiting periods for radiation therapy while expensive Linear Accelerator (LINAC) machines installed at the Badulla and Hambantota General Hospitals remain unused, raising concerns…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_e6b7378ed5.jpg",
-          "publishedAt": "2026-12-25T13:13:00.000Z"
-        },
-        {
-          "title": "Police remove disputed fence in Arisimale following court order",
-          "link": "https://www.dailymirror.lk/breaking-news/Police-remove-disputed-fence-in-Arisimale-following-court-order/108-358043",
-          "summary": "Police have removed an unauthorised fence erected on a disputed plot of land in the Polmalkuda/Arisimale area within the Pulmude Police Division, following an order issued by the court.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_e1c96d61b9.jpg",
-          "publishedAt": "2026-12-25T12:11:00.000Z"
-        },
-        {
-          "title": "85 prisoners granted presidential pardon for Christmas",
-          "link": "https://www.dailymirror.lk/breaking-news/85-prisoners-granted-presidential-pardon-for-Christmas/108-358042",
-          "summary": "A total of 85 prisoners have been granted a presidential pardon to mark Christmas Day, today (25), with 32 of them due to be released today.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_f096bacfb5.jpg",
-          "publishedAt": "2026-12-25T12:01:00.000Z"
-        },
-        {
-          "title": "SLPP urges Bangladesh to protect Hasina from political persecution",
-          "link": "https://www.dailymirror.lk/breaking-news/SLPP-urges-Bangladesh-to-protect-Hasina-from-political-persecution/108-358041",
-          "summary": "The Sri Lanka Podujana Peramuna (SLPP) has called on Bangladesh to ensure the personal safety, dignity and fundamental rights of former Prime Minister Sheikh Hasina should she return to her country, while stressing the…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_687a32ffb2.jpg",
-          "publishedAt": "2026-12-25T11:44:00.000Z"
         }
       ]
     },
@@ -150,77 +89,77 @@
         "homepage": "https://www.newswire.lk",
         "lang": "en-LK"
       },
-      "fetchedAt": "2026-12-25T22:25:47.132Z",
+      "fetchedAt": "2026-12-26T12:07:09.789Z",
       "items": [
         {
-          "title": "Minor flood alert issued for low-lying areas along Mahaweli River",
-          "link": "https://www.newswire.lk/2026/12/25/minor-flood-alert-issued-for-low-lying-areas-along-mahaweli-river/",
-          "summary": "Minor flooding is possible in low-lying areas along the Mahaweli River over the next 48 hours due to rainfall inContinue Reading The post Minor flood alert issued for low-lying areas along Mahaweli River appeared first…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_5216.jpeg",
-          "publishedAt": "2026-12-25T17:43:11.000Z"
+          "title": "Sri Lanka to raise Northern fishermen’s concerns at January talks with India",
+          "link": "https://www.newswire.lk/2026/12/26/sri-lanka-to-raise-northern-fishermens-concerns-at-january-talks-with-india/",
+          "summary": "The government will raise the concerns of fishermen in Mannar and other parts of the Northern Province at the upcomingContinue Reading The post Sri Lanka to raise Northern fishermen’s concerns at January talks with India…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Zafran-News-7.jpeg",
+          "publishedAt": "2026-12-26T11:49:55.000Z"
         },
         {
-          "title": "PHIs take legal action against over 5,000 businesses during festive season",
-          "link": "https://www.newswire.lk/2026/12/25/phis-take-legal-action-against-over-5000-businesses-during-festive-season/",
-          "summary": "Public Health Inspectors have initiated legal action against 5,012 commercial establishments over food unfit for consumption during the festive season,Continue Reading The post PHIs take legal action against over 5,000…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Images-2026-12-25T212025.039.jpg",
-          "publishedAt": "2026-12-25T15:50:54.000Z"
+          "title": "Mahinda Rajapaksa holds tsunami remembrance ceremony in Colombo",
+          "link": "https://www.newswire.lk/2026/12/26/mahinda-rajapaksa-holds-tsunami-remembrance-ceremony-in-colombo/",
+          "summary": "A remembrance ceremony was held at the Colombo residence of former President Mahinda Rajapaksa on Friday (December 26) to honourContinue Reading The post Mahinda Rajapaksa holds tsunami remembrance ceremony in Colombo…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/4C1D870D-5CE2-4AC0-8508-2F3CEB830427.jpeg",
+          "publishedAt": "2026-12-26T11:28:25.000Z"
         },
         {
-          "title": "Kusal-Pathum opening pair: Dilruwan highlights what Sri Lanka is missing",
-          "link": "https://www.newswire.lk/2026/12/25/kusal-pathum-opening-pair-dilruwan-highlights-what-sri-lanka-is-missing/",
-          "summary": "Former Sri Lanka cricketer Dilruwan Perera has highlighted the success of Kusal Mendis and Pathum Nissanka as a T20I openingContinue Reading The post Kusal-Pathum opening pair: Dilruwan highlights what Sri Lanka is…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261225_234439_Chrome.jpg",
-          "publishedAt": "2026-12-25T15:45:54.000Z"
+          "title": "Packaged eggs are different: Court quashes CAA price order",
+          "link": "https://www.newswire.lk/2026/12/26/packaged-eggs-are-different-court-quashes-caa-price-order/",
+          "summary": "The Court of Appeal has ruled that the Consumer Affairs Authority (CAA) acted unlawfully and beyond its statutory powers whenContinue Reading The post Packaged eggs are different: Court quashes CAA price order appeared…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Zafran-News-6.jpeg",
+          "publishedAt": "2026-12-26T11:07:05.000Z"
         },
         {
-          "title": "Cardinal Ranjith condemns calls to legalise abortion in Sri Lanka",
-          "link": "https://www.newswire.lk/2026/12/25/cardinal-ranjith-condemns-calls-to-legalise-abortion-in-sri-lanka/",
-          "summary": "Archbishop of Colombo Malcolm Cardinal Ranjith has condemned calls to legalise abortion in Sri Lanka, describing any move to introduceContinue Reading The post Cardinal Ranjith condemns calls to legalise abortion in Sri…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot-2026-12-25-211257.png",
-          "publishedAt": "2026-12-25T15:45:38.000Z"
+          "title": "Eight new police OIC residences opened in North Central Province",
+          "link": "https://www.newswire.lk/2026/12/26/eight-new-police-oic-residences-opened-in-north-central-province/",
+          "summary": "Eight newly constructed official residences for Officers-in-Charge (OICs) of police stations in the North Central Province were opened on DecemberContinue Reading The post Eight new police OIC residences opened in North…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Zafran-News-5.jpeg",
+          "publishedAt": "2026-12-26T10:55:40.000Z"
         },
         {
-          "title": "US storms disrupt Christmas Day travel, leaving over 200,000 without power",
-          "link": "https://www.newswire.lk/2026/12/25/us-storms-disrupt-christmas-day-travel-leaving-over-200000-without-power/",
-          "summary": "Winter storms are disrupting Christmas celebrations and travel across the US, leaving hundreds of thousands without power and affecting moreContinue Reading The post US storms disrupt Christmas Day travel, leaving over…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1798028193126_tdy_news_7a_vespa_severe_storm_travel_261223_S3_1920x1080-clx0q4.jpg",
-          "publishedAt": "2026-12-25T15:20:53.000Z"
+          "title": "5 teams secure Olympic cricket berths, Sri Lanka faces qualifier",
+          "link": "https://www.newswire.lk/2026/12/26/5-teams-secure-olympic-cricket-berths-sri-lanka-faces-qualifier/",
+          "summary": "Five teams have secured direct qualification for the men’s cricket tournament at the 2028 Los Angeles Olympics, leaving Sri LankaContinue Reading The post 5 teams secure Olympic cricket berths, Sri Lanka faces qualifier…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/HaX-S4YbcAArths.jpg",
+          "publishedAt": "2026-12-26T10:00:53.000Z"
         },
         {
-          "title": "Public urged to observe two-minute silence in memory of 2004 tsunami victims",
-          "link": "https://www.newswire.lk/2026/12/25/public-urged-to-observe-two-minute-silence-in-memory-of-2004-tsunami-victims/",
-          "summary": "The public is urged to observe a two-minute silence tomorrow (Dec.26) It will run from 9:25 am to 9:27 am.Continue Reading The post Public urged to observe two-minute silence in memory of 2004 tsunami victims appeared…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Peraliya-Tsunami-Memorial-Galle.jpg",
-          "publishedAt": "2026-12-25T14:59:46.000Z"
+          "title": "Mano Ganesan says Sri Lanka-India bridge will be built one day",
+          "link": "https://www.newswire.lk/2026/12/26/mano-ganesan-says-sri-lanka-india-bridge-will-be-built-one-day/",
+          "summary": "Tamil Progressive Alliance (TPA) leader and MP Mano Ganesan has said that a land bridge connecting Rameswaram in India andContinue Reading The post Mano Ganesan says Sri Lanka-India bridge will be built one day appeared…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Zafran-News-4.jpeg",
+          "publishedAt": "2026-12-26T09:35:01.000Z"
         },
         {
-          "title": "Ukraine-Russia Christmas truce nears expiry amid breaches",
-          "link": "https://www.newswire.lk/2026/12/25/ukraine-russia-christmas-truce-nears-expiry-amid-breaches/",
-          "summary": "A 48-hour Christmas truce between Ukraine and Russia was set to expire later on December 25, with both sides reportingContinue Reading The post Ukraine-Russia Christmas truce nears expiry amid breaches appeared first on…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/06/Ukraine-Russia.jpg",
-          "publishedAt": "2026-12-25T14:55:29.000Z"
+          "title": "A Season of Celebration Awaits on Sri Lanka’s Southern Coast with Yazu at the Beach’s Festive Lineup",
+          "link": "https://www.newswire.lk/2026/12/26/a-season-of-celebration-awaits-on-sri-lankas-southern-coast-with-yazu-at-the-beachs-festive-lineup/",
+          "summary": "Yazu at the Beach is preparing to make this Christmas and New Year season a memorable one, bringing together theContinue Reading The post A Season of Celebration Awaits on Sri Lanka’s Southern Coast with Yazu at the…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/YAZU-IMG-3.jpg",
+          "publishedAt": "2026-12-26T09:01:30.000Z"
         },
         {
-          "title": "Expressways earn nearly Rs 60m on Dec. 24",
-          "link": "https://www.newswire.lk/2026/12/25/expressways-earn-nearly-rs-60m-on-dec-24/",
-          "summary": "Expressways in Sri Lanka generated nearly Rs 60 million in revenue yesterday(Dec. 24) as 156,490 vehicles entered the network, theContinue Reading The post Expressways earn nearly Rs 60m on Dec. 24 appeared first on…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Expressway-new.jpg",
-          "publishedAt": "2026-12-25T13:40:45.000Z"
+          "title": "BASL and UK Bar Council agree to expand professional cooperation",
+          "link": "https://www.newswire.lk/2026/12/26/basl-and-uk-bar-council-agree-to-expand-professional-cooperation/",
+          "summary": "The Bar Association of Sri Lanka (BASL) and the Bar Council of England and Wales have agreed to strengthen professionalContinue Reading The post BASL and UK Bar Council agree to expand professional cooperation appeared…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/dda8e631-19e1-493b-b0f7-4f7b70adcd79.jpeg",
+          "publishedAt": "2026-12-26T08:54:49.000Z"
         },
         {
-          "title": "Restoration of abandoned Kurinchativu saltern to begin on Dec. 26",
-          "link": "https://www.newswire.lk/2026/12/25/restoration-of-abandoned-kurinchativu-saltern-to-begin-on-dec-26/",
-          "summary": "Restoration work on the long abandoned Kurinchativu saltern in Kilinochchi begins tomorrow (Dec. 26) to revive domestic industrial salt production,Continue Reading The post Restoration of abandoned Kurinchativu saltern…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/973471615_1142633168778592_3139929825076509028_n.jpg",
-          "publishedAt": "2026-12-25T12:41:45.000Z"
+          "title": "Sheikh Hasina plans to return to Bangladesh on Monday – Report",
+          "link": "https://www.newswire.lk/2026/12/26/sheikh-hasina-plans-to-return-to-bangladesh-on-monday-report/",
+          "summary": "Ousted Bangladesh Prime Minister Sheikh Hasina plans to return to the country on Monday (Dec. 28), more than two yearsContinue Reading The post Sheikh Hasina plans to return to Bangladesh on Monday – Report appeared…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_5230.jpeg",
+          "publishedAt": "2026-12-26T08:42:54.000Z"
         },
         {
-          "title": "100 mm rain forecast in several areas of Sri Lanka tonight",
-          "link": "https://www.newswire.lk/2026/12/25/100-mm-rain-forecast-in-several-areas-of-sri-lanka-tonight/",
-          "summary": "Heavy rain of up to 100 mm is forecast in parts of Sri Lanka tonight as the Department of MeteorologyContinue Reading The post 100 mm rain forecast in several areas of Sri Lanka tonight appeared first on Newswire.",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Rain-weather-1.jpg",
-          "publishedAt": "2026-12-25T11:59:56.000Z"
+          "title": "Level 2 landslide warnings issued for areas in two districts",
+          "link": "https://www.newswire.lk/2026/12/26/level-2-landslide-warnings-issued-for-areas-in-two-districts/",
+          "summary": "The National Building Research Institute (NBRI) has issued landslide early warnings for several areas in Badulla, Galle, Kandy and NuwaraContinue Reading The post Level 2 landslide warnings issued for areas in two…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_5229.jpeg",
+          "publishedAt": "2026-12-26T07:28:09.000Z"
         }
       ]
     }

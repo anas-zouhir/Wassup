@@ -3,123 +3,62 @@
   "outlets": [
     {
       "outlet": {
-        "id": "sun-online",
-        "name": "Sun Online",
-        "homepage": "https://en.sun.mv",
-        "lang": "en-MV"
-      },
-      "fetchedAt": "2026-12-23T22:31:45.386Z",
-      "items": [
-        {
-          "title": "VTV and Mendhuru TV set for opening clash in Sun Siyam Media Cup",
-          "link": "https://see.mv/111564",
-          "publishedAt": "2026-12-23T19:52:26.000Z"
-        },
-        {
-          "title": "Overwhelming response as 900 register for Chinese naval hospital ship within a day",
-          "link": "https://see.mv/111563",
-          "publishedAt": "2026-12-23T19:10:10.000Z"
-        },
-        {
-          "title": "Applications open for IsDB master's and PhD scholarships for 2027–2028 academic year",
-          "link": "https://see.mv/111562",
-          "publishedAt": "2026-12-23T17:00:07.000Z"
-        },
-        {
-          "title": "Courts given noon deadline to record marriages, divorces",
-          "link": "https://see.mv/111561",
-          "publishedAt": "2026-12-23T16:41:28.000Z"
-        },
-        {
-          "title": "Ex-Chief Justice: Death penalty unlawful without judicial independence",
-          "link": "https://see.mv/111560",
-          "publishedAt": "2026-12-23T14:59:39.000Z"
-        },
-        {
-          "title": "Cabinet ministers claim Shaheem admitted not reading Real Estate Bill in full, former minister disputes allegation",
-          "link": "https://see.mv/111559",
-          "publishedAt": "2026-12-23T14:40:29.000Z"
-        },
-        {
-          "title": "Defamation law poses no threat to press freedom: President",
-          "link": "https://see.mv/111558",
-          "publishedAt": "2026-12-23T13:58:54.000Z"
-        },
-        {
-          "title": "Nepal Police return to Maldives seeking repeat of unbeaten 2024 CAVA triumph",
-          "link": "https://see.mv/111557",
-          "publishedAt": "2026-12-23T12:46:11.000Z"
-        },
-        {
-          "title": "President says decentralisation reforms will curb council spending, strengthen financial discipline",
-          "link": "https://see.mv/111556",
-          "publishedAt": "2026-12-23T12:33:43.000Z"
-        },
-        {
-          "title": "Dhiraagu urges shareholders to update tax residency status",
-          "link": "https://see.mv/111555",
-          "publishedAt": "2026-12-23T10:33:13.000Z"
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "psm-news",
         "name": "PSM News",
         "homepage": "https://psmnews.mv",
         "lang": "dv"
       },
-      "fetchedAt": "2026-12-25T22:25:54.195Z",
+      "fetchedAt": "2026-12-26T12:07:17.111Z",
       "items": [
         {
-          "title": "މީދޫއާއި ތުޅާދޫގެ 400 އަހަރުވީ އެކުވެރިކަން، މިއީ ތާރީހީ މިސާލެއް",
-          "link": "https://psmnews.mv/195587",
-          "publishedAt": "2026-12-25T18:45:20.000Z"
+          "title": "ކާބޯތަކެތީގެ ސިޔާސަތު: ނިޒާމު ހަރުދަނާވެ ޤާނޫނު ފުރިހަމައަށް ތަންފީޒްވުމަށް މަގެއް",
+          "link": "https://psmnews.mv/195627",
+          "publishedAt": "2026-12-26T11:51:29.000Z"
         },
         {
-          "title": "އެމްއެންޑީއެފްގެ އަސްކަރީ ތަމްރީންތަކެއް އައްޑޫ ސިޓީގައި",
-          "link": "https://psmnews.mv/195584",
-          "publishedAt": "2026-12-25T16:38:37.000Z"
+          "title": "\"ރިސޯޓުތަކުގައި ކުރިއަށްދާ އެއްވެސް ހަރަކާތެއް ހުއްޓާލާފައެއް ނުވޭ\"",
+          "link": "https://psmnews.mv/195626",
+          "publishedAt": "2026-12-26T12:05:43.000Z"
         },
         {
-          "title": "ޙަމާސްއިން ހިފަހައްޓާފައިވާ އަސީރަކު މަރުވީ ޔަހޫދީންގެ ހަމަލާއަކުންކަން ހާމަވެއްޖެ",
-          "link": "https://psmnews.mv/195583",
-          "publishedAt": "2026-12-25T16:19:24.000Z"
+          "title": "އެއްބައިވަންތަކަމަކީ ދާއިމަށް އޮންނަންޖެހޭ ކަމެއް: ރައީސް މައުމޫން",
+          "link": "https://psmnews.mv/195624",
+          "publishedAt": "2026-12-26T12:01:35.000Z"
         },
         {
-          "title": "ތިން ކިލޯގެ މަސްތުވާތަކެއްޗާއެކު މާލެއިން ދެ މީހުން ހައްޔަރުކޮށްފި",
-          "link": "https://psmnews.mv/195582",
-          "publishedAt": "2026-12-25T14:13:08.000Z"
+          "title": "ރިސޯޓުތަކުގައި ހަރަކާތްތައް ބޭއްވުމުގެ ސިޔާސަތައް ބަދަލެއް ނާދޭ",
+          "link": "https://psmnews.mv/195621",
+          "publishedAt": "2026-12-26T11:43:04.000Z"
         },
         {
-          "title": "ހަތިޔާރުއެޅި ޖަމާއަތްތަކާއި ދެކޮޅަށް އިރާގުން ވަރުގަދަ އޮޕަރޭޝަނެއް",
-          "link": "https://psmnews.mv/195579",
-          "publishedAt": "2026-12-25T15:17:46.000Z"
+          "title": "ވަގުތީ ސުލްހައަށްފަހު ރަޝިއާއިން ޔޫކްރެއިނަށް ވަރުގަދަ ހަމަލާތަކެއް",
+          "link": "https://psmnews.mv/195619",
+          "publishedAt": "2026-12-26T11:23:08.000Z"
         },
         {
-          "title": "ދަ ސިކްސް އެގްޒިބިޝަން މުބާރާތުގެ ސެމީއަށް ސަބަލެންކާއާއި ޝުވާޓެކް",
-          "link": "https://psmnews.mv/195578",
-          "publishedAt": "2026-12-25T15:20:00.000Z"
+          "title": "އައު އަހަރަށް މަރުޙަބާ ކިޔުމަށް ހުޅުމާލޭގައި ފެސްޓިވަލެއް",
+          "link": "https://psmnews.mv/195617",
+          "publishedAt": "2026-12-26T10:59:25.000Z"
         },
         {
-          "title": "ހޭނެތިފައި އޮތް ފަލަސްޠީނުގެ އަންހެނަކާއެކު ޔަހޫދީ ފުލުހުން ފޮޓޯ ނެގި މައްސަލައެއް ހޫނުވެއްޖެ",
-          "link": "https://psmnews.mv/195575",
-          "publishedAt": "2026-12-25T13:58:50.000Z"
+          "title": "މަތިވެރީ ހޭންޑްބޯޅަ ކޯޓުގެ މަސައްކަތް ޖަނަވަރީ މަހަށް ނިންމަނީ",
+          "link": "https://psmnews.mv/195614",
+          "publishedAt": "2026-12-26T11:10:08.000Z"
         },
         {
-          "title": "ފަތުރުވެރިކަމާއި ގުޅޭގޮތުން ފަތުރާ ދޮގު ވާހަކަތަކާއި ދެކޮޅަށް ޗަމްޕާ އަފީފު!",
-          "link": "https://psmnews.mv/195574",
-          "publishedAt": "2026-12-25T12:48:25.000Z"
+          "title": "ޖަނަވަރީން ފެށިގެން ޤައިދީންނަށް ދޭ އުޖޫރަ ބޮޑުވާނެ",
+          "link": "https://psmnews.mv/195613",
+          "publishedAt": "2026-12-26T08:10:34.000Z"
         },
         {
-          "title": "ޑްރޯން ބޭނުންކޮށްގެން ޖަލަށް މަސްތުވާތަކެތި އެތެރެކުރަން މަސައްކަތްކޮށްފި",
-          "link": "https://psmnews.mv/195573",
-          "publishedAt": "2026-12-25T11:17:33.000Z"
+          "title": "ދެކުނު ކޮރެއާގެ ކަސްޓަމްސް ނިޒާމަށް ސައިބަރ ހަމަލާއެއް",
+          "link": "https://psmnews.mv/195612",
+          "publishedAt": "2026-12-26T10:54:20.000Z"
         },
         {
-          "title": "އަމާޒަކީ ބޮޑުތަކުރުފާނުމަގު ރޯދައަށް ނިންމައި އާއްމުންނަށް ހުޅުވާލުން",
-          "link": "https://psmnews.mv/195569",
-          "publishedAt": "2026-12-25T10:39:04.000Z"
+          "title": "ކިއުބާ ކައިރިން އެމެރިކާގެ މަނަވަރެއް ފެނި، ބިރު ބޮޑުވެއްޖެ",
+          "link": "https://psmnews.mv/195611",
+          "publishedAt": "2026-12-26T08:29:46.000Z"
         }
       ]
     },
@@ -130,8 +69,43 @@
         "homepage": "https://atolltimes.mv",
         "lang": "en-MV"
       },
-      "fetchedAt": "2026-12-25T22:25:54.512Z",
+      "fetchedAt": "2026-12-26T12:07:16.735Z",
       "items": [
+        {
+          "title": "Tourism ministry confirms festive can continue at resorts",
+          "link": "https://atolltimes.mv/post/news/18076",
+          "summary": "Tourism ministry said assurances had been given that measures would be taken to prevent similar incidents in the future.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/26/62c6cb2d-6998-4319-b45d-3e8651bd846c.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-26T11:18:04.000Z"
+        },
+        {
+          "title": "Authorities probe felling of 11 coconut palms in Nolhivaranfaru",
+          "link": "https://atolltimes.mv/post/news/18075",
+          "summary": "According to the council, the 11 coconut palms, which were under its management, were felled without its knowledge at around sunset on Thursday.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/26/fb3b7e15-49a6-41eb-b6fa-411cc74e24af.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-26T10:26:18.000Z"
+        },
+        {
+          "title": "'Christmas circular adds to challenges facing Maldives tourism'",
+          "link": "https://atolltimes.mv/post/business/18074",
+          "summary": "MATATO said it had received enquiries expressing concern from international media outlets, tour operators and embassies over the past 48 hours.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/26/0bd52c94-a610-4280-86d7-dc306e145d34.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-26T07:42:50.000Z"
+        },
+        {
+          "title": "Ministry says Christmas circular issued without authorisation",
+          "link": "https://atolltimes.mv/post/news/18073",
+          "summary": "The clarification comes amid international media coverage of the circular that has damaged the Maldives’ reputation as a tourist destination.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/26/67146d40-ba02-4cc5-9891-63d81ab61c8f.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-26T07:41:50.000Z"
+        },
+        {
+          "title": "EU, 19 countries urge Maldives to reconsider death penalty law",
+          "link": "https://atolltimes.mv/post/news/18072",
+          "summary": "President Mohamed Muizzu on Wednesday ratified the legislation, which provides for the implementation of the death penalty by hanging.",
+          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/26/e665743c-bd5d-4de2-a514-f14c1c27acdd.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
+          "publishedAt": "2026-12-26T07:40:16.000Z"
+        },
         {
           "title": "Christmas circular without consultation on Shaheem’s advice",
           "link": "https://atolltimes.mv/post/news/18071",
@@ -166,41 +140,6 @@
           "summary": "The issuance is one of the largest by a privately owned company through the Viyana Portal.",
           "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/25/113fcaf8-d877-491e-8a8f-56024d3e54c1.jpg?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
           "publishedAt": "2026-12-25T09:54:36.000Z"
-        },
-        {
-          "title": "Fee to ensure only serious serious candidates contest: MDP",
-          "link": "https://atolltimes.mv/post/news/18066",
-          "summary": "Former Vice President Faisal Naseem and former Economic Minister Fayyaz Ismail submitted their applications less than an hour since submissions began.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/24/6b6612de-d5d5-4543-b64d-6efcfe93e336.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-24T16:09:45.000Z"
-        },
-        {
-          "title": "High Court declines to hear Bassam’s appeals against jail term",
-          "link": "https://atolltimes.mv/post/news/18065",
-          "summary": "Bassam is serving prison sentences totalling 32 years across four cases. He is currently under house arrest.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/24/71c05a6b-36cb-4ee2-adcf-8e6c8b5aa223.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-24T15:03:10.000Z"
-        },
-        {
-          "title": "Parliament to reconvene on 4 February",
-          "link": "https://atolltimes.mv/post/news/18064",
-          "summary": "President Mohamed Muizzu will deliver his annual presidential address at the sitting, Parliament said.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/24/a017a830-66c9-4fc5-b37c-c9a888d8296a.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-24T10:31:56.000Z"
-        },
-        {
-          "title": "Maldives resorts report double-digit occupancy decline in festive",
-          "link": "https://atolltimes.mv/post/business/18063",
-          "summary": "Official figures from the Ministry of Tourism and Civil Aviation show that the Maldives received 77,669 tourists between 1 and 14 December.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/24/dfe6daf8-a7d0-490b-ad86-9b6dde21f11e.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-24T10:30:51.000Z"
-        },
-        {
-          "title": "Online gambling tops suspicious transactions for second year",
-          "link": "https://atolltimes.mv/post/news/18062",
-          "summary": "Banks accounted for 93.4 per cent of reports submitted in 2025, with financing companies accounting for the remaining 6.6 per cent.",
-          "image": "https://cdn.atolltimes.mv/media/s3/media/2026/12/24/704197a7-545d-4fa5-a58b-c81e9baf217a.webp?fit=crop-50-50&w=1200&h=630&mark=%2Fmark.png&markpos=bottom-right&fm=jpg",
-          "publishedAt": "2026-12-24T10:29:08.000Z"
         }
       ]
     }
