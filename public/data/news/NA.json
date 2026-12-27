@@ -3,30 +3,25 @@
   "outlets": [
     {
       "outlet": {
-        "id": "newera-na",
-        "name": "New Era",
-        "homepage": "https://neweralive.na",
-        "lang": "en-NA"
-      },
-      "fetchedAt": "2026-12-24T22:27:52.194Z",
-      "items": [
-        {
-          "title": "Teacher remains in custody after police officer’s death",
-          "link": "https://neweralive.na/teacher-remains-in-custody-after-police-officers-death/",
-          "summary": "ONDOBE – A teacher, Jakob Shimweefeleni (27), was denied bail when he appeared in the Ohangwena Magistrate’s Court yesterday in connection with the death of a police officer who he allegedly struck with his vehicle over…",
-          "publishedAt": "2026-12-22T09:32:48.000Z"
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "nbc-na",
         "name": "NBC",
         "homepage": "https://nbcnews.na",
         "lang": "en-NA"
       },
-      "fetchedAt": "2026-12-26T21:21:03.733Z",
+      "fetchedAt": "2026-12-27T12:21:17.244Z",
       "items": [
+        {
+          "title": "EDUCATION MINISTRY ALLOCATES FUNDS TO PROCURE TEXTBOOKS",
+          "link": "https://nbcnews.na/node/120664",
+          "summary": "EDUCATION MINISTRY ALLOCATES FUNDS TO PROCURE TEXTBOOKS NBC Online Sun, 12/27/2026 - 12:44",
+          "publishedAt": "2026-12-27T10:44:40.000Z"
+        },
+        {
+          "title": "NDP LEADER CALLS FOR STRENGTHENED STRUCTURES",
+          "link": "https://nbcnews.na/node/120663",
+          "summary": "NDP LEADER CALLS FOR STRENGTHENED STRUCTURES NBC Online Sun, 12/27/2026 - 12:33",
+          "publishedAt": "2026-12-27T10:33:36.000Z"
+        },
         {
           "title": "CHRISTMAS BEHIND BARS: INMATES SHARE THEIR STORIES",
           "link": "https://nbcnews.na/node/120662",
@@ -74,18 +69,6 @@
           "link": "https://nbcnews.na/node/120655",
           "summary": "FAMILIES IN THE CITY CELEBRATE AND REUNITE NBC Online Sat, 12/26/2026 - 12:49",
           "publishedAt": "2026-12-26T10:49:00.000Z"
-        },
-        {
-          "title": "ELDERLY COUPLE SPENDS QUIET LONELY CHRISTMAS",
-          "link": "https://nbcnews.na/node/120654",
-          "summary": "ELDERLY COUPLE SPENDS QUIET LONELY CHRISTMAS NBC Online Sat, 12/26/2026 - 12:41",
-          "publishedAt": "2026-12-26T10:41:27.000Z"
-        },
-        {
-          "title": "EPUPA FARMING FAMILIES FACE FOOD UNCERTAINTY",
-          "link": "https://nbcnews.na/node/120653",
-          "summary": "EPUPA FARMING FAMILIES FACE FOOD UNCERTAINTY NBC Online Sat, 12/26/2026 - 12:31",
-          "publishedAt": "2026-12-26T10:31:15.000Z"
         }
       ]
     }
