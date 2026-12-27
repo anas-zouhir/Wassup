@@ -3,72 +3,89 @@
   "outlets": [
     {
       "outlet": {
+        "id": "newera-na",
+        "name": "New Era",
+        "homepage": "https://neweralive.na",
+        "lang": "en-NA"
+      },
+      "fetchedAt": "2026-12-27T21:51:21.016Z",
+      "items": [
+        {
+          "title": "What December Does to Your Teeth",
+          "link": "https://neweralive.na/what-december-does-to-your-teeth/",
+          "summary": "The festive season is hard on our mouths. A few simple habits can keep you out of the dental chair this Christmas. Dr Frans Immanuel Picture a family braai on Christmas Day. The meat is ready, the music is loud and the…",
+          "publishedAt": "2026-12-27T06:19:47.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "nbc-na",
         "name": "NBC",
         "homepage": "https://nbcnews.na",
         "lang": "en-NA"
       },
-      "fetchedAt": "2026-12-27T12:21:17.244Z",
+      "fetchedAt": "2026-12-27T21:51:20.643Z",
       "items": [
+        {
+          "title": "BOTSWANA AND ZAMBIA PUSH 24-HOUR BORDER",
+          "link": "https://nbcnews.na/node/120673",
+          "summary": "BOTSWANA AND ZAMBIA PUSH 24-HOUR BORDER NBC Online Sun, 12/27/2026 - 17:19",
+          "publishedAt": "2026-12-27T15:19:08.000Z"
+        },
+        {
+          "title": "NYANGANA CHURCH HOSTS ELDERLY FAMILY DAY",
+          "link": "https://nbcnews.na/node/120672",
+          "summary": "NYANGANA CHURCH HOSTS ELDERLY FAMILY DAY NBC Online Sun, 12/27/2026 - 17:18",
+          "publishedAt": "2026-12-27T15:18:04.000Z"
+        },
+        {
+          "title": "LÜDERITZ ELDERLY RECALL BYGONE FESTIVE MEMORIES",
+          "link": "https://nbcnews.na/node/120671",
+          "summary": "LÜDERITZ ELDERLY RECALL BYGONE FESTIVE MEMORIES NBC Online Sun, 12/27/2026 - 17:16",
+          "publishedAt": "2026-12-27T15:16:03.000Z"
+        },
+        {
+          "title": "HINDJOU FAMILY HONOURS PENSIONERS WITH SPECIAL FAMILY DAY",
+          "link": "https://nbcnews.na/node/120670",
+          "summary": "HINDJOU FAMILY HONOURS PENSIONERS WITH SPECIAL FAMILY DAY NBC Online Sun, 12/27/2026 - 17:10",
+          "publishedAt": "2026-12-27T15:10:19.000Z"
+        },
+        {
+          "title": "SIX VICTIMS OF DEADLY CHRISTMAS DAY SHACK FIRE IDENTIFIED",
+          "link": "https://nbcnews.na/node/120669",
+          "summary": "SIX VICTIMS OF DEADLY CHRISTMAS DAY SHACK FIRE IDENTIFIED NBC Online Sun, 12/27/2026 - 17:03",
+          "publishedAt": "2026-12-27T15:03:17.000Z"
+        },
+        {
+          "title": "WINDHOEK RIVERBEDS FLOW AFTER HEAVY RAINS",
+          "link": "https://nbcnews.na/node/120668",
+          "summary": "WINDHOEK RIVERBEDS FLOW AFTER HEAVY RAINS NBC Online Sun, 12/27/2026 - 16:58",
+          "publishedAt": "2026-12-27T14:58:02.000Z"
+        },
+        {
+          "title": "HEAVY RAINS FILL RIVERS AND DAMS IN KUNENE",
+          "link": "https://nbcnews.na/node/120667",
+          "summary": "HEAVY RAINS FILL RIVERS AND DAMS IN KUNENE NBC Online Sun, 12/27/2026 - 16:49",
+          "publishedAt": "2026-12-27T14:49:59.000Z"
+        },
+        {
+          "title": "OKALONGO RESIDENTS URGED TO MOVE TO HIGHER GROUND",
+          "link": "https://nbcnews.na/node/120666",
+          "summary": "OKALONGO RESIDENTS URGED TO MOVE TO HIGHER GROUND NBC Online Sun, 12/27/2026 - 16:44",
+          "publishedAt": "2026-12-27T14:44:48.000Z"
+        },
+        {
+          "title": "NAMIBIA URGES US-CUBA DIPLOMACY",
+          "link": "https://nbcnews.na/node/120665",
+          "summary": "NAMIBIA URGES US-CUBA DIPLOMACY NBC Online Sun, 12/27/2026 - 16:34",
+          "publishedAt": "2026-12-27T14:34:27.000Z"
+        },
         {
           "title": "EDUCATION MINISTRY ALLOCATES FUNDS TO PROCURE TEXTBOOKS",
           "link": "https://nbcnews.na/node/120664",
           "summary": "EDUCATION MINISTRY ALLOCATES FUNDS TO PROCURE TEXTBOOKS NBC Online Sun, 12/27/2026 - 12:44",
           "publishedAt": "2026-12-27T10:44:40.000Z"
-        },
-        {
-          "title": "NDP LEADER CALLS FOR STRENGTHENED STRUCTURES",
-          "link": "https://nbcnews.na/node/120663",
-          "summary": "NDP LEADER CALLS FOR STRENGTHENED STRUCTURES NBC Online Sun, 12/27/2026 - 12:33",
-          "publishedAt": "2026-12-27T10:33:36.000Z"
-        },
-        {
-          "title": "CHRISTMAS BEHIND BARS: INMATES SHARE THEIR STORIES",
-          "link": "https://nbcnews.na/node/120662",
-          "summary": "CHRISTMAS BEHIND BARS: INMATES SHARE THEIR STORIES NBC Online Sat, 12/26/2026 - 19:29",
-          "publishedAt": "2026-12-26T17:29:45.000Z"
-        },
-        {
-          "title": "KUNENE VULNERABLE FAMILIES GIVEN CHRISTMAS EXPERIENCE",
-          "link": "https://nbcnews.na/node/120661",
-          "summary": "KUNENE VULNERABLE FAMILIES GIVEN CHRISTMAS EXPERIENCE NBC Online Sat, 12/26/2026 - 16:47",
-          "publishedAt": "2026-12-26T14:47:09.000Z"
-        },
-        {
-          "title": "BUKALO VC REPORTS SIGNIFICANT PROGRESS IN 2025",
-          "link": "https://nbcnews.na/node/120660",
-          "summary": "BUKALO VC REPORTS SIGNIFICANT PROGRESS IN 2025 NBC Online Sat, 12/26/2026 - 16:41",
-          "publishedAt": "2026-12-26T14:41:20.000Z"
-        },
-        {
-          "title": "NYAE NYAE CONSERVANCY DISTRIBUTES ANNUAL BENEFITS",
-          "link": "https://nbcnews.na/node/120659",
-          "summary": "NYAE NYAE CONSERVANCY DISTRIBUTES ANNUAL BENEFITS NBC Online Sat, 12/26/2026 - 16:33",
-          "publishedAt": "2026-12-26T14:33:25.000Z"
-        },
-        {
-          "title": "CoW SEEKS TO RESOLVE WASTE COLLECTION DELAYS",
-          "link": "https://nbcnews.na/node/120658",
-          "summary": "CoW SEEKS TO RESOLVE WASTE COLLECTION DELAYS NBC Online Sat, 12/26/2026 - 16:30",
-          "publishedAt": "2026-12-26T14:30:21.000Z"
-        },
-        {
-          "title": "DÂURES GREEN AMMONIA PLANT EYES GROWTH",
-          "link": "https://nbcnews.na/node/120657",
-          "summary": "DÂURES GREEN AMMONIA PLANT EYES GROWTH NBC Online Sat, 12/26/2026 - 16:23",
-          "publishedAt": "2026-12-26T14:23:15.000Z"
-        },
-        {
-          "title": "NANDI-NDAITWAH, BOKO PRIORTISE TRANS-KALAHARI RAILWAY PROJECT",
-          "link": "https://nbcnews.na/node/120656",
-          "summary": "NANDI-NDAITWAH, BOKO PRIORTISE TRANS-KALAHARI RAILWAY PROJECT NBC Online Sat, 12/26/2026 - 12:57",
-          "publishedAt": "2026-12-26T10:57:08.000Z"
-        },
-        {
-          "title": "FAMILIES IN THE CITY CELEBRATE AND REUNITE",
-          "link": "https://nbcnews.na/node/120655",
-          "summary": "FAMILIES IN THE CITY CELEBRATE AND REUNITE NBC Online Sat, 12/26/2026 - 12:49",
-          "publishedAt": "2026-12-26T10:49:00.000Z"
         }
       ]
     }
