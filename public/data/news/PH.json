@@ -3,153 +3,72 @@
   "outlets": [
     {
       "outlet": {
-        "id": "inquirer",
-        "name": "Philippine Daily Inquirer",
-        "homepage": "https://www.inquirer.net",
-        "lang": "en-PH"
-      },
-      "fetchedAt": "2026-12-25T22:26:01.655Z",
-      "items": [
-        {
-          "title": "Palace: Sara Duterte trying to fix reputation via fake news",
-          "link": "https://newsinfo.inquirer.net/2363552/palace-sara-duterte-trying-to-fix-reputation-via-fake-news",
-          "summary": "MANILA, Philippines — Malacañang snapped back at ousted Vice President Sara Duterte after she slammed the door on reconciliation with President Marcos, rebuffing an offer by her successor, Vicente “Tito” Sotto III, to…",
-          "image": "https://newsinfo.inquirer.net/files/2026/12/castro-duterte.png",
-          "publishedAt": "2026-12-26T05:47:09.000Z"
-        },
-        {
-          "title": "Manila prelate tackles AI and how it lures the lonely",
-          "link": "https://newsinfo.inquirer.net/2363555/manila-prelate-tackles-ai-and-how-it-lures-the-lonely",
-          "summary": "MANILA, Philippines — Artificial intelligence (AI) may be able to generate comforting words, answer questions in seconds or create images and films for entertainment, but it cannot offer the warmth of someone who stays…",
-          "image": "https://newsinfo.inquirer.net/files/2026/12/20251119NJO-224.jpg",
-          "publishedAt": "2026-12-26T05:45:14.000Z"
-        },
-        {
-          "title": "Alfredo Buenaventura, nat’l artist who revived ‘rondalla’ music; 98",
-          "link": "https://newsinfo.inquirer.net/2363550/alfredo-buenaventura-natl-artist-who-revived-rondalla-music-98",
-          "summary": "MANILA, Philippines — National Artist for Music Alfredo Buenaventura, credited for making “rondalla” music popular again, passed away on Wednesday, the National Commission for Culture and the Arts (NCCA) confirmed on…",
-          "image": "https://newsinfo.inquirer.net/files/2026/12/News1356930.jpg",
-          "publishedAt": "2026-12-26T05:43:08.000Z"
-        },
-        {
-          "title": "Fireworks makers’ appeal: Regulate, don’t ban",
-          "link": "https://newsinfo.inquirer.net/2363554/fireworks-makers-appeal-regulate-dont-ban",
-          "summary": "MANILA, Philippines — With days to go before the New Year celebrations, a group of local fireworks manufacturers has appealed to local governments against imposing blanket bans on fireworks, arguing that the Filipino…",
-          "image": "https://newsinfo.inquirer.net/files/2024/12/Regions913908.jpg",
-          "publishedAt": "2026-12-26T05:41:14.000Z"
-        },
-        {
-          "title": "Pope Leo prays for a world in need of ‘peace of Christmas’",
-          "link": "https://newsinfo.inquirer.net/2363543/pope-leo-prays-for-a-world-in-need-of-peace-of-christmas",
-          "summary": "THE VATICAN — Pope Leo XIV prayed for the “peace of Christmas” to spread around the world at an evening Mass ahead of his “Urbi et Orbi” blessing on Friday as revelers in Bethlehem celebrated with hopes for a better…",
-          "image": "https://newsinfo.inquirer.net/files/2026/12/Front-Page1356833.jpg",
-          "publishedAt": "2026-12-26T05:39:01.000Z"
-        },
-        {
-          "title": "Marcos to Filipinos: ‘Our strength larger than our hardships’",
-          "link": "https://newsinfo.inquirer.net/2363556/marcos-to-filipinos-our-strength-larger-than-our-hardships",
-          "summary": "MANILA, Philippines — Despite the slower growth this year and the poorer outlook on the economy as shown by the recent surveys, President Marcos issued a Christmas Day message expressing hope for the country even as he…",
-          "image": "https://newsinfo.inquirer.net/files/2026/12/News1357126.png",
-          "publishedAt": "2026-12-26T05:37:01.000Z"
-        },
-        {
-          "title": "Napoles coaccused seek bail after conviction",
-          "link": "https://newsinfo.inquirer.net/2363558/napoles-coaccused-seek-bail-after-conviction",
-          "summary": "MANILA, Philippines — Seven individuals who had been convicted of graft and malversation together with businesswoman Janet Lim-Napoles have asked the Special Third Division of the Sandiganbayan to allow them to post…",
-          "image": "https://newsinfo.inquirer.net/files/2026/07/janet-napoles-24july2026.png",
-          "publishedAt": "2026-12-26T05:35:14.000Z"
-        },
-        {
-          "title": "NCRPO plans security for 2027 ‘Traslacion’",
-          "link": "https://newsinfo.inquirer.net/2363545/ncrpo-plans-security-for-2027-traslacion",
-          "summary": "MANILA, Philippines — The National Capital Region Police Office (NCRPO) said on Friday it is already conducting security preparations for the Feast of Jesus Nazarene, or Traslacion 2027 in January. NCRPO Regional…",
-          "image": "https://newsinfo.inquirer.net/files/2026/12/1357188.jpeg",
-          "publishedAt": "2026-12-26T05:33:01.000Z"
-        },
-        {
-          "title": "PCG sees over 84,000 passengers in all ports nationwide",
-          "link": "https://newsinfo.inquirer.net/2363549/pcg-sees-over-84000-passengers-in-all-ports-nationwide",
-          "summary": "MANILA, Philippines — The Christmas rush continued on Friday as the Philippine Coast Guard (PCG) recorded over 84,000 passengers in all ports across the country. According to the PCG, there were 44,940 outbound…",
-          "image": "https://newsinfo.inquirer.net/files/2022/12/philippine-coast-guard-sea-travel-batangas-filephoto-121822.png",
-          "publishedAt": "2026-12-26T05:31:13.000Z"
-        },
-        {
-          "title": "Year-end price hikes for gasoline, diesel",
-          "link": "https://newsinfo.inquirer.net/2363568/year-end-price-hikes-for-gasoline-diesel",
-          "summary": "MANILA, Philippines — Motorists could pay more than P1 extra per liter of gasoline next week as refinery outages and production adjustments in Asia lift regional prices. Diesel is also expected to have a slight increase.…",
-          "image": "https://newsinfo.inquirer.net/files/2026/10/13oct2026-fuel-stock.jpg",
-          "publishedAt": "2026-12-26T05:29:49.000Z"
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "philstar",
         "name": "The Philippine Star",
         "homepage": "https://www.philstar.com",
         "lang": "en-PH"
       },
-      "fetchedAt": "2026-12-27T21:51:25.146Z",
+      "fetchedAt": "2026-12-28T15:05:46.884Z",
       "items": [
         {
-          "title": "Charges vs Sara to proceed – Palace",
-          "link": "https://www.philstar.com/headlines/2026/12/28/2579465/charges-vs-sara-proceed-palace",
-          "summary": "The filing of charges against ousted vice president Sara Duterte would continue despite plans to reconcile her with President Marcos to ease political tensions, Malacañang said yesterday.",
-          "publishedAt": "2026-12-27T16:00:00.000Z"
+          "title": "Lower fuel surcharge may bring down airfares in January 2027",
+          "link": "https://www.philstar.com/business/2026/12/28/2579632/lower-fuel-surcharge-may-bring-down-airfares-january-2027",
+          "summary": "Planning to book a flight in 2027? Airline fuel surcharge caps will decrease from January 1 to 15.",
+          "publishedAt": "2026-12-28T10:51:00.000Z"
         },
         {
-          "title": "Palace denies President Marcos suffered a stroke",
-          "link": "https://www.philstar.com/headlines/2026/12/28/2579466/palace-denies-president-marcos-suffered-stroke",
-          "summary": "Malacañang yesterday denied rumors that President Marcos has suffered a stroke and maintained that he remains in good condition.",
-          "publishedAt": "2026-12-27T16:00:00.000Z"
+          "title": "Motorists face higher fuel prices on last days of 2026",
+          "link": "https://www.philstar.com/business/2026/12/28/2579631/motorists-face-higher-fuel-prices-last-days-2026",
+          "summary": "The increases reverse last week's rollbacks, while kerosene prices will continue to decline.",
+          "publishedAt": "2026-12-28T10:24:00.000Z"
         },
         {
-          "title": "Sea turtle deaths in Romblon up for Senate inquiry",
-          "link": "https://www.philstar.com/headlines/2026/12/28/2579467/sea-turtle-deaths-romblon-senate-inquiry",
-          "summary": "The Senate is poised to investigate the mass mortality of endangered sea turtles in Romblon and adjacent waters, where the death toll has reached 272, Sen. Erwin Tulfo said yesterday.",
-          "publishedAt": "2026-12-27T16:00:00.000Z"
+          "title": "Vloggers face NBI probe over claims about Marcos' health",
+          "link": "https://www.philstar.com/headlines/2026/12/28/2579626/vloggers-face-nbi-probe-over-claims-about-marcos-health",
+          "summary": "State investigators are looking into what the NBI describes as coordinated online disinformation about President Ferdinand Marcos Jr.'s health.",
+          "publishedAt": "2026-12-28T10:05:00.000Z"
         },
         {
-          "title": "Senate to tackle removal of system loss charges",
-          "link": "https://www.philstar.com/headlines/2026/12/28/2579468/senate-tackle-removal-system-loss-charges",
-          "summary": "The Senate is set to prioritize removing non-technical system-loss charges from consumers’ electricity bills after the measures were sidelined by the impeachment process and the 2027 national budget bill, Senate…",
-          "publishedAt": "2026-12-27T16:00:00.000Z"
+          "title": "Gawad Kalinga founder Tony Meloto granted P1-M bail",
+          "link": "https://www.philstar.com/headlines/2026/12/28/2579622/gawad-kalinga-founder-tony-meloto-granted-p1-m-bail",
+          "summary": "A Malolos court has allowed Gawad Kalinga founder Tony Meloto to post P1 million in bail for two qualified trafficking cases.",
+          "publishedAt": "2026-12-28T09:25:00.000Z"
         },
         {
-          "title": "Pag-IBIG Fund assets reach P1.365 trillion",
-          "link": "https://www.philstar.com/headlines/2026/12/28/2579469/pag-ibig-fund-assets-reach-p1365-trillion",
-          "summary": "Total assets of Pag-IBIG Fund have reached P1.365 trillion as of October amid record-high members’ savings and strong growth in loan releases during the year.",
-          "publishedAt": "2026-12-27T16:00:00.000Z"
+          "title": "Makabayan seeks Supreme Court reversal of 'Talaingod 13' conviction",
+          "link": "https://www.philstar.com/headlines/2026/12/28/2579618/makabayan-seeks-supreme-court-reversal-talaingod-13-conviction",
+          "summary": "They argue that the lower courts failed to properly consider the circumstances surrounding the evacuation.",
+          "publishedAt": "2026-12-28T08:34:00.000Z"
         },
         {
-          "title": "Palace: P8 billion given to scholars, programs in 40,263 barangays",
-          "link": "https://www.philstar.com/headlines/2026/12/28/2579470/palace-p8-billion-given-scholars-programs-40263-barangays",
-          "summary": "The government has distributed P8 billion to support the development programs and scholars of more than 40,000 barangays, Malacañang said yesterday.",
-          "publishedAt": "2026-12-27T16:00:00.000Z"
+          "title": "Philippines asks Russia to withdraw Filipinos from front lines in Ukraine",
+          "link": "https://www.philstar.com/headlines/2026/12/28/2579613/philippines-asks-russia-withdraw-filipinos-front-lines-ukraine",
+          "summary": "Russian authorities are reviewing cases of Filipinos recruited into their military, the DFA says.",
+          "publishedAt": "2026-12-28T06:58:00.000Z"
         },
         {
-          "title": "Sara does not speak for entire opposition – Sotto",
-          "link": "https://www.philstar.com/headlines/2026/12/28/2579471/sara-does-not-speak-entire-opposition-sotto",
-          "summary": "Sara Duterte may not want reconciliation with President Marcos, but she does not speak for the entire opposition, according to Vice President Vicente Sotto III.",
-          "publishedAt": "2026-12-27T16:00:00.000Z"
+          "title": "Priests not above the law, DSWD says after priest's homily about teen's body",
+          "link": "https://www.philstar.com/headlines/2026/12/28/2579610/priests-not-above-law-dswd-says-after-priests-homily-about-teens-body",
+          "summary": "DSWD invokes the Safe Spaces Act over a Pasig priest's remarks about a teenager.",
+          "publishedAt": "2026-12-28T06:05:00.000Z"
         },
         {
-          "title": "Lacson to Sotto: Focus on work, not distractions",
-          "link": "https://www.philstar.com/headlines/2026/12/28/2579472/lacson-sotto-focus-work-not-distractions",
-          "summary": "As Vice President Vicente Sotto III begins his new role in government, Sen. Panfilo Lacson has urged him to pay no attention to detractors who only wish to sow discord.",
-          "publishedAt": "2026-12-27T16:00:00.000Z"
+          "title": "Supreme Court in 2026: Landmark rulings that shaped Philippine law",
+          "link": "https://www.philstar.com/headlines/2026/12/28/2579590/supreme-court-2026-landmark-rulings-shaped-philippine-law",
+          "summary": "Our year-end roundup explains 13 significant rulings and why they matter to Filipinos.",
+          "publishedAt": "2026-12-28T05:11:00.000Z"
         },
         {
-          "title": "Anti-dynasty people’s initiative starts this January",
-          "link": "https://www.philstar.com/headlines/2026/12/28/2579473/anti-dynasty-peoples-initiative-starts-january",
-          "summary": "A group pushing for a stronger law versus political dynasties is aiming to gather an estimated 7.5 million signatures starting in the new year.",
-          "publishedAt": "2026-12-27T16:00:00.000Z"
+          "title": "Fireworks injuries rise 36% despite holiday safety warnings",
+          "link": "https://www.philstar.com/headlines/2026/12/28/2579602/fireworks-injuries-rise-36-despite-holiday-safety-warnings",
+          "summary": "Children aged 10 to 14 were the most affected, while 64% of victims had personally lit firecrackers.",
+          "publishedAt": "2026-12-28T04:27:00.000Z"
         },
         {
-          "title": "President Marcos, NGCP officials discuss lower power costs",
-          "link": "https://www.philstar.com/headlines/2026/12/28/2579475/president-marcos-ngcp-officials-discuss-lower-power-costs",
-          "summary": "President Marcos met with National Grid Corp. of the Philippines vice chairman Henry Sy Jr. and NGCP president and CEO Anthony Almeda to discuss initiatives aimed at strengthening the country’s power grid and reducing…",
-          "publishedAt": "2026-12-27T16:00:00.000Z"
+          "title": "Phivolcs records minor strombolian activity at Mayon; Alert Level 2 stays",
+          "link": "https://www.philstar.com/headlines/2026/12/28/2579597/phivolcs-records-minor-strombolian-activity-mayon-alert-level-2-stays",
+          "summary": "State volcanologists recorded early Monday, December 28, weak bursts of lava at the crater of Mayon Volcano in Albay.",
+          "publishedAt": "2026-12-28T03:11:00.000Z"
         }
       ]
     },
@@ -160,77 +79,76 @@
         "homepage": "https://www.gmanetwork.com/news/",
         "lang": "en-PH"
       },
-      "fetchedAt": "2026-12-27T21:51:25.688Z",
+      "fetchedAt": "2026-12-28T15:05:47.485Z",
       "items": [
         {
-          "title": "Multicab na nag-aabang ng mga pasahero, nabagsakan ng poste; 1, patay",
-          "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1013875/multicab-na-nag-aabang-ng-mga-pasahero-nabagsakan-ng-poste-1-patay/story/",
-          "summary": "Isang multicab na naghihintay ng mga pasahero ang nabagsakan ng isang poste sa Bacolod City. Sa kasamaang-palad, isang pasahero ang nasawi.",
-          "image": "https://images.gmanews.tv/webpics/2026/12/Untitled7_2026_12_28_04_34_37.jpg",
-          "publishedAt": "2026-12-27T20:35:15.000Z"
+          "title": "Two winners to split P57.5-million Megalotto prize",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1013956/two-winners-to-split-p57-5-million-megalotto-prize/story/",
+          "summary": "Two lucky winners will split the a lotto prize worth more than P55 million after the Philippine Charity Sweepstakes Office's (PCSO) live drawing on Monday.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/lotto_122826_2026_12_28_22_49_07.jpg",
+          "publishedAt": "2026-12-28T14:49:51.000Z"
         },
         {
-          "title": "Lalaking isusugod sa ospital sakay ng motorsiklo, nabangga ng isa pang motorsiklo; pasyente, nasawi kalaunan",
-          "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1013873/lalaking-isusugod-sa-ospital-sakay-ng-motorsiklo-nabangga-ng-isa-pang-motorsiklo-pasyente-nasawi/story/",
-          "summary": "Naantala ang pagsugod sa ospital ng isang lalaki na nakasakay sa motorsiklo nang masangkot sa aksidente nang may makabanggaan na isa pang motorsiklo sa Cainta, Rizal. Ang lalaking pasyente, pumanaw kalaunan sa ospital.",
-          "image": "https://images.gmanews.tv/webpics/2026/12/Untitled7_2026_12_28_03_36_17.jpg",
-          "publishedAt": "2026-12-27T19:37:32.000Z"
+          "title": "US attack on Cuba divides Washington's allies",
+          "link": "https://www.gmanetwork.com/news/topstories/world/1013955/us-attack-on-cuba-divides-washington-s-allies/story/",
+          "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-28T135026Z_1295939199_RC20HPAKYC3N_RTRMADP_3_CUBA-CRISIS-USA_2026_12_28_22_06_28.jpg",
+          "publishedAt": "2026-12-28T14:15:12.000Z"
         },
         {
-          "title": "Austrian man fined 150 euros over loud alarm clock",
-          "link": "https://www.gmanetwork.com/news/topstories/world/1013871/austrian-man-fined-150-euros-over-loud-alarm-clock/story/",
-          "summary": "VIENNA, Austria - A man in rural Austria was fined 150 euros ($160) because his loud alarm clock repeatedly disturbed the neighbors, local authorities said Wednesday, December 23, 2026.",
-          "image": "https://images.gmanews.tv/webpics/2019/12/clock_2019_12_09_17_05_23.jpg",
-          "publishedAt": "2026-12-27T19:17:29.000Z"
+          "title": "PNP backs stricter firecracker inspections, designated selling areas",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1013952/pnp-backs-stricter-firecracker-inspections-designated-selling-areas/story/",
+          "summary": "The Philippine National Police (PNP) on Monday expressed support for stricter inspections of firecracker stores and the establishment of government-approved selling areas in every city and municipality.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/IMG_2709_2017_12_28_15_27_02_2026_12_28_17_33_46.jpg",
+          "publishedAt": "2026-12-28T13:39:51.000Z"
         },
         {
-          "title": "TRAFFIC ADVISORY: NLEX update as of 10:55 p.m. on Sunday, December 27, 2026",
-          "link": "https://www.gmanetwork.com/news/topstories/regions/1013869/traffic-advisory-nlex-update-as-of-10-55-p-m-on-sunday-december-27-2026/story/",
-          "summary": "The traffic situation along NLEX shows mostly light traffic and heavy build up in Balagtas up to the Bocaue Interchange Southbound as of Sunday, December 27, 2026 at 10:55 p.m., the NLEX Corporation reported.",
-          "image": "https://images.gmanews.tv/webpics/2020/09/nlex_2020_09_29_19_15_04.JPG",
-          "publishedAt": "2026-12-27T17:29:58.000Z"
+          "title": "SWS: Filipinos who say their quality of life got better up slightly from last year",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1013948/sws-filipinos-who-say-their-quality-of-life-got-better-up-slightly-from-last-year/story/",
+          "summary": "Thirty percent of adult Filipinos believed their quality of life improved as compared to 12 months ago, a survey by the Social Weather Stations (SWS) showed Monday.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-16T041228Z_935727986_RC2J8PA8WIG1_RTRMADP_3_CHRISTMAS-SEASON-PHILIPPINES_2026_12_28_20_35_44.jpg",
+          "publishedAt": "2026-12-28T12:37:11.000Z"
         },
         {
-          "title": "Caribbean bloc offers to mediate between Cuba and the US",
-          "link": "https://www.gmanetwork.com/news/topstories/world/1013867/caribbean-bloc-offers-to-mediate-between-cuba-and-the-us/story/",
-          "summary": "CARICOM offered to mediate talks between Cuba and the US, as speculation grew that Washington could take military action to oust the communist island government, the regional bloc said.",
-          "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-17T222447Z_933186975_RC291PALBY3X_RTRMADP_3_CUBA-ASSEMBLY_2026_12_28_00_44_47.jpg",
-          "publishedAt": "2026-12-27T16:50:27.000Z"
+          "title": "6 vloggers subpoenaed over alleged 'fake news' about Marcos' health -NBI",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1013946/6-vloggers-subpoenaed-over-alleged-fake-news-about-marcos-health-nbi/story/",
+          "summary": "The NBI said it has subpoenaed six vloggers over their alleged involvement in spreading disinformation about the health of President Ferdinand “Bongbong” Marcos Jr.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-27_143619_2026_12_27_14_37_36.jpg",
+          "publishedAt": "2026-12-28T12:14:16.000Z"
         },
         {
-          "title": "Pawikan death toll in Romblon reaches 272",
-          "link": "https://www.gmanetwork.com/news/topstories/regions/1013868/pawikan-death-toll-in-romblon-reaches-272/story/",
-          "summary": "The number of dead turtles recorded in various towns in the province of Romblon has reached 272, based on the report posted on Sunday, December 27, 2026 at 5:00 p.m, the Romblon Provincial Information Office reported.",
-          "image": "https://images.gmanews.tv/webpics/2026/12/romblon_pawikan_remains_found_121526_2026_12_15_15_18_40.jpg",
-          "publishedAt": "2026-12-27T16:36:01.000Z"
+          "title": "Satur Ocampo, France Castro seek SC reversal of Talaingod 13 conviction",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1013942/satur-ocampo-france-castro-seek-sc-reversal-of-talaingod-13-conviction/story/",
+          "summary": "Former lawmakers France Castro and Satur Ocampo asked the Supreme Court (SC) on Monday to overturn the Court of Appeals\" (CA) decision upholding the conviction of the “Talaingod 13” in connection with the rescue of…",
+          "image": "https://images.gmanews.tv/webpics/2026/12/talaingod_13_sc_122826_2026_12_28_18_48_19.jpg",
+          "publishedAt": "2026-12-28T11:35:38.000Z"
         },
         {
-          "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
-          "link": "https://www.gmanetwork.com/news/topstories/world/1013865/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says/story/",
-          "summary": "Ukrainian forces hit a Russian missile components plant overnight using only domestic missile technology, Zelenskiy said, praising the first such operation in the almost five-year war.",
-          "image": "https://images.gmanews.tv/webpics/2026/10/AFP__20260823__C6BH2ZT__v6__HighRes__UkraineRussiaConflictWarFlag_2026_10_01_01_34_20.jpg",
-          "publishedAt": "2026-12-27T16:14:16.000Z"
+          "title": "Taiwan rejects reported Trump remarks on 'inevitable' Chinese invasion",
+          "link": "https://www.gmanetwork.com/news/topstories/world/1013937/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/story/",
+          "summary": "Taipei issued a rebuke against \"false remarks\" on Monday after US President Donald Trump reportedly said new chip export controls by Washington will result in a Chinese invasion of Taiwan.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-24T051235Z_968734495_RC21EPARP84I_RTRMADP_3_TAIWAN-DEFENCE_2026_12_28_17_46_41.jpg",
+          "publishedAt": "2026-12-28T09:47:24.000Z"
         },
         {
-          "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
-          "link": "https://www.gmanetwork.com/news/topstories/world/1013862/at-least-21-killed-in-cameroon-stadium-crush-ahead-of-concert/story/",
-          "summary": "At least 21 people died in a crush at a concert in Cameroon attended by thousands of fans of French-Congolese rap artist Tiakola on Saturday, according to a provisional toll provided by the prime minister's office.",
-          "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-27T130502Z_1456651548_RC2CGPAFAEJG_RTRMADP_3_CAMEROON-CRUSH_2026_12_27_23_32_23.jpg",
-          "publishedAt": "2026-12-27T14:45:07.000Z"
+          "title": "PNP seizes P3.6M worth of illegal firecrackers ahead of New Year",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1013936/pnp-seizes-p3-6m-worth-of-illegal-firecrackers-ahead-of-new-year/story/",
+          "summary": "The Philippine National Police (PNP) has confiscated 477,948 pieces of illegal firecrackers worth more than P3.6 million as of Monday as part of its nationwide operations ahead of the New Year revelry.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/IMG_2709_2017_12_28_15_27_02_2026_12_28_17_33_46.jpg",
+          "publishedAt": "2026-12-28T09:35:51.000Z"
         },
         {
-          "title": "PCSO Lotto Results: No winners of major jackpot draws on Sunday, December 27, 2026",
-          "link": "https://www.gmanetwork.com/news/topstories/nation/1013860/pcso-lotto-results-no-winners-of-major-jackpot-draws-on-sunday-december-27-2026/story/",
-          "summary": "There were no winners in any of the major lotto jackpot draws on Sunday, December 27, 2026, the Philippine Charity Sweepstakes Office (PCSO) said.",
-          "image": "https://images.gmanews.tv/webpics/2025/12/pcso-1_2025_12_31_21_15_57.jpg",
-          "publishedAt": "2026-12-27T13:49:54.000Z"
+          "title": "PNP warns vs illegal firecrackers as injuries reach 90",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1013933/pnp-warns-vs-illegal-firecrackers-as-injuries-reach-90/story/",
+          "summary": "The Philippine National Police (PNP) has recorded 90 injuries from 69 firecracker- and pyrotechnics-related incidents nationwide as of Monday.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/985780190_1212108841339435_4980018813899839776_n_2026_12_28_17_04_23.jpg",
+          "publishedAt": "2026-12-28T09:08:48.000Z"
         },
         {
-          "title": "EcoWaste warns of firecracker dangers to humans, animals",
-          "link": "https://www.gmanetwork.com/news/topstories/nation/1013858/ecowaste-warns-of-firecracker-dangers-to-humans-animals/story/",
-          "summary": "The EcoWaste Coalition on Sunday warned against the use of firecrackers ahead of New Year\"s Eve, citing the risks they pose to human health, public safety, animals and the environment.",
-          "image": "https://images.gmanews.tv/webpics/2026/12/000_1AN4I8_2018_12_30_15_05_45_2026_12_27_21_26_29.jpg",
-          "publishedAt": "2026-12-27T13:28:33.000Z"
+          "title": "One dead, four injured after apartment building collapses in western Germany",
+          "link": "https://www.gmanetwork.com/news/topstories/world/1013928/one-dead-four-injured-after-apartment-building-collapses-in-western-germany/story/",
+          "summary": "One person was killed and four injured after an explosion caused an apartment building to collapse in the western German city of Leverkusen early on Monday.",
+          "image": "https://images.gmanews.tv/webpics/2026/12/2026-12-28T083501Z_1391280351_RC2WGPACNY0N_RTRMADP_3_GERMANY-COLLAPSE_2026_12_28_16_48_04.jpg",
+          "publishedAt": "2026-12-28T08:50:13.000Z"
         }
       ]
     }
