@@ -8,35 +8,63 @@
         "homepage": "https://www.rte.ie/news/",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-29T14:12:47.133Z",
+      "fetchedAt": "2026-12-29T23:01:17.920Z",
       "items": [
         {
-          "title": "Search for young woman in Co Mayo enters third day",
+          "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+          "link": "https://www.rte.ie/news/ireland/2026/1229/1604290-adoption-rights-campaigner-philomena-lee-dies-aged-93/",
+          "summary": "Philomena Lee, the campaigner who inspired the Oscar-nominated film Philomena, has passed away at the age of 93.",
+          "image": "https://www.rte.ie/images/00259519-800.jpg",
+          "publishedAt": "2026-12-29T22:51:17.000Z"
+        },
+        {
+          "title": "Woman's body recovered from water in Co Mayo after search",
           "link": "https://www.rte.ie/news/ireland/2026/1229/1604193-mayo-search/",
-          "summary": "A large search operation is continuing in west Mayo for a woman in her late teens who fell into the Newport River in the early hours of Sunday morning.",
+          "summary": "A large search operation in west Mayo has been stood down after the recovery of a woman's body from the water.",
           "image": "https://www.rte.ie/images/0025948a-800.jpg",
           "publishedAt": "2026-12-29T00:01:02.000Z"
         },
         {
-          "title": "No evidence to justify US attack on Cuba - Burnham",
+          "title": "US urged to halt attacks on Cuba at emergency UN meeting",
           "link": "https://www.rte.ie/news/world/2026/1229/1604194-us-cuba-strike/",
-          "summary": "British Prime Minister Andy Burnham has said the UK has not \"seen evidence to justify US military action against Cuba and can't support it\" after Donald Trump ordered strikes against Havana.",
-          "image": "https://www.rte.ie/images/0025944b-800.jpg",
+          "summary": "The United States faced harsh criticism at an emergency UN Security Council meeting, with both Russia and China sharply criticising Washington's Cuba strikes, even as the US envoy defended the bombing.",
+          "image": "https://www.rte.ie/images/002594ef-800.jpg",
           "publishedAt": "2026-12-29T03:42:25.000Z"
         },
         {
-          "title": "Gardaí detected driver at 246km/h in a 100 km/h zone",
+          "title": "Dunnes Stores data breach may have exposed card details",
+          "link": "https://www.rte.ie/news/2026/1229/1604258-dunnes-stores-data-breach/",
+          "summary": "The Data Protection Commission has confirmed it is assessing a breach notification submitted by Dunnes Stores following reports of unauthorised activity on its website last week.",
+          "image": "https://www.rte.ie/images/000a621e-800.jpg",
+          "publishedAt": "2026-12-29T14:51:54.000Z"
+        },
+        {
+          "title": "Recruitment by Defence Forces doubles over three years",
+          "link": "https://www.rte.ie/news/ireland/2026/1229/1604266-defence-forces-review-year/",
+          "summary": "Recruitment by the Defence Forces has doubled over the past three years, with 2026 seeing the highest intake of women in decades.",
+          "image": "https://www.rte.ie/images/00254b66-800.jpg",
+          "publishedAt": "2026-12-29T16:08:37.000Z"
+        },
+        {
+          "title": "Russia planning massive pre-ceasefire attack - Zelensky",
+          "link": "https://www.rte.ie/news/world/2026/1229/1604195-prisoner-swap-ukraine/",
+          "summary": "Ukrainian President Volodymyr Zelensky warned that Russia was planning a massive missile attack within 24 hours, just ahead of a New Year truce.",
+          "image": "https://www.rte.ie/images/00259510-800.jpg",
+          "publishedAt": "2026-12-29T04:25:11.000Z"
+        },
+        {
+          "title": "Driver detecting travelling 246km/h in 100 km/h zone",
           "link": "https://www.rte.ie/news/2026/1229/1604246-gardai-christmas-operation/",
           "summary": "Gardaí conducting a road traffic enforcement operation over the Christmas period detected a driver travelling 246km/h in a 100km/h zone.",
           "image": "https://www.rte.ie/images/00247506-800.jpg",
           "publishedAt": "2026-12-29T13:02:20.000Z"
         },
         {
-          "title": "Ahern feared 'being walked on' without Bloody Sunday deal",
-          "link": "https://www.rte.ie/news/ireland/2026/1229/1604124-bloody-sunday-inquiry/",
-          "summary": "Former taoiseach Bertie Ahern told British prime minister Tony Blair he feared being \"walked on\" if London did not agree to an independent Bloody Sunday inquiry.",
-          "image": "https://www.rte.ie/images/0017b90a-800.jpg",
-          "publishedAt": "2026-12-29T00:01:04.000Z"
+          "title": "5 things we learned from Day Two of the State Papers",
+          "link": "https://www.rte.ie/news/2026/1229/1604136-state-papers/",
+          "summary": "It's day two of four in RTÉ's annual State Papers coverage. Here are five things we learned from the State Papers today.",
+          "image": "https://www.rte.ie/images/000f2301-800.jpg",
+          "publishedAt": "2026-12-29T12:00:00.000Z"
         },
         {
           "title": "FTD Brothers celebrating 'a year that changed our lives'",
@@ -50,34 +78,6 @@
           "link": "https://www.rte.ie/news/2026-in-review/2026/1229/1604178-reynolds-crime-2026/",
           "image": "https://www.rte.ie/images/002539c4-800.jpg",
           "publishedAt": "2026-12-29T06:00:00.000Z"
-        },
-        {
-          "title": "5 things we learned from Day Two of the State Papers",
-          "link": "https://www.rte.ie/news/2026/1229/1604136-state-papers/",
-          "summary": "It's day two of four in RTÉ's annual State Papers coverage. Here are five things we learned from the State Papers today.",
-          "image": "https://www.rte.ie/images/000f2301-800.jpg",
-          "publishedAt": "2026-12-29T12:00:00.000Z"
-        },
-        {
-          "title": "64% of Irish people want to scrap 1 and 2 cent coins",
-          "link": "https://www.rte.ie/news/business/2026/1229/1604245-64-of-irish-people-want-to-scrap-1-and-2-cent-coins/",
-          "summary": "Almost two-thirds of Irish people are in favour of scrapping one and two cent euro coins, according to a new report by the European Commission.",
-          "image": "https://www.rte.ie/images/0025949d-800.jpg",
-          "publishedAt": "2026-12-29T12:53:06.000Z"
-        },
-        {
-          "title": "Watch: Designer's dolls bring Irish mythology to life",
-          "link": "https://www.rte.ie/news/2026/1229/1604232-irish-mythology-dolls/",
-          "summary": "A Dublin-based designer is hoping to bring Irish mythology with a new range of hand-made dolls.",
-          "image": "https://www.rte.ie/images/00259476-800.jpg",
-          "publishedAt": "2026-12-29T12:37:53.000Z"
-        },
-        {
-          "title": "Time taken for drugs to be approved 'too long' - HSE CCO",
-          "link": "https://www.rte.ie/news/health/2026/1229/1604215-hse-drugs/",
-          "summary": "The time it takes for a drug to be approved for pricing and reimbursement is \"too long\", HSE Chief Clinical Officer Dr Colm Henry has said.",
-          "image": "https://www.rte.ie/images/001d21c1-800.jpg",
-          "publishedAt": "2026-12-29T10:06:21.000Z"
         }
       ]
     },
@@ -88,8 +88,50 @@
         "homepage": "https://www.irishtimes.com",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-29T14:12:47.223Z",
+      "fetchedAt": "2026-12-29T23:01:18.191Z",
       "items": [
+        {
+          "title": "Charles Haughey enraged by Albert Reynolds bringing five journalists on government jet",
+          "link": "https://www.irishtimes.com/ireland/2026/12/29/charles-haughey-enraged-by-albert-reynolds-bringing-five-journalists-on-government-jet/",
+          "summary": "‘Taoiseach and taoiseach alone’ should decide who travels, official said",
+          "image": "https://www.irishtimes.com/resizer/v2/HMZ4FF2C6NM4HBG4KWXNIQHYVA.jpg?auth=4e3c88c16220f6ea15c66c94af21de1a2ec07873e88f3f76f8ede945043476b7&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-29T18:00:00.000Z"
+        },
+        {
+          "title": "Irish dancing body involved in alleged feis-fixing scandal back in surplus after cost-saving measures",
+          "link": "https://www.irishtimes.com/ireland/2026/12/29/irish-dancing-body-involved-in-alleged-feis-fixing-scandal-back-in-surplus-after-cost-saving-measures/",
+          "summary": "Accounts state operational changes ‘led the company to be in a much stronger trading position in 2025′",
+          "image": "https://www.irishtimes.com/resizer/v2/BDMTBVXL3JHPFMGUGSTQ3VMOBY.jpg?auth=2e2fec521b4eca1c40a4902671d521620dbed3b021151c85e901df2e7d7e65c9&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-29T17:52:16.000Z"
+        },
+        {
+          "title": "Unfair dismissal award doubled for former nursing director at care home",
+          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/29/unfair-dismissal-award-doubled-for-former-nursing-director-at-care-home/",
+          "summary": "Labour court increases to €70,000 the award to Prathibha Tharayil Prakasan",
+          "image": "https://www.irishtimes.com/resizer/v2/UEMIAH63TRHC5CNEIAIW2X2HJY.JPG?auth=fdcc4af2b9b84329c17af9290b713b4ea143d4d5e983b9c3b75aa15b02bc8f2c&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-29T16:48:43.000Z"
+        },
+        {
+          "title": "Cobh rape suspects left country day after incident, court hears",
+          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/29/cobh-rape-suspects-left-country-day-after-incident-court-hears/",
+          "summary": "Third suspect (22) has bail refused, with gardaí citing lack of ties to jurisdiction",
+          "image": "https://www.irishtimes.com/resizer/v2/EPNW4GHM25XZVW53NA2QGQ7K4I.jpg?auth=7d8dec54123a09e7ed4702a873fc7a76b26152b0f260fcd6d7827ab43cc7e40d&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-29T16:35:33.000Z"
+        },
+        {
+          "title": "Body found in search for woman who fell into river in Co Mayo",
+          "link": "https://www.irishtimes.com/ireland/2026/12/29/body-found-in-search-for-woman-who-fell-into-river-in-co-mayo/",
+          "summary": "The woman, aged in her late teens, entered the water accidentally",
+          "image": "https://www.irishtimes.com/resizer/v2/PWXC5NHEVEJPKA6DZS7SO74QNU.jpg?auth=054982edf5ae4ae3372b27ac317577ddd1956f0ba982211422b5607c050836b8&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-29T15:45:42.000Z"
+        },
+        {
+          "title": "Gardaí detect driver travelling at 246km/h on national road",
+          "link": "https://www.irishtimes.com/ireland/2026/12/29/laois-driver-caught-almost-150kmh-over-limit-in-garda-speeding-crackdown/",
+          "summary": "Gardaí arrested 167 people for intoxicated driving during Christmas week",
+          "image": "https://www.irishtimes.com/resizer/v2/Q5ZITI6RYHHVJT32GOZD3FOCVA.JPG?auth=539002ab5f6b50f45db75eb7d2013b761fb6caa1fe236a2dbd2cef3f56f4b630&smart=true&width=630&height=350",
+          "publishedAt": "2026-12-29T14:38:41.000Z"
+        },
         {
           "title": "Chinese organised crime groups trading in Irish property, says money laundering report",
           "link": "https://www.irishtimes.com/ireland/2026/12/29/chinese-organised-crime-groups-trading-in-irish-property-says-money-laundering-report/",
@@ -117,48 +159,6 @@
           "summary": "Gardaí appeal for witnesses to incident which took place on Bundoran Road early on Tuesday",
           "image": "https://www.irishtimes.com/resizer/v2/ZACSRQULT5DUTPINGVHVCVXQMQ.JPG?auth=d95072ecfdfdd11a5fec6550df91c4ddb4ee19a65d7f69dbb3a6f78ec77af1c8&smart=true&width=630&height=350",
           "publishedAt": "2026-12-29T10:13:32.000Z"
-        },
-        {
-          "title": "Mayo search operation resumes for third day after woman falls into river",
-          "link": "https://www.irishtimes.com/ireland/2026/12/29/mayo-search-operation-resumes-for-third-day-after-woman-falls-into-river/",
-          "summary": "The woman, aged in her late teens, entered the water accidentally",
-          "image": "https://www.irishtimes.com/resizer/v2/PWXC5NHEVEJPKA6DZS7SO74QNU.jpg?auth=054982edf5ae4ae3372b27ac317577ddd1956f0ba982211422b5607c050836b8&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-29T10:11:58.000Z"
-        },
-        {
-          "title": "Applications for home retrofitting and energy efficiency grants more than double in 2026",
-          "link": "https://www.irishtimes.com/ireland/housing-planning/2026/12/29/applications-for-home-retrofitting-and-energy-efficiency-grants-more-than-double-in-2026/",
-          "summary": "Surge in applications for insulation, solar panel and heat pump works comes after home heating oil, gas and electricity costs soar",
-          "image": "https://www.irishtimes.com/resizer/v2/BG6NM2TKIBCRJPKBVU4XWXWJOY.jpg?auth=16dbbf43d3845c5b02fe396a31c6c90df30851534cf9cfe5393a6a6e9253ad1c&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-29T06:00:01.000Z"
-        },
-        {
-          "title": "Irish in Cuba: ‘I genuinely don’t think there will be an active conflict’",
-          "link": "https://www.irishtimes.com/ireland/2026/12/28/irish-in-cuba-i-genuinely-dont-think-there-will-be-an-active-conflict/",
-          "summary": "Many members of the small Irish community in Cuba were overseas during the Christmas period when the US struck the island’s capital",
-          "image": "https://www.irishtimes.com/resizer/v2/NWNMQAVTIJH47D6WPBKWZW4FVM.jpg?auth=5f20886d1b4987fbffe1507e8fb547bf3bb91a0cb2726bd6d10d2d6e1a0cd9fe&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-28T18:02:06.000Z"
-        },
-        {
-          "title": "DUP’s Dodds wanted to keep north Belfast unionist majority in face of Catholic housing need, Irish officials said",
-          "link": "https://www.irishtimes.com/ireland/2026/12/29/dups-dodds-wanted-to-keep-north-belfast-unionist-majority-in-face-of-catholic-housing-need-irish-officials-said/",
-          "summary": "Former housing minister needed to hear ‘demographic tide is running against him’, Irish officials recorded",
-          "image": "https://www.irishtimes.com/resizer/v2/SBHGTMPIBJHA3AIDPRUJVVIOIM.jpg?auth=c6608051f0190dbc5cfbd1347717d8e0f67720627edea96a15e82252d5a4f7ea&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-28T18:00:00.000Z"
-        },
-        {
-          "title": "Tenant who complained of slugs and ‘thousands of ants’ in Co Kerry cottage awarded damages",
-          "link": "https://www.irishtimes.com/ireland/housing-planning/2026/12/28/tenant-who-complained-of-slugs-and-thousands-of-ants-in-co-kerry-cottage-awarded-damages/",
-          "summary": "Landlords also fined by Residential Tenancies Board tribunal for breaching tenant’s peaceful occupation",
-          "image": "https://www.irishtimes.com/resizer/v2/KQ3ENUVTYJA6NEBKF6VREJTENM.jpg?auth=3fa6f6f42296f2631f1dee64d7321695ea0a124c8a15d4baf2986d8fdcd85c46&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-28T17:00:00.000Z"
-        },
-        {
-          "title": "Met Éireann forecasts cold snap for Ireland with possible hail and sleet",
-          "link": "https://www.irishtimes.com/ireland/2026/12/28/cold-snap-with-possible-hail-and-sleet-to-follow-warmest-christmas-on-record/",
-          "summary": "New Year’s Eve night is set to be cold with scattered showers",
-          "image": "https://www.irishtimes.com/resizer/v2/VMQOKMFSXRD6XH6CGYVDSP3T34.jpg?auth=46a8d25f10416fa7894762b6ec4d2bf6c662410ea6d9e0dee143d96cfb178e45&smart=true&width=630&height=350",
-          "publishedAt": "2026-12-28T16:24:03.000Z"
         }
       ]
     },
@@ -169,70 +169,67 @@
         "homepage": "https://www.independent.ie",
         "lang": "en-IE"
       },
-      "fetchedAt": "2026-12-29T14:12:47.483Z",
+      "fetchedAt": "2026-12-29T23:01:18.569Z",
       "items": [
         {
-          "title": "Paul Pogba urges Roy Keane and Gary Neville to stop ‘killing’ Manchester United players",
-          "link": "https://www.independent.ie/sport/soccer/premier-league/paul-pogba-urges-roy-keane-and-gary-neville-to-stop-killing-manchester-united-players/a/166851196.html",
-          "image": "https://prod-img.independent.ie/public/sport/soccer/b0z5e9-manchester-united-v-norwich-city-premier-league-old-trafford/alternates/BASE_SIXTEEN_NINE/Manchester%20United%20v%20Norwich%20City%20-%20Premier%20League%20-%20Old%20Trafford",
-          "publishedAt": "2026-12-29T14:06:23.000Z"
+          "title": "Everton make their point as Toffees hold Manchester City",
+          "link": "https://www.independent.ie/sport/soccer/premier-league/everton-make-their-point-as-toffees-hold-manchester-city/a/166869543.html",
+          "image": "https://prod-img.independent.ie/public/incoming/ekopzw-eve-mci-119.jpg/alternates/BASE_SIXTEEN_NINE/-EVE-MCI%20119.jpg",
+          "publishedAt": "2026-12-29T22:25:00.000Z"
         },
         {
-          "title": "Motorist caught speeding at 246kmh in Co Laois during Christmas week",
-          "link": "https://www.independent.ie/irish-news/motorist-caught-speeding-at-246kmh-in-co-laois-during-christmas-week/a/166845920.html",
-          "summary": "More then 6,740 drivers were caught speeding between December 21 and December 28",
-          "image": "https://prod-img.crimeworld.com/public/incoming/h4wpus-pearse-street-garda-station-file-image/alternates/BASE_SIXTEEN_NINE/Pearse%20Street%20Garda%20Station%20file%20image",
-          "publishedAt": "2026-12-29T13:39:00.000Z"
+          "title": "Stunning hat-trick from Jack Moylan in Cardiff win at Birmingham sees transfer value soar to €20m",
+          "link": "https://www.independent.ie/sport/soccer/stunning-hat-trick-from-jack-moylan-in-cardiff-win-at-birmingham-sees-transfer-value-soar-to-20m/a/166870082.html",
+          "image": "https://prod-img.independent.ie/public/incoming/h24euz-gettyimages-2312169679.jpg/alternates/BASE_SIXTEEN_NINE/GettyImages_2312169679.jpg",
+          "publishedAt": "2026-12-29T22:00:00.000Z"
         },
         {
-          "title": "Wexford mourns the death of Special Olympian Paul Keane who was a ‘role model to younger athletes’",
-          "link": "https://www.independent.ie/county/wexford/wexford-mourns-the-death-of-special-olympian-paul-keane-who-was-a-role-model-to-younger-athletes/a/166840302.html",
-          "image": "https://prod-img.independent.ie/public/incoming/inp0v5-the-late-paul-keane-and-brian-hooper-in-dublin-following-the-speical-olympic-games-in-los-angeles./alternates/BASE_SIXTEEN_NINE/The%20late%20Paul%20Keane%20and%20Brian%20Hooper%20in%20Dublin%20following%20the%20Speical%20Olympic%20Games%20in%20Los%20Angeles.",
-          "publishedAt": "2026-12-29T13:25:26.000Z"
+          "title": "Omar Marmoush responds to criticism with a goal as Tottenham draw with Brighton",
+          "link": "https://www.independent.ie/sport/soccer/premier-league/omar-marmoush-responds-to-criticism-with-a-goal-as-tottenham-draw-with-brighton/a/166870472.html",
+          "image": "https://prod-img.independent.ie/public/incoming/wu32ed-d-tot-bha-49.jpg/alternates/BASE_SIXTEEN_NINE/D-TOT-BHA%2049.jpg",
+          "publishedAt": "2026-12-29T21:42:00.000Z"
         },
         {
-          "title": "Gardaí investigating discovery of a body in Clare",
-          "link": "https://www.independent.ie/county/clare/gardai-investigating-discovery-of-a-body-in-clare/a/166847933.html",
-          "image": "https://prod-img.independent.ie/public/incoming/3olx8d-garda-on-duty.jpg/alternates/BASE_SIXTEEN_NINE/Garda%20on%20duty.jpg",
-          "publishedAt": "2026-12-29T13:22:43.000Z"
+          "title": "Five-star Leeds hammer Hull in Yorkshire derby routing",
+          "link": "https://www.independent.ie/sport/soccer/premier-league/five-star-leeds-hammer-hull-in-yorkshire-derby-routing/a/166870270.html",
+          "image": "https://prod-img.independent.ie/public/incoming/6u1jlm-hul-lee-163.jpg/alternates/BASE_SIXTEEN_NINE/-HUL-LEE%20163.jpg",
+          "publishedAt": "2026-12-29T21:29:00.000Z"
         },
         {
-          "title": "From celebrations to demolitions: stories that shaped Meath in 2026",
-          "link": "https://www.independent.ie/county/meath/from-celebrations-to-demolitions-stories-that-shaped-meath-in-2026/a/166107627.html",
-          "image": "https://prod-img.independent.ie/public/incoming/flj2v2-file860kd6gt8i81crdy6t26/alternates/BASE_SIXTEEN_NINE/file860kd6gt8i81crdy6t26",
-          "publishedAt": "2026-12-29T13:12:58.000Z"
+          "title": "Billy Loughnane just three away from beating Tony McCoy’s record after Wolverhampton treble",
+          "link": "https://www.independent.ie/sport/horse-racing/billy-loughnane-just-three-away-from-beating-tony-mccoys-record-after-wolverhampton-treble/a/166869496.html",
+          "image": "https://prod-img.independent.ie/public/incoming/3tvjg-wolverhampton-races-tuesday-december-29th/alternates/BASE_SIXTEEN_NINE/Wolverhampton%20Races%20-%20Tuesday%20December%2029th",
+          "publishedAt": "2026-12-29T21:00:00.000Z"
         },
         {
-          "title": "Dublin woman celebrated Christmas pain-free for first time in decades, after endometriosis surgery abroad",
-          "link": "https://www.independent.ie/irish-news/dublin-woman-celebrated-christmas-pain-free-for-first-time-in-decades-after-endometriosis-surgery-abroad/a/166674220.html",
-          "summary": "Anne-Marie Jones (28) from Rush said being in constant pain pushed her to seek answers in Spain",
-          "image": "https://prod-img.independent.ie/public/incoming/oc6kmi-anne-marie-jones-in-hospital-in-madrid.jpeg/alternates/BASE_SIXTEEN_NINE/Anne-Marie%20Jones%20in%20Hospital%20in%20Madrid.jpeg",
-          "publishedAt": "2026-12-29T12:48:00.000Z"
+          "title": "League of Ireland transfer latest: Shamrock Rovers sign Shels’ Kerr McInroy and Louis Dignam from UCD",
+          "link": "https://www.independent.ie/sport/soccer/league-of-ireland/league-of-ireland-transfer-latest-shamrock-rovers-sign-shels-kerr-mcinroy-and-louis-dignam-from-ucd/a/164331059.html",
+          "image": "https://prod-img.independent.ie/public/incoming/8ussi0-3606627.jpg/alternates/BASE_SIXTEEN_NINE/3606627.jpg",
+          "publishedAt": "2026-12-29T20:55:00.000Z"
         },
         {
-          "title": "An A to Z of the Wexford sporting year in 2026: From Aidan O’Brien the hero to the prospect of zero",
-          "link": "https://www.independent.ie/county/wexford/an-a-to-z-of-the-wexford-sporting-year-in-2026-from-aidan-obrien-the-hero-to-the-prospect-of-zero/a/166835219.html",
-          "image": "https://prod-img.independent.ie/public/incoming/8prild-sp-3567367.jpg/alternates/BASE_SIXTEEN_NINE/sp%203567367.jpg",
-          "publishedAt": "2026-12-29T12:30:00.000Z"
+          "title": "Ulster play down Robert Baloucoune injury fears as Ireland winger hopes for Six Nations return",
+          "link": "https://www.independent.ie/sport/rugby/ulster-rugby/ulster-play-down-robert-baloucoune-injury-fears-as-ireland-winger-hopes-for-six-nations-return/a/166866714.html",
+          "image": "https://prod-img.belfasttelegraph.co.uk/public/incoming/74oph6-sports3616686.jpg/alternates/BASE_SIXTEEN_NINE/Sports3616686.jpg",
+          "publishedAt": "2026-12-29T19:36:09.000Z"
         },
         {
-          "title": "Sligo Indoor Rowing Blitz gives students a chance to compete beyond traditional school sports",
-          "link": "https://www.independent.ie/county/sligo/sligo-indoor-rowing-blitz-gives-students-a-chance-to-compete-beyond-traditional-school-sports/a/166687607.html",
-          "image": "https://prod-img.independent.ie/public/incoming/30w6cq-clusive-boys-event.jpg/alternates/BASE_SIXTEEN_NINE/clusive%20boys%20event.jpg",
-          "publishedAt": "2026-12-29T12:30:00.000Z"
+          "title": "Ciarán Frawley set to miss Connacht’s URC showdown against Munster with head injury",
+          "link": "https://www.independent.ie/sport/rugby/connacht-rugby/ciaran-frawley-set-to-miss-connachts-urc-showdown-against-munster-with-head-injury/a/166867306.html",
+          "image": "https://prod-img.independent.ie/public/incoming/fohs3w-ulster-v-connacht-united-rugby-championship/alternates/BASE_SIXTEEN_NINE/Ulster%20v%20Connacht%20-%20United%20Rugby%20Championship",
+          "publishedAt": "2026-12-29T19:35:00.000Z"
         },
         {
-          "title": "‘Waste of time, forget about it’ — Former Kilkenny goalkeeper Eoin Murphy on why hurling doesn’t need new rules",
-          "link": "https://www.independent.ie/sport/gaa/hurling/waste-of-time-forget-about-it-former-kilkenny-goalkeeper-eoin-murphy-on-why-hurling-doesnt-need-new-rules/a/166649796.html",
-          "summary": "Retired netminder reflects on 16 years with the Cats",
-          "image": "https://prod-img.independent.ie/public/incoming/n10a4t-sports3155322.jpg/alternates/BASE_SIXTEEN_NINE/Sports3155322.jpg",
-          "publishedAt": "2026-12-29T12:30:00.000Z"
+          "title": "The top player, breakthrough star and blooper of the year — here are the winners of Cian Tracey’s 2026 rugby awards",
+          "link": "https://www.independent.ie/sport/rugby/the-top-player-breakthrough-star-and-blooper-of-the-year-here-are-the-winners-of-cian-traceys-2026-rugby-awards/a/166358067.html",
+          "image": "https://prod-img.independent.ie/public/incoming/wu6oa4-1.png/alternates/BASE_SIXTEEN_NINE/1.png",
+          "publishedAt": "2026-12-29T19:00:00.000Z"
         },
         {
-          "title": "‘There is not a day since 1945 that the US haven’t dropped a bomb’ – Former MEP Mick Wallace addresses Cuba rally outside US Embassy",
-          "link": "https://www.independent.ie/county/wexford/there-is-not-a-day-since-1945-that-the-us-havent-dropped-a-bomb-former-mep-mick-wallace-addresses-cuba-rally-outside-us-embassy/a/166840412.html",
-          "image": "https://prod-img.independent.ie/public/incoming/ec4njv-mick-wallace-iran.jpg/alternates/BASE_SIXTEEN_NINE/Mick%20Wallace%20Iran.jpg",
-          "publishedAt": "2026-12-29T12:20:51.000Z"
+          "title": "Stephen Bunting eases past Raymond van Barneveld to reach World Championship fourth round",
+          "link": "https://www.independent.ie/sport/other-sports/darts/stephen-bunting-eases-past-raymond-van-barneveld-to-reach-world-championship-fourth-round/a/166864961.html",
+          "image": "https://prod-img.independent.ie/public/incoming/au12nq-7140899d-f3b3-.jpg/alternates/BASE_SIXTEEN_NINE/7140899d-f3b3-.jpg",
+          "publishedAt": "2026-12-29T17:41:00.000Z"
         }
       ]
     }

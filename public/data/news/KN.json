@@ -3,24 +3,65 @@
   "outlets": [
     {
       "outlet": {
+        "id": "zizonline",
+        "name": "ZIZ Online",
+        "homepage": "https://zizonline.com",
+        "lang": "en-KN"
+      },
+      "fetchedAt": "2026-12-29T23:01:25.271Z",
+      "items": [
+        {
+          "title": "Abhijith Srinivasan and Greyson Burrell Represent St. Kitts and Nevis at International Youth Sailing Regatta in Miami",
+          "link": "https://zizonline.com/abhijith-srinivasan-and-greyson-burrell-represent-st-kitts-and-nevis-at-international-youth-sailing-regatta-in-miami/",
+          "summary": "Miami, United States – Young sailors Abhijith Srinivasan and Greyson Burrell are representing St. Kitts and Nevis at the TUUCI Orange Bowl International Youth Regatta, the…",
+          "publishedAt": "2026-12-29T17:23:20.000Z"
+        },
+        {
+          "title": "Sugar City Steel Orchestra Ends EBJ Harmonics’ Seven-Year Reign as Panorama Champions",
+          "link": "https://zizonline.com/sugar-city-steel-orchestra-ends-ebj-harmonics-seven-year-reign-as-panorama-champions/",
+          "summary": "Basseterre – Republic Bank Sugar City Steel Orchestra has dethroned Bank of Nevis EBJ Harmonics, bringing the orchestra’s seven-year reign as national Panorama champions to an…",
+          "publishedAt": "2026-12-29T17:20:06.000Z"
+        },
+        {
+          "title": "Clive Francis and Jaleel Harrigan Face Firearm and Drug Charges Following Fatal Newton Ground Bay Operation",
+          "link": "https://zizonline.com/clive-francis-and-jaleel-harrigan-face-firearm-and-drug-charges-following-fatal-newton-ground-bay-operation/",
+          "summary": "Basseterre – Two men have been charged with multiple firearm, ammunition and drug-related offences following a joint law enforcement operation at Newton Ground Bay that left…",
+          "publishedAt": "2026-12-29T17:14:11.000Z"
+        },
+        {
+          "title": "Prime Minister Dr. Terrance Drew Confirms Safe Departure of Last St. Kitts and Nevis Student From Cuba",
+          "link": "https://zizonline.com/prime-minister-dr-terrance-drew-confirms-safe-departure-of-last-st-kitts-and-nevis-student-from-cuba/",
+          "summary": "Basseterre – All students from St. Kitts and Nevis have now safely left Cuba, Prime Minister Dr. Terrance Drew has confirmed, following US airstrikes on the…",
+          "publishedAt": "2026-12-29T17:08:09.000Z"
+        },
+        {
+          "title": "Two-Time Junior Calypso Monarch Mighty J Tops Semi-Finals Ahead of Senior Crown Debut",
+          "link": "https://zizonline.com/two-time-junior-calypso-monarch-mighty-j-tops-semi-finals-ahead-of-senior-crown-debut/",
+          "summary": "Basseterre – Two-time Junior Calypso Monarch Edward Williams, better known as Mighty J, has emerged as the leading qualifier for the Sugar Mas 55 Senior Calypso…",
+          "publishedAt": "2026-12-29T17:06:53.000Z"
+        },
+        {
+          "title": "Agriculture Minister Samal Duggins Urges Greater Local Food Production to Safeguard St. Kitts and Nevis Against Global Crises",
+          "link": "https://zizonline.com/agriculture-minister-samal-duggins-urges-greater-local-food-production-to-safeguard-st-kitts-and-nevis-against-global-crises/",
+          "summary": "Basseterre – Minister of Agriculture Samal Duggins has called for greater domestic food production to reduce St. Kitts and Nevis’ vulnerability to international crises that threaten…",
+          "publishedAt": "2026-12-29T17:05:18.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "sknis",
         "name": "SKNIS",
         "homepage": "https://www.sknis.gov.kn",
         "lang": "en-KN"
       },
-      "fetchedAt": "2026-12-29T14:12:52.670Z",
+      "fetchedAt": "2026-12-29T23:01:25.360Z",
       "items": [
         {
           "title": "Vacancy – Unit Assistant (ACS)",
           "link": "https://www.sknis.gov.kn/2026/12/29/vacancy-unit-assistant-acs/",
           "summary": "The post Vacancy – Unit Assistant (ACS) appeared first on SKNIS.",
           "publishedAt": "2026-12-29T13:58:27.000Z"
-        },
-        {
-          "title": "Statement from the Government of Saint Kitts and Nevis on the Fatal Maritime Incident",
-          "link": "https://www.sknis.gov.kn/2026/12/26/statement-from-the-government-of-saint-kitts-and-nevis-on-the-fatal-maritime-incident/",
-          "summary": "The Government of Saint Kitts and Nevis continues to closely monitor developments following the tragic incident involving a vessel that capsized in the waters between St. Kitts and Nevis. The [...] The post Statement…",
-          "publishedAt": "2026-12-26T22:58:19.000Z"
         }
       ]
     }

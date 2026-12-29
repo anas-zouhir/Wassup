@@ -8,87 +8,69 @@
         "homepage": "https://www.tagesschau.de",
         "lang": "de"
       },
-      "fetchedAt": "2026-12-29T14:12:35.836Z",
+      "fetchedAt": "2026-12-29T23:00:59.867Z",
       "items": [
+        {
+          "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+          "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+          "summary": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der beiden Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
+          "publishedAt": "2026-12-29T20:35:10.000Z"
+        },
+        {
+          "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+          "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
+          "summary": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der…",
+          "publishedAt": "2026-12-29T20:24:21.000Z"
+        },
+        {
+          "title": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
+          "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+          "summary": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land.",
+          "publishedAt": "2026-12-29T21:59:03.000Z"
+        },
+        {
+          "title": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
+          "link": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
+          "summary": "Mehr als 773.000 Seniorinnen und Senioren in Deutschland sind auf Sozialhilfe angewiesen - ein Höchststand bei der Altersarmut. Dabei ginge es auch anders. Von Christiane Cichy.",
+          "publishedAt": "2026-12-29T18:25:24.000Z"
+        },
+        {
+          "title": "Unbekannte stehlen Gedenktafel für zerstörte Synagoge in Cottbus",
+          "link": "https://www.tagesschau.de/inland/regional/brandenburg/cottbus-synagoge-100.html",
+          "summary": "Eine Gedenktafel erinnerte in Cottbus an die jüdische Synagoge, die während der Novemberpogrome der Nationalsozialisten 1938 zerstört worden war. Über die Weihnachfsfeiertage wurde sie gestohlen. Der Staatsschutz…",
+          "publishedAt": "2026-12-29T18:18:50.000Z"
+        },
+        {
+          "title": "Marktbericht: Jahresendrally im DAX geht langsamer weiter",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
+          "summary": "Nach sechs Gewinntagen in Folge hat der DAX erneut zugelegt. Die Aufwärtsbewegung fiel am vorletzten Handelstag des Jahres allerdings verhaltener aus. In den USA warten Anleger auf Impulse der Notenbank Fed.",
+          "publishedAt": "2026-12-29T17:43:26.000Z"
+        },
+        {
+          "title": "Wie Weidel und Höcke sich annäherten",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/weidel-hoecke-afd-annaeherung-100.html",
+          "summary": "Einst wollte Alice Weidel den thüringischen Landeschef Björn Höcke aus der AfD werfen. Inzwischen sucht sie demonstrativ seine Nähe. Wie kam es dazu, dass aus den ehemaligen Gegnern Verbündete wurden? Von Kilian Pfeffer…",
+          "publishedAt": "2026-12-29T16:04:43.000Z"
+        },
+        {
+          "title": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung",
+          "link": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
+          "summary": "In Spanien steht ein Machtwechsel bevor: König Felipe VI. hat den Konservativen Feijóo mit der Bildung einer Regierung beauftragt. Offen ist, ob die rechtsnationale Partei Vox ihn nur unterstützt oder sogar mitregiert.",
+          "publishedAt": "2026-12-29T15:38:52.000Z"
+        },
+        {
+          "title": "Insolvenzverfahren für Warenhauskette Galeria beginnt am 1. Januar",
+          "link": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html",
+          "summary": "Ursprünglich wollte der Insolvenzverwalter noch vor Weihnachten Klarheit über die Zukunft der Galeria-Standorte. Nun soll der Januar die Entscheidung bringen. Erste Übernahmeangebote von Investoren werden geprüft.",
+          "publishedAt": "2026-12-29T15:01:11.000Z"
+        },
         {
           "title": "Auch London distanziert sich von US-Angriffen auf Kuba",
           "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
           "summary": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm…",
-          "publishedAt": "2026-12-29T13:28:55.000Z",
+          "publishedAt": "2026-12-29T14:47:17.000Z",
           "titleEn": "London is also distancing itself from US attacks on Cuba",
           "summaryEn": "At first the British government was reticent - now it has declared that it does not support the US military deployment to Cuba. What about the federal government? Chancellor Merz's statement has not yet been released."
-        },
-        {
-          "title": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
-          "summary": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert. Auch Deutschland fällt zurück.",
-          "publishedAt": "2026-12-29T12:22:59.000Z",
-          "titleEn": "AI boom drives U.S. corporations forward - Europe loses its connection",
-          "summaryEn": "Apple, Alphabet, Microsoft and Co. dominate the stock market. Nine of the ten most valuable companies in the world come from the United States. European companies, on the other hand, are losing value. Germany is also falling back."
-        },
-        {
-          "title": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
-          "link": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
-          "summary": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
-          "publishedAt": "2026-12-29T11:59:20.000Z",
-          "titleEn": "Ukraine and Russia agree to further prisoner exchange",
-          "summaryEn": "In mid-December, Russia and Ukraine each released 1,000 prisoners of war. Each of the 1,400 soldiers is supposed to be home by New Year's. The exchange was mediated by the United States."
-        },
-        {
-          "title": "Zwischen Rekordzahlen und Reformen: Wie steht es um den Schutz von Frauen?",
-          "link": "https://www.tagesschau.de/inland/gesellschaft/gewalt-gegen-frauen-schutz-100.html",
-          "summary": "Gewalt gegen Frauen nimmt weiter zu. Während die Zahlen der Betroffenen steigen, kämpfen Beratungsstellen und Frauenhäuser um verlässliche Unterstützung - und Betroffene um Sicherheit. Doch es gibt auch Grund zur…",
-          "publishedAt": "2026-12-29T11:42:00.000Z",
-          "titleEn": "Between record numbers and reforms: What about protecting women?",
-          "summaryEn": "Violence against women continues to increase. As the number of victims increases, counselling centres and women's homes struggle for reliable support - and victims for safety. But there's also reason to..."
-        },
-        {
-          "title": "Erfolge im All und beim Kampf gegen Krebs: Wissenschaftliche Highlights 2026",
-          "link": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html",
-          "summary": "Zum ersten Mal seit über 50 Jahren flogen Astronauten wieder um den Mond, KI löste mathematische Probleme: 2026 gab es einige wissenschaftliche Highlights. Auch deutsche Wissenschaftler waren beteiligt. Von M. Lang und…",
-          "publishedAt": "2026-12-29T10:21:51.000Z",
-          "titleEn": "Achievements in space and in the fight against cancer: scientific highlights 2026",
-          "summaryEn": "For the first time in over 50 years, astronauts flew around the moon again, AI solved mathematical problems: 2026 was the year of some scientific highlights. German scientists were also involved. From M. It's long and..."
-        },
-        {
-          "title": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
-          "link": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
-          "summary": "Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianca von der Au.",
-          "publishedAt": "2026-12-29T11:47:28.000Z",
-          "titleEn": "From 2027 onwards, the state will promote savings in equities - that's how it works",
-          "summaryEn": "From January onwards, the State will support investment savings plans as a further pillar of retirement provision. The stock savings are supposed to replace the Riester pension. For whom is this interesting, and what should be considered? By Bianca of the Au."
-        },
-        {
-          "title": "Vornamen-Ranking 2026: Noah und Sophia bleiben an der Spitze",
-          "link": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html",
-          "summary": "Sie bleiben die Dauerbrenner unter den Babynamen: Noah und Sophia liegen im Ranking für das Jahr 2026 erneut ganz vorn. In der bundesweiten Liste taucht viel Altbewährtes auf - in den Ländern gibt es mehr Abwechslung.",
-          "publishedAt": "2026-12-29T09:23:29.000Z",
-          "titleEn": "First name ranking 2026: Noah and Sophia remain top",
-          "summaryEn": "They're still the lasting baby names: Noah and Sophia are back at the top of the 2026 rankings. The national list shows a lot of old-fashioned things - in the countries there is more variation."
-        },
-        {
-          "title": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest",
-          "link": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html",
-          "summary": "\"Die CDU wollte es auch\": Arbeitsminister Schweitzer will größtenteils an der abschlagsfreien Frührente festhalten. Gegenüber der Union zeigte sich der SPD-Politiker zwar kompromissbereit - auf Basis seines…",
-          "publishedAt": "2026-12-29T09:20:23.000Z",
-          "titleEn": "Minister of Labour Schweitzer holds to a deductible early retirement",
-          "summaryEn": "\"The CDU wanted it too\": Labour Minister Schweitzer wants to keep most of the early retirement income free of deductions. The SPD politician has shown a willingness to compromise against the Union on the basis of his..."
-        },
-        {
-          "title": "Marktbericht: Deutsche Aktien trotzen den Unsicherheiten",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
-          "summary": "Der Angriff der USA auf Kuba hat der Jahresendrally an den Börsen einen Dämpfer verpasst. Trotzdem setzen sich in Frankfurt die Kursgewinne fort.",
-          "publishedAt": "2026-12-29T09:16:03.000Z",
-          "titleEn": "Market report: German stocks defying uncertainties",
-          "summaryEn": "The U.S. attack on Cuba missed the annual stock market rally. Nevertheless, in Frankfurt the price gains continue."
-        },
-        {
-          "title": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
-          "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html",
-          "summary": "Singapur hat als erstes Land weltweit Anklage gegen Megaspeed erhoben. Dem Unternehmen mit Sitz in Singapur wird vorgeworfen, beim Schmuggel von hochmodernen Nvidia-Chips nach China geholfen zu haben. Von J. Johnston.",
-          "publishedAt": "2026-12-29T09:04:04.000Z",
-          "titleEn": "Nvidia scandal: Singapore charges cloud provider Megaspeed",
-          "summaryEn": "Singapore was the first country in the world to press charges against Megaspeed. The Singapore-based company is accused of helping smuggle state-of-the-art Nvidia chips into China. By J. - Johnston, please."
         }
       ]
     },
@@ -99,97 +81,77 @@
         "homepage": "https://www.spiegel.de",
         "lang": "de"
       },
-      "fetchedAt": "2026-12-29T14:12:35.735Z",
+      "fetchedAt": "2026-12-29T23:00:59.306Z",
       "items": [
         {
-          "title": "Anastasia Umrik: Mit Selbstbestimmung zum Erfolg",
-          "link": "https://www.spiegel.de/psychologie/anastasia-umrik-mit-selbstbestimmung-zum-erfolg-a-64731db8-b243-453e-b5f0-76930f48414b#ref=rss",
-          "summary": "Anastasia Umrik ist durch eine Behinderung körperlich stark eingeschränkt. Ihr Leben will sie sich davon nicht einschränken lassen. Hier erzählt die Unternehmerin, was Freiheit für sie bedeutet.",
-          "image": "https://cdn.prod.www.spiegel.de/images/e9c6b4b0-6619-4821-8c13-8fd00155f7e5_w520_r2.08_fpx57_fpy36.jpg",
-          "publishedAt": "2026-12-29T14:05:00.000Z",
-          "titleEn": "Anastasia Umrik: Self-determined to succeed",
-          "summaryEn": "Anastasia Umrik is severely physically disabled. She doesn't want her life to be limited by it. This is where the entrepreneur tells her what freedom means to her."
+          "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+          "link": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579#ref=rss",
+          "summary": "Die Golden State Warriors planen offenbar mit Anthony Davis einen weiteren Superstar an die Seite von Stephen Curry zu holen. Dafür könnte Draymond Green den Club verlassen.",
+          "image": "https://cdn.prod.www.spiegel.de/images/cacabe88-7f93-4420-b3fc-6a8b9b93baa1_w520_r2.08_fpx52_fpy50.jpg",
+          "publishedAt": "2026-12-29T20:58:00.000Z"
         },
         {
-          "title": "Neue Karriere: Olympiaruderin Carlotta Nwajide legt jetzt in Berliner Clubs auf",
-          "link": "https://www.spiegel.de/deinspiegel/neue-karriere-olympiaruderin-carlotta-nwajide-legt-jetzt-in-berliner-clubs-auf-a-a9443d94-d2f0-4581-b705-2293ad29933a#ref=rss",
-          "summary": "Carlotta Nwajide hat als Ruderin an den Olympischen Spielen teilgenommen. Jetzt legt sie in Berliner Clubs auf. Hier erzählt sie, wie ihr der Neuanfang gelang.",
-          "image": "https://cdn.prod.www.spiegel.de/images/fa25f1d9-7dec-48a5-8a9e-c6173385168c_w520_r2.08_fpx54_fpy47.jpg",
-          "publishedAt": "2026-12-29T13:58:00.000Z",
-          "titleEn": "New career: Olympic scholar Carlotta Nwajide now performs at Berlin clubs",
-          "summaryEn": "Carlotta Nwajide competed in the Olympics as a rower. Now she's playing in Berlin clubs. Here's how she got her start."
+          "title": "Wetter an Silvester: Regen, Sturm und Gewitter im Norden prognostiziert",
+          "link": "https://www.spiegel.de/panorama/wetter-an-silvester-regen-sturm-und-gewitter-im-norden-prognostiziert-a-8d309cf0-233c-48f1-b4a5-e1b7e8a78d8f#ref=rss",
+          "summary": "Regen, Gewitter und kräftige Böen: Der Jahreswechsel wird vor allem im Norden Deutschlands ungemütlich.",
+          "image": "https://cdn.prod.www.spiegel.de/images/cfddc448-49b1-4797-818b-b70eb25b562c_w520_r2.08_fpx72.33_fpy54.98.jpg",
+          "publishedAt": "2026-12-29T20:22:00.000Z"
         },
         {
-          "title": "Abschaffung der geheimen Kanzlerwahl? Die CDU ist dagegen",
-          "link": "https://www.spiegel.de/politik/deutschland/abschaffung-der-geheimen-kanzlerwahl-die-cdu-ist-dagegen-a-0052e404-c755-446d-8540-574555665a77#ref=rss",
-          "summary": "Geht es nach der SPD, soll die Kanzlerwahl künftig nicht mehr geheim sein. Doch aus der Union kommt Widerspruch. CDU-Politiker Günter Krings warnt: Eine namentliche Wahl gefährde das freie Mandat.",
-          "image": "https://cdn.prod.www.spiegel.de/images/2acfef58-d37e-4f78-bc4d-50a699b50bb9_w520_r2.08_fpx41.98_fpy45.jpg",
-          "publishedAt": "2026-12-29T13:53:00.000Z",
-          "titleEn": "The abolition of the secret ballot? The CDU is against it",
-          "summaryEn": "If it's the SPD, the chancellor's election is no longer secret. But there is a contradiction coming from the Union. The CDU politician Günter Krings warns that an election by name would jeopardize the free mandate."
+          "title": "Unicef: 2027 werden rund 200 Millionen Kinder humanitäre Hilfe brauchen",
+          "link": "https://www.spiegel.de/ausland/unicef-2027-werden-rund-200-millionen-kinder-humanitaere-hilfe-brauchen-a-0dd010f2-e9e5-4ba4-a578-1a312ff631ff#ref=rss",
+          "summary": "Weltweit sind aktuell mehr als zehn Millionen Kinder unter fünf Jahren lebensbedrohlich mangelernährt. Zu den vielen Konflikten kommen auch Hitzewellen, Dürren und Überschwemmungen als Gefahren hinzu.",
+          "image": "https://cdn.prod.www.spiegel.de/images/03bdf983-3ce4-4967-977d-e30129a5a198_w520_r2.08_fpx44.67_fpy55.01.jpg",
+          "publishedAt": "2026-12-29T19:53:00.000Z"
         },
         {
-          "title": "Jülich: Rettungskräfte bergen Leiche aus Keller nach Hausexplosion",
-          "link": "https://www.spiegel.de/panorama/juelich-rettungskraefte-bergen-leiche-aus-keller-nach-hausexplosion-a-36ee360f-685c-4bb8-9c72-adb0b88b3086#ref=rss",
-          "summary": "Seit der Hausexplosion an Heiligabend im nordrhein-westfälischen Jülich wurde ein 18-Jähriger vermisst. Nun haben Rettungskräfte eine Leiche im Keller des Hauses entdeckt. Zuvor fanden sie selbst hergestellten…",
-          "image": "https://cdn.prod.www.spiegel.de/images/f50f03e5-a140-4849-84b4-e1cb517dbef1_w520_r2.08_fpx65.33_fpy49.99.jpg",
-          "publishedAt": "2026-12-29T13:50:00.000Z",
-          "titleEn": "Jülich: Rescue workers pick up bodies from the basement of a house explosion",
-          "summaryEn": "Since the Christmas Eve home explosion in Jülich, North Rhine-Westphalia, an 18-year-old has been missing. Now, rescuers have discovered a body in the basement of the house. They used to find self-made..."
+          "title": "Kuba-News: Umfrage in den USA – Mehrheit lehnt Angriff auf Kuba ab",
+          "link": "https://www.spiegel.de/ausland/kuba-news-donald-trump-ueberlegte-offenbar-raul-castro-von-spezialkommando-entfuehren-zu-lassen-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
+          "summary": "Donald Trump soll 2025 von Israel über angebliche Drohnenlieferungen aus Iran an Kuba informiert worden sein. Und: Das Regime in Havanna hat mehrere Oppositionelle festgenommen. So liefen die ersten Tage nach dem…",
+          "image": "https://cdn.prod.www.spiegel.de/images/eef09c69-eee8-4a9f-9625-de8de1c6f84f_w520_r2.08_fpx69.95_fpy54.99.jpg",
+          "publishedAt": "2026-12-29T19:39:00.000Z"
         },
         {
-          "title": "Silvester: Wie Hunde den Jahreswechsel mit Böllern besser überstehen",
-          "link": "https://www.spiegel.de/wissenschaft/mensch/der-hund-leidet-an-silvester-eine-tieraerztin-gibt-tipps-a-c02b6de3-6653-40b3-adcf-024ab5ac640c#ref=rss",
-          "summary": "Jeder zweite Hund leidet unter dem Böllerlärm zum Jahreswechsel. Die Veterinärin Maren Püschel erklärt, wie Besitzer ihren Tieren helfen können.",
-          "image": "https://cdn.prod.www.spiegel.de/images/b73d71d4-ad87-4033-beed-685a8c91675c_w520_r2.08_fpx62.67_fpy50.jpg",
-          "publishedAt": "2026-12-29T13:48:00.000Z",
-          "titleEn": "New Year's Eve: How Dogs Can Cope Better with the New Year",
-          "summaryEn": "One in two dogs suffers from the noise of the new year. Veterinarian Maren Pushel explains how owners can help their animals."
+          "title": "Kuba: Was Donald Trump mit dem Angriff bezweckt und was er für Havanna bedeutet - Podcast",
+          "link": "https://www.spiegel.de/ausland/kuba-was-donald-trump-mit-dem-angriff-bezweckt-und-was-er-fuer-havanna-bedeutet-podcast-a-40f56697-28ec-4a25-ad1f-f1574c0e5010#ref=rss",
+          "summary": "Die USA werfen Bomben auf Kuba, Havanna bricht die diplomatischen Beziehungen ab. Im Podcast spricht SPIEGEL-Auslandschef Mathieu von Rohr über die leeren Kassen in Havanna, das kubanische Militär als Wirtschaftsmacht…",
+          "image": "https://cdn.prod.www.spiegel.de/images/05e1c7f4-584c-4086-ae31-8629ab01ee9e_w520_r2.08_fpx54.64_fpy49.99.jpg",
+          "publishedAt": "2026-12-29T19:35:00.000Z"
         },
         {
-          "title": "Australien: Jetski rast in Badende - Tote und Verletzte",
-          "link": "https://www.spiegel.de/panorama/australien-jetski-rast-in-badende-tote-und-verletzte-a-7b85239f-66b3-437f-8b1e-f7a932220392#ref=rss",
-          "summary": "In Melbourne sind ein Mann und ein Mädchen ums Leben gekommen, als ein Jetski in eine Gruppe Schwimmer raste. Es ist der zweite Unfall an der Küste binnen weniger Tage.",
-          "image": "https://cdn.prod.www.spiegel.de/images/1c00f5ed-5a08-4977-88d1-bb38a390909d_w520_r2.08_fpx35.99_fpy49.99.jpg",
-          "publishedAt": "2026-12-29T13:37:00.000Z",
-          "titleEn": "Australia: Jet skiing in bathing - dead and wounded",
-          "summaryEn": "In Melbourne, a man and a girl were killed when a jet skier ran into a group of swimmers. It's the second accident on the coast in a few days."
+          "title": "Kuba: Donald Trump will Havanna gefügig machen. Aber wer regiert dort überhaupt?",
+          "link": "https://www.spiegel.de/ausland/kuba-donald-trump-will-havanna-gefuegig-machen-aber-wer-regiert-dort-ueberhaupt-a-2827eeea-725c-4eae-a786-feb9bbd7f1b3#ref=rss",
+          "summary": "Erst fielen 32 Präzisionsbomben, dann ließ sich der US-Präsident als Befreier feiern. Jetzt soll das Regime tun, was er sagt. Doch anders als in Venezuela gibt es in Havanna nicht den einen starken Mann, den er kidnappen…",
+          "image": "https://cdn.prod.www.spiegel.de/images/efceb07f-131f-4087-89f3-bb238969607b_w520_r2.08_fpx64_fpy49.98.jpg",
+          "publishedAt": "2026-12-29T19:33:00.000Z"
         },
         {
-          "title": "Finnland: Regierung reagiert mit Radarsystem auf russische Luftraumverstöße",
-          "link": "https://www.spiegel.de/ausland/finnland-regierung-reagiert-mit-radarsystem-auf-russische-luftraumverstoesse-a-787ce78f-7bfd-4580-9075-8507910f80c8#ref=rss",
-          "summary": "Kurz vor Weihnachten hatten die finnischen Luftstreitkräfte einen russischen Marschflugkörper abgeschossen. Nun stärkt Helsinki seine Fähigkeiten zur Abwehr von Drohnen.",
-          "image": "https://cdn.prod.www.spiegel.de/images/964c130f-7292-4c8c-a0f1-0ba7dac16662_w520_r2.08_fpx48.65_fpy45.jpg",
-          "publishedAt": "2026-12-29T13:11:00.000Z",
-          "titleEn": "Finland: Government responds with radar system to Russian airspace violations",
-          "summaryEn": "Shortly before Christmas, the Finnish Air Force had shot down a Russian cruise missile. Now Helsinki is strengthening its drone defense capabilities."
+          "title": "Spanien: 2026 mehr als 5700 Migranten auf dem Weg in das EU-Land gestorben",
+          "link": "https://www.spiegel.de/ausland/spanien-2026-mehr-als-5700-migranten-auf-dem-weg-in-das-eu-land-gestorben-a-5dc80fc4-1016-4471-b96b-8cd5ee857ed9#ref=rss",
+          "summary": "Spanien bekommt eine rechte Regierung. Die wird sich auch mit der Migration beschäftigen müssen. Allein von Januar bis November haben 30.000 Menschen die Überfahrt auf die Kanarischen Inseln geschafft.",
+          "image": "https://cdn.prod.www.spiegel.de/images/2a2bf00f-0831-4622-bb50-208d7178a7b5_w520_r2.08_fpx32.1_fpy50.jpg",
+          "publishedAt": "2026-12-29T19:21:00.000Z"
         },
         {
-          "title": "Kuba: Demos gegen Trump in Berlin, Jubel bei Exilkubanern in Miami",
-          "link": "https://www.spiegel.de/ausland/kuba-demos-gegen-trump-in-berlin-jubel-bei-exilkubanern-in-miami-a-8955a673-fdf2-4c45-a48d-ef72aee67492#ref=rss",
-          "summary": "In Berlin demonstrieren Hunderte gegen Trump, in Miami feiern Exilkubaner – und in Havanna führt das Regime selbst einen Protestzug an. Nach dem Militärschlag gegen Kuba sind weltweit Menschen auf die Straße gegangen.",
-          "image": "https://cdn.prod.www.spiegel.de/images/7f7e2d21-5618-46cb-ae5e-7d0cb44175c3_w520_r2.08_fpx50_fpy51.72.jpg",
-          "publishedAt": "2026-12-29T12:51:00.000Z",
-          "titleEn": "Cuba: demonstrations against Trump in Berlin, cheers at exiled Cubans in Miami",
-          "summaryEn": "In Berlin, hundreds are demonstrating against Trump, in Miami, exiled Cubans are celebrating, and in Havana, the regime itself is leading a protest march. After the military strike on Cuba, people from all over the world took to the streets."
+          "title": "Eventim: Linke fordert Verbot dynamischer Ticketpreise",
+          "link": "https://www.spiegel.de/politik/deutschland/eventim-linke-fordert-verbot-dynamischer-ticketpreise-a-f291b18d-235b-411f-982c-029ff7db61cf#ref=rss",
+          "summary": "Sind Konzerte hoch gefragt, steigen die Ticketpreise. Die Linke will diese Praxis verbieten und den Weiterverkauf von Eintrittskarten begrenzen. Fraktionschefin Reichinnek kritisiert besonders den Anbieter Eventim.",
+          "image": "https://cdn.prod.www.spiegel.de/images/ebfa0133-1094-4b3d-8029-e9eec03569e2_w520_r2.08_fpx43.33_fpy44.97.jpg",
+          "publishedAt": "2026-12-29T19:20:00.000Z"
         },
         {
-          "title": "SPD: Leitantrag zur Außenpolitik offenbart Orientierungslosigkeit – Kommentar",
-          "link": "https://www.spiegel.de/politik/deutschland/spd-leitantrag-zur-aussenpolitik-offenbart-orientierungslosigkeit-kommentar-a-eb5dc686-85f9-460e-ab73-05f5a99a7376#ref=rss",
-          "summary": "Die SPD will auf ihrem Parteitag einen außenpolitischen Leitantrag beschließen. Er zeigt vor allem die Orientierungslosigkeit der Partei.",
-          "image": "https://cdn.prod.www.spiegel.de/images/565923d5-83e1-4a75-84cc-8051b6cd9a91_w520_r2.08_fpx30_fpy55.01.jpg",
-          "publishedAt": "2026-12-29T12:32:00.000Z",
-          "titleEn": "SPD: Foreign policy proposal reveals disorientation  ⁇  comment",
-          "summaryEn": "The SPD wants to decide on a leading foreign policy proposal at its congress. It shows above all the disorientation of the party."
+          "title": "Tugan Sokhiev: Wiener Philharmoniker verteidigen Wahl von russischem Dirigenten für Neujahrskonzert",
+          "link": "https://www.spiegel.de/kultur/tugan-sokhiev-wiener-philharmoniker-verteidigen-wahl-von-russischem-dirigenten-fuer-neujahrskonzert-a-53e4c15d-4769-44fc-a577-058afbe0c2ee#ref=rss",
+          "summary": "Das Neujahrskonzert der Wiener Philharmoniker ist weltbekannt. Nun gibt es Ärger. Der Grund: die Nationalität von Tugan Sokhiev.",
+          "image": "https://cdn.prod.www.spiegel.de/images/44f712f9-209a-422a-8ee5-0a7e0242f7c0_w520_r2.08_fpx52.66_fpy45.jpg",
+          "publishedAt": "2026-12-29T19:11:00.000Z"
         },
         {
-          "title": "Leichtathletik: Rekordjagd im Laufsport und die Grenzen der Leistungsfähigkeit",
-          "link": "https://www.spiegel.de/sport/wo-liegen-die-grenzen-menschlicher-leistung-a-b840b3ac-b54e-4934-9e12-0353801ffb3e#ref=rss",
-          "summary": "In diesem Jahr fielen einige bemerkenswerte Leichtathletikrekorde. Woran liegt das? Zumindest in zwei Bereichen können fitte Freizeitsportler sich etwas von den Profis abschauen.",
-          "image": "https://cdn.prod.www.spiegel.de/images/677d17e7-41f5-4252-a3fa-5a6a2aea7fa4_w520_r2.08_fpx38_fpy52.jpg",
-          "publishedAt": "2026-12-29T12:24:00.000Z",
-          "titleEn": "Athletics: record-setting in track and field and the limits of performance",
-          "summaryEn": "This year, some remarkable athletic records fell. What's that about? At least in two areas fit athletes can look away from the professionals."
+          "title": "Italien: Parlament verabschiedet Haushalt für 2027",
+          "link": "https://www.spiegel.de/ausland/italien-parlament-verabschiedet-haushalt-fuer-2027-a-b6c58341-f72d-41e6-bd94-f8661f52d091#ref=rss",
+          "summary": "Italiens Parlament hat den Haushalt für nächstes Jahr gebilligt. Ministerpräsidentin Meloni kann damit einen Erfolg verbuchen. Doch die Neuverschuldung steigt, und die Opposition wirft ihr Wahlkampf auf Staatskosten vor.",
+          "image": "https://cdn.prod.www.spiegel.de/images/6920f104-81e3-4c5a-9a79-c77fda409e75_w520_r2.08_fpx33.33_fpy49.99.jpg",
+          "publishedAt": "2026-12-29T18:53:00.000Z"
         }
       ]
     }
