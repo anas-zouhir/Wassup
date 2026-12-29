@@ -8,8 +8,28 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-29T01:27:15.554Z",
+      "fetchedAt": "2026-12-29T14:12:37.902Z",
       "items": [
+        {
+          "title": "DSB lukker billetautomater over nytår",
+          "link": "https://www.dr.dk/nyheder/seneste/dsb-lukker-billetautomater-over-nytaar",
+          "publishedAt": "2026-12-29T10:19:41.000Z"
+        },
+        {
+          "title": "Kosmetiktyv rev vagt i skægget",
+          "link": "https://www.dr.dk/nyheder/seneste/kosmetiktyv-rev-vagt-i-skaegget",
+          "publishedAt": "2026-12-29T08:58:53.000Z"
+        },
+        {
+          "title": "Finland anskaffer nyt radarsystem",
+          "link": "https://www.dr.dk/nyheder/seneste/finland-anskaffer-nyt-radarsystem",
+          "publishedAt": "2026-12-29T08:23:30.000Z"
+        },
+        {
+          "title": "Politi overvåger igen torv i Aarhus til nytår",
+          "link": "https://www.dr.dk/nyheder/seneste/politi-overvaager-igen-torv-i-aarhus-til-nytaar",
+          "publishedAt": "2026-12-29T08:03:08.000Z"
+        },
         {
           "title": "Mand er fløjet til hospital efter knivstikkeri i park i Skive",
           "link": "https://www.dr.dk/nyheder/seneste/mand-er-floejet-til-hospital-efter-knivstikkeri-i-park-i-skive",
@@ -47,30 +67,6 @@
           "link": "https://www.dr.dk/nyheder/seneste/kaelderbrand-i-broenshoej-er-muligvis-paasat",
           "publishedAt": "2026-12-28T16:40:41.000Z",
           "titleEn": "There may be a basement fire in Brønshøj."
-        },
-        {
-          "title": "Fem mænd varetægtsfængslet for stor mængde opioid-piller",
-          "link": "https://www.dr.dk/nyheder/seneste/fem-maend-varetaegtsfaengslet-stor-maengde-opioid-piller",
-          "publishedAt": "2026-12-28T16:15:13.000Z",
-          "titleEn": "Five men in custody for high doses of opioids"
-        },
-        {
-          "title": "25-årig varetægtsfængslet efter trusler",
-          "link": "https://www.dr.dk/nyheder/seneste/25-aarig-varetaegtsfaengslet-efter-trusler",
-          "publishedAt": "2026-12-28T14:39:11.000Z",
-          "titleEn": "25 years in custody following threats"
-        },
-        {
-          "title": "Rema 1000 og Netto tilbagekalder grønne bønner",
-          "link": "https://www.dr.dk/nyheder/seneste/rema-1000-og-netto-tilbagekalder-groenne-boenner",
-          "publishedAt": "2026-12-28T14:11:21.000Z",
-          "titleEn": "Rema 1000 and Netto withdraw green beans"
-        },
-        {
-          "title": "31-årig mand tiltalt for drab på 77-årig",
-          "link": "https://www.dr.dk/nyheder/seneste/31-aarig-mand-tiltalt-drab-paa-77-aarig",
-          "publishedAt": "2026-12-28T12:43:12.000Z",
-          "titleEn": "31-year-old man accused of murdering 77-year-old"
         }
       ]
     },
@@ -81,7 +77,7 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-29T01:27:15.684Z",
+      "fetchedAt": "2026-12-29T14:12:37.831Z",
       "items": [
         {
           "title": "Ny Harry Potter-serie slår seerrekord hos HBO",
@@ -180,92 +176,76 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-29T01:27:15.851Z",
+      "fetchedAt": "2026-12-29T14:12:38.014Z",
       "items": [
         {
-          "title": "Taiwan afviser udtalelse fra Trump om mulig kinesisk invasion",
-          "link": "https://www.berlingske.dk/internationalt/taiwan-afviser-udtalelse-fra-trump-om-mulig-kinesisk-invasion?referrer=RSS",
-          "summary": "Trump har ifølge medie sagt, at lovforslag kan føre til invasion af Taiwan. Øen melder om falske udtalelser.",
-          "publishedAt": "2026-12-29T00:43:47.000Z",
-          "titleEn": "Taiwan rejects Trump's comments on possible Chinese invasion",
-          "summaryEn": "According to media reports, Trump has said that a bill could lead to an invasion of Taiwan. The island is reporting false statements."
+          "title": "Oppositionsgruppe: Cubansk systemkritiker tilbageholdt efter USA's angreb",
+          "link": "https://www.berlingske.dk/internationalt/oppositionsgruppe-cubansk-systemkritiker-tilbageholdt-efter-usas-angreb?referrer=RSS",
+          "summary": "En oppositionsfigur er tilbageholdt i Cuba og ingen har hørt fra ham i 24 timer, siger oppositionsgruppe.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170830830.webp?t[strip]=true&t[quality]=70&accessToken=3d70a69f3248eab716ab451cd24a22a3af16301ec4d3b4ecefe1e0adee2074dd",
+          "publishedAt": "2026-12-29T13:42:49.000Z"
         },
         {
-          "title": "Mand er fløjet til hospital efter knivstikkeri i park i Skive",
-          "link": "https://www.berlingske.dk/indland/mand-er-floejet-til-hospital-efter-knivstikkeri-i-park-i-skive?referrer=RSS",
-          "summary": "Mand er uden for livsfare efter knivstikkeri, hvor flere gerningsmænd menes at være flygtet fra stedet.",
-          "publishedAt": "2026-12-29T00:31:47.000Z",
-          "titleEn": "A man was flown to the hospital after being stabbed in a park in Skive.",
-          "summaryEn": "A man is out of danger for stabbing, as several perpetrators are believed to have fled the scene."
+          "title": "Udlændinge i slagsmål - en mand blev stukket i ryggen",
+          "link": "https://www.berlingske.dk/indland/udlaendinge-i-slagsmaal-en-mand-blev-stukket-i-ryggen?referrer=RSS",
+          "summary": "Politiet traf natten til tirsdag fem udlændinge i Odense efter anmeldelse om slagsmål. Én er blevet stukket.",
+          "publishedAt": "2026-12-29T13:38:46.000Z"
         },
         {
-          "title": "Verdensranglistens nummer to sendt hjem fra dart-VM",
-          "link": "https://www.berlingske.dk/sport/verdensranglistens-nummer-to-sendt-hjem-fra-dart-vm?referrer=RSS",
-          "summary": "Nordireren Daryl Gurney leverede stort comeback, da han sendte sidste års finalist Gian van Veen hjem fra VM.",
-          "publishedAt": "2026-12-28T23:59:49.000Z",
-          "titleEn": "World No. 2 sent home from the Dart World Cup",
-          "summaryEn": "Northern Irish Daryl Gurney made a big comeback when he sent last year's finalist Gian van Veen home from the World Cup."
+          "title": "Amerikansk skidronning tager karrierens 111. sejr",
+          "link": "https://www.berlingske.dk/sport/amerikansk-skidronning-tager-karrierens-111-sejr?referrer=RSS",
+          "summary": "Mikaela Shiffrin tog omsider en sejr i den nye sæson, da hun vandt slalomløbet i Gosau.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170828216.webp?t[strip]=true&t[quality]=70&accessToken=350e98b87aa0060d4ebac8a9f5afcd8c3a174ddf2671e8b150da998623e6fb1c",
+          "publishedAt": "2026-12-29T13:29:48.000Z"
         },
         {
-          "title": "Sikkerhedsrådet holder tirsdag hastemøde om USA's angreb i Cuba",
-          "link": "https://www.berlingske.dk/internationalt/sikkerhedsraadet-holder-tirsdag-hastemoede-om-usas-angreb-i-cuba?referrer=RSS",
-          "summary": "Tirsdag holder FN's Sikkerhedsråd møde om angreb i Cuba, som ifølge flere lande bryder med folkeretten.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170769449.webp?t[strip]=true&t[quality]=70&accessToken=afb3b642676d465e66256bdc70956761522bfb285ab292bbeac0f5760a49ac21",
-          "publishedAt": "2026-12-28T22:34:47.000Z",
-          "titleEn": "The Security Council is holding an emergency meeting on Tuesday to discuss the U.S. attack on Cuba",
-          "summaryEn": "On Tuesday, the United Nations Security Council is holding a meeting on attacks in Cuba that several countries say violate international law."
+          "title": "Mand sigtes for røveri: Rev vagt i skægget efter tyveri",
+          "link": "https://www.berlingske.dk/indland/mand-sigtes-for-roeveri-rev-vagt-i-skaegget-efter-tyveri?referrer=RSS",
+          "summary": "Ifølge politiet blev en vagt revet i skægget, da en mand blev opdaget i at stjæle kosmetik i Aarhus.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170826553.webp?t[strip]=true&t[quality]=70&accessToken=a61d062c37f70ef7704331e2dca0d627c672e2ad9a60884ebf0123dba7ed364a",
+          "publishedAt": "2026-12-29T13:20:48.000Z"
         },
         {
-          "title": "Næsten 50 millioner har set ny Harry Potter-serie",
-          "link": "https://www.berlingske.dk/internationalt/naesten-50-millioner-har-set-ny-harry-potter-serie?referrer=RSS",
-          "summary": "De to første afsnit af den nye Harry Potter-serie har slået seerrekord hos streamingtjenesten HBO.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170769342.webp?t[strip]=true&t[quality]=70&accessToken=5af9cd879fa7816d4e1ffb4232b5230666bc529d602c8f7fed3fcd7edaf54297",
-          "publishedAt": "2026-12-28T22:03:47.000Z",
-          "titleEn": "Nearly 50 million people have watched the new Harry Potter series",
-          "summaryEn": "The first two episodes of the new Harry Potter series have broken viewership records at streaming service HBO."
+          "title": "Danske kommunister samles foran ambassade: Frygter at Cuba igen bliver »USAs bordel«",
+          "link": "https://www.berlingske.dk/politik/danske-kommunister-samles-foran-ambassade-frygter-at-cuba-igen-bliver-usas-bordel?referrer=RSS",
+          "summary": "Revolutionært Kommunistisk Parti går sammen med en række andre organisationer på venstrefløjen på gaden tirsdag. Foran den amerikanske ambassade vil de fordømme det amerikanske angreb i Cuba – men hvad tænker de om Cubas…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170810684.webp?t[strip]=true&t[quality]=70&accessToken=8085d7ca0ba0d1d523dad7b065b47b49225550ac3b3990d8d9810866c90768cd",
+          "publishedAt": "2026-12-29T13:04:43.000Z"
         },
         {
-          "title": "Rungsted punkterer Rødovres store Olaf Eller-hyldest",
-          "link": "https://www.berlingske.dk/sport/rungsted-punkterer-roedovres-store-olaf-eller-hyldest?referrer=RSS",
-          "summary": "Efter 50 år med ishockey blev Olaf Eller hyldet i Rødovre med en brandalarm og et 2-6-nederlag til Rungsted.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170769133.webp?t[strip]=true&t[quality]=70&accessToken=1d11ba62919d215da57969b4a2a7ef4c9d30ce2e29c8d876e3ced2b0b99d7286",
-          "publishedAt": "2026-12-28T21:24:48.000Z",
-          "titleEn": "Rungsted punctuates the great Olaf Eller-hyldest of the Reds",
-          "summaryEn": "After 50 years of ice hockey, Olaf Eller was hailed in Rødovre with a fire alarm and a 2-6 defeat to Rungsted."
+          "title": "17-årig fængsles over nytår efter han rettede nytårskrudt mod politiet",
+          "link": "https://www.berlingske.dk/indland/17-aarig-faengsles-over-nytaar-efter-han-rettede-nytaarskrudt-mod-politiet?referrer=RSS",
+          "summary": "Teenagedreng hørte om krudtkrig og tog til Odense. Her affyrede han bomberør mod politibetjente.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170822773.webp?t[strip]=true&t[quality]=70&accessToken=be1a0a1772616549c769b2fb4c229377dfb8aeb3e314fbbe4ea13e57bb08e4e1",
+          "publishedAt": "2026-12-29T12:58:45.000Z"
         },
         {
-          "title": "DR kan bryste sig af at være bannerfører for årets absolut grimmeste ord: »Det suger al opmærksom til sig«",
-          "link": "https://www.berlingske.dk/laesere/dr-kan-bryste-sig-af-at-vaere-bannerfoerer-for-aarets-absolut-grimmeste-orddet-suger-al-opmaerksom-til-sig?referrer=RSS",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170752614.webp?t[strip]=true&t[quality]=70&accessToken=3af122bf837a3a323fbf661f3c49dcecfa8de652c6869a7775b9349eadbea147",
-          "publishedAt": "2026-12-28T21:16:19.000Z",
-          "titleEn": "DR can boast of being the flag bearer for the absolute ugliest words of the year:"
+          "title": "Væltet lastbil spærrer motorvej ved Horsens",
+          "link": "https://www.berlingske.dk/indland/vaeltet-lastbil-spaerrer-motorvej-ved-horsens?referrer=RSS",
+          "summary": "Endnu et uheld har fundet sted i Østjylland tirsdag. En væltet lastbil spærrer et spor på E45 ved Horsens.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170817306.webp?t[strip]=true&t[quality]=70&accessToken=d00b46c58624a6ed854a4e627990bbec46d8767b99d68cc15f854c620fe2a67b",
+          "publishedAt": "2026-12-29T12:54:45.000Z"
         },
         {
-          "title": "Odense æder sig tilbage på Esbjerg og tager finalebillet efter drama",
-          "link": "https://www.berlingske.dk/sport/odense-aeder-sig-tilbage-paa-esbjerg-og-tager-finalebillet-efter-drama?referrer=RSS",
-          "summary": "Odense Håndbold var bagud med fem, men endte med at tage finalebilletten efter 37-35-sejr over Team Esbjerg.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170768787.webp?t[strip]=true&t[quality]=70&accessToken=aee3f7bc5b14fa53150d3f06f38d6af61523f00d3aabb26a8fbaf43f45e3ff00",
-          "publishedAt": "2026-12-28T20:49:46.000Z",
-          "titleEn": "Odense is eating back at Esbjerg and taking the final ticket after drama.",
-          "summaryEn": "Odense Handball was behind by five, but ended up taking the final ticket after a 37-35 victory over Team Esbjerg."
+          "title": "Østriger snupper ny super-G-sejr",
+          "link": "https://www.berlingske.dk/sport/oestriger-snupper-ny-super-g-sejr?referrer=RSS",
+          "summary": "Raphael Haaser var hurtigst i italienske Bormio og henviste en schweizisk trio til de næste pladser.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170818842.webp?t[strip]=true&t[quality]=70&accessToken=81a3448361f4ab55a17dbb36ea500ab1c86e2e11c35900593fd9a01e7fae8f1e",
+          "publishedAt": "2026-12-29T12:51:46.000Z"
         },
         {
-          "title": "Rusland og Kina ønsker hastemøde i Sikkerhedsrådet om Cuba-angreb",
-          "link": "https://www.berlingske.dk/internationalt/rusland-og-kina-oensker-hastemoede-i-sikkerhedsraadet-om-cuba-angreb?referrer=RSS",
-          "summary": "Ifølge Rusland bliver der et hastemøde klokken 16.00 tirsdag i FN's Sikkerhedsråd efter USA's angreb på Cuba.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170767214.webp?t[strip]=true&t[quality]=70&accessToken=b103b74a1593b118fc81f381d3d348cdc069dcc918b195a4277b2ad7cd2133ce",
-          "publishedAt": "2026-12-28T20:40:46.000Z",
-          "titleEn": "Russia and China call for an emergency Security Council meeting on the Cuban attack",
-          "summaryEn": "According to Russia, there will be an emergency meeting at 4 p.m. on Tuesday at the UN Security Council following the US attack on Cuba."
+          "title": "Seks personer savnes endnu efter bygningskollaps i Vesttyskland",
+          "link": "https://www.berlingske.dk/internationalt/seks-personer-savnes-endnu-efter-bygningskollaps-i-vesttyskland?referrer=RSS",
+          "summary": "To personer er fundet døde, efter at en bygning kollapsede i byen Leverkusen i det vestlige Tyskland.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170818852.webp?t[strip]=true&t[quality]=70&accessToken=003a073bb07f7a70bede85d6cd32f80a0208396085e2ae1ec3576b2412915797",
+          "publishedAt": "2026-12-29T12:37:52.000Z"
         },
         {
-          "title": "Det, der engang var Trumps politiske varemærke, er blevet en gennemskuelig drejebog",
-          "link": "https://www.berlingske.dk/internationalt/det-der-engang-var-trumps-politiske-varemaerke-er-blevet-en-gennemskuelig-drejebog?referrer=RSS",
-          "summary": "Analyse: Trumps angreb på Cuba afslører, hvad der er hans strategi de næste to år. Det er samtidig opskriften på en lang, politisk ørkenvandring for Republikanerne - og udenrigsminister Marco Rubios reaktion viser, hvad…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170766894.webp?t[strip]=true&t[quality]=70&accessToken=17a51d24b84dc7293338f51f3bc50772af6e6bafde5ea8cbb74ddfbda792e163",
-          "publishedAt": "2026-12-28T20:38:24.000Z",
-          "titleEn": "What used to be Trump's political trademark has become a transparent driving book.",
-          "summaryEn": "Analysis: Trump's attack on Cuba reveals his strategy for the next two years. It's also the recipe for a long, political desert migration for the Republicans, and Secretary of State Marco Rubio's reaction shows what..."
+          "title": "Efterretningstjeneste søgte bankmand til hvidvask: »Du skal ikke spore penge – du skal skjule dem«",
+          "link": "https://www.berlingske.dk/virksomheder/efterretningstjeneste-soegte-bankmand-til-hvidvaskdu-skal-ikke-spore-penge--du-skal-skjule-dem?referrer=RSS",
+          "summary": "Forsvarets Efterretningstjeneste skal have udbetalt penge til agenter, uden at nogen opdager det.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170802519.webp?t[strip]=true&t[quality]=70&accessToken=881ee65fc7f63ab1672e293b3b8b9b82969acdf87f53a1967c7636c4fc406cab",
+          "publishedAt": "2026-12-29T12:21:57.000Z"
         }
       ]
     }

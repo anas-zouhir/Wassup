@@ -3,88 +3,143 @@
   "outlets": [
     {
       "outlet": {
-        "id": "amandala",
-        "name": "Amandala",
-        "homepage": "https://amandala.com.bz",
-        "lang": "en-BZ"
-      },
-      "fetchedAt": "2026-12-27T12:20:39.666Z",
-      "items": [
-        {
-          "title": "Amandala #3986 Friday , December 25, 2026",
-          "link": "https://amandala.com.bz/news/amandala-3986-friday-december-25-2026/",
-          "publishedAt": "2026-12-24T13:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "breaking-belize-news",
         "name": "Breaking Belize News",
         "homepage": "https://www.breakingbelizenews.com",
         "lang": "en-BZ"
       },
-      "fetchedAt": "2026-12-29T01:27:07.326Z",
+      "fetchedAt": "2026-12-29T14:12:28.639Z",
       "items": [
         {
-          "title": "Jonathan Fredrick Bennett reported missing in Belize City – Is he another murder victim?",
-          "link": "https://www.breakingbelizenews.com/2026/12/28/jonathan-fredrick-bennett-reported-missing-in-belize-city-is-he-another-murder-victim/",
-          "summary": "By Breaking Belize News Staff: Jonathan Fredrick Bennett is reported missing in Belize City. His sister, Harriet M. Felix, said the family received information that he may have been murdered. Felix’s claim, however, has…",
-          "publishedAt": "2026-12-29T00:52:46.000Z"
+          "title": "Buy once, buy well: What Belizeans should consider when choosing power tools",
+          "link": "https://www.breakingbelizenews.com/2026/12/29/belize-power-tools-buy-once-buy-well-universal-hardware/",
+          "summary": "By Breaking Belize News Staff (HP): A new drill or power tool can make a home renovation or construction project much easier. But the cheapest tool on the shelf is not necessarily the one that offers the best value. For…",
+          "publishedAt": "2026-12-29T14:10:48.000Z"
         },
         {
-          "title": "Trump says Cuba attack was popular, but Belize is “profoundly alarmed”",
-          "link": "https://www.breakingbelizenews.com/2026/12/28/trump-cuba-strike-belize-response-yougov-poll/",
-          "summary": "By Breaking Belize News Staff (HP): While the Government of Belize says it is “profoundly alarmed” by the United States military strikes on Cuba, President Donald Trump is defending the attack and claiming it was widely…",
-          "publishedAt": "2026-12-28T23:24:57.000Z"
+          "title": "Inside the Belizean museum preserving the country’s rum-making history",
+          "link": "https://www.breakingbelizenews.com/2026/12/29/travellers-heritage-centre-belize-rum-museum-history/",
+          "summary": "By Breaking Belize News Staff (HP): Many Belizeans recognise Travellers Liquors by its familiar One Barrel label. But behind the bottles is a story that spans generations, beginning with a small bar in Belize City.…",
+          "publishedAt": "2026-12-29T14:08:27.000Z"
         },
         {
-          "title": "Bakers hit back at Supplies Control, say meeting request went unanswered for nearly a month",
-          "link": "https://www.breakingbelizenews.com/2026/12/28/belize-bakers-supplies-control-bread-price-talks/",
-          "summary": "By Breaking Belize News Staff (HP): The Collective Bakers of Belize have rejected the suggestion that they refused to meet with the government over the price of bread, saying their own request for a meeting went…",
-          "publishedAt": "2026-12-28T23:10:53.000Z"
+          "title": "Before your New Year road trip, what is your car really telling you?",
+          "link": "https://www.breakingbelizenews.com/2026/12/29/new-year-road-trip-car-warning-lights-motor-solutions/",
+          "summary": "By Breaking Belize News Staff (HP): A dashboard warning light is the last thing any driver wants to see before a holiday trip. But ignoring it until the New Year could turn an inconvenient warning into a costly…",
+          "publishedAt": "2026-12-29T14:06:08.000Z"
         },
         {
-          "title": "International News: A 500-year legacy, Beretta celebrates being world’s oldest family-run gunmaker",
-          "link": "https://www.breakingbelizenews.com/2026/12/28/international-news-a-500-year-legacy-beretta-celebrates-being-worlds-oldest-family-run-gunmaker/",
-          "summary": "By Zoila Palma: Italian firearms manufacturer Beretta is marking 500 years in business under the same family, making it one of the world’s oldest continuously operating family-run manufacturers. The company traces its…",
-          "publishedAt": "2026-12-28T22:01:49.000Z"
+          "title": "Sunshine returns to Belize as temperatures reach 82°F inland and rain stays offshore",
+          "link": "https://www.breakingbelizenews.com/2026/12/29/belize-weather-sunshine-82-inland-december-29-2026/",
+          "summary": "By Breaking Belize News Staff (HP): Belizeans can look forward to a mostly dry Tuesday with sunny breaks across the country and temperatures reaching 82 degrees Fahrenheit inland. The National Meteorological Service, in…",
+          "publishedAt": "2026-12-29T13:50:55.000Z"
         },
         {
-          "title": "International News: AI-powered cyberattacks expected to cause greater damage in 2027, experts warn",
-          "link": "https://www.breakingbelizenews.com/2026/12/28/international-news-ai-powered-cyberattacks-expected-to-cause-greater-damage-in-2027-experts-warn/",
-          "summary": "By Zoila Palma: Cyberattacks are becoming faster and more widespread as criminals increasingly use artificial intelligence to target businesses, critical infrastructure and organizations. Cybersecurity experts warn that…",
-          "publishedAt": "2026-12-28T21:28:17.000Z"
+          "title": "Nearly half a kilo of suspected cannabis and 11 live rounds recovered in San Pedro police sweep",
+          "link": "https://www.breakingbelizenews.com/2026/12/29/san-pedro-police-cannabis-ammunition-sweep/",
+          "summary": "By Breaking Belize News Staff (HP): San Pedro police recovered 499.6 grams of suspected cannabis and 11 live rounds of ammunition during a series of intelligence-led searches across the island town on Sunday, December…",
+          "publishedAt": "2026-12-29T13:36:05.000Z"
         },
         {
-          "title": "Will the US strike on Cuba drive up fuel prices in Belize?",
-          "link": "https://www.breakingbelizenews.com/2026/12/28/oil-jumped-after-the-us-struck-cuba-then-fell-back-what-it-means-for-belizes-fuel-prices/",
-          "summary": "By Breaking Belize News Staff (HP): Belizeans concerned that Monday’s United States military strike on Cuba could send fuel prices soaring received some encouraging news from international oil markets. Despite an initial…",
-          "publishedAt": "2026-12-28T21:00:29.000Z"
+          "title": "Just 0.6 grams: San Pedro fisherman faces drug charge after police search",
+          "link": "https://www.breakingbelizenews.com/2026/12/29/san-pedro-fisherman-cocaine-possession-boxing-day/",
+          "summary": "By Breaking Belize News Staff (HP): A 26-year-old San Pedro fisherman has been charged with possession of controlled drugs after police allegedly found 0.6 grams of suspected cocaine on him during a Boxing Day patrol.…",
+          "publishedAt": "2026-12-29T13:31:18.000Z"
         },
         {
-          "title": "International News: Confirmed Ebola cases in Congo surpass 14,000, with more than 7,000 deaths",
-          "link": "https://www.breakingbelizenews.com/2026/12/28/international-news-confirmed-ebola-cases-in-congo-surpass-14000-with-more-than-7000-deaths/",
-          "summary": "By Zoila Palma: The number of confirmed Ebola cases in the Democratic Republic of Congo has surpassed 14,000, with 7,066 deaths recorded since the outbreak was declared in May, according to government data released…",
-          "publishedAt": "2026-12-28T20:05:27.000Z"
+          "title": "Christmas Day ends in violence: Two men charged after San Pedro man reports wood and knife attack",
+          "link": "https://www.breakingbelizenews.com/2026/12/29/san-pedro-christmas-day-assault-wounding/",
+          "summary": "By Breaking Belize News Staff (HP): Two men are facing criminal charges following an alleged Christmas Day attack that left a 32-year-old San Pedro construction worker injured. Emil Leiva told police that he and his…",
+          "publishedAt": "2026-12-29T13:27:08.000Z"
         },
         {
-          "title": "International News: Mexican President talks with U.N. Sec-Gen and Cuban President reaffirming call for security council meeting",
-          "link": "https://www.breakingbelizenews.com/2026/12/28/international-news-mexican-president-talks-with-u-n-sec-gen-and-cuban-president-reaffirming-call-for-security-council-meeting/",
-          "summary": "By Zoila Palma: Mexican President Claudia Sheinbaum has issued another statement informing that she spoke by phone with United Nations Secretary-General António Guterres and the President of Cuba, Miguel Díaz-Canel.…",
-          "publishedAt": "2026-12-28T19:40:01.000Z"
+          "title": "Another day, another uninsured motorcycle? Orange Walk rider faces traffic charge",
+          "link": "https://www.breakingbelizenews.com/2026/12/29/orange-walk-montuy-motorcycle-insurance-charge/",
+          "summary": "By Breaking Belize News Staff (HP): Police have charged a 41-year-old Orange Walk Town labourer with driving a motor vehicle without third-party risk insurance following a traffic stop on Sunday night. According to…",
+          "publishedAt": "2026-12-29T12:33:15.000Z"
         },
         {
-          "title": "Flight delays caused by flight restriction issued by U.S. FAA on Cuba",
-          "link": "https://www.breakingbelizenews.com/2026/12/28/flight-delays-caused-by-flight-restriction-issued-by-u-s-faa-on-cuba/",
-          "summary": "By Zoila Palma: Today, the Belize Department of Civil Aviation (BDCA) issued a statement informing that some international flights to and from the Philip S. W. Goldson International Airport (PGIA) may be delayed today,…",
-          "publishedAt": "2026-12-28T19:29:47.000Z"
+          "title": "All over a beer? Orange Walk fisherman charged with wounding after baseball bat attack",
+          "link": "https://www.breakingbelizenews.com/2026/12/29/san-jose-beer-dispute-baseball-bat-wounding/",
+          "summary": "By Breaking Belize News Staff (HP): A 40-year-old fisherman has been charged with wounding after a dispute over beer allegedly escalated into a baseball bat attack in San Jose Village, Orange Walk District, on Sunday…",
+          "publishedAt": "2026-12-29T12:28:39.000Z"
         },
         {
-          "title": "International News: Guatemala calls for de-escalation; says military actions in Cuba violated international law",
-          "link": "https://www.breakingbelizenews.com/2026/12/28/international-news-guatemala-calls-for-de-escalation-says-military-actions-in-cuba-violated-international-law/",
-          "summary": "By Zoila Palma: Guatemala has joined the list of nations calling for de-escalation following U.S. military strikes on Cuba’s military facility in Havana this morning. “These military actions, carried out in violation of…",
-          "publishedAt": "2026-12-28T19:09:46.000Z"
+          "title": "First COVID, then Ukraine, then Iran, now Cuba. What are we forgetting?",
+          "link": "https://www.breakingbelizenews.com/2026/12/28/first-covid-then-ukraine-then-iran-now-cuba-what-are-we-forgetting/",
+          "summary": "By Horace Palacio: Opinion Remember when the world revolved around COVID-19? Every morning, we woke up to infection numbers, death tolls, vaccine debates, lockdowns and warnings about the next deadly variant. Then Russia…",
+          "publishedAt": "2026-12-29T02:15:51.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
+        "id": "7news-belize",
+        "name": "7 News Belize",
+        "homepage": "https://www.7newsbelize.com",
+        "lang": "en-BZ"
+      },
+      "fetchedAt": "2026-12-29T14:12:27.673Z",
+      "items": [
+        {
+          "title": "Bread Hits $3.00 as Collective Bakers Pivot to Unregulated 17-Ounce Loaf",
+          "link": "https://www.7newsbelize.com/sstory.php?nid=81116",
+          "summary": "Today, the price of a loaf of bread hit three dollars at most retail outlets-$2.95 in some. It's a punishing increase for the poor, who were paying between $2.10 and $2.25 per loaf up to Saturday. But due to a difference…",
+          "publishedAt": "2026-12-28T00:00:00.000Z"
+        },
+        {
+          "title": "Cuba Under High Alert Following Early Morning U.S. Strike",
+          "link": "https://www.7newsbelize.com/sstory.php?nid=81117",
+          "summary": "Tonight, the island nation of Cuba is under high alert after the country was attacked by the U.S. early this morning. In what the U.S. calls a \"precision strike,\" the U.S. bombed a naval shipyard at about 1:00 a.m.…",
+          "publishedAt": "2026-12-28T00:00:00.000Z"
+        },
+        {
+          "title": "Belize Joins CARICOM in Urging De-Escalation",
+          "link": "https://www.7newsbelize.com/sstory.php?nid=81118",
+          "summary": "And we also spoke via Zoom with the CEO at the Foreign Ministry, Oscar Arnold, who says Belize joins CARICOM in opposing acts of aggression and urging de-escalation: Ambassador Oscar Arnold, CEO, Ministry of Foreign…",
+          "publishedAt": "2026-12-28T00:00:00.000Z"
+        },
+        {
+          "title": "Government Working to Repatriate Belizean Students From Cuba Amid Airspace Closure",
+          "link": "https://www.7newsbelize.com/sstory.php?nid=81119",
+          "summary": "And while the political issue lingers, for Caribbean countries there's a more pressing issue on the ground: the many CARICOM nationals attending university in Cuba. There are currently only about five government-aided…",
+          "publishedAt": "2026-12-28T00:00:00.000Z"
+        },
+        {
+          "title": "CARICOM Divisions Emerge Over U.S. Military Action Against Cuba",
+          "link": "https://www.7newsbelize.com/sstory.php?nid=81120",
+          "summary": "And as CARICOM responds to the United States' military action against Cuba, sharp divisions have emerged in the regional bloc. Trinidad and Tobago downgraded diplomatic relations with Cuba and withdrew all diplomatic…",
+          "publishedAt": "2026-12-28T00:00:00.000Z"
+        },
+        {
+          "title": "Foreign Ministry CEO Weighs What Comes Next in U.S.&ndash;Cuba Standoff",
+          "link": "https://www.7newsbelize.com/sstory.php?nid=81121",
+          "summary": "But with the Cuban leadership holding to its line of \"no retreat, no surrender\" and the U.S. continuing to insist on regime change, what happens now? We asked the CEO for his best guess: Ambassador Oscar Arnold, CEO,…",
+          "publishedAt": "2026-12-28T00:00:00.000Z"
+        },
+        {
+          "title": "Man Recovering After Sunday Evening Attempted Murder on Jimmy Dyer Street",
+          "link": "https://www.7newsbelize.com/sstory.php?nid=81122",
+          "summary": "The long Christmas weekend was mercifully calm and free of fatalities. However, there was an attempted murder, and one man is recovering after he was shot on Sunday evening. 24-year-old Christian Caseres was injured on…",
+          "publishedAt": "2026-12-28T00:00:00.000Z"
+        },
+        {
+          "title": "Police Search for Missing Belmopan Man",
+          "link": "https://www.7newsbelize.com/sstory.php?nid=81123",
+          "summary": "And while families were spending time together on Christmas, the family of Jaheim Thomas from Belmopan was out looking for him. That's after he was reported missing on December 23rd-two days after his family last heard…",
+          "publishedAt": "2026-12-28T00:00:00.000Z"
+        },
+        {
+          "title": "Police Provide New Details on Capture of 3-Star Chicken Robbery Suspects",
+          "link": "https://www.7newsbelize.com/sstory.php?nid=81124",
+          "summary": "Last week, we told you about three men who were arrested and charged for a daring armed robbery of 3-Star Chicken in Punta Gorda Town. Today, Smith gave us more details on their capture: Supt. Stacy Smith, Staff Officer…",
+          "publishedAt": "2026-12-28T00:00:00.000Z"
+        },
+        {
+          "title": "Central Bank Assures Public Funds Are Safe Following Bank Cyber Attacks",
+          "link": "https://www.7newsbelize.com/sstory.php?nid=81125",
+          "summary": "Last week, online bank customers went through it, with Belize Bank's online portal being down for almost three days, followed by Atlantic Bank's portal briefly going down leading up to Christmas Eve. For those small…",
+          "publishedAt": "2026-12-28T00:00:00.000Z"
         }
       ]
     }

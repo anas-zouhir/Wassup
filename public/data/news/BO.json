@@ -8,19 +8,19 @@
         "homepage": "https://www.lostiempos.com",
         "lang": "es-BO"
       },
-      "fetchedAt": "2026-12-29T01:27:02.811Z",
+      "fetchedAt": "2026-12-29T14:12:24.344Z",
       "items": [
-        {
-          "title": "Paz pide evitar una escala de tensiones en Cuba y privilegiar el diálogo",
-          "link": "https://www.lostiempos.com/actualidad/pais/20261228/paz-pide-evitar-escala-tensiones-cuba-privilegiar-dialogo",
-          "publishedAt": "2026-12-28T15:22:49.000Z",
-          "titleEn": "Peace calls for an escalation of tensions to be avoided in Cuba and for dialogue to be privileged"
-        },
         {
           "title": "Por qué EEUU atacó a Cuba ahora y otras 3 preguntas clave",
           "link": "https://www.lostiempos.com/actualidad/mundo/20261228/que-eeuu-ataco-cuba-ahora-otras-3-preguntas-clave",
           "publishedAt": "2026-12-28T21:03:49.000Z",
           "titleEn": "Why did the U.S. attack Cuba now and three other key questions"
+        },
+        {
+          "title": "El tilcayo es uno de los 6 hallazgos científicos que marcaron 2026",
+          "link": "https://www.lostiempos.com/doble-click/vida/20261228/tilcayo-es-uno-6-hallazgos-cientificos-que-marcaron-2026",
+          "summary": "Science News.",
+          "publishedAt": "2026-12-29T02:07:10.000Z"
         },
         {
           "title": "Santa Cruz tendrá cárcel nueva, más policías y otras mejoras de seguridad",
@@ -29,10 +29,31 @@
           "titleEn": "Santa Cruz will have a new prison, more police and other security improvements"
         },
         {
+          "title": "Tarija se declara en situación de desastre departamental",
+          "link": "https://www.lostiempos.com/actualidad/pais/20261228/tarija-se-declara-situacion-desastre-departamental",
+          "publishedAt": "2026-12-29T03:05:42.000Z"
+        },
+        {
+          "title": "FFAA intensifican tareas de auxilio por desastres naturales",
+          "link": "https://www.lostiempos.com/actualidad/pais/20261228/ffaa-intensifican-tareas-auxilio-desastres-naturales",
+          "publishedAt": "2026-12-29T03:21:45.000Z"
+        },
+        {
           "title": "Jueces, fiscales y policías, los más denunciados en la Defensoría",
           "link": "https://www.lostiempos.com/actualidad/mundo/20261228/jueces-fiscales-policias-mas-denunciados-defensoria",
           "publishedAt": "2026-12-28T21:36:31.000Z",
           "titleEn": "Judges, prosecutors and police, the most denounced in the Defence Office"
+        },
+        {
+          "title": "Activistas protestan por ataque a Cuba frente a la embajada de EEUU",
+          "link": "https://www.lostiempos.com/actualidad/pais/20261228/activistas-protestan-ataque-cuba-frente-embajada-eeuu",
+          "publishedAt": "2026-12-29T01:38:04.000Z"
+        },
+        {
+          "title": "Paz pide evitar una escala de tensiones en Cuba y privilegiar el diálogo",
+          "link": "https://www.lostiempos.com/actualidad/pais/20261228/paz-pide-evitar-escala-tensiones-cuba-privilegiar-dialogo",
+          "publishedAt": "2026-12-28T15:22:49.000Z",
+          "titleEn": "Peace calls for an escalation of tensions to be avoided in Cuba and for dialogue to be privileged"
         },
         {
           "title": "Blanco asegura que el Gobierno no proyecta encarecer la gasolina",
@@ -41,34 +62,9 @@
           "titleEn": "Blanco says the government does not plan to raise the price of gasoline"
         },
         {
-          "title": "Cuba rompe relaciones diplomáticas con Estados Unidos tras ataque militar en La Habana",
-          "link": "https://www.lostiempos.com/actualidad/mundo/20261228/cuba-rompe-relaciones-diplomaticas-estados-unidos-ataque-militar-habana",
-          "publishedAt": "2026-12-28T17:15:39.000Z",
-          "titleEn": "Cuba breaks diplomatic relations with the United States after military attack in Havana"
-        },
-        {
-          "title": "Unos lo “aplauden” y otros lo rechazan, así reaccionan los presidentes de la región tras el ataque a Cuba",
-          "link": "https://www.lostiempos.com/actualidad/mundo/20261228/aplauden-otros-rechazan-asi-reaccionan-presidentes-region-ataque-cuba",
-          "publishedAt": "2026-12-28T18:40:00.000Z",
-          "titleEn": "Some applaud it and others reject it, this is how the regional presidents react after the attack on Cuba"
-        },
-        {
-          "title": "Operativo sorpresa en Palmasola permite decomisar seis antenas clandestinas de Starlink",
-          "link": "https://www.lostiempos.com/actualidad/seguridad/20261228/operativo-sorpresa-palmasola-permite-decomisar-seis-antenas",
-          "publishedAt": "2026-12-28T18:27:13.000Z",
-          "titleEn": "Surprise operation in Palmasola allows seizure of six clandestine Starlink antennas"
-        },
-        {
-          "title": "En casi un año, Trump pasó de capturar a Nicolás Maduro a atacar Cuba",
-          "link": "https://www.lostiempos.com/actualidad/mundo/20261228/casi-ano-trump-paso-capturar-nicolas-maduro-atacar-cuba",
-          "publishedAt": "2026-12-28T15:40:51.000Z",
-          "titleEn": "In almost a year, Trump went from capturing Nicolas Maduro to attacking Cuba"
-        },
-        {
-          "title": "Estados Unidos ataca a Cuba. Trump: \"Destruimos una instalación militar y un astillero\"",
-          "link": "https://www.lostiempos.com/actualidad/mundo/20261228/estados-unidos-ataca-cuba-trump-destruimos-instalacion-militar-astillero",
-          "publishedAt": "2026-12-28T11:33:34.000Z",
-          "titleEn": "The United States is attacking Cuba. Trump: \"We destroyed a military facility and a shipyard\""
+          "title": "Intensifican control migratorio en Santa Cruz con 500 nuevos policías",
+          "link": "https://www.lostiempos.com/actualidad/seguridad/20261228/intensifican-control-migratorio-santa-cruz-500-nuevos-policias",
+          "publishedAt": "2026-12-29T00:56:39.000Z"
         }
       ]
     },
@@ -79,87 +75,67 @@
         "homepage": "https://www.la-razon.com",
         "lang": "es-BO"
       },
-      "fetchedAt": "2026-12-29T01:27:03.893Z",
+      "fetchedAt": "2026-12-29T14:12:25.387Z",
       "items": [
         {
-          "title": "Jueces recluidos en Santa Cruz siguen en funciones y aguardan decisión de Magistratura",
-          "link": "https://larazon.bo/nacional/2026/12/28/jueces-recluidos-en-santa-cruz-siguen-en-funciones-y-aguardan-decision-de-magistratura/",
-          "summary": "Carla Lorena Áñez y Álvaro Gutiérrez permanecen en sus cargos pese a los procesos penales en su contra. The post Jueces recluidos en Santa Cruz siguen en funciones y aguardan decisión de Magistratura appeared first on La…",
-          "publishedAt": "2026-12-28T23:36:51.000Z",
-          "titleEn": "Inmates in Santa Cruz are still in office and awaiting a Magistrates' decision",
-          "summaryEn": "Carla Lorena Áñez and Álvaro Gutiérrez remain in charge despite the criminal proceedings against them. The post Judges detained in Santa Cruz are still in office and awaiting Magistratura decision appeared first on La..."
+          "title": "Odermatt gana descenso de Bormio y se acerca a Pinheiro en la general",
+          "link": "https://larazon.bo/marcas/2026/12/29/odermatt-gana-descenso-de-bormio-y-se-acerca-a-pinheiro-en-la-general/",
+          "summary": "El esquiador suizo se lució en la prueba de descenso masculino de la Copa del Mundo de la disciplina que cierra el año deportivo. The post Odermatt gana descenso de Bormio y se acerca a Pinheiro en la general appeared…",
+          "publishedAt": "2026-12-29T14:05:25.000Z"
         },
         {
-          "title": "Economía desmiente descuento del 5% de salarios para financiar bono a desempleados",
-          "link": "https://larazon.bo/economia-y-empresa/2026/12/28/economia-desmiente-descuento-del-5-de-salarios-para-financiar-bono-a-desempleados/",
-          "summary": "La cartera de Estado salió al paso de la versión que plantea aplicar ese descuento salarial y negó que exista una medida de esas características The post Economía desmiente descuento del 5% de salarios para financiar…",
-          "publishedAt": "2026-12-28T23:03:45.000Z",
-          "titleEn": "Economy denies 5% discount on wages to finance unemployment benefits",
-          "summaryEn": "The State portfolio went to the side of the version that proposes to apply that salary discount and denied that there is a measure of those characteristics The post Economy denies discount of 5% of wages to finance..."
+          "title": "Shiffrin abandona el gigante de Gosau, Ljutic rompe sequía",
+          "link": "https://larazon.bo/marcas/2026/12/29/shiffrin-abandona-el-gigante-de-gosau-ljutic-rompe-sequia/",
+          "summary": "En la clasificación general del eslalón gigante de esta temporada, Robinson lidera con 212 puntos, con 38 de ventaja sobre Ljutic, segundo. The post Shiffrin abandona el gigante de Gosau, Ljutic rompe sequía appeared…",
+          "publishedAt": "2026-12-29T13:55:37.000Z"
         },
         {
-          "title": "Shell, Aramco y PetroChina lideran ranking de petroleras más valiosas del mundo",
-          "link": "https://larazon.bo/economia-y-empresa/2026/12/28/shell-aramco-y-petrochina-lideran-ranking-de-petroleras-mas-valiosas-del-mundo/",
-          "summary": "Los tres gigantes encabezan la clasificación de las 100 petroleras más valiosas del mundo en 2026, según el informe Brand Finance Energy 2026 The post Shell, Aramco y PetroChina lideran ranking de petroleras más valiosas…",
-          "publishedAt": "2026-12-28T22:56:04.000Z",
-          "titleEn": "Shell, Aramco and PetroChina lead the world's most valuable oil companies",
-          "summaryEn": "The three giants topped the ranking of the world's 100 most valuable oil companies in 2026, according to the Brand Finance Energy 2026 report The post Shell, Aramco and PetroChina lead rankings of the most valuable..."
+          "title": "Carrera San Silvestre adelanta salida por ola de calor en Brasil",
+          "link": "https://larazon.bo/marcas/2026/12/29/carrera-san-silvestre-adelanta-salida-por-ola-de-calor-en-brasil/",
+          "summary": "El efecto climático de el Niño 'contribuye' a la situación de calor extremo que afecta a Brasil, consideró Defensa Civil. The post Carrera San Silvestre adelanta salida por ola de calor en Brasil appeared first on La…",
+          "publishedAt": "2026-12-29T13:17:02.000Z"
         },
         {
-          "title": "El Niño genera incertidumbre en el agro en plena campaña de siembra de verano",
-          "link": "https://larazon.bo/economia-y-empresa/2026/12/28/el-nino-genera-incertidumbre-en-el-agro-en-plena-campana-de-siembra-de-verano/",
-          "summary": "Klaus Frerking advierte que algunas zonas agrícolas enfrentan sequía y otras exceso de lluvias. Santa Cruz debe sembrar 2,2 millones de hectáreas The post El Niño genera incertidumbre en el agro en plena campaña de…",
-          "publishedAt": "2026-12-28T22:44:53.000Z",
-          "titleEn": "El Niño generates uncertainty in agriculture in the midst of the summer planting campaign",
-          "summaryEn": "Klaus Frerking warns that some agricultural areas face drought and other excessive rainfall. Santa Cruz is to sow 2.2 million hectares The post El Niño creates uncertainty in agriculture in the midst of the campaign of..."
+          "title": "Tarija se declara en desastre departamental por eventos climáticos",
+          "link": "https://larazon.bo/sociedad/2026/12/29/tarija-se-declara-en-desastre-departamental-por-eventos-climaticos/",
+          "summary": "La Gobernación de Tarija se declaró en situación de desastre departamental debido a las afectaciones provocadas por fenómenos climatológicos adversos como sequías, lluvias, olas de calor e incendios, que superan sus…",
+          "publishedAt": "2026-12-29T13:16:57.000Z"
         },
         {
-          "title": "Presidente cubano dice que no se rendirán tras ataque de EEUU",
-          "link": "https://larazon.bo/mundo/2026/12/28/presidente-cubano-dice-que-no-se-rendiran-tras-ataque-de-eeuu/",
-          "summary": "Donald Trump amenazó con ir \"hasta el final\" para derribar al gobierno comunista The post Presidente cubano dice que no se rendirán tras ataque de EEUU appeared first on La Razón.",
-          "publishedAt": "2026-12-28T22:29:53.000Z",
-          "titleEn": "Cuban president says they won't surrender after US attack",
-          "summaryEn": "Donald Trump threatened to go \"to the end\" to topple the communist government The post Cuban President says they won't surrender after US attack appeared first on The Reason."
+          "title": "Santa Cruz: En operativo por el doble crimen mueren un policía y un extranjero",
+          "link": "https://larazon.bo/ciudades/2026/12/29/santa-cruz-en-operativo-por-el-doble-crimen-mueren-un-policia-y-un-extranjero/",
+          "summary": "Las cuatro víctimas se reportaron en cuestión de horas en la capital oriental. Además, hay dos policías heridos de bala The post Santa Cruz: En operativo por el doble crimen mueren un policía y un extranjero appeared…",
+          "publishedAt": "2026-12-29T12:50:10.000Z"
         },
         {
-          "title": "Santa Cruz reporta sobredemanda de gasolina por rumores de alza de precios",
-          "link": "https://larazon.bo/economia-y-empresa/2026/12/28/santa-cruz-reporta-sobredemanda-de-gasolina-por-rumores-de-alza-de-precios/",
-          "summary": "La Distrital Comercial Oriente asegura que mantiene sin cambios los despachos y programó 2,8 millones de litros para este lunes The post Santa Cruz reporta sobredemanda de gasolina por rumores de alza de precios appeared…",
-          "publishedAt": "2026-12-28T22:28:24.000Z",
-          "titleEn": "Santa Cruz reports overdemand for gasoline over rumors of price hikes",
-          "summaryEn": "The Commercial District of the East says it keeps deliveries unchanged and scheduled 2.8 million liters for this Monday The post Santa Cruz reports overdemand for gasoline due to rumors of higher prices appeared..."
+          "title": "Paz está rumbo a EEUU para participar en reunión del Escudo de las Américas",
+          "link": "https://larazon.bo/nacional/2026/12/29/paz-esta-rumbo-a-eeuu-para-participar-en-reunion-del-escudo-de-las-americas/",
+          "summary": "El vocero presidencial confirmó que Paz se “decidió a último momento”. Dijo que hay temas importantes que analizar en la región The post Paz está rumbo a EEUU para participar en reunión del Escudo de las Américas…",
+          "publishedAt": "2026-12-29T12:06:37.000Z"
         },
         {
-          "title": "Defensa de Spencer presentará nuevos descargos para revertir su detención",
-          "link": "https://larazon.bo/nacional/2026/12/28/defensa-de-spencer-presentara-nuevos-descargos-para-revertir-su-detencion/",
-          "summary": "El abogado Alberto Cornejo anunció que expondrá nuevos elementos en la audiencia de apelación prevista para este martes, a las 08.30. The post Defensa de Spencer presentará nuevos descargos para revertir su detención…",
-          "publishedAt": "2026-12-28T22:19:35.000Z",
-          "titleEn": "Spencer's defense will file new charges to reverse his arrest.",
-          "summaryEn": "Attorney Alberto Cornejo announced that he will expose new elements in the appeal hearing scheduled for this Tuesday, at 08.30. The post Spencer's defense will file new charges to reverse his arrest..."
+          "title": "Recuperan el cuerpo de niño que fue arrastrado por riada en Chuquisaca",
+          "link": "https://larazon.bo/ciudades/2026/12/29/recuperan-el-cuerpo-de-nino-que-fue-arrastrado-por-riada-en-chuquisaca/",
+          "summary": "La alcaldía de Villa Abecia confirmó el hallazgo. El menor fue arrastrado el fin de semana por la crecida del río Chico en el municipio de Las Carreras The post Recuperan el cuerpo de niño que fue arrastrado por riada en…",
+          "publishedAt": "2026-12-29T11:49:06.000Z"
         },
         {
-          "title": "El 87% de los comercios en Desaguadero opera sin NIT, según operativo del SIN",
-          "link": "https://larazon.bo/economia-y-empresa/2026/12/28/el-87-de-los-comercios-en-desaguadero-opera-sin-nit-segun-operativo-del-sin/",
-          "summary": "Impuestos Nacionales identificó que 66 de los 76 establecimientos que visitó en ese municipio no cuentan con registro tributario. Otros 10 están inscritos en el Régimen General, pero no emiten facturas The post El 87% de…",
-          "publishedAt": "2026-12-28T22:11:08.000Z",
-          "titleEn": "87% of deaguadero's businesses operate without NITs, according to the SIN operative",
-          "summaryEn": "Taxes National identified that 66 of the 76 establishments he visited in that municipality do not have a tax registration. Another 10 are enrolled in the General Regime, but do not issue invoices The post 87% of..."
+          "title": "Rige alerta naranja por lluvias fuertes para este martes en 14 provincias de La Paz",
+          "link": "https://larazon.bo/sociedad/2026/12/29/rige-alerta-naranja-por-lluvias-fuertes-para-este-martes-en-14-provincias-de-la-paz/",
+          "summary": "El Senmahi alertó que las precipitaciones podrían alcanzar intensidad fuerte en varios sectores The post Rige alerta naranja por lluvias fuertes para este martes en 14 provincias de La Paz appeared first on La Razón.",
+          "publishedAt": "2026-12-29T11:37:50.000Z"
         },
         {
-          "title": "Gobierno mantiene alerta naranja y activa atención de emergencias en 23 municipios",
-          "link": "https://larazon.bo/sociedad/2026/12/28/gobierno-mantiene-alerta-naranja-y-activa-atencion-de-emergencias-en-23-municipios/",
-          "summary": "El ministro de Defensa hizo un llamado a las autoridades locales y a la ciudadanía a asumir medidas de prevención. The post Gobierno mantiene alerta naranja y activa atención de emergencias en 23 municipios appeared…",
-          "publishedAt": "2026-12-28T22:09:18.000Z",
-          "titleEn": "Government maintains orange alert and active emergency care in 23 municipalities",
-          "summaryEn": "The defence minister called on local authorities and citizens to take prevention measures. The post Government maintains orange alert and active emergency care in 23 municipalities appeared..."
+          "title": "¿Quién paga los trenes? La pregunta que Bolivia arrastra desde 1906",
+          "link": "https://larazon.bo/voces/2026/12/29/quien-paga-los-trenes-la-pregunta-que-bolivia-arrastra-desde-1906/",
+          "summary": "En 1906, una comisión parlamentaria aplaudió el contrato ferroviario firmado con dos bancos de Nueva York: el National City Bank y Speyer, una casa de origen alemán. Gracias a él, aseguró, el país «quedará cruzado de…",
+          "publishedAt": "2026-12-29T04:41:50.000Z"
         },
         {
-          "title": "ONU: Consejo de Seguridad celebrará reunión sobre Cuba",
-          "link": "https://larazon.bo/mundo/2026/12/28/onu-consejo-de-seguridad-celebrara-reunion-sobre-cuba/",
-          "summary": "La comunidad internacional condenó ampliamente el lunes el ataque estadounidense The post ONU: Consejo de Seguridad celebrará reunión sobre Cuba appeared first on La Razón.",
-          "publishedAt": "2026-12-28T22:07:16.000Z",
-          "titleEn": "UN: Security Council to hold meeting on Cuba",
-          "summaryEn": "The international community broadly condemned the US attack on Monday The post UN: Security Council will hold a meeting on Cuba appeared first on The Reason."
+          "title": "Bolivia: del campamento al mundo",
+          "link": "https://larazon.bo/voces/2026/12/29/bolivia-del-campamento-al-mundo/",
+          "summary": "Tansformar económica y políticamente una sociedad es una tarea que trasciende generaciones. Entre los principales obstáculos están la fuerza del pensamiento convencional para orientar las decisiones políticas y la…",
+          "publishedAt": "2026-12-29T04:36:55.000Z"
         }
       ]
     }

@@ -3,143 +3,82 @@
   "outlets": [
     {
       "outlet": {
-        "id": "ada-derana",
-        "name": "Ada Derana",
-        "homepage": "https://www.adaderana.lk",
-        "lang": "en-LK"
-      },
-      "fetchedAt": "2026-12-27T12:21:08.958Z",
-      "items": [
-        {
-          "title": "New banking fee regulations to take effect from June 1, 2027 – CBSL",
-          "link": "https://adaderana.lk/news/253961",
-          "publishedAt": "2026-12-27T12:05:09.000Z"
-        },
-        {
-          "title": "Spill gates of several reservoirs across the island opened",
-          "link": "https://adaderana.lk/news/253960",
-          "publishedAt": "2026-12-27T11:18:00.000Z"
-        },
-        {
-          "title": "Beirut flights to resume after street protests stopped air travel",
-          "link": "https://adaderana.lk/news/253959",
-          "publishedAt": "2026-12-27T11:05:03.000Z"
-        },
-        {
-          "title": "Sajith criticises govt. over LPG shortage, accuses it of failing to ensure uninterrupted supply",
-          "link": "https://adaderana.lk/news/253958",
-          "publishedAt": "2026-12-27T11:01:29.000Z"
-        },
-        {
-          "title": "UAE holiday bookings to Sri Lanka surge by 250%: Report",
-          "link": "https://adaderana.lk/news/253957",
-          "publishedAt": "2026-12-27T10:36:57.000Z"
-        },
-        {
-          "title": "Dushmantha Chameera & Binura Fernando to miss 3rd T20I against India",
-          "link": "https://adaderana.lk/news/253943",
-          "publishedAt": "2026-12-27T07:49:34.000Z"
-        },
-        {
-          "title": "Eight clubs set for battle as Clifford Club Knockout Tournament begins today",
-          "link": "https://adaderana.lk/news/253929",
-          "publishedAt": "2026-12-27T02:44:37.000Z"
-        },
-        {
-          "title": "Cedric Doumbe hands Jake Paul another devastating knockout loss",
-          "link": "https://adaderana.lk/news/253885",
-          "publishedAt": "2026-12-25T06:23:02.000Z"
-        },
-        {
-          "title": "India defeat Sri Lanka in 2nd T20, seal series with one match in hand",
-          "link": "https://adaderana.lk/news/253871",
-          "publishedAt": "2026-12-24T17:27:52.000Z"
-        },
-        {
-          "title": "India set Sri Lanka 192-run target in 2nd T20I at Barabati",
-          "link": "https://adaderana.lk/news/253869",
-          "publishedAt": "2026-12-24T15:48:21.000Z"
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "daily-mirror-lk",
         "name": "Daily Mirror",
         "homepage": "https://www.dailymirror.lk",
         "lang": "en-LK"
       },
-      "fetchedAt": "2026-12-29T01:27:35.661Z",
+      "fetchedAt": "2026-12-29T14:12:55.083Z",
       "items": [
         {
-          "title": "Sri Lanka makes diplomatic history with Uruguay",
-          "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-makes-diplomatic-history-with-Uruguay/108-358169",
-          "summary": "Sri Lanka has made a historic diplomatic milestone with Uruguay, with its Ambassador presenting copies of her Letters of Credence in the country’s capital, Montevideo, for the first time.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_5c6728e061.jpg",
-          "publishedAt": "2026-12-28T21:29:00.000Z"
+          "title": "8.5 million foreign cigarettes seized in Customs raid",
+          "link": "https://www.dailymirror.lk/breaking-news/8-5-million-foreign-cigarettes-seized-in-Customs-raid/108-358267",
+          "summary": "Sri Lanka Customs has detained a container carrying 8.5 million foreign cigarette sticks concealed behind boxes of cleaning products at the Orugodawatta terminal.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_d5048861bf.jpg",
+          "publishedAt": "2026-12-29T19:15:00.000Z"
         },
         {
-          "title": "No flight cancellations, SriLankan Airlines hits back at FAU",
-          "link": "https://www.dailymirror.lk/breaking-news/No-flight-cancellations--SriLankan-Airlines-hits-back-at-FAU/108-358168",
-          "summary": "SriLankan Airlines has denied claims by the Flight Attendants’ Union (FAU) that flights have been cancelled due to its ongoing trade union action, saying all flights are operating as scheduled.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_2d1711cc80.jpg",
-          "publishedAt": "2026-12-28T21:18:00.000Z"
+          "title": "No drug traffickers in police uniform, President warns",
+          "link": "https://www.dailymirror.lk/breaking-news/No-drug-traffickers-in-police-uniform--President-warns/108-358266",
+          "summary": "President Anura Kumara Dissanayake has warned that strict action will be taken against any police officers found involved in drug trafficking, stressing that there should be no place for such officers in the police…",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_88d26fcb63.jpg",
+          "publishedAt": "2026-12-29T18:52:00.000Z"
         },
         {
-          "title": "Nearly 15 international flights cancelled as cabin crew launch strike",
-          "link": "https://www.dailymirror.lk/breaking-news/Nearly-15-international-flights-cancelled-as-cabin-crew-launch-strike/108-358167",
-          "summary": "Nearly 15 flights departing from Colombo to destinations including Melbourne, Sydney, Male, Singapore, Delhi, Chennai and Guangzhou have been cancelled with immediate effect until 12 noon tomorrow (Tuesday) due to a…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_51eeda2289.jpg",
-          "publishedAt": "2026-12-28T20:40:00.000Z"
+          "title": "Language education should reach every school, not just urban institutions: PM",
+          "link": "https://www.dailymirror.lk/breaking-news/Language-education-should-reach-every-school--not-just-urban-institutions:-PM/108-358265",
+          "summary": "Prime Minister Dr. Harini Amarasuriya has said that opportunities to learn foreign languages should be available to every child, regardless of their geographical location or the school they attend.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_555b74dc39.jpg",
+          "publishedAt": "2026-12-29T18:37:00.000Z"
         },
         {
-          "title": "Cuba warns U.S. it ’’will respond forcefully’’ to further attacks, calling strikes ’’unjustified and unacceptable’’",
-          "link": "https://www.dailymirror.lk/international/Cuba-warns-U-S--it-’’will-respond-forcefully’’-to-further-attacks--calling-strikes-’’unjustified-and-unacceptable’’/107-358166",
-          "summary": "Cuba on Monday warned the United States that it ’’will respond forcefully’’ to any further aggression, after the U.S. launched airstrikes on the island early Monday.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_49153fe239.jpg",
-          "publishedAt": "2026-12-28T20:24:00.000Z"
+          "title": "SriLankan Airlines rejects social media allegations as false and malicious",
+          "link": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-rejects-social-media-allegations-as-false-and-malicious/108-358264",
+          "summary": "SriLankan Airlines has rejected what it described as false, malicious and unverified allegations circulating on social media concerning its operations, transactions, leadership and employees.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_6800787278.jpg",
+          "publishedAt": "2026-12-29T18:17:00.000Z"
         },
         {
-          "title": "Disability inclusion units planned across all State institutions",
-          "link": "https://www.dailymirror.lk/breaking-news/Disability-inclusion-units-planned-across-all-State-institutions/108-358165",
-          "summary": "The Government has focused on strengthening the implementation of programmes for persons with disabilities through the effective utilisation of funds allocated in the 2027 Budget.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_df3fdc72b7.jpg",
-          "publishedAt": "2026-12-28T20:09:00.000Z"
+          "title": "CPC to expand fuel storage capacity to ensure 45-day supply",
+          "link": "https://www.dailymirror.lk/breaking-news/CPC-to-expand-fuel-storage-capacity-to-ensure-45-day-supply/108-358263",
+          "summary": "The Ceylon Petroleum Corporation (CPC) is expanding its fuel storage capacity to ensure Sri Lanka has sufficient stocks to meet at least 45 days of demand, Energy Minister Anura Karunathilake said.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_dc9ffd612c.jpg",
+          "publishedAt": "2026-12-29T18:09:00.000Z"
         },
         {
-          "title": "US urges its citizens in Cuba to shelter in place, remain out of sight",
-          "link": "https://www.dailymirror.lk/international/US-urges-its-citizens-in-Cuba-to-shelter-in-place--remain-out-of-sight/107-358164",
-          "summary": "The US government urged all American citizens in Cuba to shelter in place and remain out of sight after President Donald Trump announced that US warplanes had bombed military facilities in Cuba’s capital Havana on…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_fc70984911.jpg",
-          "publishedAt": "2026-12-28T19:55:00.000Z"
+          "title": "Digital portal launched for Sri Lankan cinnamon GAP certification",
+          "link": "https://www.dailymirror.lk/breaking-news/Digital-portal-launched-for-Sri-Lankan-cinnamon-GAP-certification/108-358262",
+          "summary": "A new digital portal has been introduced to streamline Good Agricultural Practices (GAP) certification for Sri Lankan cinnamon, with the aim of improving product quality and boosting exports.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_46852830c4.jpg",
+          "publishedAt": "2026-12-29T17:57:00.000Z"
         },
         {
-          "title": "Seylan Bank drives CSE turnover as year-end trading remains selective",
-          "link": "https://www.dailymirror.lk/breaking-news/Seylan-Bank-drives-CSE-turnover-as-year-end-trading-remains-selective/108-358163",
-          "summary": "The Colombo Stock Exchange extended its decline for a fourth consecutive session on 28 December 2026, with both benchmark indices closing lower as selling pressure persisted heading into year-end.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_97fbd189e9.jpg",
-          "publishedAt": "2026-12-28T18:02:00.000Z"
+          "title": "Over 6,500 Sri Lankans secure jobs in Israel in 2026",
+          "link": "https://www.dailymirror.lk/breaking-news/Over-6-500-Sri-Lankans-secure-jobs-in-Israel-in-2026/108-358261",
+          "summary": "Sri Lanka has sent a record 6,509 workers to Israel for employment in 2026, marking the highest number of workers deployed to the country in a single year, the Sri Lanka Bureau of Foreign Employment (SLBFE) said.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_49d97f8a71.jpg",
+          "publishedAt": "2026-12-29T17:43:00.000Z"
         },
         {
-          "title": "SriLankan Airlines operations unaffected by cabin crew action: Deputy Minister",
-          "link": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-operations-unaffected-by-cabin-crew-action:-Deputy-Minister/108-358162",
-          "summary": "Deputy Minister of Ports and Civil Aviation Janitha Ruwan Kodituwakku has said that SriLankan Airlines continues to operate normally despite industrial action by some cabin crew members.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_8b6c18e34e.jpg",
-          "publishedAt": "2026-12-28T18:00:00.000Z"
+          "title": "CSE turnover rises as Dialog and Seylan Bank lead year-end trading",
+          "link": "https://www.dailymirror.lk/breaking-news/CSE-turnover-rises-as-Dialog-and-Seylan-Bank-lead-year-end-trading/108-358260",
+          "summary": "The Colombo Stock Exchange extended its decline for a fifth consecutive session on 29 December 2026, with both benchmark indices closing lower as early buying momentum failed to sustain.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_230a0011df.jpg",
+          "publishedAt": "2026-12-29T17:30:00.000Z"
         },
         {
-          "title": "A/L 2026 results re-scrutiny applications open from today",
-          "link": "https://www.dailymirror.lk/breaking-news/A/L-2026-results-re-scrutiny-applications-open-from-today/108-358161",
-          "summary": "The Department of Examinations has called for applications for the re-scrutiny of the 2026 G.C.E. Advanced Level Examination results, with applications accepted online from today (December 28) to January 11, 2027.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_4cdd67144f.jpg",
-          "publishedAt": "2026-12-28T17:44:00.000Z"
+          "title": "Another 138,303 families qualify for Aswesuma benefits",
+          "link": "https://www.dailymirror.lk/breaking-news/Another-138-303-families-qualify-for-Aswesuma-benefits/108-358259",
+          "summary": "A further 138,303 families have qualified for financial assistance under the Aswesuma Welfare Benefit Scheme following an update to the list of eligible beneficiaries.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_7b9dce1e63.jpg",
+          "publishedAt": "2026-12-29T17:19:00.000Z"
         },
         {
-          "title": "Sri Lanka urges US, Cuba to resolve tensions through dialogue",
-          "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-urges-US--Cuba-to-resolve-tensions-through-dialogue/108-358160",
-          "summary": "Sri Lanka has urged the United States and Cuba to exercise restraint, de-escalate tensions and resolve their differences through diplomatic engagement rather than the use of force.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_643ed860d6.jpg",
-          "publishedAt": "2026-12-28T17:40:00.000Z"
+          "title": "Blind elephant ‘Rani’ dies weeks after relocation to Lunugamvehera",
+          "link": "https://www.dailymirror.lk/breaking-news/Blind-elephant-‘Rani’-dies-weeks-after-relocation-to-Lunugamvehera/108-358258",
+          "summary": "A male elephant known as ‘Rani’, which was rescued after sustaining severe gunshot injuries in the Koslanda area and relocated to Lunugamvehera National Park, has died, wildlife officials said.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_146fbe5767.jpg",
+          "publishedAt": "2026-12-29T17:17:00.000Z"
         }
       ]
     },
@@ -150,77 +89,77 @@
         "homepage": "https://www.newswire.lk",
         "lang": "en-LK"
       },
-      "fetchedAt": "2026-12-29T01:27:35.416Z",
+      "fetchedAt": "2026-12-29T14:12:54.911Z",
       "items": [
         {
-          "title": "SriLankan Airlines says cabin crew strike suspended within hours",
-          "link": "https://www.newswire.lk/2026/12/29/srilankan-airlines-says-cabin-crew-strike-suspended-within-hours/",
-          "summary": "SriLankan Airlines says the Flight Attendants’ Union (FAU) suspended its strike within hours of announcing the industrial action, with noContinue Reading The post SriLankan Airlines says cabin crew strike suspended…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261229_090327_ChatGPT.jpg",
-          "publishedAt": "2026-12-29T01:04:02.000Z"
+          "title": "Sri Lankan Ambassador to Saudi Arabia hands over final settlement documents to Anojan Sivarasa",
+          "link": "https://www.newswire.lk/2026/12/29/sri-lankan-ambassador-to-saudi-arabia-hands-over-final-settlement-documents-to-anojan-sivarasa/",
+          "summary": "Sri Lanka’s Ambassador to Saudi Arabia, O.L. Ameer Ajwad, has personally handed over the final settlement documents and personal belongingsContinue Reading The post Sri Lankan Ambassador to Saudi Arabia hands over final…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Images-2026-12-29T192203.752.jpg",
+          "publishedAt": "2026-12-29T13:52:34.000Z"
         },
         {
-          "title": "Sri Lanka’s exports to India surpass US$ 1 billion",
-          "link": "https://www.newswire.lk/2026/12/28/sri-lankas-exports-to-india-surpass-us-1-billion/",
-          "summary": "Sri Lanka’s merchandise exports to India surpassed US$ 1 billion during the first 11 months of 2026, recording aContinue Reading The post Sri Lanka’s exports to India surpass US$ 1 billion appeared first on Newswire.",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028147.jpg",
-          "publishedAt": "2026-12-28T15:55:58.000Z"
+          "title": "Customs seizes 8.5 million foreign cigarettes concealed in cleaning products",
+          "link": "https://www.newswire.lk/2026/12/29/customs-seizes-8-5-million-foreign-cigarettes-concealed-in-cleaning-products/",
+          "summary": "Sri Lanka Customs has detained a consignment imported under hub operations bound for the Katunayake Free Trade Zone after discoveringContinue Reading The post Customs seizes 8.5 million foreign cigarettes concealed in…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028416-scaled.jpg",
+          "publishedAt": "2026-12-29T13:13:16.000Z"
         },
         {
-          "title": "Seven elephants, two people killed in one week across Sri Lanka",
-          "link": "https://www.newswire.lk/2026/12/28/seven-elephants-two-people-killed-in-one-week-across-sri-lanka/",
-          "summary": "Seven elephant deaths and two human deaths were recorded across Sri Lanka between December 14 and December 20, 2026,Continue Reading The post Seven elephants, two people killed in one week across Sri Lanka appeared first…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/11/humanelephant-692707.jpg",
-          "publishedAt": "2026-12-28T15:35:54.000Z"
+          "title": "Underworld figure ‘Badovita Asanka’ arrested in Dubai: Reports",
+          "link": "https://www.newswire.lk/2026/12/29/underworld-figure-badovita-asanka-arrested-in-dubai-reports/",
+          "summary": "Dubai sources have reported that Kompannage Asanka Chanaka Fonseka, alias ‘Badovita Asanka’, a suspected drug trafficker and organised crime gangContinue Reading The post Underworld figure ‘Badovita Asanka’ arrested in…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Zafran-News-10.jpeg",
+          "publishedAt": "2026-12-29T13:10:50.000Z"
         },
         {
-          "title": "Cabin crew industrial action: SriLankan Airlines issues clarification",
-          "link": "https://www.newswire.lk/2026/12/28/cabin-crew-industrial-action-srilankan-airlines-issues-clarification/",
-          "summary": "SriLankan Airlines has denied claims of flight disruptions made by the Flight Attendants’ Union (FAU), stating that all flights areContinue Reading The post Cabin crew industrial action: SriLankan Airlines issues…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/11/SriLankan-Airlines-1.jpg",
-          "publishedAt": "2026-12-28T15:23:51.000Z"
+          "title": "Sri Lanka sends record 6,509 workers to Israel in 2026",
+          "link": "https://www.newswire.lk/2026/12/29/sri-lanka-sends-record-6509-workers-to-israel-in-2026/",
+          "summary": "Sri Lanka deployed a record 6,509 workers to Israel in 2026, the highest annual total recorded by the Sri LankaContinue Reading The post Sri Lanka sends record 6,509 workers to Israel in 2026 appeared first on Newswire.",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/images-2026-12-29T181952.325.jpg",
+          "publishedAt": "2026-12-29T12:50:31.000Z"
         },
         {
-          "title": "Former Bangladesh cricket captain Mashrafe Mortaza arrested",
-          "link": "https://www.newswire.lk/2026/12/28/former-bangladesh-cricket-captain-mashrafe-mortaza-arrested/",
-          "summary": "Former Bangladesh cricket captain and former Member of Parliament Mashrafe Bin Mortaza was arrested in Dhaka on Monday, according toContinue Reading The post Former Bangladesh cricket captain Mashrafe Mortaza arrested…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261228_231658_Editor-Lite.jpg",
-          "publishedAt": "2026-12-28T15:17:23.000Z"
+          "title": "President warns of strict action against police officers involved in drug trafficking",
+          "link": "https://www.newswire.lk/2026/12/29/president-warns-of-strict-action-against-police-officers-involved-in-drug-trafficking/",
+          "summary": "President Anura Kumara Dissanayake has warned that strict action will be taken against any police officers found to be involvedContinue Reading The post President warns of strict action against police officers involved…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028413.jpg",
+          "publishedAt": "2026-12-29T12:45:55.000Z"
         },
         {
-          "title": "Mobile phone footage emerges of Kalawana police shooting",
-          "link": "https://www.newswire.lk/2026/12/28/mobile-phone-footage-emerges-of-kalawana-police-shooting/",
-          "summary": "Mobile phone footage recorded by a police constable has emerged following the shooting incident involving a police sergeant at theContinue Reading The post Mobile phone footage emerges of Kalawana police shooting…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG-20261228-WA0024.jpg",
-          "publishedAt": "2026-12-28T15:05:53.000Z"
+          "title": "Blinded elephant Rani dies weeks after relocation to Lunugamvehera Park",
+          "link": "https://www.newswire.lk/2026/12/29/blinded-elephant-rani-dies-weeks-after-relocation-to-lunugamvehera-park/",
+          "summary": "A blinded and injured male elephant known as Rani, relocated from Koslanda to Lunugamvehera National Park on December 3, hasContinue Reading The post Blinded elephant Rani dies weeks after relocation to Lunugamvehera…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/981824951_1624135702815647_4016243905063881031_n.jpg",
+          "publishedAt": "2026-12-29T12:38:17.000Z"
         },
         {
-          "title": "Cuba warns of forceful response following US military strikes",
-          "link": "https://www.newswire.lk/2026/12/28/cuba-warns-of-forceful-response-following-us-military-strikes/",
-          "summary": "Cuba has warned that it will respond forcefully to any further US military aggression following airstrikes on military facilities inContinue Reading The post Cuba warns of forceful response following US military strikes…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028130.jpg",
-          "publishedAt": "2026-12-28T14:47:37.000Z"
+          "title": "138,303 families added to Aswesuma second beneficiary list",
+          "link": "https://www.newswire.lk/2026/12/29/138303-families-added-to-aswesuma-second-beneficiary-list/",
+          "summary": "An additional 138,303 families have qualified for Aswesuma welfare benefits under a second beneficiary list published by the Welfare BenefitsContinue Reading The post 138,303 families added to Aswesuma second beneficiary…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/09/IMG_3069.jpeg",
+          "publishedAt": "2026-12-29T12:36:36.000Z"
         },
         {
-          "title": "Health Ministry issues appointments to 69 new dental surgeons",
-          "link": "https://www.newswire.lk/2026/12/28/health-ministry-issues-appointments-to-69-new-dental-surgeons/",
-          "summary": "The Ministry of Health has appointed 69 new dental surgeons to strengthen dental health services across Sri Lanka’s hospital system.Continue Reading The post Health Ministry issues appointments to 69 new dental surgeons…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/986132709_2452105802195587_2968702183551519640_n.jpg",
-          "publishedAt": "2026-12-28T14:11:05.000Z"
+          "title": "CPSTL to build two new fuel storage tanks at Kolonnawa",
+          "link": "https://www.newswire.lk/2026/12/29/cpstl-to-build-two-new-fuel-storage-tanks-at-kolonnawa/",
+          "summary": "Ceylon Petroleum Storage Terminals Limited (CPSTL) has launched a project to build two new fuel storage tanks at the KolonnawaContinue Reading The post CPSTL to build two new fuel storage tanks at Kolonnawa appeared…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028380.jpg",
+          "publishedAt": "2026-12-29T11:47:26.000Z"
         },
         {
-          "title": "Govt to establish disability inclusion units across all state institutions",
-          "link": "https://www.newswire.lk/2026/12/28/govt-to-establish-disability-inclusion-units-across-all-state-institutions/",
-          "summary": "A discussion on the effective and productive utilisation of funds allocated in the 2027 Budget for persons with disabilities wasContinue Reading The post Govt to establish disability inclusion units across all state…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028108.jpg",
-          "publishedAt": "2026-12-28T13:57:24.000Z"
+          "title": "Potlatch Freighters honoured with Golden Business Excellence award 2026",
+          "link": "https://www.newswire.lk/business/potlatch-freighters-honoured-with-golden-business-excellence-award-2026/",
+          "summary": "Recognition for professional freight forwarding, international logistics and integrated supply chain solutions marks a new milestone for the company foundedContinue Reading The post Potlatch Freighters honoured with…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-7.54.17-PM.jpeg",
+          "publishedAt": "2026-12-29T11:46:25.000Z"
         },
         {
-          "title": "Navy, Coast Guard help evacuate residents amid flooding in Valaichchenai",
-          "link": "https://www.newswire.lk/2026/12/28/navy-coast-guard-help-evacuate-residents-amid-flooding-in-valaichchenai/",
-          "summary": "The Sri Lanka Navy and the Sri Lanka Coast Guard helped safely transfer residents affected by flooding in the KiranContinue Reading The post Navy, Coast Guard help evacuate residents amid flooding in Valaichchenai…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/982313500_1729954995200610_4549731124949187774_n.jpg",
-          "publishedAt": "2026-12-28T13:44:22.000Z"
+          "title": "Historic 1648 bell returns to Jaffna Fort after conservation",
+          "link": "https://www.newswire.lk/2026/12/29/historic-1648-bell-returns-to-jaffna-fort-after-conservation/",
+          "summary": "A 1648 historical bell conserved by the Central Cultural Fund has been reinstalled and recommissioned at Jaffna Fort’s belfry underContinue Reading The post Historic 1648 bell returns to Jaffna Fort after conservation…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/12/981385150_1882613456294907_5542775360884026906_n.jpg",
+          "publishedAt": "2026-12-29T11:45:05.000Z"
         }
       ]
     }
