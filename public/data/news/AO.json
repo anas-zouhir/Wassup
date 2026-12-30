@@ -3,191 +3,72 @@
   "outlets": [
     {
       "outlet": {
-        "id": "expansao-ao",
-        "name": "Expansão",
-        "homepage": "https://expansao.co.ao",
-        "lang": "pt-AO"
-      },
-      "fetchedAt": "2026-12-28T15:04:48.430Z",
-      "items": [
-        {
-          "title": "Setze establiments se sumen a la campanya 'La Massana Llaminera'",
-          "link": "https://www.bondia.ad/societat/setze-establiments-se-sumen-a-la-campanya-la-massana-llaminera",
-          "summary": "La iniciativa convida residents i visitant a descobrir el vessant més dolç de la parròquia",
-          "image": "https://www.bondia.ad/storage/media/106026/conversions/185421_massana-thumb.jpg",
-          "publishedAt": "2026-12-28T13:09:33.000Z",
-          "titleEn": "Seventeen establishments join the campaign 'La Massana Llaminera'",
-          "summaryEn": "The initiative invites residents and visitors to discover the most sweet shade of the parish"
-        },
-        {
-          "title": "Les infeccions respiratòries es disparen un 54% durant la setmana de Nadal",
-          "link": "https://www.bondia.ad/societat/les-infeccions-respiratories-es-disparen-un-54-durant-la-setmana-de-nadal",
-          "summary": "La taxa d'incidència de la grip arriba als 151,59 casos per 100.000 habitants",
-          "image": "https://www.bondia.ad/storage/media/106025/conversions/hospital-meritxell-facu-thumb.jpg",
-          "publishedAt": "2026-12-28T12:31:16.000Z",
-          "titleEn": "Respiratory infections are up 54% during the Christmas week",
-          "summaryEn": "The incidence rate of influenza is 151.59 cases per 100,000 inhabitants"
-        },
-        {
-          "title": "L'ús del transport públic creix un 9,2% el novembre",
-          "link": "https://www.bondia.ad/societat/l-us-del-transport-public-creix-un-9-2-el-novembre",
-          "summary": "En els primers onze mesos de l'any s'han validat 7.474.192 viatges, un 2% més que el 2025",
-          "image": "https://www.bondia.ad/storage/media/106024/conversions/bus-facu-thumb.jpg",
-          "publishedAt": "2026-12-28T11:00:28.000Z",
-          "titleEn": "Public transport use grew by 9.2% in November",
-          "summaryEn": "In the first eleven months of the year 7,474,192 trips have been validated, 2% more than in 2025."
-        },
-        {
-          "title": "Detingut un home per agredir la parella i accedir al domicili d’una veïna sense estar autoritzat",
-          "link": "https://www.bondia.ad/successos/detingut-un-home-per-agredir-la-parella-i-accedir-al-domicili-d-una-veina-sense-estar-autoritzat",
-          "summary": "Arrestats set homes per conduir sota els efectes de l'alcohol",
-          "image": "https://www.bondia.ad/storage/media/106023/conversions/185416_policia-thumb.jpg",
-          "publishedAt": "2026-12-28T10:39:38.000Z",
-          "titleEn": "Detained a man for assaulting the couple and accessing a neighbor's home without authorization",
-          "summaryEn": "Arrested men for driving under the influence of alcohol"
-        },
-        {
-          "title": "L'esperança de vida disminueix lleugerament iu se situa als 84 anys",
-          "link": "https://www.bondia.ad/societat/l-esperanca-de-vida-disminueix-lleugerament-iu-se-situa-als-84-anys",
-          "summary": "Més de set de cada deu persones arriben als 80 anys",
-          "image": "https://www.bondia.ad/storage/media/106022/conversions/p.-07-report-noms---BONDIA-thumb.jpg",
-          "publishedAt": "2026-12-28T10:23:42.000Z",
-          "titleEn": "Life expectancy decreases slightly to 84 years",
-          "summaryEn": "More than a set of every ten people reach 80 years of age"
-        },
-        {
-          "title": "La població més gran de 65 anys creix un 5% i arriba a les 14.105 persones",
-          "link": "https://www.bondia.ad/societat/la-poblacio-mes-gran-de-65-anys-creix-un-5-i-arriba-a-les-14-105-persones",
-          "summary": "La taxa de risc de pobresa per al col·lectiu, excloent-ne les pensions, se situa en el 25,5%",
-          "image": "https://www.bondia.ad/storage/media/106021/conversions/p.-09-padrins-canillo_aile-thumb.jpg",
-          "publishedAt": "2026-12-28T10:17:36.000Z",
-          "titleEn": "The population over 65 grew by 5% to 14,105 people",
-          "summaryEn": "The rate of poverty risk per capita, excluding pensions, is 25.5%"
-        },
-        {
-          "title": "Una nova oportunitat per al Thyssen",
-          "link": "https://www.bondia.ad/editorials/una-nova-oportunitat-per-al-thyssen",
-          "summary": "Si no tinguéssim el Thyssen, probablement somiaríem a associar-nos amb una marca d'indubtable prestigi cultural com és la de la baronessa. Però resulta que el tenim i el que toca és aprofitar-ho i esprémer-li tot el suc.…",
-          "image": "https://www.bondia.ad/build/assets/share_editorial-BLPJuiP9.jpg",
-          "publishedAt": "2026-12-27T23:00:06.000Z",
-          "titleEn": "A new opportunity for the Thyssen",
-          "summaryEn": "If we hadn't had the Thyssen, we'd probably dream of associating ourselves with a mark of unquestionable cultural prestige with the baroness's. But it turns out that he's got what it takes to take advantage of it and squeeze it all in."
-        },
-        {
-          "title": "“Aquest triomf ajudarà a creure”",
-          "link": "https://www.bondia.ad/esports/aquest-triomf-ajudara-a-creure",
-          "summary": "Paco Vázquez, el tècnic del MoraBanc, ja té la seva primera victòria com a tècnic",
-          "image": "https://www.bondia.ad/storage/media/106006/conversions/p.-29-Paco-V%C3%A1zquez---Facundo-Santana-thumb.jpg",
-          "publishedAt": "2026-12-27T22:05:53.000Z",
-          "titleEn": "⁇ This triumph will help you believe ⁇",
-          "summaryEn": "Paco Vázquez, the technician of MoraBanc, has already won his first victory with the technique"
-        },
-        {
-          "title": "No estaven morts, estaven ‘de parranda’",
-          "link": "https://www.bondia.ad/esports/xxxx-2",
-          "summary": "El BC MoraBanc trenca una ratxa de nou derrotes seguides i fa un tímid pas per sortir del descens",
-          "image": "https://www.bondia.ad/storage/media/106011/conversions/p.-28-morabanc-Andorra---Facundo-Santana-thumb.jpg",
-          "publishedAt": "2026-12-27T22:03:54.000Z",
-          "titleEn": "In the dead they were, they were playing",
-          "summaryEn": "El B.C. MoraBanc drilled a nine-game losing streak and made a shy move out of the descent."
-        },
-        {
-          "title": "Fot-li que alguna cosa queda",
-          "link": "https://www.bondia.ad/opinio/fot-li-que-alguna-cosa-queda",
-          "image": "https://www.bondia.ad/storage/media/68847/Marc.png",
-          "publishedAt": "2026-12-27T22:00:01.000Z",
-          "titleEn": "I told him something was missing."
-        }
-      ]
-    },
-    {
-      "outlet": {
         "id": "correiokianda-ao",
         "name": "Correio da Kianda",
         "homepage": "https://correiokianda.info",
         "lang": "pt-AO"
       },
-      "fetchedAt": "2026-12-30T13:23:33.337Z",
+      "fetchedAt": "2026-12-30T23:14:00.278Z",
       "items": [
         {
-          "title": "Cidadãos em Luanda pedem reforço do policiamento de proximidade após dados da criminalidade no Natal",
-          "link": "https://correiokianda.info/cidadaos-em-luanda-pedem-reforco-do-policiamento-de-proximidade-apos-dados-da-criminalidade-no-natal/",
-          "summary": "Cidadãos em Luanda defendem o reforço do policiamento de proximidade nos bairros, na sequência dos dados divulgados pela Polícia Nacional, que apontam para 196 ocorrências criminais registadas na capital angolana durante…",
-          "publishedAt": "2026-12-30T12:55:14.000Z",
-          "titleEn": "Citizens in Luanda call for increased proximity policing after data on crime at Christmas",
-          "summaryEn": "Citizens in Luanda are advocating for increased neighborhood policing, following data released by the National Police, which point to 196 criminal incidents recorded in the Angolan capital during..."
+          "title": "Meta confirma alta de usurpação de identidade em Angola",
+          "link": "https://correiokianda.info/meta-confirma-usurpacao-de-identidade-angola/",
+          "summary": "A empresa norte-americana Meta confirmou o aumento dos casos de usurpação de identidade e invasão de contas em Angola. A Agência de Protecção de Dados apela à população que não partilhe códigos de verificação. O conteúdo…",
+          "publishedAt": "2026-12-30T23:00:36.000Z"
         },
         {
-          "title": "Guarda-redes do Santos desaparece durante férias com a família no Brasil",
-          "link": "https://correiokianda.info/guarda-redes-do-santos-desaparece-durante-ferias-com-a-familia-no-brasil/",
-          "summary": "O guarda-redes do Santos, Diógenes Vinicius da Silva, de 25 anos, está desaparecido na sequência de um acidente marítimo ocorrido durante um passeio de férias com familiares e amigos, na Praia dos Ossos, em Armação dos…",
-          "publishedAt": "2026-12-30T12:47:55.000Z",
-          "titleEn": "Santos's security guard disappears on vacation with family in Brazil",
-          "summaryEn": "Santos's goalkeeper, 25-year-old Diógenes Vinicius da Silva, is missing following a maritime accident that occurred during a vacation tour with family and friends at the Beaches of Bones in Armação dos..."
+          "title": "Posse de Lula terá representante enviado por Donald Trump",
+          "link": "https://correiokianda.info/posse-de-lula-representante-donald-trump/",
+          "summary": "O presidente dos EUA, Donald Trump, enviará o secretário adjunto Juan Pablo Segura para representar o seu governo na posse de Lula, marcada para 5 de Janeiro. O conteúdo Posse de Lula terá representante enviado por…",
+          "publishedAt": "2026-12-30T22:43:53.000Z"
         },
         {
-          "title": "Coreia do Norte promete reforçar arsenal nuclear perante ameaças dos Estados Unidos",
-          "link": "https://correiokianda.info/coreia-do-norte-promete-reforcar-arsenal-nuclear-perante-ameacas-dos-estados-unidos/",
-          "summary": "O líder da Coreia do Norte, Kim Jong-un, anunciou que vai reforçar o arsenal nuclear do país, alegando que o aumento da capacidade militar é necessário para proteger a soberania nacional perante aquilo que considera…",
-          "publishedAt": "2026-12-30T12:41:20.000Z",
-          "titleEn": "North Korea pledges to bolster its nuclear arsenal in the face of US threats",
-          "summaryEn": "North Korean leader Kim Jong-un has announced he will strengthen the country's nuclear arsenal, claiming that increasing military capability is necessary to protect national sovereignty against what he considers..."
+          "title": "CEO da Gucci chama “loucos” aos clientes que gastam milhares de euros na marca",
+          "link": "https://correiokianda.info/ceo-da-gucci-chama-loucos-aos-clientes-que-gastam-milhares-de-euros-na-marca/",
+          "summary": "O presidente executivo do grupo francês Kering, Luca de Meo, responsável pela empresa proprietária da Gucci, está a enfrentar uma onda de críticas depois de chamar “loucos” aos clientes que gastam entre 20 mil e 100 mil…",
+          "publishedAt": "2026-12-30T21:44:37.000Z"
         },
         {
-          "title": "Maná Igreja Cristã: bispos levam caso ao Constitucional",
-          "link": "https://correiokianda.info/mana-igreja-crista-bispos-levam-caso-ao-constitucional/",
-          "summary": "O Tribunal Constitucional apreciou o recurso extraordinário de inconstitucionalidade interposto por Francisco António e outros elementos da Comissão de Bispos da extinta Maná Igreja Cristã. Os recorrentes contestam o…",
-          "publishedAt": "2026-12-30T10:52:40.000Z",
-          "titleEn": "Mana Christian Church: Bishops take into account the Constitution",
-          "summaryEn": "The Constitutional Court considered the extraordinary appeal of unconstitutionality brought by Francisco António and other members of the Commission of Bishops of the defunct Mana Christian Church. The plaintiffs contest the..."
+          "title": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
+          "link": "https://correiokianda.info/papa-leao-xiv-pede-dialogo-urgente-entre-eua/",
+          "summary": "O Papa Leão XIV apelou a um diálogo urgente e construtivo entre os Estados Unidos e Cuba após os recentes ataques militares contra a ilha caribenha. O conteúdo Papa Leão XIV pede diálogo urgente entre EUA e Cuba aparece…",
+          "publishedAt": "2026-12-30T21:35:35.000Z"
         },
         {
-          "title": "Bassirou Diomaye Faye é acusado de chantagem sexual",
-          "link": "https://correiokianda.info/bassirou-diomaye-faye-e-acusado-de-chantagem-sexual/",
-          "summary": "Fatou Fall afirma ter sido demitida após recusar investidas do presidente senegalês e relata ameaças de divulgação de conteúdos privados. O conteúdo Bassirou Diomaye Faye é acusado de chantagem sexual aparece primeiro em…",
-          "publishedAt": "2026-12-30T09:13:11.000Z",
-          "titleEn": "Bassirou Diomaye Faye is accused of sexual blackmail",
-          "summaryEn": "Fatou Fall claims to have been fired after refusing investments from the Senegalese president and reports threats to release private content. The content Bassirou Diomaye Faye is accused of sexual blackmail first appears on..."
+          "title": "BASTA promete entrar na disputa pela alternância política em Angola",
+          "link": "https://correiokianda.info/basta-promete-entrar-na-disputa-pela-alternancia-politica-em-angola/",
+          "summary": "O partido BASTA promete trabalhar para conquistar espaço na disputa política nacional e assumir um papel na alternância do poder em Angola, tendo apontado a realização do congresso, marcado para Fevereiro, como uma das…",
+          "publishedAt": "2026-12-30T21:33:18.000Z"
         },
         {
-          "title": "Uganda ameaça desligar Starlink caso os EUA continuem os ataques contra Cuba",
-          "link": "https://correiokianda.info/uganda-ameaca-desligar-starlink-caso-os-eua-continuem-os-ataques-contra-cuba/",
-          "summary": "Chefe das forças armadas do Uganda ameaça cortar a rede de internet por satélite de Elon Musk caso os Estados Unidos continuem os ataques contra Cuba. O conteúdo Uganda ameaça desligar Starlink caso os EUA continuem os…",
-          "publishedAt": "2026-12-30T09:09:52.000Z",
-          "titleEn": "Uganda threatens to shut down Starlink if the US continues its attacks on Cuba",
-          "summaryEn": "Uganda's military chief threatens to cut off Elon Musk's satellite internet network if the United States continues its attacks on Cuba. The Ugandan content threatens to shut down Starlink if the U.S. continues to..."
+          "title": "Kim Jong-un diz que já tem mísseis capazes de atingir os Estados Unidos",
+          "link": "https://correiokianda.info/kim-jong-un-diz-que-ja-tem-misseis-capazes-de-atingir-os-estados-unidos/",
+          "summary": "O líder da Coreia do Norte, Kim Jong-un, afirmou que o país já posicionou mísseis balísticos intercontinentais com capacidade para atingir o território dos Estados Unidos. Segundo o dirigente norte-coreano, os sistemas…",
+          "publishedAt": "2026-12-30T21:17:07.000Z"
         },
         {
-          "title": "Ciberataques em Portugal: empresas do Estado ainda usam Windows 2003",
-          "link": "https://correiokianda.info/ciberataques-em-portugal-empresas-do-estado-ainda-usam-windows-2003/",
-          "summary": "A recente vaga de ciberataques em Portugal voltou a colocar em alerta as autoridades de segurança, com a confirmação de que a multinacional energética Repsol foi o mais recente alvo de uma intrusão informática. O ataque,…",
-          "publishedAt": "2026-12-30T08:59:38.000Z",
-          "titleEn": "Cyberattacks in Portugal: state-owned enterprises still use Windows 2003",
-          "summaryEn": "The recent wave of cyberattacks in Portugal has again alerted security authorities, with the confirmation that the multinational energy company Repsol was the latest target of a cyber intrusion. The attack..."
+          "title": "Secil Marítima diz que não define os preços dos serviços portuários e admite diálogo para baixar custos em Cabinda",
+          "link": "https://correiokianda.info/secil-maritima-diz-que-nao-define-os-precos-dos-servicos-portuarios-e-admite-dialogo-para-baixar-custos-em-cabinda/",
+          "summary": "A Secil Marítima esclareceu que não é responsável pela definição dos preços dos serviços portuários, explicando que a sua actividade está limitada ao frete marítimo e aos serviços previstos no tarifário da empresa.…",
+          "publishedAt": "2026-12-30T19:42:35.000Z"
         },
         {
-          "title": "Balanço da situação ambiental em Angola: conquistas, desafios e perspectivas para 2027",
-          "link": "https://correiokianda.info/balanco-da-situacao-ambiental-em-angola-conquistas-desafios-e-perspectivas-para-2027/",
-          "summary": "Por ocasião da aproximação do término do ano de 2026, A Minuto Verde – , enquanto organização da sociedade civil vocacionada para a defesa do ambiente e promoção do desenvolvimento sustentável, apresenta ao Correio da…",
-          "publishedAt": "2026-12-30T08:48:44.000Z",
-          "titleEn": "Assessment of the environmental situation in Angola: achievements, challenges and prospects for 2027",
-          "summaryEn": "As the year 2026 draws to a close, Minuto Verde  ⁇ , a civil society organisation dedicated to the protection of the environment and the promotion of sustainable development, presents to the Post Office the..."
+          "title": "Revista do ano leva ouvintes da Rádio Correio da Kianda a recordar 2026",
+          "link": "https://correiokianda.info/revista-do-ano-leva-ouvintes-da-radio-correio-da-kianda-a-recordar-2026/",
+          "summary": "A Rádio Correio da Kianda apresenta, no dia 31, uma emissão especial dedicada à retrospectiva dos principais acontecimentos que marcaram o ano de 2026, com início às 12 horas. Através da revista do ano, os ouvintes terão…",
+          "publishedAt": "2026-12-30T18:20:32.000Z"
         },
         {
-          "title": "Candidato da oposição promete devolver subsídios ao combustível na Nigéria",
-          "link": "https://correiokianda.info/candidato-da-oposicao-promete-devolver-subsidios-ao-combustivel-na-nigeria/",
-          "summary": "O candidato da oposição nigeriana prometeu devolver os subsídios ao combustível e à electricidade caso vença as eleições presidenciais marcadas para Janeiro. O conteúdo Candidato da oposição promete devolver subsídios ao…",
-          "publishedAt": "2026-12-30T08:46:09.000Z",
-          "titleEn": "Opposition candidate promises to return fuel subsidies to Nigeria",
-          "summaryEn": "The Nigerian opposition candidate has promised to return fuel and electricity subsidies if he wins the presidential election scheduled for January. The contents of the opposition candidate promises to return subsidies to..."
+          "title": "PRA-JA no Cunene pede maior mobilização para actualização do registo eleitoral",
+          "link": "https://correiokianda.info/pra-ja-no-cunene-pede-maior-mobilizacao-para-actualizacao-do-registo-eleitoral/",
+          "summary": "O PRA-JA Servir Angola no Cunene quer intensificar a mobilização dos cidadãos para a actualização do Registo Eleitoral Oficioso, tendo em vista as eleições gerais de 2027. A orientação foi transmitida esta quarta-feira…",
+          "publishedAt": "2026-12-30T17:54:13.000Z"
         },
         {
-          "title": "Chuva surpreende Luanda a um dia da chegada do Ano Novo",
-          "link": "https://correiokianda.info/chuva-surpreende-luanda-a-um-dia-da-chegada-do-ano-novo/",
-          "summary": "Luanda despertou debaixo de chuva esta quarta-feira, 30, numa altura em que a capital se prepara para as celebrações da passagem de ano. A precipitação, registada nas primeiras horas da manhã, poderá prolongar-se ao…",
-          "publishedAt": "2026-12-30T06:58:15.000Z",
-          "titleEn": "Rain surprises Luanda on a day of New Year's arrival",
-          "summaryEn": "Luanda woke up in the rain on Wednesday, 30th, as the capital prepares for the New Year's celebrations. The rainfall, recorded in the early hours of the morning, could last until..."
+          "title": "Líder da UNITA diz que Angola precisa de todos para avançar",
+          "link": "https://correiokianda.info/lider-da-unita-diz-que-angola-precisa-de-todos-para-avancar/",
+          "summary": "O presidente da UNITA, Adalberto Costa Júnior, defendeu a união dos angolanos como condição importante para ultrapassar os desafios do país e construir um futuro melhor, numa mensagem de esperança partilhada nas redes…",
+          "publishedAt": "2026-12-30T17:44:22.000Z"
         }
       ]
     },
@@ -198,8 +79,50 @@
         "homepage": "https://rna.ao",
         "lang": "pt-AO"
       },
-      "fetchedAt": "2026-12-30T13:23:35.201Z",
+      "fetchedAt": "2026-12-30T23:14:03.096Z",
       "items": [
+        {
+          "title": "CAF e UEFA preparam cimeira em Marrocos para debater equivalência de licenças de treinadores",
+          "link": "https://rna.ao/rna.ao/2026/12/30/caf-e-uefa-preparam-cimeira-em-marrocos-para-debater-equivalencia-de-licencas-de-treinadores/",
+          "summary": "A Confederação Africana de Futebol (CAF) e a UEFA têm prevista uma reunião no arranque de 2027, em Marrocos, com o propósito de analisar a eventual validação, no espaço europeu, das credenciais técnicas emitidas pelo…",
+          "publishedAt": "2026-12-30T22:39:53.000Z"
+        },
+        {
+          "title": "Desporto em luto: perdas em Angola e no Brasil abalam comunidade futebolística",
+          "link": "https://rna.ao/rna.ao/2026/12/30/desporto-em-luto-perdas-em-angola-e-no-brasil-abalam-comunidade-futebolistica/",
+          "summary": "O desporto nacional e internacional atravessa uma jornada de profunda consternação após o registo de três falecimentos que atingem o futebol e a arbitragem, reunindo motivos de pesar em Angola e no Brasil. No plano…",
+          "publishedAt": "2026-12-30T21:17:26.000Z"
+        },
+        {
+          "title": "FIFA volta a sancionar Kabuscorp do Palanca e impede registo de novos jogadores",
+          "link": "https://rna.ao/rna.ao/2026/12/30/fifa-volta-a-sancionar-kabuscorp-do-palanca-e-impede-registo-de-novos-jogadores/",
+          "summary": "O Kabuscorp Sport Clube do Palanca voltou a ser alvo de medidas disciplinares por parte da Federação Internacional de Futebol Associado (FIFA), desta feita devido a dívidas pendentes para com o antigo futebolista…",
+          "publishedAt": "2026-12-30T21:16:15.000Z"
+        },
+        {
+          "title": "Trabalhadores do Caminho de Ferro de Moçâmedes suspendem greve após acordo com a administração",
+          "link": "https://rna.ao/rna.ao/2026/12/30/trabalhadores-do-caminho-de-ferro-de-mocamedes-suspendem-greve-apos-acordo-com-a-administracao/",
+          "summary": "A greve dos trabalhadores do Caminho de Ferro de Moçâmedes (CFM) foi suspensa, na sequência de um entendimento alcançado entre a comissão sindical e o Conselho de Administração da empresa. A decisão surge numa altura em…",
+          "publishedAt": "2026-12-30T18:41:48.000Z"
+        },
+        {
+          "title": "Rádio Nacional de Angola transmite revista do ano nos dias 31 de Dezembro e 1 de Janeiro, a partir das 12 horas",
+          "link": "https://rna.ao/rna.ao/2026/12/30/radio-nacional-de-angola-transmite-revista-do-ano-nos-dias-31-de-dezembro-e-1-de-janeiro-a-partir-das-12-horas/",
+          "summary": "A Rádio Nacional de Angola (RNA) vai transmitir uma emissão especial dedicada à retrospectiva dos principais acontecimentos que marcaram o ano de 2026. A revista do ano será transmitida em cadeia nacional, nos dias 31 de…",
+          "publishedAt": "2026-12-30T17:32:13.000Z"
+        },
+        {
+          "title": "Procura por transporte interprovincial aumenta nas vésperas da passagem de ano",
+          "link": "https://rna.ao/rna.ao/2026/12/30/procura-por-transporte-interprovincial-aumenta-nas-vesperas-da-passagem-de-ano/",
+          "summary": "A um dia da passagem de ano, os parques de transporte público interprovincial registam uma elevada afluência de passageiros. O movimento nos terminais rodoviários é intenso, com vários cidadãos à procura de bilhetes para…",
+          "publishedAt": "2026-12-30T13:51:20.000Z"
+        },
+        {
+          "title": "Lunda-Sul regista 70 casos confirmados de Mpox",
+          "link": "https://rna.ao/rna.ao/2026/12/30/lunda-sul-regista-70-casos-confirmados-de-mpox/",
+          "summary": "A província da Lunda-Sul contabiliza 70 casos confirmados de Mpox, com os municípios de Saurimo e Cassengo a registarem o maior número de infecções. De acordo com os dados avançados pelas autoridades sanitárias, os casos…",
+          "publishedAt": "2026-12-30T13:44:30.000Z"
+        },
         {
           "title": "Industrialização do Bengo impulsiona desenvolvimento económico e gera mais de sete mil postos de trabalho",
           "link": "https://rna.ao/rna.ao/2026/12/30/industrializacao-do-bengo-impulsiona-desenvolvimento-economico-e-gera-mais-de-sete-mil-postos-de-trabalho/",
@@ -223,62 +146,6 @@
           "publishedAt": "2026-12-30T07:04:25.000Z",
           "titleEn": "Oxford Economics reviews the low growth forecast of the Angolan economy for 2026",
           "summaryEn": "The Angolan economy could grow less than initially forecast in 2026, in a scenario marked by a slowdown in economic activity and a decline in the performance of the oil sector. The prospect is of..."
-        },
-        {
-          "title": "Governadora de Icolo e Bengo ausculta hoje população do Sequele sobre acesso aos serviços sociais básicos",
-          "link": "https://rna.ao/rna.ao/2026/12/30/governadora-de-icolo-e-bengo-ausculta-hoje-populacao-do-sequele-sobre-acesso-aos-servicos-sociais-basicos/",
-          "summary": "A governadora da província de Icolo e Bengo, Milca Caquesse, mantém, nesta quarta-feira, 30 de Dezembro, um encontro de auscultação com os habitantes do município do Sequele, para conhecer as principais dificuldades que…",
-          "publishedAt": "2026-12-30T06:53:33.000Z",
-          "titleEn": "Governor of Icolo and Bengo today advises the population of Sequele on access to basic social services",
-          "summaryEn": "The governor of the province of Icolo and Bengo, Milca Caquesse, is holding an audience meeting with the residents of the municipality of Sequele on Wednesday, December 30 to learn about the main difficulties that..."
-        },
-        {
-          "title": "Conselho de Segurança da ONU não aprova resolução sobre ataque dos Estados Unidos contra Cuba",
-          "link": "https://rna.ao/rna.ao/2026/12/30/conselho-de-seguranca-da-onu-nao-aprova-resolucao-sobre-ataque-dos-estados-unidos-contra-cuba/",
-          "summary": "O Conselho de Segurança das Nações Unidas terminou sem aprovar uma resolução sobre o ataque militar norte-americano contra Cuba, apesar da condenação de vários países, que consideram a ofensiva uma violação do Direito…",
-          "publishedAt": "2026-12-30T06:46:57.000Z",
-          "titleEn": "The UN Security Council does not approve a resolution on the US attack on Cuba",
-          "summaryEn": "The United Nations Security Council has ended without passing a resolution on the U.S. military attack on Cuba, despite condemnation by several countries, which consider the offensive a violation of the right..."
-        },
-        {
-          "title": "MPLA condena ataque militar dos Estados Unidos contra Cuba e manifesta solidariedade ao povo cubano",
-          "link": "https://rna.ao/rna.ao/2026/12/30/mpla-condena-ataque-militar-dos-estados-unidos-contra-cuba-e-manifesta-solidariedade-ao-povo-cubano/",
-          "summary": "O Bureau Político do Comité Central do MPLA manifestou profunda preocupação e indignação face ao ataque militar dos Estados Unidos da América contra instalações no porto de Havana, capital de Cuba, ocorrido a 28 de…",
-          "publishedAt": "2026-12-30T06:39:55.000Z",
-          "titleEn": "MPLA condemns US military attack on Cuba and expresses solidarity with the Cuban people",
-          "summaryEn": "The Political Bureau of the MPLA Central Committee expressed deep concern and outrage at the United States military attack on facilities in the port of Havana, the capital of Cuba, on 28..."
-        },
-        {
-          "title": "Benfica dá a volta ao Sporting na Luz e mantém perseguição ao líder FC Porto",
-          "link": "https://rna.ao/rna.ao/2026/12/30/benfica-da-a-volta-ao-sporting-na-luz-e-mantem-perseguicao-ao-lider-fc-porto/",
-          "summary": "O Sport Lisboa e Benfica venceu o Sporting Clube de Portugal por 3-1, esta terça-feira, 29 de Dezembro, no Estádio da Luz, em encontro da 16.ª jornada da Liga Portugal Betclic 2026/27, num dérbi que reforçou a…",
-          "publishedAt": "2026-12-30T06:15:04.000Z",
-          "titleEn": "Benfica turns to Sporting in Luz and keeps chasing leader FC Porto",
-          "summaryEn": "Sport Lisboa and Benfica beat Sporting Clube de Portugal 3-1, this Tuesday, December 29, at the Estádio da Luz, in the 16th leg of the Portuguese Betclic League 2026/27, in a derby that strengthened the..."
-        },
-        {
-          "title": "Carnaval de Luanda 2027: Organização dos trabalhos preparatórios decorre dentro do previsto",
-          "link": "https://rna.ao/rna.ao/2026/12/29/carnaval-de-luanda-2027-organizacao-dos-trabalhos-preparatorios-decorre-dentro-do-previsto/",
-          "summary": "O Carnaval de Luanda 2027 começa a ganhar forma, com os trabalhos preparatórios a decorrerem desde Setembro. Apesar das garantias de organização por parte do Gabinete Provincial da Cultura e Turismo, os grupos…",
-          "publishedAt": "2026-12-29T16:24:39.000Z",
-          "titleEn": "Carnival of Luanda 2027: Preparation work is organised within the framework of the programme",
-          "summaryEn": "The Carnival of Luanda 2027 is beginning to take shape, with preparatory work underway since September. Despite the guarantees of organization by the provincial office of culture and tourism, the groups..."
-        },
-        {
-          "title": "Executivo constata avanço de unidades farmacêuticas na ZEE",
-          "link": "https://rna.ao/rna.ao/2026/12/29/executivo-constata-avanco-de-unidades-farmaceuticas-na-zee/",
-          "summary": "O Ministro de Estado para a Coordenação Económica, José de Lima Massano, visitou às unidades industriais de produção de soro, medicamentos e afins, na Zona Económica Especial. Participam igualmente na visita a Ministra…",
-          "publishedAt": "2026-12-29T12:20:26.000Z",
-          "titleEn": "Executive reports progress of pharmaceutical units in the EEZ",
-          "summaryEn": "The Minister of State for Economic Coordination, José de Lima Massano, visited the industrial units producing serum, medicines and the like in the Special Economic Zone. You are also taking part in the visit of the Minister..."
-        },
-        {
-          "title": "Mais de 30 cooperativas beneficiam de meios agrícolas para o reforço da actividade no campo",
-          "link": "https://rna.ao/rna.ao/2026/12/29/mais-de-30-cooperativas-beneficiam-de-meios-agricolas-para-o-reforco-da-actividade-no-campo/",
-          "summary": "O Governo Provincial do Bengo entregou a trinta cooperativas agrícolas meios para o fomento da agricultura na região. Entre os beneficiados estão dez mototaxistas e vinte e duas cooperativas que exercem a actividade no…",
-          "publishedAt": "2026-12-29T11:52:34.000Z",
-          "titleEn": "More than 30 cooperatives are benefiting from agricultural resources to boost agricultural activity",
-          "summaryEn": "The Bengo Provincial Government has provided 30 agricultural cooperatives with funds to promote agriculture in the region. Among the beneficiaries are 10 motorcycle taxi drivers and 22 cooperatives operating in the..."
         }
       ]
     }

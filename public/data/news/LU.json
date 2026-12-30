@@ -8,25 +8,56 @@
         "homepage": "https://www.rtl.lu",
         "lang": "lb"
       },
-      "fetchedAt": "2026-12-30T13:24:31.483Z",
+      "fetchedAt": "2026-12-30T23:14:42.482Z",
       "items": [
+        {
+          "title": "Op enger Terrass um Krautmaart: Mann blesséiert eng aner Persoun mat engem Messer am Gesiicht",
+          "link": "https://www.rtl.lu/news/national/mann-blesseiert-eng-aner-persoun-mat-engem-messer-am-gesiicht-1285816817",
+          "summary": "D'Police huet de presuméierten Täter gestallt. Hie gouf mat op de Policebüro geholl.",
+          "publishedAt": "2026-12-30T18:17:39.000Z"
+        },
+        {
+          "title": "Fësch oder Fleesch?: Dat kënnt zu Lëtzebuerg fir Silvester op den Dësch",
+          "link": "https://www.rtl.lu/news/national/dat-kennt-zu-letzebuerg-fir-silvester-op-den-desch-6555445",
+          "summary": "No engem gudde Chrëschtgeschäft gesäit et fir d'Geschäftsleit och op Silvester gutt aus.",
+          "publishedAt": "2026-12-30T18:00:00.000Z"
+        },
+        {
+          "title": "Um spéide Moien an am Nomëtteg: Sechs Blesséierter bei Accidenter e Mëttwoch",
+          "link": "https://www.rtl.lu/news/national/sechs-blesseierter-bei-accidenter-e-mettwoch-1902839677",
+          "summary": "D'Ekippe vum CGDIS haten e Mëttwoch vill ze dinn.",
+          "image": "https://static-prod.rtl.lu/35/69/3f03decf4e328bd1633422a15256/e22c85c600088e6fc7d7a7f6190e1031.jpg",
+          "publishedAt": "2026-12-30T16:30:30.000Z"
+        },
+        {
+          "title": "Interieur reagéiert op Resonord-Kritik: Tiers-lieu zu Clierf ass kee Problem, Epicerie schonn",
+          "link": "https://www.rtl.lu/news/national/tiers-lieu-zu-clierf-ass-kee-problem-epicerie-schonn-294442137",
+          "summary": "Et wier vum Gesetz hier net erlaabt, datt ee Sozialbüro ee kommerziell ausgeriichte Buttek bedreift oder eng ASBL dobäi ënnerstëtzt.",
+          "image": "https://static-prod.rtl.lu/13/88/9dfa1ab646c78aedc2a2c46c5155/static-prod-rtl.jpeg",
+          "publishedAt": "2026-12-30T15:00:00.000Z"
+        },
+        {
+          "title": "No Cyberattack: Geoportail nees accessibel",
+          "link": "https://www.rtl.lu/news/national/geoportail-nees-accessibel-1625092955",
+          "summary": "De Geoportail ass zanter e Mëttwoch de Mëtteg nees online.",
+          "image": "https://static-prod.rtl.lu/41/48/e609a29f47fa9193487264aeec42/1000111095.jpg",
+          "publishedAt": "2026-12-30T13:46:48.000Z"
+        },
         {
           "title": "US-Attack op Kuba: E bësse Versteesdemech vun ADR, guer kee vun déi Gréng an déi Lénk",
           "link": "https://www.rtl.lu/news/international/e-besse-versteesdemech-vun-adr-guer-kee-vun-dei-greng-an-dei-lenk-2008152271",
-          "summary": "Iwwerdeems déi Gréng an déi Lénk kloer e Broch vum internationale Recht denoncéieren, freet d'ADR méi Fakte vun der US Regierung.",
+          "summary": "Iwwerdeems déi Gréng an déi Lénk kloer e Broch vum internationale Recht denoncéieren, freet d'ADR méi Fakte vun der US-Regierung.",
           "image": "https://static-prod.rtl.lu/85/7c/163ed4a74d7586bacde5d652c3e1/afp-20261228-e3jl29f-v1-midres-cubausconflictpoliticscrisisattack.jpg",
           "publishedAt": "2026-12-30T12:59:22.000Z",
-          "titleEn": "U.S. attack on Cuba: Some misunderstanding of ADR, none of the greens and the lynchpin",
-          "summaryEn": "While the Greens and the Left clearly denounce a violation of international law, the ADR asks for more facts from the US government."
+          "titleEn": "U.S. attack on Cuba: Some misunderstanding of ADR, none of the greens and the lynchpin"
         },
         {
           "title": "Tëscht Schieren a Steeën: Chauffer no Accident aus Auto befreit",
           "link": "https://www.rtl.lu/news/national/chauffer-no-accident-aus-auto-befreit-2138370827",
-          "summary": "Viru Mëtteg hat en Automobilist um CR347 d'Gewalt iwwer säi Gefier verluer. Fir hien aus dem Auto ze schneiden, war d'Streck eng Zäit laang gespaart gewiescht.",
+          "summary": "Virun e Mëttwoch de Mëtteg hat en Automobilist um CR347 d'Gewalt iwwer säi Gefier verluer. Fir hien aus dem Auto ze schneiden, war d'Streck eng Zäit laang gespaart gewiescht.",
           "image": "https://static-prod.rtl.lu/a3/ba/ceaeaa4e4f328cc1ead103e44130/processed-9129125e-543a-4a43-989c-4f70ed50ea72.jpeg",
           "publishedAt": "2026-12-30T12:51:45.000Z",
-          "titleEn": "Between rocks and shafts: driver released from car accident",
-          "summaryEn": "Before noon, a motorist on a CR347 lost control of his vehicle. To cut him out of the car, the track had been locked for a while."
+          "titleEn": "Between rocks and shafts: driver released from car accident"
         },
         {
           "title": "Véier Joer Prisong mat Sursis probatoire: Urteel géint Schoulmeeschter wéinst sexuellem Iwwergrëff op Kand",
@@ -54,49 +85,6 @@
           "publishedAt": "2026-12-30T11:53:36.000Z",
           "titleEn": "Minister of Labour Marc Spautz: number of complaints about bullying at work in Luxembourg rose sharply",
           "summaryEn": "Since the enactment of the law against harassment at work in April 2023, ITM has registered more and more complaints."
-        },
-        {
-          "title": "Aus dem Policebulletin: Falschgeld, Drogen, eng Waff an Alkohol um Steier",
-          "link": "https://www.rtl.lu/news/national/falschgeld-drogen-eng-waff-an-alkohol-um-steier-1724052235",
-          "summary": "Zweemol war Alkohol am Spill, wéi et en Dënschdegowend gerabbelt hat. Donieft si bei Kontrollen zu Bartreng an op der Stater Gare Drogen, eng Waff a Falschgeld confisquéiert ginn.",
-          "image": "https://static-prod.rtl.lu/bc/4e/8381bd524e29b1bbcea1927ab858/a635f00eff545039c7e4d640f171d0eb.jpg",
-          "publishedAt": "2026-12-30T10:37:06.000Z",
-          "titleEn": "From the police bulletin: counterfeit money, drugs, a gun and alcohol on taxes",
-          "summaryEn": "Twice, alcohol was at stake as it struck a lightning strike. They need to be seized at checks in Bartreng and at the state stations, drugs, a weapon and counterfeit money."
-        },
-        {
-          "title": "Elo och zu Déifferdeng: Op 10 Griewer goufe Kräizer an aner Elementer geklaut",
-          "link": "https://www.rtl.lu/news/national/kraizer-fort-443128029",
-          "summary": "E weidere Kierfecht am Süde vum Land gouf Affer vu Brigangen.",
-          "publishedAt": "2026-12-30T09:40:11.000Z",
-          "titleEn": "Now to the grave: 10 graves were stolen with crosses and other items",
-          "summaryEn": "Another body massacre in the south of the country was the victim of brigands."
-        },
-        {
-          "title": "Fir déi lescht Nuecht vum Joer: Police verstäerkt Dispositif op Silvester",
-          "link": "https://www.rtl.lu/news/national/police-verstaerkt-dispositif-op-silvester-1399706777",
-          "summary": "D'Nuecht op Neijoerschdag ass fir d'Autoritéite mat vill Aarbecht verbonnen. D'Police appelléiert, sech géigesäiteg ze respektéieren.",
-          "image": "https://static-prod.rtl.lu/c9/14/5fe7162c51f8e49600f409887042/a52b8258b032eaf7937fbee971fecd46.jpg",
-          "publishedAt": "2026-12-30T09:15:01.000Z",
-          "titleEn": "For the last night of the year: Police reinforced the device on New Year's Eve",
-          "summaryEn": "New Year's Eve is busy for the authorities. The police appeal for mutual respect."
-        },
-        {
-          "title": "Täter huet sech zu Arel gestallt: Tankstell um Wandhaff, Buttek an Hotel an der Belsch iwwerfall",
-          "link": "https://www.rtl.lu/news/national/tankstell-um-wandhaff-buttek-an-hotel-an-der-belsch-iwwerfall-712049973",
-          "summary": "Duerch d'Zesummenaarbecht mat de belschen Autoritéite konnt e Mann ermëttelt ginn, dee bannent e puer Stonne fir dräi Iwwerfäll an der Grenzregioun responsabel war.",
-          "image": "https://static-prod.rtl.lu/40/81/3551fe724a23892716b3113d32aa/926ef6d348db1acfe9a55097deec9514.jpg",
-          "publishedAt": "2026-12-30T07:59:51.000Z",
-          "titleEn": "Attack on Arel: gas station, shop and hotel in Belgium",
-          "summaryEn": "In cooperation with the Belgian authorities, a man who was responsible for three assaults in the border region within hours was investigated."
-        },
-        {
-          "title": "Feier zu Crans-Montana iwwerlieft: Eliot Thelen mat Appell fir méi Empathie amplaz Kritik",
-          "link": "https://www.rtl.lu/news/national/den-eliot-thelen-doriwwer-wei-hien-dsilvesternuecht-zu-crans-montana-erlieft-huet-1713502859",
-          "summary": "Ee Joer ass et hier, dass d'Brandkatastroph zu Crans-Montana am beléifte Schwäizer Schi-Duerf 41 Leit d'Liewe kascht huet.",
-          "publishedAt": "2026-12-30T06:54:05.000Z",
-          "titleEn": "Crans-Montana fire survives: Eliot Thelen appeals for empathy instead of criticism",
-          "summaryEn": "It's been a year since the fire disaster at Crans-Montana in the popular Swiss ski village killed 41 people."
         }
       ]
     },
@@ -107,97 +95,77 @@
         "homepage": "https://www.wort.lu",
         "lang": "de"
       },
-      "fetchedAt": "2026-12-30T13:24:32.575Z",
+      "fetchedAt": "2026-12-30T23:14:42.671Z",
       "items": [
         {
-          "title": "Schauspielerin Furtwängler hält Frauenfreundschaften für beständiger",
-          "link": "https://www.wort.lu/panorama/starsandroyals/schauspielerin-furtwaengler-haelt-frauenfreundschaften-fuer-bestaendiger/106393835.html",
-          "summary": "Good News, Schicksalsschläge oder auch Gossip – in unserem Ticker berichtet die Redaktion über die lustigsten, emotionalsten und schönsten Nachrichten der VIPs, Royals, Stars und Sternchen.",
-          "image": "https://img.wort.lu/public/luxemburg/bdjevu-urn-newsml-dpa.com-20090101-261230-935-1838626.jpeg/alternates/BASE_SIXTEEN_NINE/urn_newsml_dpa.com_20090101_261230-935-1838626.jpeg",
-          "publishedAt": "2026-12-30T13:10:00.000Z",
-          "titleEn": "Actress Furtwängler considers female friendships to be more permanent",
-          "summaryEn": "Good News, Fate Strikes or even Gossip  ⁇  in our Ticker reports the most fun, emotional and beautiful news from the VIPs, Royals, stars and stars."
+          "title": "Marie Schreiber steigt in Diegem vorzeitig vom Rad",
+          "link": "https://www.wort.lu/sport/radsport/marie-schreiber-steigt-in-diegem-vorzeitig-vom-rad/4701579.html",
+          "summary": "Hier finden Sie alle wichtigen Informationen zu den besten luxemburgischen Radsportlern.",
+          "image": "https://img.wort.lu/public/sport/41af7h-gettyimages-2311893605-1.jpg/alternates/BASE_SIXTEEN_NINE/GettyImages-2311893605%201.jpg",
+          "publishedAt": "2026-12-30T19:40:00.000Z"
         },
         {
-          "title": "Wie sich der Ferrari Amalfi im Luxemburg-Test (und darüber hinaus) schlägt",
-          "link": "https://www.wort.lu/panorama/mobilitaet/wie-sich-der-ferrari-amalfi-im-luxemburg-test-und-darueber-hinaus-schlaegt/165956345.html",
-          "summary": "Obwohl der Ferrari Amalfi das Einsteigermodell der italienischen Sportwagenschmiede darstellt, entfaltet sein V8 mit 640 PS eine Leistung, die sich im Großherzogtum kaum ausfahren lässt.",
-          "image": "https://img.wort.lu/public/luxemburg/i81lo3-20261215-151300.jpg/alternates/BASE_SIXTEEN_NINE/20261215_151300.jpg",
-          "publishedAt": "2026-12-30T13:05:00.000Z",
-          "titleEn": "How the Ferrari Amalfi is doing in the Luxembourg test (and beyond)",
-          "summaryEn": "Although the Ferrari Amalfi is the entry-level model of the Italian sports car manufacturer, its 640-hp V8 delivers a performance that is hardly feasible in the Grand Duchy."
+          "title": "Kubas Präsident: US-Angriff wird uns nicht spalten",
+          "link": "https://www.wort.lu/international/kubas-praesident-us-angriff-wird-uns-nicht-spalten/166810976.html",
+          "summary": "Nach dem Angriff auf eine Militäranlage in Havanna warnt Díaz-Canel vor weiteren Gefahren in der Konfrontation mit den USA. Zugleich laufen laut Washington Gespräche. Putin telefoniert dazu mit Trump.",
+          "image": "https://img.wort.lu/public/luxemburg/zgbszl-us-angriff-auf-kuba/alternates/BASE_SIXTEEN_NINE/US-Angriff%20auf%20Kuba",
+          "publishedAt": "2026-12-30T19:17:00.000Z"
         },
         {
-          "title": "Zu Weihnachten betreten die Tiere die Bühne",
-          "link": "https://www.wort.lu/mosaik/tiere/zu-weihnachten-betreten-die-tiere-die-buehne/166584477.html",
-          "summary": "Eine stille Präsenz voller Bedeutung und Überraschungen…",
-          "image": "https://img.virgule.lu/public/luxembourg/5b8339-europeana-a7uni24vu1q-unsplash.jpg/alternates/BASE_SIXTEEN_NINE/europeana-a7uNI24Vu1Q-unsplash.jpg",
-          "publishedAt": "2026-12-30T13:00:00.000Z",
-          "titleEn": "At Christmas the animals enter the stage",
-          "summaryEn": "A silent presence full of meaning and surprises..."
+          "title": "Baltische Sender boykottieren Wiener Neujahrskonzert",
+          "link": "https://www.wort.lu/international/baltische-sender-boykottieren-wiener-neujahrskonzert/8183959.html",
+          "summary": "In Lettland, Estland und Litauen erfreut sich das Wiener Neujahrskonzert eigentlich besonderer Beliebtheit. Warum die Rundfunkanstalten die Übertragung diesmal absagen.",
+          "image": "https://img.wort.lu/public/luxemburg/5dtyac-pressekonferenz-neujahrskonzert-wiener-philharmoniker-2027/alternates/BASE_SIXTEEN_NINE/Pressekonferenz%20Neujahrskonzert%20Wiener%20Philharmoniker%202027",
+          "publishedAt": "2026-12-30T19:15:00.000Z"
         },
         {
-          "title": "Tiere im Haus: So geht’s richtig!",
-          "link": "https://www.wort.lu/mosaik/tiere/tiere-im-haus-so-gehts-richtig/166390971.html",
-          "summary": "Ob Katzen, Vögel, Kaninchen oder Fledermäuse: Tierärzte beantworten alltägliche Fragen und verraten, wie ein harmonisches, gesundes und respektvolles Zusammenleben gelingt.",
-          "image": "https://img.virgule.lu/public/luxembourg/kcu5gf-rabia-khaoula-chadli-bseaoaw9k7c-unsplash.jpg/alternates/BASE_SIXTEEN_NINE/rabia-khaoula-chadli-bSEaoAw9k7c-unsplash.jpg",
-          "publishedAt": "2026-12-30T13:00:00.000Z",
-          "titleEn": "Animals in the house: That's the way it is!",
-          "summaryEn": "Whether cats, birds, rabbits, or bats: Veterinarians answer everyday questions and tell us how to live harmoniously, healthy, and respectfully together."
+          "title": "In der Hauptstadt: Mann mit Messer angegriffen und im Gesicht verletzt",
+          "link": "https://www.wort.lu/luxemburg/zentrum/in-der-hauptstadt-mann-mit-messer-angegriffen-und-im-gesicht-verletzt/166907265.html",
+          "summary": "Die Polizei konnte einen Tatverdächtigen umgehend stellen. Der Verletzte wurde in ein Krankenhaus gebracht.",
+          "image": "https://img.wort.lu/public/luxemburg/8grwc1-police-presence-in-quartier-gare-luxembourg/alternates/BASE_SIXTEEN_NINE/police%20presence%20in%20quartier%20gare%20%20Luxembourg",
+          "publishedAt": "2026-12-30T18:35:00.000Z"
         },
         {
-          "title": "Als ich dann doch zum FC Bayern wollte, traf ich Franck Ribéry in der Küche",
-          "link": "https://www.wort.lu/sport/als-ich-dann-doch-zum-fc-bayern-wollte-traf-ich-franck-ribery-in-der-kueche/166373102.html",
-          "summary": "Eine Dienstreise nach München wird zur Jagd nach zwei Tickets für die Champions League.",
-          "image": "https://img.wort.lu/public/sport/v1852s-gettyimages-2308453103.jpg/alternates/BASE_SIXTEEN_NINE/GettyImages-2308453103.jpg",
-          "publishedAt": "2026-12-30T13:00:00.000Z",
-          "titleEn": "When I was going to Bayern, I met Franck Ribéry in the kitchen.",
-          "summaryEn": "A tour of duty to Munich will be the hunt for two tickets to the Champions League."
+          "title": "Feuerwerk und Böller: Nur nüchterne Personen sollten Pyrotechnik zünden",
+          "link": "https://www.wort.lu/luxemburg/stadaland/feuerwerk-und-boeller-nur-nuechterne-personen-sollten-pyrotechnik-zuenden/166858852.html",
+          "summary": "CGDIS und Polizei mahnen zu besonderer Vorsicht. 16-mal musste die Feuerwehr seit 2020 ausrücken, um durch Feuerwerkskörper verursachte Brände zu löschen.",
+          "image": "https://img.wort.lu/public/luxemburg/4ev9o8-f18410106.jpg/alternates/BASE_SIXTEEN_NINE/f18410106.JPG",
+          "publishedAt": "2026-12-30T18:00:00.000Z"
         },
         {
-          "title": "Verletzung überstanden: Leandro Barreiro ist zurück bei Benfica",
-          "link": "https://www.wort.lu/sport/fussball/verletzung-ueberstanden-leandro-barreiro-ist-zurueck-bei-benfica/4662700.html",
-          "summary": "Wie schlagen sich die luxemburgischen Fußballer im Ausland? Im Ticker erfahren Sie die wichtigsten Informationen.",
-          "image": "https://img.wort.lu/public/sport/1kc6mg-hau8kbew8aajc9o.jpeg/alternates/BASE_SIXTEEN_NINE/Hau8kbEW8AAJC9o.jpeg",
-          "publishedAt": "2026-12-30T12:56:30.000Z",
-          "titleEn": "Leandro Barreiro is back at Benfica",
-          "summaryEn": "How are Luxembourg's footballers doing abroad? The Ticker will give you the most important information."
+          "title": "Jahreswendeblues: So überstehen Sie den Wechsel",
+          "link": "https://www.wort.lu/panorama/gesundesleben/jahreswendeblues-so-ueberstehen-sie-den-wechsel/166739502.html",
+          "summary": "Das alte Jahr neigt sich dem Ende entgegen, das neue bringt viel Unbekanntes mit sich. Nicht jeder freut sich auf diese Wende. Was im Vorfeld und Akutfall helfen kann.",
+          "image": "https://img.wort.lu/public/luxemburg/yn7zv5-shutterstock-2709135353.jpg/alternates/BASE_SIXTEEN_NINE/shutterstock_2709135353.jpg",
+          "publishedAt": "2026-12-30T18:00:00.000Z"
         },
         {
-          "title": "Verteidigung der Demokratie",
-          "link": "https://www.wort.lu/meinung/leserbriefe/verteidigung-der-demokratie/166801592.html",
-          "summary": "Das Gefühl, politisch nicht vertreten zu sein, fördert Politikverdrossenheit, die Abkehr von demokratischen Parteien und den Zulauf zu rechtsextremen Kräften, so der Autor",
-          "image": "https://img.wort.lu/public/luxemburg/c9o35o-th-36435690-20251231.jpg/alternates/BASE_SIXTEEN_NINE/TH_36435690_20251231.JPG",
-          "publishedAt": "2026-12-30T11:54:48.000Z",
-          "titleEn": "Defence of democracy",
-          "summaryEn": "The feeling of being politically unrepresented encourages political craziness, the withdrawal of democratic parties and the rise of far-right forces, according to the author."
+          "title": "Als ich einen Werder-Profi in Rümelingen am Bierstand traf",
+          "link": "https://www.wort.lu/sport/als-ich-einen-werder-profi-in-ruemelingen-am-bierstand-traf/166683185.html",
+          "summary": "Eine redaktionelle Entscheidung bescherte mir ein ereignisreiches Länderspieljahr. In Erinnerung blieben eine ungewöhnliche Kulisse in Ungarn und eine Aktion von Medina Desic.",
+          "image": "https://img.wort.lu/public/luxemburg/xhjohj-gettyimages-2240004098.jpg/alternates/BASE_SIXTEEN_NINE/GettyImages-2240004098.jpg",
+          "publishedAt": "2026-12-30T17:45:00.000Z"
         },
         {
-          "title": "Bilder des Tages: Ein kleines Boot für ein gutes Jahr 2027",
-          "link": "https://www.wort.lu/international/bilder-des-tages-ein-kleines-boot-fuer-ein-gutes-jahr-2027/163410065.html",
-          "summary": "Spektakuläre Fotos, Erschreckendes und Schnappschüsse aus aller Welt. Kurz und prägnant gebündelt in unserer Rubrik „Bilder des Tages“.",
-          "image": "https://img.wort.lu/public/luxemburg/r8xz6p-urn-newsml-dpa.com-20090101-261230-99-695697-1.jpeg/alternates/BASE_SIXTEEN_NINE/urn_newsml_dpa.com_20090101_261230-99-695697%201.jpeg",
-          "publishedAt": "2026-12-30T11:28:00.000Z",
-          "titleEn": "Pictures of the day: A small boat for a good year 2027",
-          "summaryEn": "Spectacular photos, scary and snapshots from all over the world. Brief and concise in our section  ⁇  Images of the day ⁇ ."
+          "title": "Acht Tote bei Hauseinsturz – Mordverdacht gegen Bewohner",
+          "link": "https://www.wort.lu/panorama/acht-tote-bei-hauseinsturz-mordverdacht-gegen-bewohner/166905572.html",
+          "summary": "Acht Menschen sind bei dem Hauseinsturz aus dem Leben gerissen worden. Jetzt erhärtet sich der Verdacht, dass ein Hausbewohner verantwortlich sein könnte. Ermittelt wird wegen achtfachen Mordes.",
+          "image": "https://img.virgule.lu/public/luxembourg/yb6dxv-nach-dem-einsturz-eines-wohnhauses-in-leverkusen/alternates/BASE_SIXTEEN_NINE/Nach%20dem%20Einsturz%20eines%20Wohnhauses%20in%20Leverkusen",
+          "publishedAt": "2026-12-30T17:38:17.000Z"
         },
         {
-          "title": "AfD bei 28 Prozent: Wie Friedrich Merz sein großes Versprechen verspielt",
-          "link": "https://www.wort.lu/international/afd-bei-28-prozent-wie-friedrich-merz-sein-grosses-versprechen-verspielt/166879982.html",
-          "summary": "2018 wollte er die Rechten halbieren, heute regieren sie in Magdeburg. Nun bekommt der Kanzler auch noch eine Gegenspielerin, die den Machtkampf nicht scheut.",
-          "image": "https://img.wort.lu/public/luxemburg/tk50eo-friedrich-merz/alternates/BASE_SIXTEEN_NINE/Friedrich%20Merz",
-          "publishedAt": "2026-12-30T11:00:00.000Z",
-          "titleEn": "AfD at 28 per cent: How Friedrich Merz played out his big promise",
-          "summaryEn": "In 2018, he wanted to halve the right, today they rule in Magdeburg. Now the chancellor gets another opponent who's not afraid of the power struggle."
+          "title": "Diesel und Heizöl werden vor Silvester ein gutes Stück günstiger",
+          "link": "https://www.wort.lu/luxemburg/diesel-und-heizoel-werden-vor-silvester-ein-gutes-stueck-guenstiger/166903493.html",
+          "summary": "Verbraucher von Diesel und Heizöl starten mit günstigeren Literpreisen ins neue Jahr. Wer Benzin tankt, Super 95 oder Super 98, muss weiterhin den alten Preis bezahlen.",
+          "image": "https://img.wort.lu/public/wirtschaft/ls21ut-tankstelle-wasserbillig-luxemburg.jpg/alternates/BASE_SIXTEEN_NINE/Tankstelle-Wasserbillig-Luxemburg.jpg",
+          "publishedAt": "2026-12-30T17:00:00.000Z"
         },
         {
-          "title": "2026 gab es haufenweise Rücktritte in den Gemeinden",
-          "link": "https://www.wort.lu/luxemburg/stadaland/2026-gab-es-haufenweise-ruecktritte-in-den-gemeinden/166789110.html",
-          "summary": "Mancherorts waren die Änderungen geplant, andernorts kamen sie überraschend. Ein Überblick, wie die Karten in den Rathäusern neu gemischt wurden.",
-          "image": "https://img.wort.lu/public/luxemburg/nlorz8-gemeinden-buergermeister-schoeffenrat-personalwechsel-kommunalpolitik-ruecktritte-2026/alternates/BASE_SIXTEEN_NINE/gemeinden-buergermeister-schoeffenrat-personalwechsel-kommunalpolitik-ruecktritte-2026",
-          "publishedAt": "2026-12-30T11:00:00.000Z",
-          "titleEn": "By 2026 there were a large number of resignations in the municipalities.",
-          "summaryEn": "In some places the changes were planned, in others they came as a surprise. An overview of how the maps were re-mixed in the town halls."
+          "title": "2027 darf nicht zum Auftakt für das Wahljahr werden",
+          "link": "https://www.wort.lu/meinung/leitartikel/2027-darf-nicht-zum-auftakt-fuer-das-wahljahr-werden/166899722.html",
+          "summary": "Personaldebatten und parteipolitische Profilierung dürften das kommende Jahr prägen. Doch ebenso entscheidend ist die Frage, welche langfristigen Perspektiven die Parteien dem Land bieten.",
+          "image": "https://img.wort.lu/public/luxemburg/qerj8c-state-of-the-union-by-luc-frieden-chambre-des-deputes-luxembourg-19.05.2026-photo-christophe-olinger/alternates/BASE_SIXTEEN_NINE/State%20of%20the%20Union%20by%20Luc%20Frieden%20Chambre%20des%20Deputes%20Luxembourg%2019.05.2026%20Photo%20Christophe%20Olinger",
+          "publishedAt": "2026-12-30T17:00:00.000Z"
         }
       ]
     },
@@ -208,8 +176,43 @@
         "homepage": "https://www.luxtimes.lu",
         "lang": "en"
       },
-      "fetchedAt": "2026-12-30T13:24:34.481Z",
+      "fetchedAt": "2026-12-30T23:14:42.799Z",
       "items": [
+        {
+          "title": "Teacher convicted of abusing nine-year-old pupil",
+          "link": "https://www.luxtimes.lu/luxembourg/teacher-convicted-of-abusing-nine-year-old-pupil/166902010.html",
+          "summary": "The offences allegedly took place in autumn 2021 at a private school in Belair",
+          "image": "https://img.wort.lu/public/luxemburg/stadaland/9jgc1g-salle-1.07-3-marc-wilwert.jpeg/alternates/BASE_SIXTEEN_NINE/Salle%201.07%203%20Marc%20Wilwert.jpeg",
+          "publishedAt": "2026-12-30T16:21:32.000Z"
+        },
+        {
+          "title": "Can artificial intelligence master the ‘Sproochentest’?",
+          "link": "https://www.luxtimes.lu/luxembourg/can-artificial-intelligence-master-the-sproochentest/166892514.html",
+          "summary": "Researcher Cédric Lothritz and his team tested different language models in Luxembourgish, but even the best still stumble with words like ‘Kaweechelchen’",
+          "image": "https://img.wort.lu/public/luxemburg/t21sq-can-ai-pass-luxembourgisch-language-tests-interview-with-cedric-lothritz-list/alternates/BASE_SIXTEEN_NINE/Can%20AI%20pass%20luxembourgisch%20language%20tests%20Interview%20with%20C%C3%A9dric%20Lothritz%20LIST",
+          "publishedAt": "2026-12-30T16:00:00.000Z"
+        },
+        {
+          "title": "Fivefold rise in participation in Luxembourg’s state-backed employment schemes",
+          "link": "https://www.luxtimes.lu/luxembourg/fivefold-rise-in-participation-in-luxembourgs-state-backed-employment-schemes/166896696.html",
+          "summary": "A July reform made Adem responsible for paying allowances directly, aiming to cut red tape for employers and encourage greater participation",
+          "image": "https://img.luxtimes.lu/public/luxembourg/mylx03-th-25470563-20220217.jpg/alternates/BASE_SIXTEEN_NINE/TH_25470563_20220217.jpg",
+          "publishedAt": "2026-12-30T15:26:24.000Z"
+        },
+        {
+          "title": "‘We don’t just rent out rooms’: How one couple is rethinking co-living in Luxembourg",
+          "link": "https://www.luxtimes.lu/luxembourg/we-dont-just-rent-out-rooms-how-one-couple-is-rethinking-co-living-in-luxembourg/166878448.html",
+          "summary": "For 13 years, Carole Brochard and Zoran Leka have built more than shared homes, offering newcomers a place to settle and connect",
+          "image": "https://img.virgule.lu/public/luxembourg/x0juup-mycoloc.lu-maison-de-colocation-a-dudelange-28.12.26-photo-laurent-sturm/alternates/BASE_SIXTEEN_NINE/mycoloc.lu%20Maison%20de%20colocation%20%C3%A0%20Dudelange%2028.12.26%20Photo%20Laurent%20Sturm",
+          "publishedAt": "2026-12-30T15:00:00.000Z"
+        },
+        {
+          "title": "Trump says Iran may be source of ‘powerful’ Cuban weapons",
+          "link": "https://www.luxtimes.lu/luxembourg/trump-says-iran-may-be-source-of-powerful-cuban-weapons/166895204.html",
+          "summary": "Netanyahu’s office calls report of Iran drones in Cuba ‘fake news’",
+          "image": "https://img.luxtimes.lu/public/luxembourg/dqma73-us-prasident-trump/alternates/BASE_SIXTEEN_NINE/US-Pr%C3%A4sident%20Trump",
+          "publishedAt": "2026-12-30T14:31:04.000Z"
+        },
         {
           "title": "New Year’s public transport schedule: what is running and when",
           "link": "https://www.luxtimes.lu/luxembourg/new-years-public-transport-schedule-what-is-running-and-when/166859910.html",
@@ -244,41 +247,6 @@
           "summary": "EU member states balk at proposed Moscow venue and insist on choosing their own representatives",
           "image": "https://img.luxtimes.lu/public/luxembourg/dcvs9-afp-e3m26gf.jpg/alternates/BASE_SIXTEEN_NINE/AFP_E3M26GF.jpg",
           "publishedAt": "2026-12-30T09:49:02.000Z"
-        },
-        {
-          "title": "Administration sets goal to enable tax returns in just a few clicks",
-          "link": "https://www.luxtimes.lu/luxembourg/administration-sets-goal-to-enable-tax-returns-in-just-a-few-clicks/166873682.html",
-          "summary": "Luxembourg’s tax authority is set to undergo a comprehensive transformation with a new IT system, the use of AI and changes to internal workflows",
-          "image": "https://img.wort.lu/public/luxemburg/vfqlng-itv.-jean-paul-olinger-steuerverwaltung-und-patrick-houtsch-ctie-digitalisierungs/alternates/BASE_SIXTEEN_NINE/Itv.%20Jean-Paul%20Olinger%20Steuerverwaltung%20und%20Patrick%20Houtsch%20CTIE%20Digitalisierungs",
-          "publishedAt": "2026-12-30T09:32:27.000Z"
-        },
-        {
-          "title": "Meta AI chief apologises for ‘totally dumb’ remarks to founders",
-          "link": "https://www.luxtimes.lu/businessandfinance/meta-ai-chief-apologises-for-totally-dumb-remarks-to-founders/166872247.html",
-          "summary": "Alexandr Wang said his remark ‘humans are so stupid. AI is definitely going to be better at building businesses than humans’ was taken out of context",
-          "image": "https://img.luxtimes.lu/public/luxembourg/yfuzbb-urn-newsml-dpa.com-20090101-260924-911-001912.jpeg/alternates/BASE_SIXTEEN_NINE/urn_newsml_dpa.com_20090101_260924-911-001912.jpeg",
-          "publishedAt": "2026-12-30T07:30:00.000Z"
-        },
-        {
-          "title": "Affordable housing in Luxembourg: What changes from 1 January?",
-          "link": "https://www.luxtimes.lu/luxembourg/affordable-housing-in-luxembourg-what-changes-from-1-january/166843908.html",
-          "summary": "New year, new rules: more state funding for solar panels and tightening requirements for shared accomodation",
-          "image": "https://img.virgule.lu/public/luxembourg/d3s6mx-logements-abordables-snhbm-bilan-2024.jpg/alternates/BASE_SIXTEEN_NINE/logements-abordables-snhbm-bilan-2024.jpg",
-          "publishedAt": "2026-12-30T05:00:00.000Z"
-        },
-        {
-          "title": "The struggles of raising children without family nearby",
-          "link": "https://www.luxtimes.lu/yourluxembourg/educationandfamily/the-struggles-of-raising-children-without-family-nearby/12147983.html",
-          "summary": "‘We both have to work full time to afford living in Luxembourg but I feel guilty because our children spend long hours in childcare’",
-          "image": "https://img.luxtimes.lu/public/luxembourg/3e569o-dc3f5f32-0782-4d05-b3b3-0e3f036a69e6.png/alternates/BASE_SIXTEEN_NINE/dc3f5f32-0782-4d05-b3b3-0e3f036a69e6.png",
-          "publishedAt": "2026-12-30T05:00:00.000Z"
-        },
-        {
-          "title": "Putin joins world leaders in condemning US strikes on Cuba",
-          "link": "https://www.luxtimes.lu/world/putin-joins-world-leaders-in-condemning-us-strikes-on-cuba/166862422.html",
-          "summary": "British Prime Minister Andy Burnham says London ‘can’t support’ attack",
-          "image": "https://img.wort.lu/public/luxemburg/rdazwo-russlands-prasident-putin/alternates/BASE_SIXTEEN_NINE/Russlands%20Pr%C3%A4sident%20Putin",
-          "publishedAt": "2026-12-29T17:00:00.000Z"
         }
       ]
     }
