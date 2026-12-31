@@ -8,8 +8,34 @@
         "homepage": "https://www.dr.dk/nyheder",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-31T13:40:08.214Z",
+      "fetchedAt": "2026-12-31T23:06:18.729Z",
       "items": [
+        {
+          "title": "Trump udpeger miljøchef til fungerende FN-ambassadør",
+          "link": "https://www.dr.dk/nyheder/seneste/trump-udpeger-miljoechef-til-fungerende-fn-ambassadoer",
+          "image": "https://asset.dr.dk/drdk/umbraco-images/dv1pfqgx/20260629-215031-3.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
+          "publishedAt": "2026-12-31T21:47:34.000Z"
+        },
+        {
+          "title": "Kvinde i 80'erne død i lejlighedsbrand i Risskov",
+          "link": "https://www.dr.dk/nyheder/seneste/kvinde-i-80-erne-doed-i-lejlighedsbrand-i-risskov",
+          "publishedAt": "2026-12-31T21:10:33.000Z"
+        },
+        {
+          "title": "Mette Frederiksen reagerer på 'krudtkrig' i Odense",
+          "link": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-reagerer-paa-krudtkrig-i-odense",
+          "publishedAt": "2026-12-31T17:10:20.000Z"
+        },
+        {
+          "title": "Mindst 65 menes at være døde efter lavine i indisk landsby",
+          "link": "https://www.dr.dk/nyheder/seneste/mindst-65-menes-vaere-doede-efter-lavine-i-indisk-landsby",
+          "publishedAt": "2026-12-31T16:09:56.000Z"
+        },
+        {
+          "title": "USA forbyder salg af kinesiske biler",
+          "link": "https://www.dr.dk/nyheder/seneste/usa-forbyder-salg-af-kinesiske-biler",
+          "publishedAt": "2026-12-31T13:52:58.000Z"
+        },
         {
           "title": "Guccis moderselskab smed 157.000 luksustasker og sko ud på ét år",
           "link": "https://www.dr.dk/nyheder/seneste/guccis-moderselskab-smed-157-000-luksustasker-og-sko-ud-paa-et-aar",
@@ -39,41 +65,6 @@
           "link": "https://www.dr.dk/nyheder/seneste/politiet-kommer-med-opfordring-det-er-ikke-fyrvaerkeri",
           "publishedAt": "2026-12-31T05:17:46.000Z",
           "titleEn": "The police are calling: This is NOT fireworks."
-        },
-        {
-          "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
-          "link": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/kcshmddh/20261119-101831-6.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-31T03:17:56.000Z",
-          "titleEn": "Putin and Xi wish each other a happy New Year and will strengthen their relationship in 2027"
-        },
-        {
-          "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
-          "link": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/323fzakf/20261225-225944-5.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-31T00:56:59.000Z",
-          "titleEn": "At least 37 dead in extreme heat waves of up to 55 degrees in Argentina"
-        },
-        {
-          "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
-          "link": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/qhgb15jb/20260819-095042-l.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-30T22:56:14.000Z",
-          "titleEn": "Tech giants face defeat in the fight against child use of social media"
-        },
-        {
-          "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
-          "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018#liveblog-embed",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/fjhkruly/20261230-231655-1_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-30T22:18:12.000Z",
-          "titleEn": "Red card kickstarter Liverpool comeback that ends in a big win"
-        },
-        {
-          "title": "Crystal Palace skuffer på hjemmebane",
-          "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790#liveblog-embed",
-          "image": "https://asset.dr.dk/drdk/umbraco-images/npodd5ef/20261230-203438-2_crop001.jpg?im=AspectCrop=(1200,675),xPosition=.5,yPosition=.5;Resize=(1200,675)&impolicy=medium",
-          "publishedAt": "2026-12-30T21:35:48.000Z",
-          "titleEn": "Crystal Palace disappointed at home"
         }
       ]
     },
@@ -84,93 +75,77 @@
         "homepage": "https://politiken.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-31T13:40:08.374Z",
+      "fetchedAt": "2026-12-31T23:06:19.431Z",
       "items": [
         {
-          "title": "Mens unge i Odense er i 'krudtkrig' med hinanden, er der fred i Storkøbenhavn",
-          "link": "https://politiken.dk/danmark/art11115561/Mens-unge-i-Odense-er-i-krudtkrig-med-hinanden-er-der-fred-i-Stork%C3%B8benhavn",
-          "summary": "Fænomenet krudtkrig hærger i Odenses centrum, men uroen har ikke bredt sig. Til gengæld har politiet over hele landet haft travlt med for tidligt affyret fyrværkeri.",
-          "image": "https://politiken.dk/incoming/img11115584.mdocrb/ORIGINALS/original_960/Nyt%C3%A5rsaften",
-          "publishedAt": "2026-12-31T13:20:43.000Z",
-          "titleEn": "While young people in Odense are in 'grain war' with each other, there is peace in Storkøbenhavn",
-          "summaryEn": "The phenomenon of war rages in the center of Odessa, but the unrest has not spread. In return, police across the country have been busy with premature fireworks."
+          "title": "Ny viden om, hvad der afholder folk fra at få børn, vækker opsigt",
+          "link": "https://politiken.dk/danmark/oekonomi/art11090740/Ny-viden-om-hvad-der-afholder-folk-fra-at-f%C3%A5-b%C3%B8rn-v%C3%A6kker-opsigt",
+          "summary": "Forskere har famlet efter forklaringer på, hvorfor vi får færre børn i disse år. Nu viser en undersøgelse, at boligmarkedet meget vel kan være en af årsagerne.",
+          "image": "https://politiken.dk/incoming/img11113080.w12fbb/ORIGINALS/original_960/b%C3%B8rn%20og%20parcelhus",
+          "publishedAt": "2026-12-31T19:56:49.000Z"
         },
         {
-          "title": "Ministeren havde så meget adrenalin i kroppen, at hun kom til at bande. Men hun fortryder ikke sammenbrud",
-          "link": "https://politiken.dk/klima/art11103878/Ministeren-havde-s%C3%A5-meget-adrenalin-i-kroppen-at-hun-kom-til-at-bande.-Men-hun-fortryder-ikke-sammenbrud",
-          "summary": "Klimaministeren er gået fra den ene dårlige nyhed til den anden. Nu vil hun en gang for alle løse problemet med de fattige landes utilfredshed over manglende klimahjælp for at sikre deres støtte.",
-          "image": "https://politiken.dk/incoming/img11104121.pl628j/ORIGINALS/original_960/COP31",
-          "publishedAt": "2026-12-31T12:25:09.000Z",
-          "titleEn": "The minister had so much adrenaline in her body that she started screaming. But she doesn't regret breaking up.",
-          "summaryEn": "The climate minister has gone from one bad news to another. Now she will solve once and for all the problem of the dissatisfaction of poor countries with the lack of climate aid to ensure their support."
+          "title": "To danske fans er dybt uenige: »Det er da et skideslapt sted«",
+          "link": "https://politiken.dk/kultur/film_og_tv/art11114803/%C2%BBDet-er-da-et-skideslapt-sted%C2%AB",
+          "summary": "Skal man boykotte den rekordpopulære Harry Potter-serie eller ej? To danske fans er dybt uenige.",
+          "image": "https://politiken.dk/incoming/img11115223.7d3c7b/ORIGINALS/original_960/FILM-FANTASTIC%20BEASTS-DUMBLEDORE%20PREMIERE",
+          "publishedAt": "2026-12-31T18:53:56.000Z"
         },
         {
-          "title": "Manchester City blev kendt skyldig i 114 ud af 115 anklagepunkter",
-          "link": "https://politiken.dk/sport/art11083157/Manchester-City-blev-kendt-skyldig-i-114-ud-af-115-anklagepunkter",
-          "summary": "Cykelfænomenet Tadej Pogacar vandt Tour de France for femte gang, Kimi Antonelli blev historiens yngste verdensmester i Formel 1 og Spanien vandt fodbold-VM. Her er, hvad vi husker det internationale sportsår for.",
-          "publishedAt": "2026-12-31T11:51:34.000Z",
-          "titleEn": "Manchester City was found guilty of 114 of 115 charges.",
-          "summaryEn": "Cycling phenomenon Tadej Pogacar won the Tour de France for the fifth time, Kimi Antonelli became the youngest ever world champion in Formula One history and Spain won the World Cup. Here's what we remember the International Year of Sports for."
+          "title": "Retoriker: Jeg undrer mig over, at kongen brugte netop den vending",
+          "link": "https://politiken.dk/danmark/art11074179/Jeg-undrer-mig-over-at-kongen-brugte-netop-den-vending1",
+          "summary": "Det var en eftertænksom omsorgstale om den værdi, vi mennesker har for hinanden, vurderer retoriker om kongens nytårstale. Og så rummede den to herlige selvironiske bemærkninger.",
+          "image": "https://politiken.dk/incoming/img11115649.tuf2ji/ORIGINALS/original_960/H.M",
+          "publishedAt": "2026-12-31T18:52:48.000Z"
         },
         {
-          "title": "Det kan koste bøder at bruge nødblus som nytårsraket",
-          "link": "https://politiken.dk/danmark/art11115546/Det-kan-koste-b%C3%B8der-at-bruge-n%C3%B8dblus-som-nyt%C3%A5rsraket",
-          "summary": "Man må ikke skyde nødblus af for sjov, lyder melding fra politiet, efter at to nødblus blev affyret over land.",
-          "publishedAt": "2026-12-31T11:38:03.000Z",
-          "titleEn": "It could cost you a fine to use a fire extinguisher as a New Year's rocket.",
-          "summaryEn": "Do not fire emergency bullets for fun, according to a police report, after two shots were fired over land."
+          "title": "Læs hele kongens nytårstale fra 2026 her",
+          "link": "https://politiken.dk/danmark/art11115652/L%C3%A6s-hele-kongens-nyt%C3%A5rstale-fra-2026-her",
+          "summary": "Her kan du læse en transkription af H.M. Kongens nytårstale, som han holdt 31. december, 2026.",
+          "image": "https://politiken.dk/incoming/img11115651.k03vqq/ORIGINALS/original_960/H.M",
+          "publishedAt": "2026-12-31T18:06:50.000Z"
         },
         {
-          "title": "Fuglebesætning nær Billund er smittet med fugleinfluenza",
-          "link": "https://politiken.dk/danmark/art11115563/Fuglebes%C3%A6tning-n%C3%A6r-Billund-er-smittet-med-fugleinfluenza",
-          "summary": "Fødevarestyrelsen opfordrer fjerkræsejere til at være opmærksomme efter nyt udbrud af fugleinfluenza.",
-          "publishedAt": "2026-12-31T11:37:21.000Z",
-          "titleEn": "Bird stocks near Billund are infected with avian influenza",
-          "summaryEn": "The Food and Drug Administration urges poultry owners to be vigilant in the event of a new outbreak of avian influenza."
+          "title": "December fortsætter med at trække turister til – to nationaliteter skiller sig ud",
+          "link": "https://politiken.dk/rejser/art11114771/December-forts%C3%A6tter-med-at-tr%C3%A6kke-turister-til-%E2%80%93-to-nationaliteter-skiller-sig-ud",
+          "summary": "Hovedstaden og feriehuse ved kysten trækker udenlandske besøgende til Danmark i julemåneden. De kommer blandt andet for at gå ture langs de danske kyster, og opleve vores livsstil, design og mad.",
+          "image": "https://politiken.dk/incoming/img11114807.cg438h/ORIGINALS/original_960/Danmarks%20omd%C3%B8mme",
+          "publishedAt": "2026-12-31T16:57:07.000Z"
         },
         {
-          "title": "»Ideen er at skræmme folk væk fra de sociale ydelser«",
-          "link": "https://politiken.dk/danmark/politik/art11089102/%C2%BBIdeen-er-at-skr%C3%A6mme-folk-v%C3%A6k-fra-de-sociale-ydelser%C2%AB",
-          "summary": "Langt de fleste af de kontanthjælpsmodtagere, der har arbejdspligt, sidder fast på en lav ydelse, mener forsker.",
-          "image": "https://politiken.dk/incoming/img11110501.12iuad/ORIGINALS/original_960/RB%20PLUS%20Tvivl%20om%20Thornings%20nyttejob",
-          "publishedAt": "2026-12-31T11:29:24.000Z",
-          "titleEn": "⁇ The idea is to scare people away from social services ⁇",
-          "summaryEn": "The vast majority of cash-aid recipients who are employed are stuck in a low income environment, researchers say."
+          "title": "Hendes bog lander perfekt i mørket",
+          "link": "https://politiken.dk/kultur/boger/art11099510/Hendes-bog-lander-perfekt-i-m%C3%B8rket",
+          "summary": "Hannah Arendts portrætter af det 20. århundredes tænkere og forfattere er også et forsvar for en oplysningstradition, hvor menneskeligheden står over sandheden. Hendes budskab er vigtigt netop nu.",
+          "image": "https://politiken.dk/incoming/img11103339.ml2bsc/ORIGINALS/original_960/Hannah%20Arendt%20German-American%20political%20scientist%20c1963",
+          "publishedAt": "2026-12-31T15:55:13.000Z"
         },
         {
-          "title": "Iran er klar til krig efter mediemelding om Trumps angrebsovervejelser",
-          "link": "https://politiken.dk/internationalt/art11115552/Iran-er-klar-til-krig-efter-mediemelding-om-Trumps-angrebsovervejelser",
-          "summary": "Eventuelle nye angreb mod Iran vil ifølge landets udenrigsminister ikke kun true landet selv, men regionen.",
-          "publishedAt": "2026-12-31T11:22:48.000Z",
-          "titleEn": "Iran is ready for war after media reports of Trump's plans to attack",
-          "summaryEn": "Any new attacks on Iran, according to the country's foreign minister, will threaten not only the country itself but the region."
+          "title": "Hun fik nok under sin barsel: »Jeg skal fandme ikke være en af dem, der står tilbage uden noget«",
+          "link": "https://politiken.dk/danmark/art11054313/%C2%BBJeg-skal-fandme-ikke-v%C3%A6re-en-af-dem-der-st%C3%A5r-tilbage-uden-noget%C2%AB",
+          "summary": "Under sin første barsel tog Emma Slot Therkildsen en økonomisk beslutning, der indtil videre har båret frugt. Voksende tendens blandt kvinder er »enormt positiv«, mener investeringscoach.",
+          "image": "https://politiken.dk/incoming/img11098309.9kycon/ORIGINALS/original_960/Emma2",
+          "publishedAt": "2026-12-31T15:49:59.000Z"
         },
         {
-          "title": "Værsgo! Her får du en playliste med sangene, du skal danse til nytårsaften",
-          "link": "https://politiken.dk/kultur/musik/art11053854/V%C3%A6rsgo-Her-f%C3%A5r-du-en-playliste-med-sangene-du-skal-danse-til-nyt%C3%A5rsaften",
-          "summary": "Det er atter tid til at springe på hovedet ind i et nyt år, skære kransekagen ud og kridte danseskoene. Lucia Odoom har håndplukket en optimistisk playliste til din nytårsfest.",
-          "image": "https://politiken.dk/incoming/img11100665.roq27g/ORIGINALS/original_960/DM%20i%20Disco-dans",
-          "publishedAt": "2026-12-31T11:19:20.000Z",
-          "titleEn": "There you go! Here's a playlist of the songs you have to dance to for New Year's Eve.",
-          "summaryEn": "It's time to head back into a new year, cut the crown cake and make the dance shoes. Lucia Odoom has handpicked an optimistic playlist for your New Year's party."
+          "title": "Her er fem frække åbningssætninger, der gør dig til den lækreste ved nytårsfesten",
+          "link": "https://politiken.dk/debat/klummer/art11115608/Her-er-fem-fr%C3%A6kke-%C3%A5bningss%C3%A6tninger-der-g%C3%B8r-dig-til-den-l%C3%A6kreste-ved-nyt%C3%A5rsfesten",
+          "summary": "Når kongen har sagt sin bid, er det din tur. Husk, at angreb er det bedste forsvar. Her er fem åbningssætningner, der vil få dig til at fremstå lækker og Politikenagtig.",
+          "image": "https://politiken.dk/incoming/img11115626.xqi58d/ORIGINALS/original_960/Bagsiden-middagsaftale",
+          "publishedAt": "2026-12-31T15:48:36.000Z"
         },
         {
-          "title": "I seks uger tog jeg hver dag på ski i Dyrehaven, mens den lave sol begyndte at gå ned over Eremitagesletten",
-          "link": "https://politiken.dk/rejser/art11027251/I-seks-uger-tog-jeg-hver-dag-p%C3%A5-ski-i-Dyrehaven-mens-den-lave-sol-begyndte-at-g%C3%A5-ned-over-Eremitagesletten",
-          "summary": "Ski er en af de få sportsgrene, hvor det er almindeligt anerkendt, at det skal gå ned ad bakke. Men derfor kan det nu godt føles lidt hårdt, når det sker for en selv.",
-          "image": "https://politiken.dk/incoming/img11088720.uw6k6s/ORIGINALS/original_960/Udskriv",
-          "publishedAt": "2026-12-31T11:12:36.000Z",
-          "titleEn": "For six weeks, I skied every day in the Zoo, as the low sun began to set over the Hermitage Valley",
-          "summaryEn": "Skiing is one of the few sports in which it is generally accepted that it is necessary to go downhill. But that's why it can feel a little hard when it happens to yourself."
+          "title": "En ny drengedille breder sig. Den er lige så absurd, som den lyder — og nu skrider politiet ind",
+          "link": "https://politiken.dk/internationalt/art11115531/En-ny-drengedille-breder-sig.-Den-er-lige-s%C3%A5-absurd-som-den-lyder-%E2%80%94-og-nu-skrider-politiet-ind",
+          "summary": "En ny trend, der for mange nok kan virke lettere absurd, er begyndt at sprede sig. Særligt i England, hvor politiet nu har måttet tage affære.",
+          "image": "https://politiken.dk/incoming/img11115615.g2u3wj/ORIGINALS/original_960/Incell%20dreng%20mand",
+          "publishedAt": "2026-12-31T14:59:57.000Z"
         },
         {
-          "title": "»Gid der snart sker noget. Det kan kun blive bedre end denne ruin og alt det lort«",
-          "link": "https://politiken.dk/internationalt/art11113404/%C2%BBGid-der-snart-sker-noget.-Det-kan-kun-blive-bedre-end-denne-ruin-og-alt-det-lort%C2%AB",
-          "summary": "Det er kun få dage siden, at USA chokerede det meste af verden ved at bombe mål i Havana. En rundtur i den cubanske hovedstad viser, at indbyggerne har mange andre problemer at slås med.",
-          "image": "https://politiken.dk/incoming/img11113675.ur7f4m/ORIGINALS/original_960/CUBA-US-POLITICS-ATTACK",
-          "publishedAt": "2026-12-31T10:22:15.000Z",
-          "titleEn": "Something's about to happen. It can only get better than this ruin and all that shit.",
-          "summaryEn": "Only a few days ago, the United States shocked most of the world by bombing targets in Havana. A tour of the Cuban capital shows that the inhabitants have many other problems to deal with."
+          "title": "Han begyndte med kampvogne i Syrien. Nu er hans tal blevet en af krigens vigtigste målestokke",
+          "link": "https://politiken.dk/internationalt/art11115480/Han-begyndte-med-kampvogne-i-Syrien.-Nu-er-hans-tal-blevet-en-af-krigens-vigtigste-m%C3%A5lestokke",
+          "summary": "Der graves dybt i åbne kilder for at se, hvad der egentlig sker med den krig i Ukraine, begge sider har lagt et informationsmæssigt låg på.",
+          "image": "https://politiken.dk/incoming/img11115567.jj6m0t/ORIGINALS/original_960/FILES-UKRAINE-RUSSIA-CONFLICT-WAR",
+          "publishedAt": "2026-12-31T14:40:59.000Z"
         }
       ]
     },
@@ -181,96 +156,77 @@
         "homepage": "https://www.berlingske.dk",
         "lang": "da"
       },
-      "fetchedAt": "2026-12-31T13:40:08.484Z",
+      "fetchedAt": "2026-12-31T23:06:18.849Z",
       "items": [
         {
-          "title": "Gucci-koncern kasserede over 150.000 luksusvarer i 2025",
-          "link": "https://www.berlingske.dk/internationalt/gucci-koncern-kasserede-over-150000-luksusvarer-i-2025?referrer=RSS",
-          "summary": "Reuters estimerer, at luksuskoncernen Kering smed luksusvarer til en værdi af 78,5 millioner dollar ud i 2025.",
-          "publishedAt": "2026-12-31T13:32:45.000Z",
-          "titleEn": "Gucci Group discarded over 150,000 luxury goods in 2025",
-          "summaryEn": "Reuters estimates that luxury conglomerate Kering dumped luxury goods worth $78.5 million in 2025."
+          "title": "Trump udpeger ny fungerende FN-ambassadør",
+          "link": "https://www.berlingske.dk/internationalt/trump-udpeger-ny-fungerende-fn-ambassadoer?referrer=RSS",
+          "summary": "Lee Zeldin, der er nuværende chef for USA's miljøstyrelse, skal midlertidigt repræsentere landet i FN.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170978282.webp?t[strip]=true&t[quality]=70&accessToken=2e3645a91e704fa1411d7a35a5d5fef2c8dc2387101d83511463f1b1a7a5cac1",
+          "publishedAt": "2026-12-31T21:54:50.000Z"
         },
         {
-          "title": "Flere nationer er allerede trådt ind i 2027",
-          "link": "https://www.berlingske.dk/internationalt/flere-nationer-er-allerede-traadt-ind-i-2027?referrer=RSS",
-          "summary": "Øen Kiritimati i Stillehavet er altid det første beboede sted i verden til at træde ind i det nye år.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170973508.webp?t[strip]=true&t[quality]=70&accessToken=12a765f5cd6dba9d46e3f9e5cdb7c9d77c4b14fcd9d421994d9f8bb8e8d81de7",
-          "publishedAt": "2026-12-31T13:28:50.000Z",
-          "titleEn": "Several nations have already entered 2027",
-          "summaryEn": "The Pacific island of Kiritimati is always the first inhabited place in the world to enter the new year."
+          "title": "Kvinde i 80'erne død efter lejlighedsbrand i Risskov",
+          "link": "https://www.berlingske.dk/indland/kvinde-i-80erne-doed-efter-lejlighedsbrand-i-risskov?referrer=RSS",
+          "summary": "En brand blev anmeldt omkring klokken 17.00 nytårsaften. Ifølge brandvæsenet var der gået ild i en eltavle.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170978201.webp?t[strip]=true&t[quality]=70&accessToken=ab40a895e857c5f2fc7a16bece8bf1fac2c52d539aabcc01217b3c4b2726158e",
+          "publishedAt": "2026-12-31T21:06:51.000Z"
         },
         {
-          "title": "Covidboom er på ny med til at presse stort hospital i hovedstaden: Dobbelt så mange patienter som sidste år",
-          "link": "https://www.berlingske.dk/indland/covidboom-er-paa-ny-med-til-at-presse-stort-hospital-i-hovedstaden-dobbelt-saa-mange-patienter-som-sidste-aar?referrer=RSS",
-          "summary": "Amager og Hvidovre Hospital har op mod dobbelt så mange indlagte covid- og influenzapatienter på de medicinske afdelinger, som man havde på samme tidspunkt sidste år. 45 døde af influenza i årets sidste uge i hele…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170971224.webp?t[strip]=true&t[quality]=70&accessToken=31eff566ba2ee400e223f4d1aeb74a01cd69dfb2b470380a5f758efc907e5fa7",
-          "publishedAt": "2026-12-31T13:15:44.000Z",
-          "titleEn": "Covid boom is once again pushing big hospital in the capital: double the number of patients as last year",
-          "summaryEn": "Amager and Hvidovre Hospital have more than twice as many covid and flu patients in their medical departments as they had at the same time last year. Forty-five people died of the flu last week of the year in all..."
+          "title": "Macron i sidste nytårstale: At stemme er at yde modstand",
+          "link": "https://www.berlingske.dk/internationalt/macron-i-sidste-nytaarstale-at-stemme-er-at-yde-modstand?referrer=RSS",
+          "summary": "I sin nytårstale beder Macron sine landsmænd om at bevare \"en modstandsånd og en appetit på fremtiden\".",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170978140.webp?t[strip]=true&t[quality]=70&accessToken=26f4e3c295c2de37c5f5b5bd638eba17c380fc82bea63d124b3dc1ccb53d2d14",
+          "publishedAt": "2026-12-31T20:57:46.000Z"
         },
         {
-          "title": "1. januar ændres reglerne: Pas på, hvad du tager med i flyet – og hvor du lægger det",
-          "link": "https://www.berlingske.dk/virksomheder/1-januar-aendres-reglerne-pas-paa-hvad-du-tager-med-i-flyet--og-hvor-du-laegger-det?referrer=RSS",
-          "summary": "Ved årsskiftet træder nye og skrappere regler i kraft, når man flyver, for at højne sikkerheden om bord.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170965820.webp?t[strip]=true&t[quality]=70&accessToken=506c0c1e65caf1c549f06e2062c1b18c626ac5e07dc72b9cda599628b02d9977",
-          "publishedAt": "2026-12-31T12:56:46.000Z",
-          "titleEn": "On January 1, the rules change: Be careful what you bring on the plane and where you put it.",
-          "summaryEn": "By the end of the year, new and stricter rules will be in place to increase safety on board."
+          "title": "Putin i nytårstale til russerne: Sammen vil vi vinde",
+          "link": "https://www.berlingske.dk/internationalt/putin-i-nytaarstale-til-russerne-sammen-vil-vi-vinde?referrer=RSS",
+          "summary": "Mens Putin roser Ruslands soldater i sin nytårstale, meldes tre dræbt i russiske droneangreb i Ukraine.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170975139.webp?t[strip]=true&t[quality]=70&accessToken=2c47de9255a2856ea8a5ed32c8c987468b7a98be51ea04041bb7cb3dd760a15b",
+          "publishedAt": "2026-12-31T20:47:48.000Z"
         },
         {
-          "title": "Jeg forsøgte alle midler mod akne. Nu peger overlæger på en særlig effektiv behandling",
-          "link": "https://www.berlingske.dk/vores-liv/jeg-forsoegte-alle-midler-mod-akne-nu-peger-overlaeger-paa-en-saerlig-effektiv-behandling?referrer=RSS",
-          "summary": "Akne kan give permanente ar i huden og have flere mentale konsekvenser, siger overlæger. Men de peger også på en behandling, som jeg selv har været igennem. Velkommen til denne uges »Familieliv«.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170968865.webp?t[strip]=true&t[quality]=70&accessToken=c170b4ae458c89ac969df489ac4994e48abb253f119fabc83dd799cc08d06b38",
-          "publishedAt": "2026-12-31T12:51:08.000Z",
-          "titleEn": "I tried every way to fight acne. Now the chief physician points to a particularly effective treatment",
-          "summaryEn": "Acne can cause permanent scarring in the skin and have more mental consequences, says the surgeon general. But they also point to a treatment I've been through myself. Welcome to this week's \"Family Life\"."
+          "title": "Historiker er overrasket over kongens skarphed om Grønland og USA",
+          "link": "https://www.berlingske.dk/danmark/historiker-er-overrasket-over-kongens-skarphed-om-groenland-og-usa?referrer=RSS",
+          "summary": "Kong Frederik forsvarede kongeriget Danmark skarpere end ventet i sin nytårstale, siger historiker.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170977826.webp?t[strip]=true&t[quality]=70&accessToken=443a48bc422b5fd39aa3d7c103e138f04f493a152b2410028ffe02b6049f04fe",
+          "publishedAt": "2026-12-31T20:35:46.000Z"
         },
         {
-          "title": "På sociale medier blev det aftalt at skyde fyrværkeri mod hinanden",
-          "link": "https://www.berlingske.dk/indland/paa-sociale-medier-blev-det-aftalt-at-skyde-fyrvaerkeri-mod-hinanden?referrer=RSS",
-          "summary": "Politiet kalder det livsfarligt, at mange og især unge mænd aftalte at mødes og skyde fyrværkeri mod hinanden.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170970305.webp?t[strip]=true&t[quality]=70&accessToken=315a41288a545d09d38bef25aabac00e54373da852c429fbff2de3bed9b901b6",
-          "publishedAt": "2026-12-31T12:43:46.000Z",
-          "titleEn": "On social media, it was agreed to fire fire at each other",
-          "summaryEn": "The police call it life-threatening that many, especially young men, agreed to meet and fire at each other."
+          "title": "Per Stig Møller: USAs svigt og EU-landenes vaklen kan koste Ukraine livet – og dermed true vore liv",
+          "link": "https://www.berlingske.dk/kommentatorer/per-stig-moeller-usas-svigt-og-eu-landenes-vaklen-kan-koste-ukraine-livet--og-dermed-true-vore-liv?referrer=RSS",
+          "summary": "Når Putin trods enorme tab nægter at standse sin krig mod Ukraine, skyldes det blandt andet en østeuropæisk upålidelighed. For når russiskvenlige partier forventes at gå frem ved de kommende valg i Frankrig, Italien og…",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170716976.webp?t[strip]=true&t[quality]=70&accessToken=b7fdd3447442c395859d0603d0579f379145f8027faea65f3a24529aba9631c2",
+          "publishedAt": "2026-12-31T20:26:34.000Z"
         },
         {
-          "title": "Netanyahu nægter at forlade embedsbolig – ny premierminister bor på hotel",
-          "link": "https://www.berlingske.dk/internationalt/netanyahu-naegter-at-forlade-embedsbolig--ny-premierminister-bor-paa-hotel?referrer=RSS",
-          "summary": "Endnu et magtspil i Jerusalem, efter Benjamin Netanyahu nægter at pakke sine flyttekasser efter et valgnederlag. Netanyahus jerngreb på embedsboligen tvinger den nye premierminister, Gadi Eisenkot, til at rykke ind på et…",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170971027.webp?t[strip]=true&t[quality]=70&accessToken=07e4dab74aa6b9638506ca0476fc6532d1925f021d953235bcc59e2b9e552951",
-          "publishedAt": "2026-12-31T12:34:25.000Z",
-          "titleEn": "Netanyahu refuses to leave the official residence",
-          "summaryEn": "Another power play in Jerusalem after Benjamin Netanyahu refuses to pack his transfer cases after a defeat in the election. Netanyahu's attack on the official residence is forcing the new prime minister, Gadi Eisenkot, to move into a..."
+          "title": "Jakob Steen Olsen: Hvad stiller vi op, når verden ryster? Kongen leverede det svar, vi trængte til",
+          "link": "https://www.berlingske.dk/kongehus/jakob-steen-olsen-hvad-stiller-vi-op-naar-verden-ryster-kongen-leverede-det-svar-vi-traengte-til?referrer=RSS",
+          "summary": "Analyse. Det var ikke nogen let tale at holde. Alligevel lykkedes Frederik med at binde krig, Grønland, teknologi og hverdagens SOSU-ansatte sammen til et stærkt forsvar for det, vi har tilfælles: Vi er mennesker.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170977694.webp?t[strip]=true&t[quality]=70&accessToken=44c208f52fe40eea398d7cdc2ccfed6fe886ef4855aa20ff3c62c42b79b7e622",
+          "publishedAt": "2026-12-31T19:18:48.000Z"
         },
         {
-          "title": "Arsenal giver 17-årigt fund en langvarig kontrakt",
-          "link": "https://www.berlingske.dk/sport/arsenal-giver-17-aarigt-fund-en-langvarig-kontrakt?referrer=RSS",
-          "summary": "Max Dowman debuterede som 15-årig for Arsenal, som har forlænget kontrakten med stortalentet.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170972607.webp?t[strip]=true&t[quality]=70&accessToken=5d317083769667bd0e783fa684e507cf6b009e4f6b63258b28a675bccd10c03b",
-          "publishedAt": "2026-12-31T12:30:47.000Z",
-          "titleEn": "Arsenal give 17-year-old find a long term contract",
-          "summaryEn": "Max Dowman made his debut as a 15-year-old for Arsenal, who have extended his contract with the giant talent."
+          "title": "Norges kong Haakon talte om taknemmelighed i første nytårstale",
+          "link": "https://www.berlingske.dk/internationalt/norges-kong-haakon-talte-om-taknemmelighed-i-foerste-nytaarstale?referrer=RSS",
+          "summary": "I sin nytårstale samlede kong Haakon tråden op efter sin afdøde far, kong Harald, og talte om taknemmelighed.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170977829.webp?t[strip]=true&t[quality]=70&accessToken=cc60be76672761057e3e0417290d68fbf6eb320de8c9d97eb68890648dfe2a2d",
+          "publishedAt": "2026-12-31T19:07:51.000Z"
         },
         {
-          "title": "København fik sit mesterværk i 2026 – vi er heldige her i smørhullet",
-          "link": "https://www.berlingske.dk/arkitektur/koebenhavn-fik-sit-mestervaerk-i-2026--vi-er-heldige-her-i-smoerhullet?referrer=RSS",
-          "summary": "København er stadig øverst på de internationale lister over verdens bedste byer, men rådhusets eksperimenter tester alles tålmodighed. Holger Dahl gør status over årets største triumfer og værste brølere.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170778350.webp?t[strip]=true&t[quality]=70&accessToken=a4bcd152591d63d4814a8521c38272a6fd3161fe2eb1ec31f3a9c0aeba6f3aba",
-          "publishedAt": "2026-12-31T12:22:07.000Z",
-          "titleEn": "Copenhagen got its masterpiece in 2026",
-          "summaryEn": "Copenhagen is still at the top of international lists of the world's best cities, but the city hall's experiments test everyone's patience. Holger Dahl is making history as the year's biggest triumph and worst wrestler."
+          "title": "OVERBLIK: Øjebæ og papbriller - det sagde kongen i nytårstalen",
+          "link": "https://www.berlingske.dk/danmark/overblik-oejebae-og-papbriller-det-sagde-kongen-i-nytaarstalen?referrer=RSS",
+          "summary": "Kong Frederik kom vidt omkring i sin nytårstale - her er udvalgte citater om de vigtigste emner.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170977651.webp?t[strip]=true&t[quality]=70&accessToken=6565686dd2f912f16aa3ae56a7bf238c3d512048ec5dc7a8e749885ae98b56ba",
+          "publishedAt": "2026-12-31T17:58:47.000Z"
         },
         {
-          "title": "870 krysantemumbomber beslaglagt ved grænsen",
-          "link": "https://www.berlingske.dk/indland/870-krysantemumbomber-beslaglagt-ved-graensen?referrer=RSS",
-          "summary": "Ulovligt fyrværkeri, der indeholdt over et halvt ton aktivt sprængstof, er stoppet ved den dansk-tyske grænse.",
-          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170971924.webp?t[strip]=true&t[quality]=70&accessToken=8528121869ee08ff668692542ce430220a2b2a04feed200a11940463ae41b4c4",
-          "publishedAt": "2026-12-31T12:03:45.000Z",
-          "titleEn": "870 chrysanthemum bombs seized at the border",
-          "summaryEn": "Illegal fireworks containing more than half a tonne of active explosives have been stopped at the Danish-German border."
+          "title": "Læs hele kongens nytårstale her",
+          "link": "https://www.berlingske.dk/indland/laes-hele-kongens-nytaarstale-her-1?referrer=RSS",
+          "summary": "Kong Frederik har holdt sin tredje nytårstale. Læs hele talen her.",
+          "image": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170977284.webp?t[strip]=true&t[quality]=70&accessToken=5c465ad79565c56240850826fd5dd89e3f374b1609da25d99abb734b686cb419",
+          "publishedAt": "2026-12-31T17:56:10.000Z"
         }
       ]
     }
