@@ -177,7 +177,9 @@
           "link": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump",
           "summary": "Donald Trump avait menacé de doubler les droits de douane sur le secteur automobile et l’acier canadien.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/trump-maison-blanche-96385.jpg",
-          "publishedAt": "2026-12-31T22:42:56.000Z"
+          "publishedAt": "2026-12-31T22:42:56.000Z",
+          "titleEn": "Canadian cars: US tariffs will rise from 25% to 35%",
+          "summaryEn": "Donald Trump had threatened to double tariffs on Canada's automotive and steel sectors."
         },
         {
           "title": "Le monde célèbre l’arrivée de 2027",
@@ -185,7 +187,8 @@
           "summary": "Les célébrations du Nouvel An se tiennent aux quatre coins de la planète.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nouvel-an-yogyakarta-prambanan-indonesie.jpg",
           "publishedAt": "2026-12-31T22:22:33.000Z",
-          "summaryEn": "New Year's celebrations are held in every corner of the world."
+          "summaryEn": "New Year's celebrations are held in every corner of the world.",
+          "titleEn": "The world is celebrating the year 2027"
         },
         {
           "title": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
@@ -201,28 +204,36 @@
           "link": "https://ici.radio-canada.ca/article/info/2310678/mont-adstock-accident-ski-fermeture",
           "summary": "Pour permettre aux policiers d’enquêter, une partie des installations de la station de ski a été fermée.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/mont-adstock-ski.jpg",
-          "publishedAt": "2026-12-31T20:16:32.000Z"
+          "publishedAt": "2026-12-31T20:16:32.000Z",
+          "titleEn": "A 17-year-old skier dies at Mount Adstock",
+          "summaryEn": "To allow the police to investigate, part of the facilities at the ski resort have been closed."
         },
         {
           "title": "Cyberattaques en santé : quand les données volées se retournent contre les patients",
           "link": "https://ici.radio-canada.ca/article/info/2310685/donnees-medicales-piratees-arnaques-patients",
           "summary": "Vos données de santé dérobées pourraient permettre à des escrocs de se faire passer pour votre médecin.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/donnees-sante-informatique-vol-cybersecurite.jpg",
-          "publishedAt": "2026-12-31T20:44:56.000Z"
+          "publishedAt": "2026-12-31T20:44:56.000Z",
+          "titleEn": "Cyberattacks on health: when stolen data turns on patients",
+          "summaryEn": "Your stolen health data could allow fraudsters to pose as your doctor."
         },
         {
           "title": "3 morts en Ukraine, les deux camps s’accusent d’avoir violé la trêve du Nouvel An",
           "link": "https://ici.radio-canada.ca/article/info/2310679/morts-ukraine-kiev-violation-treve-nouvel-an",
           "summary": "La trêve était entrée en vigueur mercredi pour l'arrivée de la nouvelle année.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/guerre-ukraine-violations-treve-nouvel-an-russie.jpg",
-          "publishedAt": "2026-12-31T20:58:09.000Z"
+          "publishedAt": "2026-12-31T20:58:09.000Z",
+          "titleEn": "3 dead in Ukraine, both sides accuse of violating the New Year's truce",
+          "summaryEn": "The truce came into effect on Wednesday for the new year."
         },
         {
           "title": "Trump signe un projet de loi interdisant l’importation de véhicules chinois aux É.-U.",
           "link": "https://ici.radio-canada.ca/article/info/2310627/voiture-chine-importation-trump",
           "summary": "De son côté, le Canada a ouvert partiellement le marché automobile canadien aux véhicules électriques chinois.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/vehicule-auto-chine-port-importation.jpg",
-          "publishedAt": "2026-12-31T16:19:26.000Z"
+          "publishedAt": "2026-12-31T16:19:26.000Z",
+          "titleEn": "Trump signs a bill banning the import of Chinese vehicles into the US.",
+          "summaryEn": "On the other hand, Canada has partially opened up the Canadian car market to Chinese electric vehicles."
         },
         {
           "title": "L’Iran se dit « prêt » à toute éventuelle reprise de la guerre par les États-Unis",
@@ -247,7 +258,9 @@
           "link": "https://ici.radio-canada.ca/article/info/2310501/ukraine-russie-echange-prisonniers-treve-nouvel-an",
           "summary": "Des frappes de drones russes ont tout de même tué un enfant à Kharjiv, selon les autorités locales.",
           "image": "https://images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/nouvel-an-ukraine-noel.jpg",
-          "publishedAt": "2026-12-31T15:07:05.000Z"
+          "publishedAt": "2026-12-31T15:07:05.000Z",
+          "titleEn": "New Year's truce in force between Ukraine and Russia",
+          "summaryEn": "Russian drone strikes killed a child in Kharjiv, according to local authorities."
         }
       ]
     }
