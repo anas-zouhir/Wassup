@@ -3,13 +3,95 @@
   "outlets": [
     {
       "outlet": {
+        "id": "ada-derana",
+        "name": "Ada Derana",
+        "homepage": "https://www.adaderana.lk",
+        "lang": "en-LK"
+      },
+      "fetchedAt": "2027-01-01T23:13:23.034Z",
+      "items": [
+        {
+          "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+          "link": "https://adaderana.lk/news/254244",
+          "publishedAt": "2027-01-01T16:53:08.000Z"
+        },
+        {
+          "title": "No school can collect money from parents to establish smart classrooms – PM Harini",
+          "link": "https://adaderana.lk/news/254243",
+          "publishedAt": "2027-01-01T16:48:13.000Z"
+        },
+        {
+          "title": "93 Sri Lankans arrested in Malaysia to be produced before court tomorrow",
+          "link": "https://adaderana.lk/news/254242",
+          "publishedAt": "2027-01-01T15:56:21.000Z"
+        },
+        {
+          "title": "Traffic disruptions expected along Colombo-Batticaloa road due to cycling event - Police",
+          "link": "https://adaderana.lk/news/254241",
+          "publishedAt": "2027-01-01T15:09:25.000Z"
+        },
+        {
+          "title": "New Air Force Commander Lasitha Sumanaweera assumes duties",
+          "link": "https://adaderana.lk/news/254239",
+          "publishedAt": "2027-01-01T14:47:45.000Z"
+        },
+        {
+          "title": "Sri Lanka name 15-member squad for New Zealand T20I series",
+          "link": "https://adaderana.lk/news/254240",
+          "publishedAt": "2027-01-01T14:48:29.000Z"
+        },
+        {
+          "title": "US women's team miss out on home Olympics in LA",
+          "link": "https://adaderana.lk/news/254228",
+          "publishedAt": "2027-01-01T09:23:58.000Z"
+        },
+        {
+          "title": "Sri Lanka names squad for ICC Women’s U19 T20 World Cup 2027",
+          "link": "https://adaderana.lk/news/254210",
+          "publishedAt": "2026-12-31T15:10:17.000Z"
+        },
+        {
+          "title": "Kusal Mendis to lead Sri Lanka's 15-member ODI squad for New Zealand tour",
+          "link": "https://adaderana.lk/news/254124",
+          "publishedAt": "2026-12-30T04:49:08.000Z"
+        },
+        {
+          "title": "Former Bangladesh captain Mashrafe Mortaza placed on six-day remand in anti-terrorism case",
+          "link": "https://adaderana.lk/news/254103",
+          "publishedAt": "2026-12-30T00:07:36.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "daily-mirror-lk",
         "name": "Daily Mirror",
         "homepage": "https://www.dailymirror.lk",
         "lang": "en-LK"
       },
-      "fetchedAt": "2027-01-01T14:10:02.129Z",
+      "fetchedAt": "2027-01-01T23:13:23.074Z",
       "items": [
+        {
+          "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
+          "link": "https://www.dailymirror.lk/international/Turning-18-in-the-UK-this-year--You’ll-never-be-able-to-buy-cigarettes/107-358551",
+          "summary": "The United Kingdom rang in the new year on Friday with a new law designed to create the country’s first “smoke-free generation.”",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_4c3de9bcd8.jpg",
+          "publishedAt": "2027-01-01T20:29:00.000Z"
+        },
+        {
+          "title": "Retired High Court Judge Thennakoon assumes duties as CIABOC Commissioner",
+          "link": "https://www.dailymirror.lk/breaking-news/Retired-High-Court-Judge-Thennakoon-assumes-duties-as-CIABOC-Commissioner/108-358550",
+          "summary": "Retired High Court Judge T.J. Thennakoon assumed duties today (January 1) as the new third Commissioner of the Commission to Investigate Allegations of Bribery or Corruption (CIABOC).",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_d28520b782.jpg",
+          "publishedAt": "2027-01-01T20:24:00.000Z"
+        },
+        {
+          "title": "Pavan Rathnayake to captain Sri Lanka in New Zealand T20I series",
+          "link": "https://www.dailymirror.lk/breaking-news/Pavan-Rathnayake-to-captain-Sri-Lanka-in-New-Zealand-T20I-series/108-358549",
+          "summary": "Pavan Rathnayake has been named captain of Sri Lanka’s 15-member squad for the upcoming three-match Twenty20 International (T20I) series against New Zealand.",
+          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_5336940be8.jpg",
+          "publishedAt": "2027-01-01T20:10:00.000Z"
+        },
         {
           "title": "Badulla-Mahiyanganaya road closed at Thaldena",
           "link": "https://www.dailymirror.lk/breaking-news/Badulla-Mahiyanganaya-road-closed-at-Thaldena/108-358545",
@@ -58,27 +140,6 @@
           "summary": "Sri Lanka Cricket (SLC) has appointed former first-class cricketer Chinthaka Edirimanne as its Acting Chief Executive Officer, with effect from January 1, 2027.",
           "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_5a69875840.jpg",
           "publishedAt": "2027-01-01T16:24:00.000Z"
-        },
-        {
-          "title": "Over 90 Sri Lankans arrested in Malaysian Police raid",
-          "link": "https://www.dailymirror.lk/breaking-news/Over-90-Sri-Lankans-arrested-in-Malaysian-Police-raid/108-358533",
-          "summary": "Malaysian Police have reportedly taken 93 Sri Lankan nationals into custody following a raid on a party held in Kuala Lumpur on the evening of December 31.",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_c0339a924e.jpg",
-          "publishedAt": "2027-01-01T16:22:00.000Z"
-        },
-        {
-          "title": "Former MP Buddhika Pathirana further remanded",
-          "link": "https://www.dailymirror.lk/breaking-news/Former-MP-Buddhika-Pathirana-further-remanded/108-358532",
-          "summary": "Former Member of Parliament Buddhika Pathirana and 10 other suspects have been further remanded until January 11 by the Matara Magistrate’s Court over an alleged financial fraud involving the Matara District Cooperative…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_279174dd79.jpg",
-          "publishedAt": "2027-01-01T16:04:00.000Z"
-        },
-        {
-          "title": "China ready to work with Sri Lanka to overcome interference, meet challenges: Chinese Ambassador",
-          "link": "https://www.dailymirror.lk/breaking-news/China-ready-to-work-with-Sri-Lanka-to-overcome-interference--meet-challenges:-Chinese-Ambassador/108-358530",
-          "summary": "Chinese Ambassador Wei Huaxiang, in his New Year message to Sri Lankans, said that his country will firmly support Sri Lanka in safeguarding national independence, sovereignty and territorial integrity, and will respect…",
-          "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_f0ca473fe9.jpg",
-          "publishedAt": "2027-01-01T15:50:00.000Z"
         }
       ]
     },
@@ -89,77 +150,77 @@
         "homepage": "https://www.newswire.lk",
         "lang": "en-LK"
       },
-      "fetchedAt": "2027-01-01T14:10:01.684Z",
+      "fetchedAt": "2027-01-01T23:13:23.338Z",
       "items": [
         {
-          "title": "First school term of 2027 to begin on January 4",
-          "link": "https://www.newswire.lk/2027/01/01/first-school-term-of-2027-to-begin-on-january-4/",
-          "summary": "The first school term of 2027 at government schools and government-approved private schools will commence on Monday, January 4, theContinue Reading The post First school term of 2027 to begin on January 4 appeared first…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/images-2027-01-01T191722.051.jpg",
-          "publishedAt": "2027-01-01T13:48:11.000Z"
+          "title": "Sri Lanka’s new personal data protection rules come into effect from January 1",
+          "link": "https://www.newswire.lk/2027/01/01/sri-lankas-new-personal-data-protection-rules-come-into-effect-from-january-1/",
+          "summary": "Sri Lanka’s Personal Data Protection Act (PDPA) has prompted businesses to update their privacy policies and data handling practices asContinue Reading The post Sri Lanka’s new personal data protection rules come into…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Screenshot_20270101_222832_ChatGPT.jpg",
+          "publishedAt": "2027-01-01T16:59:59.000Z"
         },
         {
-          "title": "Sajith provides financial aid & laptop to student who developed ECG machine prototype",
-          "link": "https://www.newswire.lk/2027/01/01/sajith-provides-financial-aid-laptop-to-student-who-developed-ecg-machine-prototype/",
-          "summary": "Opposition Leader Sajith Premadasa has called for an innovators fund, a startup fund and affordable access to capital for SriContinue Reading The post Sajith provides financial aid & laptop to student who developed ECG…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/1000029167.jpg",
-          "publishedAt": "2027-01-01T13:24:39.000Z"
+          "title": "Indrani Samarage takes oath as Audit Service Commission member",
+          "link": "https://www.newswire.lk/2027/01/01/indrani-samarage-takes-oath-as-audit-service-commission-member/",
+          "summary": "Indrani Samarage, a former Deputy Auditor General of the National Audit Office, took the Oath of Secrecy as a newlyContinue Reading The post Indrani Samarage takes oath as Audit Service Commission member appeared first…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Image-Audit-Commission-Member-7.jpg",
+          "publishedAt": "2027-01-01T15:55:14.000Z"
         },
         {
-          "title": "Fire destroys large section of coir products factory in Piliyandala",
-          "link": "https://www.newswire.lk/2027/01/01/fire-destroys-large-section-of-coir-products-factory-in-piliyandala/",
-          "summary": "A fire broke out at a coir mattress and coir-related products factory in Kahapola, Piliyandala, at around 2PM on JanuaryContinue Reading The post Fire destroys large section of coir products factory in Piliyandala…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Screenshot-2027-01-01-183243.png",
-          "publishedAt": "2027-01-01T13:08:52.000Z"
+          "title": "Police warn of A4 road delays for Jan. 2 cycling event",
+          "link": "https://www.newswire.lk/2027/01/01/police-warn-of-a4-road-delays-for-jan-2-cycling-event/",
+          "summary": "Motorists face possible traffic disruptions tomorrow (Jan 2) along parts of the Colombo–Batticaloa (A4) Road due to an open cyclingContinue Reading The post Police warn of A4 road delays for Jan. 2 cycling event appeared…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Images-2027-01-01T212249.759.jpg",
+          "publishedAt": "2027-01-01T15:54:00.000Z"
         },
         {
-          "title": "India and Pakistan exchange lists of nuclear installations for 36th consecutive year",
-          "link": "https://www.newswire.lk/2027/01/01/india-and-pakistan-exchange-lists-of-nuclear-installations-for-36th-consecutive-year/",
-          "summary": "India and Pakistan exchanged the list of nuclear installations and facilities on January 1. The exchange took place simultaneously throughContinue Reading The post India and Pakistan exchange lists of nuclear…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Images-2027-01-01T180201.990.jpg",
-          "publishedAt": "2027-01-01T12:33:00.000Z"
+          "title": "Senior Journalist Gagani Weerakoon assumes duties as Editor of Newswire",
+          "link": "https://www.newswire.lk/2027/01/01/senior-journalist-gagani-weerakoon-assumes-duties-as-editor-of-newswire/",
+          "summary": "Senior journalist Gagani Weerakoon joined Newswire as its Editor, effective 1 January 2027, bringing over 23 years of experience inContinue Reading The post Senior Journalist Gagani Weerakoon assumes duties as Editor of…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Screenshot_20270101_212121_WhatsApp.jpg",
+          "publishedAt": "2027-01-01T15:53:24.000Z"
         },
         {
-          "title": "SLAASMB launches system for online submission of audited financial statements",
-          "link": "https://www.newswire.lk/2027/01/01/slaasmb-launches-system-for-online-submission-of-audited-financial-statements/",
-          "summary": "The Sri Lanka Accounting and Auditing Standards Monitoring Board (SLAASMB) has officially launched its electronic document submission system, e-Submit. TheContinue Reading The post SLAASMB launches system for online…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/IMG-20270101-WA0065.jpg",
-          "publishedAt": "2027-01-01T11:48:19.000Z"
+          "title": "No OTP, 24 transactions: Rs. 300 million stolen from Indian bank accounts",
+          "link": "https://www.newswire.lk/2027/01/01/no-otp-24-transactions-rs-300-million-stolen-from-indian-bank-accounts/",
+          "summary": "Cybercriminals allegedly stole INR 81.3 million (approximately LKR 300 million) from bank accounts in India through 24 unauthorised transactions, withoutContinue Reading The post No OTP, 24 transactions: Rs. 300 million…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Screenshot_20270101_211808_ChatGPT.jpg",
+          "publishedAt": "2027-01-01T15:49:37.000Z"
         },
         {
-          "title": "Sri Lanka confirms Malaysia arrests, nationality of detainees being verified",
-          "link": "https://www.newswire.lk/2027/01/01/sri-lanka-confirms-malaysia-arrests-nationality-of-detainees-being-verified/",
-          "summary": "The Sri Lankan High Commission in Malaysia has confirmed that Malaysian authorities detained around 93 men and women overnight, someContinue Reading The post Sri Lanka confirms Malaysia arrests, nationality of detainees…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/images-2027-01-01T165057.291.jpg",
-          "publishedAt": "2027-01-01T11:21:46.000Z"
+          "title": "Mahaiyawa twin tunnel to feature architecture reflecting Kandy’s identity",
+          "link": "https://www.newswire.lk/2027/01/01/mahaiyawa-twin-tunnel-to-feature-architecture-reflecting-kandys-identity/",
+          "summary": "Plans have been drawn up to design the Mahaiyawa twin tunnel with architecture reflecting Kandy’s identity, Deputy Minister of TransportContinue Reading The post Mahaiyawa twin tunnel to feature architecture reflecting…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/983655835_29144771985205896_8802048813060391281_n.jpg",
+          "publishedAt": "2027-01-01T15:24:03.000Z"
         },
         {
-          "title": "Air Marshal Lasitha Sumanaweera assumes duties as new SLAF Commander",
-          "link": "https://www.newswire.lk/2027/01/01/air-marshal-lasitha-sumanaweera-assumes-duties-as-new-slaf-commander/",
-          "summary": "Air Marshal Lasitha Sumanaweera officially assumed duties as the 21st Commander of the Sri Lanka Air Force (SLAF) today (01).Continue Reading The post Air Marshal Lasitha Sumanaweera assumes duties as new SLAF Commander…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/1000029143.jpg",
-          "publishedAt": "2027-01-01T11:12:02.000Z"
+          "title": "Badulla–Mahiyanganaya road closed at Thaldena due to landslide",
+          "link": "https://www.newswire.lk/2027/01/01/badulla-mahiyanganaya-road-closed-at-thaldena-due-to-landslide/",
+          "summary": "The Badulla–Mahiyanganaya road has been completely closed at Thaldena until daytime on tomorrow (Jan. 2), the National Building Research InstituteContinue Reading The post Badulla–Mahiyanganaya road closed at Thaldena…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2026/08/Landslide-warning-1.jpg",
+          "publishedAt": "2027-01-01T15:01:07.000Z"
         },
         {
-          "title": "Dudley Sirisena urges President to address agricultural crisis, slams negative politics",
-          "link": "https://www.newswire.lk/2027/01/01/dudley-sirisena-urges-president-to-address-agricultural-crisis-slams-negative-politics/",
-          "summary": "Prominent businessman and Araliya Rice Chairman Dudley Sirisena urged President Anura Kumara Dissanayake to pay urgent attention to the challengesContinue Reading The post Dudley Sirisena urges President to address…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/1000029139.jpg",
-          "publishedAt": "2027-01-01T11:06:05.000Z"
+          "title": "Viral video of assault on police officer: 24-year-old suspect arrested",
+          "link": "https://www.newswire.lk/2027/01/01/viral-video-of-assault-on-police-officer-24-year-old-suspect-arrested/",
+          "summary": "A 24-year-old man has been arrested for allegedly assaulting a police officer while the officer was on duty in Bamunakotuwa,Continue Reading The post Viral video of assault on police officer: 24-year-old suspect arrested…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Screenshot-2027-01-01-200909.png",
+          "publishedAt": "2027-01-01T14:56:02.000Z"
         },
         {
-          "title": "Two children among 10 killed in Israeli New Year attacks on Gaza",
-          "link": "https://www.newswire.lk/2027/01/01/two-children-among-10-killed-in-israeli-new-year-attacks-on-gaza/",
-          "summary": "At least 10 Palestinians, including two children, have reportedly been killed in Israeli air attacks across the Gaza Strip sinceContinue Reading The post Two children among 10 killed in Israeli New Year attacks on Gaza…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Screenshot_20270101_154536_X.jpg",
-          "publishedAt": "2027-01-01T10:46:48.000Z"
+          "title": "‘DigiTruck Sri Lanka’ mobile learning project launched today",
+          "link": "https://www.newswire.lk/2027/01/01/digitruck-sri-lanka-mobile-learning-project-launched-today/",
+          "summary": "The ‘DigiTruck Sri Lanka’ mobile learning project launched today (1) at the Presidential Secretariat under the patronage of Prime MinisterContinue Reading The post ‘DigiTruck Sri Lanka’ mobile learning project launched…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Digi-Truck-9.jpeg",
+          "publishedAt": "2027-01-01T14:28:38.000Z"
         },
         {
-          "title": "Rs. 729M project to upgrade Slave Island railway bridge launched",
-          "link": "https://www.newswire.lk/2027/01/01/rs-729m-project-to-upgrade-slave-island-railway-bridge-launched/",
-          "summary": "By Newswire Editorial Rehabilitation and upgrading work on the Slave Island railway bridge in Colombo officially commenced today (01) underContinue Reading The post Rs. 729M project to upgrade Slave Island railway bridge…",
-          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Slave-Island-railway-bridge.jpg",
-          "publishedAt": "2027-01-01T10:28:48.000Z"
+          "title": "New captain, major changes: Sri Lanka announce T20I squad for New Zealand",
+          "link": "https://www.newswire.lk/2027/01/01/new-captain-major-changes-sri-lanka-announce-t20i-squad-for-new-zealand/",
+          "summary": "Sri Lanka Cricket (SLC) has appointed Pavan Rathnayake as captain of the national T20I team for the upcoming three-match seriesContinue Reading The post New captain, major changes: Sri Lanka announce T20I squad for New…",
+          "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Screenshot_20270101_195314_Instagram.jpg",
+          "publishedAt": "2027-01-01T14:27:13.000Z"
         }
       ]
     }
