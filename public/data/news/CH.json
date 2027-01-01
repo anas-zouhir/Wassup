@@ -8,97 +8,78 @@
         "homepage": "https://www.srf.ch/news",
         "lang": "de-CH"
       },
-      "fetchedAt": "2026-12-31T23:06:05.038Z",
+      "fetchedAt": "2027-01-01T14:09:35.475Z",
       "items": [
         {
-          "title": "Windiger Jahreswechsel – Sturmtief «Eric» – was kommt in den nächsten Tagen auf uns zu?",
-          "link": "https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-in-den-naechsten-tagen-auf-uns-zu",
+          "title": "Midterms im November verloren – Trotz Wahlschlappe: Trump macht weiter wie bisher",
+          "link": "https://www.srf.ch/news/international/usa/midterms-im-november-verloren-trotz-wahlschlappe-trump-macht-weiter-wie-bisher",
+          "summary": "Der US-Präsident scheint die neue politische Realität in Washington ignorieren zu wollen – wenigstens bis jetzt.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/ac7752b.webp",
+          "publishedAt": "2027-01-01T13:40:13.000Z"
+        },
+        {
+          "title": "Bilanz an Neujahr – Mehrere Festnahmen in Zürich: Schweizer Polizeien im Dauereinsatz",
+          "link": "https://www.srf.ch/news/schweiz/bilanz-an-neujahr-mehrere-festnahmen-in-zuerich-schweizer-polizeien-im-dauereinsatz",
+          "summary": "Um den Jahreswechsel hatten die Polizeien in verschiedenen Städten alle Hände voll zu tun – auch in Deutschland.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/a46282.webp",
+          "publishedAt": "2027-01-01T13:15:48.000Z"
+        },
+        {
+          "title": "Q&A zum Neubeginn – Neujahrsvorsätze: Was wirklich hilft, um dranzubleiben",
+          "link": "https://www.srf.ch/news/srf-news-chats/q-a-zum-neubeginn-neujahrsvorsaetze-was-wirklich-hilft-um-dranzubleiben",
+          "summary": "Eine Fachrunde hat Ihre Fragen zu Neujahrsvorsätzen beantwortet.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/5c3a07.webp",
+          "publishedAt": "2027-01-01T13:45:33.000Z"
+        },
+        {
+          "title": "Kulturnews in Kurzform – Wiener Neujahrskonzert: Walzershow trotz Protest und Boykott",
+          "link": "https://www.srf.ch/kultur/gesellschaft-religion/kulturnews-in-kurzform-wiener-neujahrskonzert-walzershow-trotz-protest-und-boykott",
+          "summary": "Das geht aus Zahlen des Branchenverbands Pro Cinema hervor. «Spider-Man: Brand New Day» steht auf Platz zwei.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/0e4455.webp",
+          "publishedAt": "2027-01-01T14:05:49.000Z"
+        },
+        {
+          "title": "Windiges Neujahr – Sturmtief «Eric» – was kommt ab heute auf uns zu?",
+          "link": "https://www.srf.ch/news/schweiz/windiges-neujahr-sturmtief-eric-was-kommt-ab-heute-auf-uns-zu",
           "summary": "Der Start ins neue Jahr dürfte in vielen Teilen der Schweiz stürmisch ablaufen. Ein Ausblick mit dem SRF-Meteo-Experten.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/73364f.webp",
-          "publishedAt": "2026-12-31T16:13:02.000Z",
-          "titleEn": "Windy change of year  ⁇  stormy  ⁇ Eric  ⁇   ⁇  what's coming over us in the next few days?",
+          "image": "https://www.srf.ch/static/cms/images//320ws/6b0686.webp",
+          "publishedAt": "2027-01-01T13:01:06.000Z",
           "summaryEn": "The start of the new year is expected to be stormy in many parts of Switzerland. A view with the SRF meteorologist."
         },
         {
-          "title": "Das Jahr würdig verabschieden – Silvester 2026: Das läuft in den Regionen",
-          "link": "https://www.srf.ch/news/gesellschaft/das-jahr-wuerdig-verabschieden-silvester-2026-das-laeuft-in-den-regionen",
-          "summary": "Feuerwerk am See bestaunen oder böse Geister vertreiben: Eine Auswahl an öffentlichen Silvesterveranstaltungen.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/760a62.webp",
-          "publishedAt": "2026-12-31T15:51:29.000Z",
-          "titleEn": "New Year 2026: This is happening in the regions",
-          "summaryEn": "Seeing fireworks on the lake or driving out evil spirits: A selection of public New Year's Eve events."
+          "title": "Tragödie von Crans-Montana – Gedenkfeier erinnert an Brandkatastrophe vor einem Jahr",
+          "link": "https://www.srf.ch/news/schweiz/tragoedie-von-crans-montana-gedenkfeier-erinnert-an-brandkatastrophe-vor-einem-jahr",
+          "summary": "Heute jährt sich die Brandkatastrophe von Crans-Montana zum ersten Mal. Wir halten Sie im Ticker auf dem Laufenden.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/020871.webp",
+          "publishedAt": "2027-01-01T12:39:58.000Z"
         },
         {
-          "title": "Sinkende Geburtenrate – China, Finnland, Schweiz: So wollen Länder Lust auf Kinder machen",
-          "link": "https://www.srf.ch/news/international/sinkende-geburtenrate-china-finnland-schweiz-so-wollen-laender-lust-auf-kinder-machen",
-          "summary": "Rund um die Welt bekommen Frauen weniger Kinder als früher. Anreize sollen das ändern. Bringt das etwas?",
-          "image": "https://www.srf.ch/static/cms/images//320ws/7343e6.webp",
-          "publishedAt": "2026-12-31T17:48:03.000Z",
-          "titleEn": "Falling birth rates  ⁇  China, Finland, Switzerland: This is how countries want to make children",
-          "summaryEn": "Around the world, women are having fewer children than before. I want incentives to change that. Does that make any sense?"
+          "title": "Neujahrsansprache – Cassis setzt auf Sicherheit, Wohlstand und Freiheit",
+          "link": "https://www.srf.ch/news/schweiz/neujahrsansprache-cassis-setzt-auf-sicherheit-wohlstand-und-freiheit",
+          "summary": "Der Bundespräsident Ignazio Cassis hat in seiner Ansprache die Prioritäten des Bundesrates erläutert.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/e6fb60.webp",
+          "publishedAt": "2027-01-01T13:13:37.000Z"
         },
         {
-          "title": "Historische Krankheitserreger – Die Geschichte von Pest, Syphilis, Pocken – und was sie uns lehrt",
-          "link": "https://www.srf.ch/wissen/gesundheit/historische-krankheitserreger-die-geschichte-von-pest-syphilis-pocken-und-was-sie-uns-lehrt",
-          "summary": "Welche Erreger machten unsere Vorfahren krank? Antworten liefert die Archäogenetik – die Analyse uralter DNA.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/69d8b09.webp",
-          "publishedAt": "2026-12-31T14:04:33.000Z",
-          "titleEn": "Historical pathogens  ⁇  The history of plague, syphilis, smallpox  ⁇  and what they teach us",
-          "summaryEn": "What pathogens made our ancestors sick? The answer is archaeogenetics  ⁇  the analysis of ancient DNA."
+          "title": "Beliebte illegale Droge – Warum immer mehr Kokain nach Europa gelangt",
+          "link": "https://www.srf.ch/news/dialog/beliebte-illegale-droge-warum-immer-mehr-kokain-nach-europa-gelangt",
+          "summary": "Europa kämpft gegen eine Flut von Kokain aus Südamerika. Die Schmuggler nutzen immer raffiniertere Transportmethoden.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/cad4c61.webp",
+          "publishedAt": "2027-01-01T09:50:16.000Z"
         },
         {
-          "title": "David Vocat – Feuerwehrchef von Crans-Montana tritt zurück",
-          "link": "https://www.srf.ch/news/schweiz/david-vocat-feuerwehrchef-von-crans-montana-tritt-zurueck",
-          "summary": "Ein Jahr nach der Tragödie kündigt der Feuerwehrchef von Crans-Montana seinen Rücktritt an.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/9ec498.webp",
-          "publishedAt": "2026-12-31T20:30:29.000Z",
-          "titleEn": "David Vocat , fire chief of Crans-Montana , resigns .",
-          "summaryEn": "A year after the tragedy, the Crans-Montana Fire Chief announces his resignation."
+          "title": "Konflikt zwischen USA und Kuba – Trump dringt auf Anwendung von Gesetz aus dem Kalten Krieg",
+          "link": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-trump-dringt-auf-anwendung-von-gesetz-aus-dem-kalten-krieg",
+          "summary": "Der US-Präsident dringt auf Ermittlungen gegen alle, denen Verbindungen zur kubanischen Regierung vorgeworfen werden.",
+          "image": "https://www.srf.ch/static/cms/images//320ws/0ec1e6.webp",
+          "publishedAt": "2027-01-01T07:08:48.000Z"
         },
         {
-          "title": "Silvesterticker – Das Jahr 2027 rückt weiter nach Westen vor",
-          "link": "https://www.srf.ch/news/schweiz/silvesterticker-das-jahr-2027-rueckt-weiter-nach-westen-vor",
-          "summary": "Das neue Jahr hat in manchen Gegenden der Welt bereits begonnen.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/dbf4e8.webp",
-          "publishedAt": "2026-12-31T19:05:20.000Z",
-          "summaryEn": "The new year has already begun in some parts of the world.",
-          "titleEn": "New Year's Eve sticker  ⁇  2027 is moving west"
-        },
-        {
-          "title": "Silvesternacht – Mit diesen Tipps zünden Sie Feuerwerk sicher",
-          "link": "https://www.srf.ch/news/schweiz/silvesternacht-mit-diesen-tipps-zuenden-sie-feuerwerk-sicher",
-          "summary": "Noch darf privat «geböllert» werden. Worauf man bei Raketen und Co. achten sollte – ein Überblick.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/e05d97e.webp",
-          "publishedAt": "2026-12-31T13:13:58.000Z",
-          "titleEn": "New Year 's Eve , these tips will help you light fireworks safely .",
-          "summaryEn": "It is still allowed to be drilled privately. What to look out for in rocketry is an overview."
-        },
-        {
-          "title": "Humoristischer Jahresrückblick – Das Jahr 2026 in bissigen Tortenstücken",
-          "link": "https://www.srf.ch/radio-srf-3/humoristischer-jahresrueckblick-das-jahr-2026-in-bissigen-tortenstuecken",
-          "summary": "Das Weltgeschehen in Tortengrafiken: Stephan Lütolf alias «CIC» serviert den satirischen Jahresrückblick.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/c1af84.webp",
-          "publishedAt": "2026-12-31T12:48:18.000Z",
-          "titleEn": "The year 2026 in bittersweet pies",
-          "summaryEn": "The world events in cake graphs: Stephan Lütolf aka  ⁇ CIC ⁇  serves the satirical yearly retrospective."
-        },
-        {
-          "title": "Francine Jordi – «Allein sein heisst nicht einsam sein»",
-          "link": "https://www.srf.ch/radio-srf-1/francine-jordi-allein-sein-heisst-nicht-einsam-sein",
-          "summary": "Dem neuen Jahr blickt sie gelassener entgegen, weil sie gelernt hat, sich ihren Ängsten zu stellen.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/77e014e.webp",
-          "publishedAt": "2026-12-31T11:50:28.000Z",
-          "titleEn": "Francine Jordi  ⁇   ⁇  Being alone doesn't mean being lonely ⁇",
-          "summaryEn": "She looks forward to the new year more calmly because she has learned to face her fears."
-        },
-        {
-          "title": "Die Börsen-Aufreger 2026 – Diese drei Aktien sorgen für Stirnrunzeln",
-          "link": "https://www.srf.ch/news/wirtschaft/die-boersen-aufreger-2026-diese-drei-aktien-sorgen-fuer-stirnrunzeln",
-          "summary": "Partners Group, Rheinmetall und Nvidia bescheren ihren Aktionärinnen und Aktionären für einmal happige Kursverluste.",
-          "image": "https://www.srf.ch/static/cms/images//320ws/89a170.webp",
-          "publishedAt": "2026-12-31T14:28:35.000Z",
-          "titleEn": "The 2026 stock market crashes  ⁇  These three stocks are leading to headwinds",
-          "summaryEn": "Partners Group, Rheinmetall and Nvidia are providing shareholders with a one-off price loss."
+          "title": "Neues Namensrecht ab 2027 – Der Doppelname ist zurück – bringt er nun Gleichstellung?",
+          "link": "https://www.srf.ch/radio-srf-1/mundart/neues-namensrecht-ab-2027-der-doppelname-ist-zurueck-bringt-er-nun-gleichstellung",
+          "summary": "Nach der Abschaffung vor 14 Jahren ist der Doppelname wieder möglich. Wie werden sich Ehepaare künftig nennen?",
+          "image": "https://www.srf.ch/static/cms/images//320ws/8d9432.webp",
+          "publishedAt": "2027-01-01T10:50:51.000Z"
         }
       ]
     },
@@ -109,97 +90,80 @@
         "homepage": "https://www.nzz.ch",
         "lang": "de-CH"
       },
-      "fetchedAt": "2026-12-31T23:06:05.262Z",
+      "fetchedAt": "2027-01-01T14:09:35.703Z",
       "items": [
         {
-          "title": "«Es muss alles getan werden, um den Eindruck zu vermeiden, dass die Schweiz dem Druck der Amerikaner nachgibt»",
-          "link": "https://www.nzz.ch/schweiz/es-muss-alles-getan-werden-um-den-eindruck-zu-vermeiden-dass-die-schweiz-dem-druck-der-amerikaner-nachgibt-ld.10104469",
-          "summary": "Bisher geheime Dokumente zeigen, wie schwer sich der Bundesrat mit dem Thema der nachrichtenlosen Vermögen von Holocaust-Opfern tat. Und wie er über die Zusammensetzung einer Historikerkommission stritt.",
-          "image": "https://img-msp-prod.nzz.ch/2026/12/30/8a449db7-ef64-45bd-adf6-7c11faa38239.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1406,1406,x183,y0",
-          "publishedAt": "2026-12-31T23:00:00.000Z",
-          "titleEn": "⁇ Everything must be done to avoid the impression that Switzerland is yielding to American pressure ⁇",
-          "summaryEn": "So far, secret documents show how difficult the Federal Council has been dealing with the issue of the newsless wealth of Holocaust victims. And how he argued about the composition of a committee of historians."
+          "title": "An der Trauerfeier für die Opfer von Crans-Montana spricht Bundespräsident Cassis vom «Recht auf Wahrheit» – und beklagt die früheren Spannungen mit Italien",
+          "link": "https://www.nzz.ch/schweiz/zwischen-tiefer-trauer-und-feierlaune-crans-montana-erlebt-eine-merkwuerdige-silvesternacht-ld.10087562",
+          "summary": "Das Wallis gedachte der 41 Toten und 115 Verletzten. Eine junge Frau bewegte die Anwesenden mit Worten über ihr Schuldgefühl, überlebt zu haben. Davor und danach äusserten Spitzenpolitiker neben viel Mitgefühl auch…",
+          "image": "https://img-msp-prod.nzz.ch/2027/01/01/b40e9bc9-a214-4674-949b-60eff5e889e0.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3945,3945,x986,y0",
+          "publishedAt": "2027-01-01T13:47:54.000Z"
         },
         {
-          "title": "MELDUNGEN POLIZEI - Zwei Tatverdächtige nach Angriff am Bahnhof Oberglatt verhaftet – 46-jähriger Dominikaner auf die Gleise geworfen",
-          "link": "https://www.nzz.ch/zuerich/polizei-findet-nach-brand-in-wohnhaus-drogen-und-suessigkeiten-ld.10096637",
-          "summary": "Die neusten Polizeimeldungen aus der Schweiz.",
-          "image": "https://img-msp-prod.nzz.ch/2026/06/29/cc878b98-1e92-4970-8d1b-dca3eb3cd5ed.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x750,y0",
-          "publishedAt": "2026-12-31T22:25:15.000Z",
-          "summaryEn": "The latest police reports from Switzerland.",
-          "titleEn": "Two suspects arrested after an attack on the Oberglatt train station"
+          "title": "DIE NEUESTEN ENTWICKLUNGEN - Handelsstreit: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+          "link": "https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433",
+          "summary": "Der amerikanische Präsident verursacht mit seinen umstrittenen Zöllen weltweit Turbulenzen. Die neuesten Entwicklungen.",
+          "image": "https://img-msp-prod.nzz.ch/2026/09/17/2c454b9c-fd81-41c8-9cf1-8c78c25a37a1.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1742,1742,x436,y0",
+          "publishedAt": "2027-01-01T13:03:21.000Z"
         },
         {
-          "title": "LIVE-TICKER - Krieg in der Ukraine: Kiew meldet Tausende Verstösse gegen die Waffenruhe",
-          "link": "https://www.nzz.ch/international/krieg-in-der-ukraine-putin-aeussert-bedauern-nach-russlands-verletzung-des-finnischen-luftraums-ld.10021245",
-          "summary": "Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick.",
-          "image": "https://img-msp-prod.nzz.ch/2026/12/30/aafb67bc-5c9c-41c0-a52f-1e31e8457d78.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4722,4722,x1037,y0",
-          "publishedAt": "2026-12-31T19:19:20.000Z",
-          "summaryEn": "For almost five years, Russia has been waging war against Ukraine. The most important developments in the overview.",
-          "titleEn": "LIVE-TICKER - War in Ukraine: Kiev reports thousands of violations of the ceasefire"
+          "title": "Stürmischer Jahresstart: Feuerwerk in Luzern vertagt, Skipisten geschlossen",
+          "link": "https://www.nzz.ch/panorama/stuermischer-jahresstart-feuerwerk-in-luzern-vertagt-skipisten-geschlossen-ld.10105770",
+          "summary": "Für weite Teile der Schweiz gilt am Freitag erhebliche Gefahr.",
+          "image": "https://img-msp-prod.nzz.ch/2026/11/04/6422728f-918c-4b4d-a3ce-4362fdaed1f7.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3111,3111,x778,y0",
+          "publishedAt": "2027-01-01T12:49:18.000Z"
         },
         {
-          "title": "DIE NEUESTEN ENTWICKLUNGEN - Crans-Montana: Feuerwehrkommandant von Crans-Montana tritt zurück",
-          "link": "https://www.nzz.ch/schweiz/brand-im-le-constellation-in-crans-montana-alle-news-im-live-ticker-ld.1918496",
-          "summary": "In der Bar «Le Constellation» in Crans-Montana im Wallis ist es in der Neujahrsnacht zu einem verheerenden Brand gekommen. 41 Personen sind ums Leben gekommen. Die Ermittlungen laufen. Das sind die neuesten…",
-          "image": "https://img-msp-prod.nzz.ch/2026/01/29/b7e68638-aa61-440e-b383-e193e34c0fdc.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5339,5339,x0,y0",
-          "publishedAt": "2026-12-31T17:33:02.000Z",
-          "titleEn": "Crans-Montana fire chief resigns",
-          "summaryEn": "In the bar  ⁇ Le Constellation ⁇  in Crans-Montana, Wales, there was a devastating fire on New Year's Eve. Forty-one people died. The investigation is ongoing. These are the latest..."
+          "title": "Russland und die Ukraine stoppen den Luftkrieg über Neujahr, aber ein Frieden rückt damit nicht näher",
+          "link": "https://www.nzz.ch/international/russland-und-die-ukraine-feuerpause-aber-keine-friedensaussicht-ld.10105264",
+          "summary": "Nach einer heftigen Angriffswelle gibt eine kurze Waffenruhe den Einwohnern Kiews und anderer Städte eine Verschnaufpause. Der Kreml pocht aber kompromisslos auf seine Kriegsziele, sogar von einem «Ende des Staats…",
+          "image": "https://img-msp-prod.nzz.ch/2026/12/31/28c24391-2138-42be-bba3-6b5dc55fd5e5.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5504,5504,x1574,y0",
+          "publishedAt": "2027-01-01T12:44:51.000Z"
         },
         {
-          "title": "Mann erschiesst neunjähriges Roma-Mädchen in Ungarn",
-          "link": "https://www.nzz.ch/panorama/mann-erschiesst-neunjaehriges-roma-maedchen-in-ungarn-ld.10105092",
-          "summary": "In Ungarn hat ein Mann ein neunjähriges Roma-Mädchen erschossen. Er soll zuvor rassistische Drohungen im Internet veröffentlicht haben.",
-          "image": "https://img-msp-prod.nzz.ch/2026/10/30/054adf58-5b1c-4099-aaac-40c0130f9701.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x750,y0",
-          "publishedAt": "2026-12-31T17:02:52.000Z",
-          "titleEn": "Man appears nine-year-old Roma girl in Hungary",
-          "summaryEn": "In Hungary, a man shot a nine-year-old Roma girl. He was previously said to have posted racist threats on the Internet."
-        },
-        {
-          "title": "LIVE-TICKER - US-Militärschlag in Havanna: Kuba verstärkt die Militärpräsenz in Havanna",
+          "title": "LIVE-TICKER - US-Militärschlag in Havanna: Castro demonstriert Zuversicht +++ China will Hilfe für Kuba ausbauen",
           "link": "https://www.nzz.ch/international/militaeroperation-gegen-kuba-die-neuesten-entwicklungen-im-liveticker-ld.10101785",
           "summary": "Das amerikanische Militär hat am Montag eine Militäranlage und eine Marinewerft im Hafen von Havanna angegriffen. Die neuesten Entwicklungen im Liveticker.",
           "image": "https://img-msp-prod.nzz.ch/2026/12/30/e3eb5a29-fccc-433c-bd2c-c396c24b6788.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5054,5054,x1668,y0",
-          "publishedAt": "2026-12-31T16:02:19.000Z",
-          "titleEn": "US military strike in Havana: Cuba strengthens its military presence in Havana",
+          "publishedAt": "2027-01-01T11:59:32.000Z",
           "summaryEn": "The U.S. military attacked a military facility and naval base in the port of Havana on Monday. The latest developments in Liveticker."
         },
         {
-          "title": "Benjamin Netanyahu räumt seinen Posten, aber nicht seine Wohnung",
-          "link": "https://www.nzz.ch/international/benjamin-netanyahu-raeumt-seinen-posten-aber-nicht-seine-wohnung-ld.10105163",
-          "summary": "Gadi Eisenkot hat den Likud-Politiker als israelischen Ministerpräsidenten abgelöst. Nun steht er vor der nächsten Herausforderung. Er muss ihn zum Ausziehen bewegen.",
-          "image": "https://img-msp-prod.nzz.ch/2026/12/21/339faabd-e3c5-4270-a656-28de9cda25c5.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3828,3828,x958,y0",
-          "publishedAt": "2026-12-31T14:24:10.000Z",
-          "titleEn": "Benjamin Netanyahu is clearing his post, but not his apartment",
-          "summaryEn": "Gadi Eisenkot replaced the Likud politician as Israeli prime minister. Now he faces the next challenge. He's got to get him out."
+          "title": "31-Jähriger kommt beim Zünden einer Kugelbombe ums Leben",
+          "link": "https://www.nzz.ch/panorama/mehrere-festnahmen-bei-silvesterfeiern-in-deutschland-ld.10105558",
+          "summary": "Zwei Personen sind durch Böller gestorben und vielerorts berichten Einsatzkräfte von Angriffen. Eine Bilanz der Silvesternacht in Deutschland.",
+          "image": "https://img-msp-prod.nzz.ch/2026/12/31/4366d2b1-0f51-42bc-a68e-3d7e4c446543.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4992,4992,x1247,y0",
+          "publishedAt": "2027-01-01T11:56:43.000Z"
         },
         {
-          "title": "Die US Collegiate Selects gewinnen den Spengler-Cup – sie verkörpern die Essenz dieses Schauturniers perfekt",
-          "link": "https://www.nzz.ch/sport/eishockey/die-us-collegiate-selects-gewinnen-den-spengler-cup-sie-verkoerpern-die-essenz-dieses-schauturniers-perfekt-ld.10105229",
-          "summary": "Die Universitätsauswahl ringt im Final den Favoriten Frölunda nieder. Mit ihrem Feuerwerkshockey sind die Jünglinge das perfekte Team für das launige Traditionsturnier.",
-          "image": "https://img-msp-prod.nzz.ch/2026/12/31/e141d270-6fed-4f42-99a9-84e2efebe30e.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4000,4000,x1000,y0",
-          "publishedAt": "2026-12-31T14:05:04.000Z",
-          "titleEn": "The U.S. Collegiate Selects win the Spengler Cup they embody the essence of this shooter perfectly",
-          "summaryEn": "In the final, the university selection will defeat the favourite Frölunda. With their fireworks hockey, the youngsters are the perfect team for the wildly traditional tournament."
+          "title": "LIVE-TICKER - Krieg in der Ukraine: Kiew bekommt laut Selenski im Februar erste Gripen-Kampfjets",
+          "link": "https://www.nzz.ch/international/krieg-in-der-ukraine-die-neuesten-entwicklungen-im-liveticker-ld.10021245",
+          "summary": "Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick.",
+          "image": "https://img-msp-prod.nzz.ch/2026/12/30/aafb67bc-5c9c-41c0-a52f-1e31e8457d78.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4722,4722,x1037,y0",
+          "publishedAt": "2027-01-01T11:36:23.000Z",
+          "summaryEn": "For almost five years, Russia has been waging war against Ukraine. The most important developments in the overview."
         },
         {
-          "title": "«Haltung statt Hysterie»: Hessens Ministerpräsident mahnt zu mehr Souveränität im Umgang mit der AfD",
-          "link": "https://www.nzz.ch/international/haltung-statt-hysterie-hessens-ministerpraesident-mahnt-zu-mehr-souveraenitaet-im-umgang-mit-der-afd-ld.10105209",
-          "summary": "Boris Rhein definiert die politische Mitte neu: Sie müsse sich ihre Stellung durch offene Debatten und institutionelle Gelassenheit neu verdienen – nicht allein durch Ausschluss und Abgrenzung von den Rändern.",
-          "image": "https://img-msp-prod.nzz.ch/2026/12/18/e404b96d-77ed-43c3-bdf3-c67a69197af3.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2764,2764,x691,y0",
-          "publishedAt": "2026-12-31T12:10:26.000Z",
-          "titleEn": "⁇ State of mind instead of hysteria ⁇ : Prime Minister of Hesse urges greater sovereignty in dealing with the AfD",
-          "summaryEn": "Boris Rhein redefines the political centre: it must reclaim its position through open debate and institutional stability, not only by excluding and demarcating the margins."
+          "title": "Das Zürcher Silvesterfeuerwerk ist auch von weitem gut zu sehen – doch es kommt zu Scharmützeln im Kreis 4",
+          "link": "https://www.nzz.ch/zuerich/silvester-in-zuerich-viel-feuerwerk-polizeieinsaetze-und-scharmuetzel-im-kreis-4-ld.10105187",
+          "summary": "Bei klarer Luft und im Glitzerregen begrüssen die Stadtbewohner und Touristen das Jahr 2027. Derweil wird die Polizei in Aussersihl mit Knallkörpern beschossen. Sie setzt den Wasserwerfer ein und verhaftet mehrere…",
+          "image": "https://img-msp-prod.nzz.ch/2026/12/31/aa94d600-0ec0-4cab-89b0-4b6640806a3c.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3588,3588,x1629,y0",
+          "publishedAt": "2027-01-01T11:19:43.000Z"
         },
         {
-          "title": "Die Türkei schafft ihr russisches Flugabwehrsystem ins Ausland – und hofft dafür auf amerikanische F-35",
-          "link": "https://www.nzz.ch/international/tuerkei-russisches-s-400-system-ins-ausland-verkauft-endet-nun-der-f-35-streit-ld.10105186",
-          "summary": "Weil die Türkei russische Waffen kaufte, schloss Washington sie vom Programm für den modernsten amerikanischen Kampfjet aus. Jetzt hat Ankara in dem jahrelangen Konflikt nachgegeben. Automatischen Zugang zu den begehrten…",
-          "image": "https://img-msp-prod.nzz.ch/2025/07/17/98c5cc54-5ec3-480d-889a-93805767168a.jpeg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3332,3332,x1127,y0",
-          "publishedAt": "2026-12-31T12:00:00.000Z",
-          "summaryEn": "Because Turkey was buying Russian weapons, Washington excluded them from the program for the most advanced American fighter jet. Now Ankara has yielded in the years of conflict. Automatic access to the desired...",
-          "titleEn": "Turkey is building its Russian air defense system abroad and hopes to build an American F-35"
+          "title": "Trauerfeier zu Crans-Montana: «Es gibt ein Recht auf Wahrheit», sagt Bundespräsident Ignazio Cassis",
+          "link": "https://www.nzz.ch/schweiz/ein-jahr-danach-die-grosse-trauerfeier-von-crans-montana-ld.10105278",
+          "summary": "Ein Jahr nach der Tragödie haben Opfer und Angehörige an der Feier ihrem Schmerz Ausdruck gegeben. Der Bundespräsident Ignazio Cassis verspricht volle Transparenz und mahnt, dass die juristische Aufarbeitung lange dauern…",
+          "image": "https://img-msp-prod.nzz.ch/2027/01/01/8eab5aa3-dba7-4ee9-ba34-77fa225fa91a.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5403,5403,x1351,y0",
+          "publishedAt": "2027-01-01T10:42:48.000Z"
+        },
+        {
+          "title": "MELDUNGEN POLIZEI - Zwei Deutsche nach Angriff am Bahnhof Oberglatt verhaftet",
+          "link": "https://www.nzz.ch/zuerich/zwei-deutsche-nach-angriff-am-bahnhof-oberglatt-verhaftet-ld.10096637",
+          "summary": "Die neusten Polizeimeldungen aus der Schweiz.",
+          "image": "https://img-msp-prod.nzz.ch/2026/06/29/cc878b98-1e92-4970-8d1b-dca3eb3cd5ed.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x750,y0",
+          "publishedAt": "2027-01-01T10:19:17.000Z",
+          "summaryEn": "The latest police reports from Switzerland."
         }
       ]
     },
@@ -210,8 +174,56 @@
         "homepage": "https://www.rts.ch/info/",
         "lang": "fr-CH"
       },
-      "fetchedAt": "2026-12-31T23:06:06.110Z",
+      "fetchedAt": "2027-01-01T14:09:35.539Z",
       "items": [
+        {
+          "title": "Aux quatre coins du monde, des peuples luttent pour faire survivre leur langue",
+          "link": "https://www.rts.ch/info/societe/2027/article/langues-menacees-des-peuples-luttent-pour-leur-survie-29462532.html?rts_source=rss_t",
+          "summary": "La moitié des langues du monde sont menacées de disparition. Selon l'Unesco, une langue s'éteint en moyenne toutes les deux semaines. Sous la pression de l'anglais, des communautés tentent de sauver leur langue porteuse…",
+          "image": "https://img.rts.ch/articles/2026/image/2d4ceff6-29462631.image?w=320&h=180",
+          "publishedAt": "2027-01-01T13:19:33.000Z"
+        },
+        {
+          "title": "La Chaux-de-Fonds lance en fête son année de Capitale culturelle suisse",
+          "link": "https://www.rts.ch/info/culture/2027/article/la-chaux-de-fonds-lance-son-annee-de-capitale-culturelle-2027-29463834.html?rts_source=rss_t",
+          "summary": "Le 31 décembre a pris une saveur particulière à La Chaux-de-Fonds (NE) avec le lancement à guichets fermés de la première Capitale culturelle de Suisse. Jusqu'à 2000 personnes ont passé la soirée de St-Sylvestre aux…",
+          "image": "https://img.rts.ch/articles/2027/image/1c6d6877-29463851.image?w=320&h=180",
+          "publishedAt": "2027-01-01T12:28:37.000Z"
+        },
+        {
+          "title": "Ignazio Cassis place 2027 sous le signe de la confiance et de la responsabilité",
+          "link": "https://www.rts.ch/info/suisse/2027/article/discours-du-nouvel-an-2027-ignazio-cassis-prone-la-confiance-29463719.html?rts_source=rss_t",
+          "summary": "Dans son traditionnel discours de Nouvel An, le président de la Confédération a appelé la population à regarder l'avenir avec lucidité et responsabilité. Ignazio Cassis a notamment rappelé les valeurs qui fondent la…",
+          "image": "https://img.rts.ch/articles/2027/image/0465071c-29463835.image?w=320&h=180",
+          "publishedAt": "2027-01-01T12:10:06.000Z"
+        },
+        {
+          "title": "Les 41 victimes \"voudraient que les survivants puissent rire à nouveau sans s'en vouloir\": l'appel émouvant d'une rescapée de Crans-Montana",
+          "link": "https://www.rts.ch/info/regions/valais/2027/minute-par-minute/29461263.html?rts_source=rss_t",
+          "image": "https://img.rts.ch/articles/2027/image/e498613c-29463769.image?w=320&h=180",
+          "publishedAt": "2027-01-01T10:00:00.000Z"
+        },
+        {
+          "title": "La création d'entreprises a atteint un niveau record en Suisse en 2026",
+          "link": "https://www.rts.ch/info/economie/2027/article/creation-d-entreprises-record-de-56-179-inscriptions-en-2026-29463651.html?rts_source=rss_t",
+          "summary": "Le nombre d'entreprises créées et inscrites au registre du commerce a atteint un niveau record en Suisse en 2026. C'est dans les cantons du Jura, de Glaris et du Tessin que la hausse a été particulièrement marquée par…",
+          "image": "https://img.rts.ch/articles/2025/image/ri7y2u-29077147.image?w=320&h=180",
+          "publishedAt": "2027-01-01T09:10:41.000Z"
+        },
+        {
+          "title": "139 francs pour une journée de ski, un nouveau record constaté en Suisse",
+          "link": "https://www.rts.ch/info/suisse/2027/article/forfaits-de-ski-139-francs-la-journee-un-record-en-suisse-29462998.html?rts_source=rss_t",
+          "summary": "La semaine du Nouvel An voit les prix des forfaits journaliers de ski atteindre de nouveaux sommets. Les tarifs de 100 francs ou plus sont désormais loin d’être exceptionnels.",
+          "image": "https://img.rts.ch/articles/2026/image/df478fa3-29463330.image?w=320&h=180",
+          "publishedAt": "2027-01-01T07:13:13.000Z"
+        },
+        {
+          "title": "Donald Trump estime que la famille Castro va bientôt quitter Cuba",
+          "link": "https://www.rts.ch/info/monde/2027/article/donald-trump-la-famille-castro-va-bientot-quitter-cuba-29463627.html?rts_source=rss_t",
+          "summary": "Donald Trump a dit jeudi s'attendre à ce que la famille Castro, qui a dirigé Cuba pendant des décennies et dispose encore d'une grande influence, quitte l'île communiste. Cette déclaration intervient trois jours après…",
+          "image": "https://img.rts.ch/articles/2027/image/558195af-29463628.image?w=320&h=180",
+          "publishedAt": "2027-01-01T05:07:04.000Z"
+        },
         {
           "title": "Le monde accueille l'année 2027 entre espoir et incertitudes",
           "link": "https://www.rts.ch/info/monde/2026/article/nouvel-an-2027-le-monde-bascule-dans-la-nouvelle-annee-29463534.html?rts_source=rss_t",
@@ -238,67 +250,6 @@
           "publishedAt": "2026-12-31T17:58:15.000Z",
           "titleEn": "The judges of the Eternit trial must review their copy, the Court of Cassation ruled",
           "summaryEn": "The Eternit trial judges must reassess the methodology they have followed and review 64 cases of asbestos exposure-related illnesses at the Casale Monferrato plant, owned by the multinational..."
-        },
-        {
-          "title": "Un an après le drame, le chef des pompiers de Crans-Montana annonce sa démission",
-          "link": "https://www.rts.ch/info/regions/valais/2026/article/crans-montana-le-chef-des-pompiers-demissionne-un-an-apres-l-incendie-29463376.html?rts_source=rss_t",
-          "summary": "A l'approche des commémorations de l'incendie du Constellation, et alors que les relations n'étaient déjà pas au beau fixe, la tension est subitement montée entre les autorités de Crans-Montana et certaines personnes qui…",
-          "image": "https://img.rts.ch/medias/2026/image/e15080cb-29137904.image?w=320&h=180",
-          "publishedAt": "2026-12-31T17:05:42.000Z",
-          "titleEn": "A year after the tragedy, the head of the Crans-Montana Fire Department announces his resignation",
-          "summaryEn": "As the Constellation fire commemorations approached, and while relations were not yet on a high note, tensions suddenly rose between Crans-Montana authorities and some people who..."
-        },
-        {
-          "title": "António Guterres fait ses adieux aux Nations unies sans successeur désigné",
-          "link": "https://www.rts.ch/info/monde/2026/article/onu-antonio-guterres-fait-ses-adieux-sans-successeur-designe-29463291.html?rts_source=rss_t",
-          "summary": "António Guterres achève jeudi son mandat de secrétaire général des Nations unies. Le Portugais a fait ses adieux à l'organisation après près d'une décennie à sa tête et plus de 20 ans de service.",
-          "image": "https://img.rts.ch/articles/2026/image/9f2467e6-29463348.image?w=320&h=180",
-          "publishedAt": "2026-12-31T16:28:57.000Z",
-          "titleEn": "António Guterres bids farewell to the United Nations without a designated successor",
-          "summaryEn": "António Guterres will finish his term as Secretary-General of the United Nations on Thursday. The Portuguese left the organization after almost a decade of leadership and more than 20 years of service."
-        },
-        {
-          "title": "Un an après le drame du Constellation, la Suisse va rendre hommage aux victimes de Crans-Montana",
-          "link": "https://www.rts.ch/info/regions/valais/2026/minute-par-minute/29461263.html?rts_source=rss_t",
-          "image": "https://img.rts.ch/articles/2026/image/6366a5a5-29461528.image?w=320&h=180",
-          "publishedAt": "2026-12-31T16:19:19.000Z",
-          "titleEn": "A year after the Constellation tragedy, Switzerland will pay tribute to the victims of Crans-Montana."
-        },
-        {
-          "title": "La Ville de Genève annule la fête du Réveillon sur les quais ainsi que le feu d'artifice",
-          "link": "https://www.rts.ch/info/regions/geneve/2026/article/alerte-tempete-geneve-annule-le-reveillon-et-le-feu-d-artifice-29463332.html?rts_source=rss_t",
-          "summary": "Concerts, manèges et spectacle pyrotechnique n'auront finalement pas lieu pour le passage à 2027 au bord de la rade à Genève. Face à l'arrivée imminente d'une puissante dépression et à des bourrasques pouvant atteindre…",
-          "image": "https://img.rts.ch/articles/2026/image/83672337-29463347.image?w=320&h=180",
-          "publishedAt": "2026-12-31T16:05:27.000Z",
-          "titleEn": "Geneva City cancels Christmas Eve on the docks and fireworks",
-          "summaryEn": "Concerts, rides and pyrotechnic shows will not finally take place for the 2027 crossing at the Geneva wharf. Faced with the imminent onset of a major depression and thunderstorms that could reach..."
-        },
-        {
-          "title": "Deux hommes arrêtés à Strasbourg après avoir crié \"Allah akbar\" dans la cathédrale et une église",
-          "link": "https://www.rts.ch/info/monde/2026/article/strasbourg-deux-hommes-arretes-apres-avoir-crie-allah-akbar-29463336.html?rts_source=rss_t",
-          "summary": "Deux hommes ont été interpellés jeudi à Strasbourg, dans l'est de la France, après avoir crié \"Allah akbar\" (\"Dieu est le plus grand\" en arabe), l'un à l'intérieur de la cathédrale et l'autre dans une église.",
-          "image": "https://img.rts.ch/articles/2026/image/aca0c7a1-29463341.image?w=320&h=180",
-          "publishedAt": "2026-12-31T15:55:02.000Z",
-          "titleEn": "Two men arrested in Strasbourg after shouting \"Allah akbar\" in the cathedral and a church",
-          "summaryEn": "Two men were arrested Thursday in Strasbourg, eastern France, after shouting \"Allah akbar\" (\"God is the greatest\" in Arabic), one inside the cathedral and the other in a church."
-        },
-        {
-          "title": "Le chef russe de l'OSR Tugan Sokhiev au pupitre du Concert du Nouvel An à Vienne",
-          "link": "https://www.rts.ch/info/culture/musiques/2026/article/concert-du-nouvel-an-le-chef-de-l-osr-tugan-sokhiev-a-vienne-29463123.html?rts_source=rss_t",
-          "summary": "Rendez-vous incontournable du 1er janvier, le Concert du Nouvel An du Philharmonique de Vienne sera dirigée par Tugan Sokhiev, chef principal et conseiller artistique actuel de l'OSR. Placée sous le signe du bicentenaire…",
-          "image": "https://img.rts.ch/articles/2026/image/b51d6bf7-29463166.image?w=320&h=180",
-          "publishedAt": "2026-12-31T15:26:07.000Z",
-          "titleEn": "Russian head of the OSR Tugan Sokhiev at the New Year's Concert in Vienna",
-          "summaryEn": "The Vienna Philharmonic's New Year's Concert will be conducted by Tugan Sokhiev, principal conductor and current artistic adviser to the OSR. Placed under the sign of the Bicentennial..."
-        },
-        {
-          "title": "La perspective de l'interdiction fait flamber les ventes de feux d'artifice pour le Nouvel An",
-          "link": "https://www.rts.ch/info/economie/2026/article/feux-d-artifice-les-ventes-bondissent-en-suisse-avant-l-interdiction-29463264.html?rts_source=rss_t",
-          "summary": "Les feux d'artifice bruyants seront bientôt bannis en Suisse, mais les autorités ont deux ans pour concrétiser le résultat du vote populaire du 29 novembre (59,8% de oui). En attendant, le ciel s'illuminera à travers le…",
-          "image": "https://img.rts.ch/articles/2026/image/37672555-29463299.image?w=320&h=180",
-          "publishedAt": "2026-12-31T15:12:39.000Z",
-          "titleEn": "The prospect of a ban is driving sales of fireworks for the New Year",
-          "summaryEn": "Noisy fireworks will soon be banned in Switzerland, but the authorities have two years to implement the result of the November 29 referendum (59.8% yes). In the meantime, the sky will shine through the..."
         }
       ]
     }
