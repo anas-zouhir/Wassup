@@ -3,13 +3,112 @@
   "outlets": [
     {
       "outlet": {
+        "id": "inquirer",
+        "name": "Philippine Daily Inquirer",
+        "homepage": "https://www.inquirer.net",
+        "lang": "en-PH"
+      },
+      "fetchedAt": "2027-01-02T12:48:34.345Z",
+      "items": [
+        {
+          "title": "Search continues for missing son of Cagayan broadcaster",
+          "link": "https://newsinfo.inquirer.net/2366482/search-continues-for-missing-son-of-cagayan-broadcaster",
+          "summary": "TUGUEGARAO CITY — Family members and police are continuing the search for the 23-year-old son of a local radio broadcaster who went missing on the evening of Dec. 30, 2026. Radio broadcaster Edmund “Munding” Pancha and…",
+          "image": "https://newsinfo.inquirer.net/files/2027/01/Mark-Gremond-Pancha-3January2027.jpg",
+          "publishedAt": "2027-01-02T19:52:29.000Z"
+        },
+        {
+          "title": "CICC, telcos move to block AI-powered cyberattacks on PH banks",
+          "link": "https://newsinfo.inquirer.net/2366480/cicc-telcos-move-to-block-ai-powered-cyberattacks-on-ph-banks",
+          "summary": "MANILA, Philippines — The government is working with telecommunications companies and internet service providers to block artificial intelligence (AI)-powered cyberattacks targeting Philippine banks and other financial…",
+          "image": "https://newsinfo.inquirer.net/files/2022/04/284461.jpeg",
+          "publishedAt": "2027-01-02T19:37:14.000Z"
+        },
+        {
+          "title": "Romblon sea turtle deaths rise to 340 as of January 1",
+          "link": "https://newsinfo.inquirer.net/2366472/romblon-sea-turtle-deaths-rise-to-340-as-of-january-1",
+          "summary": "CALAPAN CITY, Oriental Mindoro—The number of dead sea turtles recorded in Romblon has climbed to 340 as of 5 p.m. on Friday, Jan. 1, according to the latest consolidated report of the provincial government’s Task Force…",
+          "image": "https://newsinfo.inquirer.net/files/2026/12/sea-turtles-romblon-14december2026.jpg",
+          "publishedAt": "2027-01-02T18:49:32.000Z"
+        },
+        {
+          "title": "Romblon launches daily transparency report on sea turtle deaths",
+          "link": "https://newsinfo.inquirer.net/2366464/romblon-launches-daily-transparency-report-on-sea-turtle-deaths",
+          "summary": "CALAPAN CITY, Oriental Mindoro—The Romblon provincial government has launched a daily public transparency report to keep residents informed about the continuing reported deaths of sea turtles, or “pawikan” across the…",
+          "image": "https://newsinfo.inquirer.net/files/2026/12/green-sea-turtles-27dec2026.jpg",
+          "publishedAt": "2027-01-02T18:43:00.000Z"
+        },
+        {
+          "title": "Cebu Pacific cancels Dubai flights on Jan. 2, 3 amid Iran strikes",
+          "link": "https://newsinfo.inquirer.net/2366470/cebu-pacific-cancels-dubai-flights-on-jan-2-3-amid-iran-strikes",
+          "summary": "MANILA, Philippines — Budget carrier Cebu Pacific has canceled flights to and from Dubai scheduled for Jan. 2 and 3, due to the security situation in the Middle East. In an advisory on Saturday, the airline said affected…",
+          "image": "https://newsinfo.inquirer.net/files/2027/01/cebu-pac-02jan2027.png",
+          "publishedAt": "2027-01-02T18:41:49.000Z"
+        },
+        {
+          "title": "Labor group asks Sotto: Be a bridge for us and Marcos",
+          "link": "https://newsinfo.inquirer.net/2366462/labor-group-asks-sotto-be-a-bridge-for-us-and-marcos",
+          "summary": "MANILA, Philippines — A labor group has asked Vice President Vicente Sotto III to help them push for reforms like wage increases by being a bridge between them and President Ferdinand Marcos Jr. In a statement on…",
+          "image": "https://newsinfo.inquirer.net/files/2025/03/TUCP-Trade-Union-Congress-of-the-Philippines-18March2025.jpg",
+          "publishedAt": "2027-01-02T18:22:48.000Z"
+        },
+        {
+          "title": "Senate urged to pass system loss, travel tax removal bills before break",
+          "link": "https://newsinfo.inquirer.net/2366467/senate-urged-to-pass-system-loss-travel-tax-removal-bills-before-break",
+          "summary": "MANILA, Philippines — Bukidnon Rep. Jonathan Keith Flores has appealed to the Senate to pass two key bills — the proposed removal of system loss in electricity costs and the travel tax repeal — before Congress goes on a…",
+          "image": "https://newsinfo.inquirer.net/files/2026/06/senate-official-logo-house-of-representatives-official-logo-image.png",
+          "publishedAt": "2027-01-02T18:21:58.000Z"
+        },
+        {
+          "title": "Quiapo Church anticipating up to 12 million devotees at 2027 Traslacion",
+          "link": "https://newsinfo.inquirer.net/2366458/quiapo-church-anticipating-up-to-12-million-devotees-at-2027-traslacion",
+          "summary": "MANILA, Philippines – Quiapo Church is preparing for up to 12 million devotees participating in the 2027 Traslacion on January 9, with organizers strengthening crowd management measures and addressing potential hazards…",
+          "image": "https://newsinfo.inquirer.net/files/2025/01/Screen-Shot-2025-01-03-at-11.10.29-PM.png",
+          "publishedAt": "2027-01-02T18:07:09.000Z"
+        },
+        {
+          "title": "P500,000 abandoned mineral ore seized in Zamboanga del Sur",
+          "link": "https://newsinfo.inquirer.net/2366446/p500000-abandoned-mineral-ore-seized-in-zamboanga-del-sur",
+          "summary": "PAGADIAN CITY, Zamboanga del Sur — Police recovered 200 sacks of abandoned mineral ore worth an estimated P500,000 during an anti-illegal mining operation in Dumingag town, Zamboanga del Sur on Thursday, Dec. 31, 2026.…",
+          "image": "https://newsinfo.inquirer.net/files/2027/01/Photo-by-ZSPPO-Police-recover-some-200-sacks-of-abandoned-mineral-ore___estimated-at-P500000___during-an-anti-illegal-mining-operation-in-Dumingag-Zamboanga-del-Sur-on-Thursday-Dec.-31.png",
+          "publishedAt": "2027-01-02T17:55:23.000Z"
+        },
+        {
+          "title": "PAL cancels flights amid Middle East tensions",
+          "link": "https://newsinfo.inquirer.net/2366451/pal-cancels-flights-amid-middle-east-tensions",
+          "summary": "MANILA, Philippines — Philippine Airlines (PAL) on Saturday announced several flight cancelations following the launch of new joint strikes by the United States and Israel against Iran. Below is the list of canceled…",
+          "image": "https://newsinfo.inquirer.net/files/2024/07/PAL-Philippine-Airlines-18July2024.jpg",
+          "publishedAt": "2027-01-02T17:16:01.000Z"
+        }
+      ]
+    },
+    {
+      "outlet": {
         "id": "philstar",
         "name": "The Philippine Star",
         "homepage": "https://www.philstar.com",
         "lang": "en-PH"
       },
-      "fetchedAt": "2027-01-01T23:13:33.674Z",
+      "fetchedAt": "2027-01-02T12:48:34.262Z",
       "items": [
+        {
+          "title": "Philippine Embassy in Israel suspends consular services, warns Pinoys amid Iran attacks",
+          "link": "https://www.philstar.com/headlines/2027/01/02/2580548/philippine-embassy-israel-suspends-consular-services-warns-pinoys-amid-iran-attacks",
+          "summary": "The Philippine Embassy in Tel Aviv will suspend consular services on Monday, January 4, following the latest security developments in Israel amid its conflict with Iran.",
+          "publishedAt": "2027-01-02T09:27:00.000Z"
+        },
+        {
+          "title": "Over 73,000 fake overseas job ads removed in 2026 — DMW",
+          "link": "https://www.philstar.com/headlines/2027/01/02/2580539/over-73000-fake-overseas-job-ads-removed-2026-dmw",
+          "summary": "The DMW said it worked with Meta Philippines and TikTok Philippines to take down 73,134 fraudulent job advertisements throughout 2026.",
+          "publishedAt": "2027-01-02T06:32:00.000Z"
+        },
+        {
+          "title": "11-year-old boy among 2 fireworks deaths; DOH logs 802 injuries",
+          "link": "https://www.philstar.com/headlines/2027/01/02/2580529/11-year-old-boy-among-2-fireworks-deaths-doh-logs-802-injuries",
+          "summary": "An 11-year-old boy was among two people who died from fireworks-related injuries during the holiday season, as the Department of Health (DOH) recorded 802 cases nationwide following the New Year celebrations.",
+          "publishedAt": "2027-01-02T03:16:00.000Z"
+        },
         {
           "title": "Ombudsman filed 81 cases amid flood control probe in 2026",
           "link": "https://www.philstar.com/headlines/2027/01/02/2580408/ombudsman-filed-81-cases-amid-flood-control-probe-2026",
@@ -51,24 +150,6 @@
           "link": "https://www.philstar.com/headlines/2027/01/02/2580415/pings-2027-wish-may-they-choke-pork",
           "summary": "Senators yesterday greeted 2027 with hope that the country will be better off this new year in terms of economy and governance.",
           "publishedAt": "2027-01-01T16:00:00.000Z"
-        },
-        {
-          "title": "Air quality hits emergency levels on New Year",
-          "link": "https://www.philstar.com/headlines/2027/01/02/2580438/air-quality-hits-emergency-levels-new-year",
-          "summary": "The country reached “emergency” levels of air quality on the first day of 2027, according to the Department of Environment and Natural Resources.",
-          "publishedAt": "2027-01-01T16:00:00.000Z"
-        },
-        {
-          "title": "3 New Year babies delivered at Manila’s Fabella hospital",
-          "link": "https://www.philstar.com/headlines/2027/01/02/2580441/3-new-year-babies-delivered-manilas-fabella-hospital",
-          "summary": "Three babies, a girl and two boys, were born at the Dr. Jose Fabella Memorial Hospital in Manila as the country welcomed the new year yesterday.",
-          "publishedAt": "2027-01-01T16:00:00.000Z"
-        },
-        {
-          "title": "Higher gas prices seen next week; rollback for diesel",
-          "link": "https://www.philstar.com/headlines/2027/01/02/2580445/higher-gas-prices-seen-next-week-rollback-diesel",
-          "summary": "Pump prices are expected to move in opposite directions next week, with gasoline set to rise again while diesel is headed for a rollback.",
-          "publishedAt": "2027-01-01T16:00:00.000Z"
         }
       ]
     },
@@ -79,77 +160,77 @@
         "homepage": "https://www.gmanetwork.com/news/",
         "lang": "en-PH"
       },
-      "fetchedAt": "2027-01-01T23:13:33.447Z",
+      "fetchedAt": "2027-01-02T12:48:34.393Z",
       "items": [
         {
-          "title": "US, Israel launch fresh strikes on Iran -- report",
-          "link": "https://www.gmanetwork.com/news/topstories/world/1014345/us-israel-launch-fresh-strikes-on-iran-report/story/",
-          "summary": "The United States and Israel launched fresh strikes on Iran, an Axios reporter said in a post on X on Friday, citing a US and Israeli source.",
-          "image": "https://images.gmanews.tv/webpics/2026/03/tehran_strike_2-28-2026_2026_03_01_01_16_27.jpg",
-          "publishedAt": "2027-01-01T22:56:43.000Z"
+          "title": "NBI eyes plunder complaint vs. PHISGOC officials over 2019 SEA Games",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1014391/nbi-eyes-plunder-complaint-vs-phisgoc-officials-over-2019-sea-games/story/",
+          "summary": "The National Bureau of Investigation (NBI) is preparing to file possible plunder and misappropriation of public funds charges against officials of the Philippine Southeast Asian Games Organizing Committee (PHISGOC).",
+          "image": "https://images.gmanews.tv/webpics/2026/09/NBI_director_matibag_2026_09_12_19_14_27.jpeg",
+          "publishedAt": "2027-01-02T12:18:14.000Z"
         },
         {
-          "title": "Cuba says drones built at bombed military site were strictly for defense",
-          "link": "https://www.gmanetwork.com/news/topstories/world/1014342/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/story/",
-          "summary": "HAVANA - Cuba said on Friday that drones manufactured at a military-industrial complex struck by US bombs were intended strictly for defensive purposes, as officials confirmed that at least one of the buildings destroyed…",
-          "image": "https://images.gmanews.tv/webpics/2027/01/cuba_us_strike_aftrermath_2027_01_02_04_18_37.jpg",
-          "publishedAt": "2027-01-01T21:01:33.000Z"
+          "title": "Bilang ng mga nasugatan sa paputok, umakyat sa 802; 3 patay -- DOH",
+          "link": "https://www.gmanetwork.com/news/balitambayan/balita/1014390/bilang-ng-mga-nasugatan-sa-paputok-umakyat-sa-802-3-patay-doh/story/",
+          "summary": "Umabot na sa 802 ang bilang ng mga nasugatan dahil sa paputok matapos ang pagdiriwang ng Bisperas ng Bagong Taon 2027, kung saan tatlo ang nasawi dahil sa mga kaugnay na insidente, ayon sa ulat ng Department of Health…",
+          "image": "https://images.gmanews.tv/webpics/2023/06/doh_building_2023_06_07_17_21_20.jpg",
+          "publishedAt": "2027-01-02T12:05:23.000Z"
         },
         {
-          "title": "Germany debates ban after fireworks kill two over New Year",
-          "link": "https://www.gmanetwork.com/news/topstories/world/1014341/germany-debates-ban-after-fireworks-kill-two-over-new-year/story/",
-          "summary": "MUNICH, Germany - At least two people died in fireworks accidents as Germany rang in the new year, authorities said late Thursday and early Friday, prompting debate over the country's liberal pyrotechnics laws.",
-          "image": "https://images.gmanews.tv/webpics/2027/01/fireworks_berlin_2027_2027_01_02_03_19_21.jpg",
-          "publishedAt": "2027-01-01T20:30:00.000Z"
+          "title": "Malabon air quality 'very unhealthy,' Navotas 'unhealthy for sensitive groups' on Saturday morning -- DENR-EMB",
+          "link": "https://www.gmanetwork.com/news/topstories/metro/1014388/malabon-air-quality-very-unhealthy-navotas-unhealthy-for-sensitive-groups-on-saturday-morning-denr-emb/story/",
+          "summary": "The Department of Environment and Natural Resources' Environmental Management Bureau in the National Capital Region (DENR-EMB NCR) classified the outdoor air quality in Malabon City as “very unhealthy” and that in…",
+          "image": "https://images.gmanews.tv/webpics/2026/10/2026-09-01T042629Z_1433661844_RC24ANA3LBM5_RTRMADP_3_ASIA-WEATHER-PHILIPPINES-WILDFIRE-HAZE_2026_09_01_17_19_01_2026_10_04_13_27_26.jpg",
+          "publishedAt": "2027-01-02T11:28:58.000Z"
         },
         {
-          "title": "24-anyos na rider, patay nang bumangga sa bangketa at tumama sa poste; helmet na suot, nabiyak",
-          "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1014339/24-anyos-na-rider-patay-nang-bumangga-sa-bangketa-at-tumama-sa-poste-helmet-na-suot-nabiyak/story/",
-          "summary": "Nasawi ang isang 24-anyos na lalaking rider nang maaksidente ang minamaneho niyang motorsiklo sa Talisay City, Cebu. Ang suot niyang helmet, nabiyak.",
-          "image": "https://images.gmanews.tv/webpics/2027/01/Untitled7_2027_01_02_01_17_57.jpg",
-          "publishedAt": "2027-01-01T17:18:40.000Z"
+          "title": "PH poses 'substantial challenge' to China's South China Sea strategy -- US war agency",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1014387/ph-poses-substantial-challenge-to-china-s-south-china-sea-strategy-us-war-agency/story/",
+          "summary": "The United States Department of War (DoW) said the Philippines posed a “substantial challenge” to China's plans in the South China Sea, citing Manila's increasing efforts to defend its maritime rights and its…",
+          "image": "https://images.gmanews.tv/webpics/2024/03/jtmphoto_2024_03_08_10_20_54.jpg",
+          "publishedAt": "2027-01-02T11:15:04.000Z"
         },
         {
-          "title": "PCSO Lotto Results: P500-M Ultra Lotto jackpot remains unclaimed in first 2027 draw",
-          "link": "https://www.gmanetwork.com/news/topstories/nation/1014338/pcso-lotto-results-p500-m-ultra-lotto-jackpot-remains-unclaimed-in-first-2027-draw/story/",
-          "summary": "No bettor won the more than P500-million jackpot in the first Ultra Lotto 6/58 draw of 2027 on Friday, January 1.",
-          "image": "https://images.gmanews.tv/webpics/2027/01/Screenshot_(1597)_2027_01_02_01_04_54.jpg",
-          "publishedAt": "2027-01-01T17:07:44.000Z"
+          "title": "Up to 12 million devotees expected at Traslacion 2027 - organizers",
+          "link": "https://www.gmanetwork.com/news/topstories/metro/1014385/up-to-12-million-devotees-expected-at-traslacion-2027-organizers/story/",
+          "summary": "Up to 12 million devotees are expected to join this year's procession of the Jesus Nazareno, also known as the Traslacion, organizers said Saturday.",
+          "image": "https://images.gmanews.tv/webpics/2026/01/Filipino_devotees_join_annual_Catholic_procession_of_Jesus_Nazareno_Courtesy_REUTERS_Noel_Celis_TPX_IMAGES_OF_THE_DAY_20260110_2026_01_10_12_41_46.JPG",
+          "publishedAt": "2027-01-02T11:01:42.000Z"
         },
         {
-          "title": "Babaeng hinahanap umano ang fiance na 'di tumupad sa kanilang usapan, inaresto dahil sa pagpapaputok ng baril",
-          "link": "https://www.gmanetwork.com/news/balitambayan/promdi/1014337/babaeng-hinahanap-umano-ang-fiance-na-di-tumupad-sa-kanilang-usapan-inaresto-dahil-sa-pagpapaput/story/",
-          "summary": "Naging makapigil-hininga at maaksyon ang ginawang pag-aresto ng mga pulis sa isang babae na armado ng kalibre .45 na baril na kaniyang pinaputok. Ang babae, hinahanap umano ang fiancé sa Iligal City na 'di raw tumupad sa…",
-          "image": "https://images.gmanews.tv/webpics/2027/01/Untitled7_2027_01_02_00_32_52.jpg",
-          "publishedAt": "2027-01-01T16:33:34.000Z"
+          "title": "Comelec: Sara Duterte, puwede pang maghain ng COC sa 2028, pero nananatiling convicted",
+          "link": "https://www.gmanetwork.com/news/balitambayan/balita/1014383/comelec-sara-duterte-puwede-pang-maghain-ng-coc-sa-2028-pero-nananatiling-convicted/story/",
+          "summary": "Inilahad ni Commission on Elections (Comelec) Chairman George Garcia na maaaring maghain ng certificate of candidacy (COC) para sa halalan sa 2028 ang dating bise presidente na si Sara Duterte, o kahit sino pa man,…",
+          "image": "https://images.gmanews.tv/webpics/2026/12/Sara_Duterte_in_The_Hague_2026_12_30_06_55_35.jpg",
+          "publishedAt": "2027-01-02T10:20:14.000Z"
         },
         {
-          "title": "Alan Cayetano stands by 'mistrial' vote in Sara Duterte impeachment case",
-          "link": "https://www.gmanetwork.com/news/topstories/nation/1014336/alan-cayetano-stands-by-mistrial-vote-in-sara-duterte-impeachment-case/story/",
-          "summary": "Senator Alan Peter Cayetano has again defended his vote for a \"mistrial\" weeks after the Senate impeachment court found former Vice President Sara Duterte guilty of unexplained wealth.",
-          "image": "https://images.gmanews.tv/webpics/2026/12/Screenshot_2026-12-17_141943_2026_12_17_14_19_59.png",
-          "publishedAt": "2027-01-01T16:24:24.000Z"
+          "title": "No disruption to PH oil supplies after US-Israel strike on Iran -- PLLO's Salceda",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1014365/no-disruption-to-ph-oil-supplies-after-us-israel-strike-on-iran-pllo-s-salceda/story/",
+          "summary": "Presidential Legislative Liaison Office (PLLO) Secretary Joey Salceda said Saturday the renewed United States-Israel strikes against Iran will not affect Philippine fuel supplies.",
+          "image": "https://images.gmanews.tv/webpics/2019/09/joey_salceda_2019_09_19_20_24_03.jpg",
+          "publishedAt": "2027-01-02T05:13:14.000Z"
         },
         {
-          "title": "Several suffer amputations after picking up unexploded fireworks",
-          "link": "https://www.gmanetwork.com/news/topstories/metro/1014335/several-suffer-amputations-after-picking-up-unexploded-fireworks/story/",
-          "summary": "Several Filipinos are spending the first day of 2027 in hospitals after sustaining fireworks-related injuries, including one man at the East Avenue Medical Center (EAMC) who is set to lose his entire hand.",
-          "image": "https://images.gmanews.tv/webpics/2027/01/Screenshot_(1596)_2027_01_01_23_53_54.jpg",
-          "publishedAt": "2027-01-01T15:58:57.000Z"
+          "title": "Saudi Arabia says it intercepted missiles launched from Iran, reserves right to respond",
+          "link": "https://www.gmanetwork.com/news/topstories/world/1014358/saudi-arabia-says-it-intercepts-missiles-launched-from-iran-reserves-right-to-respond/story/",
+          "summary": "Saudi Arabia's defense ministry said on Saturday it intercepted and destroyed five ballistic missiles launched from Iran toward the Al Kharj governorate, southeast of the capital Riyadh, as hostilities between the United…",
+          "image": "https://images.gmanews.tv/webpics/2024/02/2024-02-01T083440Z_1641174339_RC2QNS9U2ZD5_RTRMADP_3_SAUDI-ECONOMY-INVESTMENT_2024_02_01_20_54_15.JPG",
+          "publishedAt": "2027-01-02T04:23:05.000Z"
         },
         {
-          "title": "Higit P500-M jackpot prize sa Ultra Lotto 6/58, walang nanalo",
-          "link": "https://www.gmanetwork.com/news/balitambayan/balita/1014334/higit-p500-m-jackpot-prize-sa-ultra-lotto-6-58-walang-nanalo/story/",
-          "summary": "Walang mananaya ang pinalad na pumaldo ng mahigit P500 milyon sa unang araw ng 2027 na jackpot prize sa Ultra Lotto 6/58 draw nitong Biyernes, Enero 1, 2027.",
-          "image": "https://images.gmanews.tv/webpics/2023/07/reeltime0_2023_07_12_17_48_59.jpg",
-          "publishedAt": "2027-01-01T15:55:34.000Z"
+          "title": "Comelec: Sara Duterte can file COC for 2028, but conviction stands",
+          "link": "https://www.gmanetwork.com/news/topstories/nation/1014356/comelec-sara-duterte-can-file-coc-for-2028-but-conviction-stands/story/",
+          "summary": "Commission on Elections (Comelec) Chairman George Garcia said former vice president Sara Duterte--or anyone else, for that matter--can file a certificate of candidacy (COC) for the 2028 elections, but this does not…",
+          "image": "https://images.gmanews.tv/webpics/2026/12/Sara_Duterte_in_The_Hague_2026_12_30_06_55_35.jpg",
+          "publishedAt": "2027-01-02T03:13:23.000Z"
         },
         {
-          "title": "Sandiganbayan affirms acquittal of ex-NLRC cashier in malversation, graft cases",
-          "link": "https://www.gmanetwork.com/news/topstories/nation/1014329/sandiganbayan-affirms-acquittal-of-ex-nlrc-cashier-in-malversation-graft-cases/story/",
-          "summary": "The Sandiganbayan has affirmed the acquittal of a former cashier of the National Labor Relations Commission (NLRC) in three counts of malversation of public funds involving P10.5 million and three counts of graft over…",
-          "image": "https://images.gmanews.tv/webpics/2026/11/Sandiganbayan-3_2016_01_10_18_54_21_2025_11_17_11_09_56_2026_11_23_12_33_28.jpg",
-          "publishedAt": "2027-01-01T14:00:21.000Z"
+          "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
+          "link": "https://www.gmanetwork.com/news/topstories/world/1014352/israeli-strikes-in-gaza-kill-20-in-highest-daily-toll-under-eisenkot/story/",
+          "summary": "JERUSALEM/CAIRO -- Israeli strikes in Gaza killed at least 20 people on Friday, Palestinian officials said, the highest single-day death toll in the devastated territory since Gadi Eisenkot replaced Benjamin Netanyahu as…",
+          "image": "https://images.gmanews.tv/webpics/2015/09/israel_2015_09_08_13_36_29.jpg",
+          "publishedAt": "2027-01-02T02:20:41.000Z"
         }
       ]
     }
